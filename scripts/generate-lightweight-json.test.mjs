@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractPorts, buildRoutePageRecords, portsFromMaster, parsePortMaster } from "./generate-lightweight-json.mjs";
+import { extractPorts, buildRoutePageRecords, portsFromMaster, parsePortMaster, buildPortData } from "./generate-lightweight-json.mjs";
 
 const multi = (portName1, portName2, a, b) => ({
   type: "Feature",
@@ -136,4 +136,21 @@ test("portsFromMaster: 線の端に出てこない乗り場は同じ地名の乗
   ];
   const names = portsFromMaster(features, ["T", "OK", "TO", "MO"], portById).map((p) => p.name);
   assert.deepEqual(names, ["竹芝", "大島（岡田）", "大島（元町）", "利島"]);
+});
+
+test("buildPortData: portId・portName・座標だけを残し、不完全な乗り場は除く", () => {
+  const geojson = {
+    type: "FeatureCollection",
+    features: [
+      { type: "Feature", properties: { portId: "JP01001", name: "稚内", placeId: "wakkanai-hokkaido", source: "own" }, geometry: { type: "Point", coordinates: [141.682986190987, 45.415403545360512] } },
+      { type: "Feature", properties: { portId: "JP01002" }, geometry: { type: "Point", coordinates: [141, 45] } },
+    ],
+  };
+  assert.deepEqual(buildPortData(geojson), {
+    type: "FeatureCollection",
+    name: "portData",
+    features: [
+      { type: "Feature", properties: { portId: "JP01001", portName: "稚内" }, geometry: { type: "Point", coordinates: [141.682986, 45.415404] } },
+    ],
+  });
 });
