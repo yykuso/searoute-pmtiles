@@ -105,6 +105,7 @@ node scripts/generate-lightweight-json.mjs
 - `lightweight/seaRoute_international.json`
 - `lightweight/seaRoute_KR.json`
 - `lightweight/routePages.json`（航路詳細ページ用の集約 JSON。`seaRoute` / `seaRoute_international` / `seaRoute_KR` の全航路を routeId 昇順で収録し、details の全項目と発着港 `ports`（名称・座標）を含む。`ports` は details の `portIds` と `ports/ports.geojson` から作り、線の端（1.5km 以内）に近い乗り場から順に並べる。`portIds` がない、またはマスタにない ID がある航路だけ、線の `portName1` / `portName2` と端の座標から作る。`seaRoute_limited` は含まない。routeId がレイヤーをまたいで重複すると生成を失敗させる）
+- `lightweight/portData.geojson`（サイトの港マーカー用。`ports/ports.geojson` から `portId`・`portName`（乗り場名）・座標だけを残したもの）
 
 ## 詳細 JSON への bbox 付与
 
