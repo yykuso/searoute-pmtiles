@@ -11,6 +11,8 @@ const ROUTE_PAGE_LAYERS = ["seaRoute", "seaRoute_international", "seaRoute_KR"];
 const ROUTE_PAGES_OUTPUT = "lightweight/routePages.json";
 const PORTS_GEOJSON = "ports/ports.geojson";
 const PORT_DATA_OUTPUT = "lightweight/portData.geojson";
+const PLACES_JSON = "ports/places.json";
+const PORT_PAGES_OUTPUT = "lightweight/portPages.json";
 // 線の端からこの距離（m）以内の乗り場だけを、発着港の並び順に使う（海の途中で終わる支線の端を除くため）
 const ENDPOINT_MATCH_METERS = 1500;
 
@@ -319,6 +321,79 @@ export function buildRoutePageRecords(datasets, portById = new Map()) {
   return records.sort((a, b) => compareRouteId(a.routeId, b.routeId));
 }
 
+/**
+ * 港ページ（地名単位）のデータ。サイトは航路名などを routePages.json から routeId で引く
+ * - 航路は航路詳細ページのあるレイヤーで、details の portIds がある航路だけ（線のない航路は数えない）
+ * - ページを作るのは、発着する航路が 2 本以上の地名と、places.json で page: true（港一覧に載せる）の地名
+ * - places：航路のある地名すべて（「行ける場所」のリンク先を決めるため）。pages：ページを作る地名の中身
+ */
+export function buildPortPages(datasets, portsGeojson, places) {
+  const portById = new Map();
+  for (const feature of portsGeojson?.features ?? []) {
+    const { portId, name, placeId, guide } = feature?.properties ?? {};
+    const coord = feature?.geometry?.coordinates;
+    if (portId && name && placeId && Array.isArray(coord)) {
+      portById.set(portId, { portId, name, placeId, guide, lon: round6(coord[0]), lat: round6(coord[1]) });
+    }
+  }
+
+  // 地名 → 発着する航路（routeId → その地名の乗り場 ID）
+  const routesByPlace = new Map();
+  const routes = [];
+  for (const { layer, features, detailsMap } of datasets) {
+    const routeIds = new Set(features.map((f) => f?.properties?.routeId).filter((id) => id !== undefined && id !== null).map(String));
+    for (const routeId of [...routeIds].sort(compareRouteId)) {
+      const detail = detailsMap?.get(routeId) ?? {};
+      if (detail.status === "closed") continue;
+      const piers = [...new Set(detail.portIds ?? [])].map((id) => portById.get(id)).filter(Boolean);
+      if (piers.length === 0) continue;
+      routes.push({ routeId, layer, piers });
+      for (const pier of piers) {
+        if (!routesByPlace.has(pier.placeId)) routesByPlace.set(pier.placeId, new Map());
+        const byRoute = routesByPlace.get(pier.placeId);
+        if (!byRoute.has(routeId)) byRoute.set(routeId, []);
+        byRoute.get(routeId).push(pier.portId);
+      }
+    }
+  }
+
+  const routeById = new Map(routes.map((route) => [route.routeId, route]));
+  const placeList = [];
+  const pages = [];
+  for (const place of places) {
+    const byRoute = routesByPlace.get(place.placeId);
+    if (!byRoute) continue;
+    const featured = place.page === true;
+    const hasPage = featured || byRoute.size >= 2;
+    placeList.push({
+      placeId: place.placeId,
+      name: place.name,
+      kind: place.kind,
+      region: place.region,
+      ...(featured ? { featured: true } : {}),
+      hasPage,
+      routeIds: [...byRoute.keys()],
+    });
+    if (!hasPage) continue;
+
+    const pageRoutes = [...byRoute].map(([routeId, portIds]) => {
+      const route = routeById.get(routeId);
+      const dests = [...new Set(route.piers.map((pier) => pier.placeId).filter((id) => id !== place.placeId))];
+      return { routeId, layer: route.layer, portIds, dests };
+    });
+    const destPortIds = new Set(pageRoutes.flatMap(({ routeId }) => routeById.get(routeId).piers)
+      .filter((pier) => pier.placeId !== place.placeId).map((pier) => pier.portId));
+    const toPort = ({ portId, name, lon, lat, guide }) => ({ portId, name, lon, lat, ...(guide ? { guide } : {}) });
+    pages.push({
+      placeId: place.placeId,
+      ports: [...portById.values()].filter((pier) => pier.placeId === place.placeId && pageRoutes.some((r) => r.portIds.includes(pier.portId))).map(toPort),
+      routes: pageRoutes,
+      destPorts: [...destPortIds].map((id) => toPort(portById.get(id))),
+    });
+  }
+  return { places: placeList, pages };
+}
+
 async function generateDataset(dataset) {
   const geojsonPath = path.join(repoRoot, dataset.geojson);
   const detailsDirPath = path.join(repoRoot, dataset.detailsDir);
@@ -374,6 +449,18 @@ async function generateRoutePages(loadedDatasets, portsGeojson) {
   console.log(`[routePages] generated ${ROUTE_PAGES_OUTPUT} (records=${records.length})`);
 }
 
+async function generatePortPages(loadedDatasets, portsGeojson) {
+  const targets = loadedDatasets.filter((d) => ROUTE_PAGE_LAYERS.includes(d.layer));
+  const places = await readJson(path.join(repoRoot, PLACES_JSON));
+  const { places: placeList, pages } = buildPortPages(targets, portsGeojson, places);
+  const output = { generatedAt: new Date().toISOString(), places: placeList, pages };
+  const outputPath = path.join(repoRoot, PORT_PAGES_OUTPUT);
+  await mkdir(path.dirname(outputPath), { recursive: true });
+  await writeFile(outputPath, `${JSON.stringify(output)}
+`, "utf8");
+  console.log(`[portPages] generated ${PORT_PAGES_OUTPUT} (places=${placeList.length}, pages=${pages.length})`);
+}
+
 async function main() {
   const loaded = [];
   for (const dataset of DATASETS) {
@@ -382,6 +469,7 @@ async function main() {
   const portsGeojson = await readJson(path.join(repoRoot, PORTS_GEOJSON));
   await generateRoutePages(loaded, portsGeojson);
   await generatePortData(portsGeojson);
+  await generatePortPages(loaded, portsGeojson);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
