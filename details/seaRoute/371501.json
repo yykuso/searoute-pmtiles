@@ -1,6 +1,13 @@
 {
   "businessName": "粟島汽船",
   "routeName": "須田～粟島～志々島～宮の下",
+  "portIds": [
+    "JP37046",
+    "JP37045",
+    "JP37042",
+    "JP37044",
+    "JP37047"
+  ],
   "url": "https://www.city.mitoyo.lg.jp/kakuka/seisaku/koutsuu/1_1/1_3/2670.html",
   "freq": 3,
   "car": 1,

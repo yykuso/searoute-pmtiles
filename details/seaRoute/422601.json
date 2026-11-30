@@ -1,6 +1,10 @@
 {
   "businessName": "有明海自動車航送船組合",
   "routeName": "長洲～多比良",
+  "portIds": [
+    "JP42079",
+    "JP43001"
+  ],
   "url": "https://www.ariake-ferry.com/route/",
   "info": "有明フェリー",
   "freq": 3,

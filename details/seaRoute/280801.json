@@ -1,6 +1,10 @@
 {
   "businessName": "輝観光",
   "routeName": "坊勢島～西島",
+  "portIds": [
+    "JP28014",
+    "JP28023"
+  ],
   "url": "https://www.shizen-ieshima.com/access.html?selectcatno=004",
   "info": "休止中, いえしま自然体験センター",
   "note": "suspend",

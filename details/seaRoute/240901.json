@@ -1,6 +1,10 @@
 {
   "businessName": "三瀬の渡し保存会",
   "routeName": "三瀬の渡し",
+  "portIds": [
+    "JP24025",
+    "JP24028"
+  ],
   "url": "https://web-odai.info/look/look-4773.html",
   "info": "土日運航",
   "freq": 1,

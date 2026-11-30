@@ -1,6 +1,10 @@
 {
   "businessName": "小豆島フェリー",
   "routeName": "姫路～小豆島（福田）",
+  "portIds": [
+    "JP28003",
+    "JP37002"
+  ],
   "url": "https://www.shikokuferry.com/route1/",
   "freq": 3,
   "car": 1,

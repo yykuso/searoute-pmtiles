@@ -1,6 +1,10 @@
 {
   "businessName": "Dain Ferry（大仁フェリー）",
   "routeName": "仁川～大連",
+  "portIds": [
+    "KR00003",
+    "CN00001"
+  ],
   "url": "https://www.dainferry.co.kr/shipinfo/schedule.php",
   "info": "2026年1月～休止中",
   "note": "suspend",

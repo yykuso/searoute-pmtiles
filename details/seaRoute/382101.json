@@ -1,6 +1,10 @@
 {
   "businessName": "西海観光船",
   "routeName": "船越～鹿島",
+  "portIds": [
+    "JP38084",
+    "JP38085"
+  ],
   "url": "https://nishiumi.info/liner-route-kashima.html",
   "freq": 3,
   "note": "season",

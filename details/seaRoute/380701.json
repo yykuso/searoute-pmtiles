@@ -1,6 +1,13 @@
 {
   "businessName": "上島町",
   "routeName": "因島～弓削島～豊島～高井神島～魚島",
+  "portIds": [
+    "JP34060",
+    "JP38008",
+    "JP38013",
+    "JP38017",
+    "JP38021"
+  ],
   "url": "https://www.town.kamijima.lg.jp/site/access/5640.html",
   "freq": 3,
   "car": 0,

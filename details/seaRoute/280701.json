@@ -1,6 +1,11 @@
 {
   "businessName": "坊勢輝汽船",
   "routeName": "姫路～男鹿島～坊勢島",
+  "portIds": [
+    "JP28014",
+    "JP28012",
+    "JP28003"
+  ],
   "url": "https://bouzehikarikisen.moo.jp/custom.html",
   "freq": 3,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "観光汽船興業",
   "routeName": "Have Fun Nihonbashi e-LINER",
+  "portIds": [
+    "JP13033",
+    "JP13025"
+  ],
   "url": "https://www.suitown.jp/cruise/274/",
   "info": "火・水・木・金曜日",
   "freq": 2,

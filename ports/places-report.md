@@ -1,0 +1,278 @@
+# 地名マスター下書きレポート
+
+`node scripts/build-places.mjs` の出力。地名の名前・ID・まとめ方を確認する。確認が終わったら削除してよい。
+
+## 集計
+
+- 地名：510 件（島 223 / まち 287）
+- placeId を付けた乗り場：1292 件
+- 近くの乗り場から借りた：0 件
+- 地名が決まらなかった乗り場：3 件
+
+## 要確認
+
+- TODO-JP04008-miyagi（朴島）：読みが取れない。ID を付け直す
+- TODO-JP13022-tokyo（浮島）：読みが取れない。ID を付け直す
+- TODO-JP23023-aichi（梶島）：読みが取れない。ID を付け直す
+- TODO-JP24020-mie（間崎島）：読みが取れない。ID を付け直す
+- TODO-JP28010-hyogo（家島）：読みが取れない。ID を付け直す
+- TODO-JP33023-okayama（高島）：読みが取れない。ID を付け直す
+- TODO-JP33033-okayama（大飛島）：読みが取れない。ID を付け直す
+- TODO-JP33034-okayama（小飛島）：読みが取れない。ID を付け直す
+- TODO-JP33036-okayama（六島）：読みが取れない。ID を付け直す
+- TODO-JP37049-kagawa（大蔦島）：読みが取れない。ID を付け直す
+- TODO-JP38063-ehime（九島）：読みが取れない。ID を付け直す
+- TODO-JP38067-ehime（戸島）：読みが取れない。ID を付け直す
+- TODO-JP38070-ehime（日振島）：読みが取れない。ID を付け直す
+- TODO-JP38085-ehime（鹿島）：読みが取れない。ID を付け直す
+- TODO-JP40035-fukuoka（小呂島）：読みが取れない。ID を付け直す
+- TODO-JP42111-nagasaki（高島）：読みが取れない。ID を付け直す
+- TODO-JP42118-nagasaki（黄島）：読みが取れない。ID を付け直す
+- TODO-JP44010-oita（保戸島）：読みが取れない。ID を付け直す
+- TODO-JP44012-oita（大入島）：読みが取れない。ID を付け直す
+- TODO-JP44032-oita（黒島）：読みが取れない。ID を付け直す
+- TODO-JP45002-miyazaki（七島）：読みが取れない。ID を付け直す
+- TODO-JP45005-miyazaki（大島）：読みが取れない。ID を付け直す
+- saryang-tongyeong-kr（蛇梁島下島）：ID が重なったため市町村名などを付けた
+- TODO-KR00069-kr（四耳島）：読みが取れない。ID を付け直す
+- TODO-KR00080-kr（牛島）：読みが取れない。ID を付け直す
+- TODO-KR00081-kr（蓮花島）：読みが取れない。ID を付け直す
+- TODO-KR00084-kr（国島）：読みが取れない。ID を付け直す
+- TODO-KR00109-kr（鶴林島）：読みが取れない。ID を付け直す
+- TODO-KR00112-kr（煙台島）：読みが取れない。ID を付け直す
+- TODO-KR00113-kr（晩地島）：読みが取れない。ID を付け直す
+- TODO-KR00121-kr（수도）：読みが取れない。ID を付け直す
+
+## 読みを Wikidata から取ったもの
+
+- 飛島：とびしま → tobishima
+- 粟島：あわしま → awashima
+
+## 近くの乗り場から借りたもの
+
+- なし
+
+## 地名が決まらなかった乗り場
+
+- RU00002 コルサコフ
+- TW00002 大麥嶼
+- TW00007 基隆
+
+## 複数の乗り場をまとめた地名
+
+- amakusa-kumamoto 天草（town）：与一ヶ浦、横浦、嵐口港、長浦港、本郷港、御所浦、本渡
+- amami-kagoshima 奄美（town）：名瀬、名瀬
+- amamioshima-kagoshima 奄美大島（island）：古仁屋、古仁屋港
+- arida-wakayama 有田（town）：初島、地ノ島
+- beppu-oita 別府（town）：別府観光港、別府
+- betsukai-hokkaido 別海（town）：尾岱沼漁港、トドワラ浮桟橋
+、野付半島先端
+- bijindo-kr 比珍島（island）：比珍内港、比珍外港
+- bizen-okayama 備前（town）：日生駅前、日生、大多府
+- chibu-shimane 知夫（town）：七類、来居
+- chiburijima-shimane 知夫里島（island）：来居、来居（知夫村）
+- donghae-kr 東海（town）：東海、墨湖
+- enoshima-kanagawa 江の島（island）：江の島弁天橋、江の島
+- etajima-hiroshima 江田島（island）：切串、小用、高田、秋月、中町
+- fujikawaguchiko-yamanashi 富士河口湖（town）：大石桟橋、船津桟橋
+- fukuejima-nagasaki 福江島（island）：貝津、福江、福江、福江、玉之浦
+- fukuoka-fukuoka 福岡（town）：小呂島、志賀島、海の中道、大岳、西戸崎、能古、博多、ベイサイドプレイス、姪浜、ももち（マリゾン）、天神中央公園、那の津、博多
+- fukuyama-hiroshima 福山（town）：常石、鞆
+- futtsu-chiba 富津（town）：金谷、大島
+- fuzhou-cn 福州（town）：平潭、黄岐、琅岐
+- geoje-kr 巨済（town）：猪仇、猪仇、オ、城浦、知世浦、長承浦、臥峴、旧助羅、道場浦、海金剛
+- goto-nagasaki 五島（town）：本窯、伊福貴、奥浦、福江、福江、荒川、富江、赤島、青方、福江、奈良尾、福江、土井浦、福江
+- hachijo-tokyo 八丈（town）：八丈島、八丈島
+- hagi-yamaguchi 萩（town）：宇津、萩、萩、相島
+- hakodate-hokkaido 函館（town）：函館、函館
+- hakone-kanagawa 箱根（town）：元箱根、箱根関所跡、箱根園、湖尻、神山桟橋、桃源台
+- hamamatsu-shizuoka 浜松（town）：かんざんじ港、フラワーパーク港、フラワーパーク港
+- hatsukaichi-hiroshima 廿日市（town）：宮島口、宮島口、宮島、宮島、宮島、大野桟橋
+- hikari-yamaguchi 光（town）：室積、牛島
+- hikone-shiga 彦根（town）：竹生島、彦根
+- himakajima-aichi 日間賀島（island）：日間賀島(北港)、日間賀島東、日間賀島西
+- himeji-hyogo 姫路（town）：姫路、姫路、姫路、姫路、真浦、男鹿島（タテノ浜）、網手、坊勢、姫路、センター桟橋
+- hirado-nagasaki 平戸（town）：的山、飯盛、本村、平戸、田平、前津吉、平戸、佐世保
+- hirao-yamaguchi 平生（town）：佐賀、佐合島
+- hiroshima-hiroshima 広島（town）：宇品港、宇品、宇品、宇品、似島(学園)、似島（家下）、平和公園、マリーナホップ、広島駅前
+- hiroshima-kagawa 広島（island）：茂浦、市井、青木、江の浦、甲路
+- hofu-yamaguchi 防府（town）：三田尻、野島
+- ibusuki-kagoshima 指宿（town）：指宿、山川
+- ichinoseki-iwate 一関（town）：発着所、三好ヶ丘
+- iki-nagasaki 壱岐（town）：辰の島、壱岐（芦辺）、渡良浦、壱岐（郷ノ浦）、印通寺、大島
+- ikinoshima-nagasaki 壱岐島（island）：勝本港、郷ノ浦
+- imabari-ehime 今治（town）：宮浦、木浦、宗方、小大下、大下、岡村、津島、幸、小島、来島、波止浜、今治、今治、今治、今治、鵜島、今治、今治
+- imizu-toyama 射水（town）：越の潟、堀岡、川の駅 新湊
+- incheon-kr 仁川（town）：仁川、仁川
+- ishinomaki-miyagi 石巻（town）：石巻、網地、石巻門脇、鮎川、金華山
+- itoshima-fukuoka 糸島（town）：岐志、姫島
+- iwakuni-yamaguchi 岩国（town）：岩国、端島、黒島、岩国、岩国
+- izu-shizuoka 伊豆（town）：土肥、土肥港
+- izushima-miyagi 出島（island）：出島、寺間
+- jeju-kr 済州（town）：済州、済州、済州、済州、楸子、天津、終達、下牛木洞、翰林
+- jeonnam-gwangju-kr 全南光州統合（town）：鹿洞、莞島、木浦、珍島
+- kagoshima-kagoshima 鹿児島（town）：鹿児島、鹿児島、鹿児島、鹿児島、桜島、鹿児島、鹿児島、鹿児島、鹿児島、鴨池港、鹿児島、マリンポートかごしま
+- kamiamakusa-kumamoto 上天草（town）：江樋戸、松島、松島合津港、高戸、小屋河内
+- kamijima-ehime 上島（town）：小漕、生名島(立石)、弓削島（上弓削）、長江、生名、船越、弓削、佐島、海原、岩城、豊島、高井神、魚島
+- kaminoseki-yamaguchi 上関（town）：室津、上関、蒲井、祝島
+- kamishima-kumamoto 上島（island）：棚底、赤崎、大道、池浦
+- kanonji-kagawa 観音寺（town）：観音寺、伊吹
+- karatsu-saga 唐津（town）：加唐島、呼子、神集島、呼子、名護屋、湊、高島、唐津東、唐津、星賀、向島
+- kasaoka-okayama 笠岡（town）：笠岡、笠岡、笠岡（伏越）、外浦、豊浦、楠、北木島、笠岡、大浦、笠岡、笠岡、金風呂
+- kashikojima-mie 賢島（island）：賢島、賢島
+- kashima-ehime 鹿島（island）：中須賀、鹿島
+- katsurashima-miyagi 桂島（island）：桂島、石浜
+- kitakyushu-fukuoka 北九州（town）：藍島、馬島、門司港、若松、戸畑、小倉、小倉、新門司、新門司、新門司、新門司港
+- kobe-hyogo 神戸（town）：神戸、神戸、神戸空港
+- kochi-kochi 高知（town）：種崎、長浜
+- kozushima-tokyo 神津島（island）：神津島、神津島
+- kumejima-okinawa 久米島（town）：久米島（兼城）、那覇（泊）
+- kunisaki-oita 国東（town）：伊美、竹田津、大分空港
+- kurashiki-okayama 倉敷（town）：児島、水島港フェリー桟橋
+- kure-hiroshima 呉（town）：呉ポートピアパーク、呉、警固屋、音戸、小長、久比、大長、御手洗、豊島、立花、大浜、斎島、松山観光港、情島
+- kushima-miyazaki 串間（town）：串間、幸島
+- kushiro-hokkaido 釧路（town）：まりもの里桟橋、幸運の森桟橋、チュウルイ島
+- kyoto-kyoto 京都（town）：着船場、山科、蹴上
+- lianyungang-cn 連雲港（town）：連雲、連雲
+- lienchiang-tw 連江（town）：北竿（白沙）、南竿（福澳）
+- maeshima-nagasaki 前島（island）：笠松、前島
+- manabeshima-okayama 真鍋島（island）：岩坪、真鍋島、本浦
+- mara-kr 馬羅島（island）：馬羅、馬羅
+- marugame-kagawa 丸亀（town）：丸亀、丸亀
+- matsue-shimane 松江（town）：七類、朝酌町矢田、矢田
+- matsura-nagasaki 松浦（town）：阿翁、黒島、殿浦、船唐津、飛島、御厨、福島、今福
+- matsuyama-ehime 松山（town）：上怒和、津和地、元怒和、北条、大浦、神浦、由良港、松山、松山観光港、高浜、三津浜、高浜、釣島、西中、高浜、神浦
+- mihara-hiroshima 三原（town）：三原、三原、三原、三原、小佐木、須波港、鷺、須ノ上、向田、三原、向田、瀬戸田、瀬戸田
+- mikawaoshima-aichi 三河大島（island）：東浜、西浜
+- minamiawaji-hyogo 南あわじ（town）：沼島、淡路島土生
+- minamiosumi-kagoshima 南大隅（town）：鹿児島、根占、黒島片泊
+- minamishimabara-nagasaki 南島原（town）：西有家、口之津
+- mishima-kagoshima 三島（town）：黒島・片泊、竹島、鹿児島
+- mitoyo-kagawa 三豊（town）：上新田、志々島、粟島、須田、宮の下、仁尾港
+- miura-kanagawa 三浦（town）：うらり、城ヶ島、白秋
+- miyako-iwate 宮古（town）：宮古、出崎、浄土ヶ浜
+- miyakojima-okinawa 宮古島（island）：島尻漁港、佐良浜、平良、平良、平良、長山
+- miyazu-kyoto 宮津（town）：一の宮桟橋、天橋立桟橋、宮津桟橋
+- motobu-okinawa 本部（town）：渡久地、水納、本部、本部、本部
+- munakata-fukuoka 宗像（town）：泊、神湊
+- mutsu-aomori むつ（town）：脇野沢、鯛島
+- nachikatsura-wakayama 那智勝浦（town）：ホテル浦島、勝浦観光桟橋
+- nagahama-shiga 長浜（town）：竹生島、竹生島
+- nagasaki-nagasaki 長崎（town）：池島、神浦、長崎、長崎、長崎、長崎、神の島、茂木、長浜、長崎
+- nagashima-kagoshima 長島（town）：片側、幣串、諸浦、蔵之元
+- nagoya-aichi 名古屋（town）：名古屋、ささしまライブ、キャナルリゾート、キャナルリゾート、ガーデンふ頭、ガーデンふ頭、ガーデンふ頭
+- naha-okinawa 那覇（town）：那覇、泊、那覇、那覇（泊）、泊、泊、那覇、三重城
+- nakadorijima-nagasaki 中通島（island）：友住、有川、有川、青方、奈良尾
+- nakijin-okinawa 今帰仁（town）：運天、運天
+- nanjo-okinawa 南城（town）：安座真、久高
+- naoshima-kagawa 直島（island）：屏風島、直島、本村、宮浦、高松
+- narushima-nagasaki 奈留島（island）：浦、奈留、奈留、奈留島
+- naruto-tokushima 鳴門（town）：高島、黒崎、土佐泊、岡崎、堂浦
+- nichinan-miyazaki 日南（town）：目井津、竹之尻
+- niigata-niigata 新潟（town）：新潟、新潟、朱鷺メッセ、万代シティ、万代シティ、ふるさと村
+- niihama-ehime 新居浜（town）：新居浜、黒島
+- niijima-tokyo 新島（island）：新島、新島、新島、式根島
+- nikko-tochigi 日光（town）：船の駅中禅寺、菖蒲ヶ浜、大使館別荘記念公園、立木観音、千手ヶ浜
+- nishinoshima-shimane 西ノ島（island）：別府、別府（西ノ島町）、別府、西郷
+- nishio-aichi 西尾（town）：一色港、梶島
+- nomishima-hiroshima 能美島（island）：三高、能美ロッジ
+- nonoshima-miyagi 野々島（island）：野々島、学校下
+- numazu-shizuoka 沼津（town）：沼津、大瀬崎、三津浜、戸田、あゆみ橋、重寺岸壁
+- odai-mie 大台（town）：大杉乗船場、第3乗船場、下三瀬
+- oita-oita 大分（town）：佐賀関、大分
+- ojika-nagasaki 小値賀（town）：六島、柳、野崎島、大島、笛吹
+- okayama-okayama 岡山（town）：新岡山港、宝伝、岡山京橋
+- okinoshima-kochi 沖の島（island）：母島、弘瀬
+- omihachiman-shiga 近江八幡（town）：沖島、堀切港
+- omura-nagasaki 大村（town）：長崎空港、大村
+- onomichi-hiroshima 尾道（town）：千光寺ロープウェイ乗場下桟橋、尾道（土堂）、尾道（土堂）、向島（兼吉）、尾道（駅前）、尾道駅前、向島（小歌島）、新浜、戸崎、歌、満越、細島、西浜、重井、沢、瀬戸田、金山、赤崎、洲江、土生、因島（長崎）、因島（家老渡）
+- osaka-osaka 大阪（town）：ユニバーサルシティポート、桜島、築港、福崎、泉尾、海遊館西はとば、千島、北津守、北恩加島、鶴町、平尾、津守、鶴町、南恩加島、船町、南津守、平林北、大阪南港、大阪南港、大阪、大阪、大阪城港、太左衛門橋船着場、湊町船着場、淀屋橋港、八軒家浜船着場、中之島ノースゲート（中央卸売市場前港）
+- osakikamijima-hiroshima 大崎上島（island）：契島、生野島、垂水、めばる、白水、大西、一貫目、天満、沖浦、明石
+- oshima-ehime 大島（island）：宮窪、友浦、下田水
+- otaru-hokkaido 小樽（town）：小樽、小樽港観光船ターミナル、祝津
+- otsu-shiga 大津（town）：大津港、柳が崎湖畔公園港、におの浜観光桟橋、おごと温泉港、三井寺
+- ozu-ehime 大洲（town）：青島、長浜
+- pohang-kr 浦項（town）：浦項、浦項
+- pyeongtaek-kr 平沢（town）：平沢、平沢
+- rishirito-hokkaido 利尻島（island）：鴛泊、沓形
+- rokko-hyogo 六甲アイランド（island）：神戸六甲アイランド、神戸、神戸
+- sacheon-kr 泗川（town）：三千浦、新樹島、三千浦、馬島、猪島、新島
+- sadogashima-niigata 佐渡島（island）：赤泊、小木
+- sai-aomori 佐井（town）：佐井、牛滝、仏ヶ浦
+- saikai-nagasaki 西海（town）：寄船、横瀬西、横瀬東、面高、小郡、畑下、川内、大島、崎戸、平島、松島、瀬戸、瀬戸、瀬戸
+- saiki-oita 佐伯（town）：竹ヶ谷、久保浦、大入島、佐伯、佐伯、大島地下、丹賀、蒲江、屋形島、深島、大島田浦
+- sakushima-aichi 佐久島（island）：佐久島西港、佐久島東港
+- sanagishima-kagawa 佐柳島（island）：長崎、本浦
+- sangnodae-do-kr 上老大島（island）：タナン、下老大、サンドゥン
+- saryang-kr 蛇梁島上島（island）：ネジ、タプポ、大港、金坪、トットン、玉洞、サグム、トンジ
+- saryang-tongyeong-kr 蛇梁島下島（island）：ムクバン、邑徳、ウェジ
+- sasebo-nagasaki 佐世保（town）：相浦、佐世保、佐世保、黒島、ハウステンボス、前津吉、佐世保、佐世保
+- satsumasendai-kagoshima 薩摩川内（town）：鹿島、長浜、川内
+- senboku-akita 仙北（town）：白浜、潟尻
+- seogwipo-kr 西帰浦（town）：城山、松岳山、ウルジン
+- setochi-kagoshima 瀬戸内（town）：古仁屋、瀬相、生間、古仁屋、与路
+- shibushi-kagoshima 志布志（town）：志布志、志布志
+- shikinejima-tokyo 式根島（island）：式根島、式根島
+- shima-mie 志摩（town）：的矢新港、三ケ所、和部、間崎
+- shimonoseki-yamaguchi 下関（town）：吉見、六連島、下関（唐戸）、竹崎、巌流島
+- shimoshima-kumamoto 下島（island）：鬼池、本渡港、中田、牛深
+- shingu-fukuoka 新宮（town）：相島、新宮
+- shinkamigoto-nagasaki 新上五島（town）：郷ノ首、若松、土井浦、小値賀、有川
+- shiraishijima-okayama 白石島（island）：白石島、白石島
+- shizuoka-shizuoka 静岡（town）：江尻、日の出、清水港、貝島、塚間、井川ダム渡船場、本村渡船場、本村渡船場
+- shodoshima-kagawa 小豆島（island）：大部、福田、土庄、土庄、土庄、池田、草壁、坂手、オリーブ・ナビ桟橋、二十四の瞳映画村桟橋
+- shunan-yamaguchi 周南（town）：徳山、徳山港、瀬戸浜、刈尾、本浦、馬島、徳山、徳山
+- sukumo-kochi 宿毛（town）：宿毛、片島
+- suooshima-yamaguchi 周防大島（town）：情島、伊保田、日前、小松
+- susaki-kochi 須崎（town）：塩間、深浦、埋立、長崎、下中山、松ヶ崎、横浪、今川内、須ノ浦、福良、鳴無、坂内
+- tabuse-yamaguchi 田布施（town）：麻里府、馬島
+- tahara-aichi 田原（town）：伊良湖、伊良湖
+- takamatsu-kagawa 高松（town）：男木、女木、高松、高松、高松、高松、高松、高松、高松、高松、高松、大島港
+- takashima-shiga 高島（town）：彦根、長浜
+- takehara-hiroshima 竹原（town）：忠海、竹原（内港）、竹原
+- taketomi-okinawa 竹富（town）：白浜、船浮、大原港、小浜、黒島、上原、上原、石垣、大原、竹富、小浜
+- tamano-okayama 玉野（town）：宇野、宇野、宇野、宇野、宇野、宇野、宇野港
+- tanegashima-kagoshima 種子島（island）：種子島、種子島
+- tashirojima-miyagi 田代島（island）：大泊、仁斗田
+- toba-mie 鳥羽（town）：佐田浜、坂手、鳥羽、中之郷、桃取
+- TODO-JP33033-okayama 大飛島（island）：北浦、洲
+- TODO-JP33036-okayama 六島（island）：湛江、前浦
+- TODO-JP38067-ehime 戸島（island）：小内浦、戸島
+- TODO-JP44012-oita 大入島（island）：日向泊、高松、片神、堀切、塩内、守後
+- TODO-KR00109-kr 鶴林島（island）：鶴林、松島、楮島
+- tokashiki-okinawa 渡嘉敷（town）：渡嘉敷、久米島（兼城）、阿波連
+- tokushima-tokushima 徳島（town）：徳島港、徳島
+- tokyo-tokyo 東京（town）：柴又、東京、東京、東京、浅草、お台場海浜公園、豊洲、両国リバーセンター、墨田区役所前、越中島、越中島、葛西臨海公園、葛西臨海公園、神谷、日本橋、五反田、天王洲アイル、みなとみらいぷかりさん橋
+- tongyeong-kr 統営（town）：樹牛島、カオチ、統営、統営、欲知、統営、ミジョ、ハンモク、小毎勿島、テハン、ダングム、ムノオポ、三徳、欲知、中和、龍草、ホドゥ、竹島、チンドゥ、トンジャ、西佐、飛山、竹島、統営、制勝堂、イハン、統営、クァナム、制勝堂、長蛇、統営、豊知里、テソウンポ、サダンゲ、ハンポ、達牙、ミョンヨン、紙島、元坪、於義島
+- tonosho-kagawa 土庄（town）：唐櫃、家浦、豊島(家浦)、土庄東、小江
+- toride-ibaraki 取手（town）：小堀、取手緑地運動公園駐車場前、取手緑地運動公園駐車場前
+- toshima-kagoshima 十島（town）：口之島、中之島、悪石島、宝島
+- towada-aomori 十和田（town）：休屋、子ノ口
+- toyama-toyama 富山（town）：針の木谷、富岩運河観水公園、岩瀬カナル会館
+- tozawa-yamagata 戸沢（town）：古口港、草薙港
+- tsukumi-oita 津久見（town）：津久見、無垢島
+- tsuruga-fukui 敦賀（town）：敦賀、色ヶ浜桟橋、水島、水島
+- tsushima-nagasaki 対馬（island）：比田勝、卯麦、仁位、貝口、佐志賀、嵯峨、水崎、加志々、貝鮒、樽ヶ浜、厳原、長板浦
+- tumi-do-kr 頭尾島（island）：頭尾南区、頭尾北区
+- ujinajima-hiroshima 宇品島（island）：宇品、広島（呉港）、プリンスホテル前
+- ukashima-yamaguchi 浮島（island）：楽ノ江、江ノ浦
+- ukejima-kagoshima 請島（island）：池地港、請阿室港
+- uki-kumamoto 宇城（town）：三角、三角港、三角、野崎
+- ukujima-nagasaki 宇久島（island）：宇久平、神浦
+- ulleung-kr 鬱陵（town）：苧洞、道洞、独島、沙洞
+- uonuma-niigata 魚沼（town）：銀山平、奥只見
+- uruma-okinawa うるま（town）：平敷屋港、津堅
+- usuki-oita 臼杵（town）：臼杵、臼杵
+- uwajima-ehime 宇和島（town）：嘉島、百之浦、本九島、宇和島、津ノ浦、明海、喜路、矢ヶ浜、大島、蒋淵
+- wajima-ishikawa 輪島（town）：舳倉島、輪島
+- wakayama-wakayama 和歌山（town）：友ヶ島、加太港、和歌山港
+- watakanojima-mie 渡鹿野島（island）：的矢、渡鹿野（赤崎）、渡鹿野、渡鹿野（和田）
+- weihai-cn 威海（town）：威海、栄成、石島
+- xiamen-cn 廈門（town）：廈門、廈門（五通）
+- yakushima-kagoshima 屋久島（island）：口永良部、屋久島、宮之浦、安房港
+- yanai-yamaguchi 柳井（town）：柳井、平郡東
+- yashirojima-yamaguchi 屋代島（island）：久賀、伊保田
+- yawatahama-ehime 八幡浜（town）：八幡浜、八幡浜、大島
+- yokohama-kanagawa 横浜（town）：横浜、横浜駅東口、ピア日本丸、ピア日本丸
+- yokosuka-kanagawa 横須賀（town）：久里浜、三笠桟橋、西渡船場、横須賀
+- yumeshima-osaka 夢洲（island）：夢洲桟橋、夢洲

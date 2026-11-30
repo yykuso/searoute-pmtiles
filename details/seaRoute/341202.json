@@ -1,6 +1,10 @@
 {
   "businessName": "三光汽船",
   "routeName": "岩城島（小漕）～生口島（洲江）",
+  "portIds": [
+    "JP38002",
+    "JP34057"
+  ],
   "url": "https://sankohkisen.jp/fare_times/iwagi/",
   "freq": 3,
   "car": 1,

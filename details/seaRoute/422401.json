@@ -1,6 +1,11 @@
 {
   "businessName": "五島市",
   "routeName": "奈留島～前島",
+  "portIds": [
+    "JP42087",
+    "JP42088",
+    "JP42089"
+  ],
   "url": "https://www.city.goto.nagasaki.jp/s050/010/020/030/080/20190306195744.html",
   "freq": 3,
   "bbox": [

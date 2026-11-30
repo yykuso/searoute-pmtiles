@@ -1,6 +1,15 @@
 {
   "businessName": "網地島ライン",
   "routeName": "石巻～田代島～網地島～鮎川",
+  "portIds": [
+    "JP04006",
+    "JP04019",
+    "JP04014",
+    "JP04015",
+    "JP04016",
+    "JP04018",
+    "JP04020"
+  ],
   "url": "http://ajishimaline.com/pg117.html",
   "freq": 3,
   "car": 1,

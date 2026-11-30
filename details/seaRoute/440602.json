@@ -1,6 +1,11 @@
 {
   "businessName": "佐伯市",
   "routeName": "蒲江～屋形島～深島",
+  "portIds": [
+    "JP44026",
+    "JP44027",
+    "JP44028"
+  ],
   "url": "https://www.oitasima.net/yakatajima/access.html",
   "freq": 3,
   "bbox": [

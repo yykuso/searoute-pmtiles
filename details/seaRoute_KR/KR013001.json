@@ -1,6 +1,10 @@
 {
   "businessName": "통영유람선（Tongyeong Cruise）",
   "routeName": "統営～長蛇島",
+  "portIds": [
+    "KR00102",
+    "KR00101"
+  ],
   "url": "http://www.uram.or.kr/page/course.php",
   "info": "遊覧船",
   "freq": 2,

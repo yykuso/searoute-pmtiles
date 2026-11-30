@@ -1,6 +1,12 @@
 {
   "businessName": "箱根遊船",
   "routeName": "箱根関所跡～元箱根～箱根園～湖尻",
+  "portIds": [
+    "JP14016",
+    "JP14015",
+    "JP14017",
+    "JP14018"
+  ],
   "url": "https://www.hakone-yuransen.jp/timetable/",
   "freq": 3,
   "shipName": "SORAKAZE, 大茶会",

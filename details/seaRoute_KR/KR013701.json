@@ -1,6 +1,11 @@
 {
   "businessName": "어의마을회（於義村自治会）",
   "routeName": "城浦～於義島～水島",
+  "portIds": [
+    "KR00119",
+    "KR00120",
+    "KR00121"
+  ],
   "url": "https://www.tongyeong.go.kr/00973/04601/04651.web",
   "freq": 3,
   "freqInfo": "1日3往復",

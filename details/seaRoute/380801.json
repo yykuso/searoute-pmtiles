@@ -1,6 +1,11 @@
 {
   "businessName": "シーセブン",
   "routeName": "大島（宮窪）～鵜島～伯方島（尾浦）",
+  "portIds": [
+    "JP38016",
+    "JP38073",
+    "JP38022"
+  ],
   "url": "https://www.city.imabari.ehime.jp/kanko/access/pdf/ship_hakata-oshima.pdf",
   "freq": 3,
   "car": 1,
@@ -11,5 +16,6 @@
     34.175647669131315,
     133.10355599060676,
     34.199180066191325
-  ]
+  ],
+  "lastChecked": "2026-11-30"
 }

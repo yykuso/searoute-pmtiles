@@ -1,6 +1,11 @@
 {
   "businessName": "大阪水上バス",
   "routeName": "アクアライナー",
+  "portIds": [
+    "JP27026",
+    "JP27029",
+    "JP27030"
+  ],
   "note": "",
   "freq": 3,
   "car": 0,

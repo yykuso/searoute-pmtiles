@@ -1,6 +1,10 @@
 {
   "businessName": "佐渡汽船",
   "routeName": "新潟～佐渡島（両津）",
+  "portIds": [
+    "JP15005",
+    "JP15003"
+  ],
   "url": "https://www.sadokisen.co.jp/reservation/timetables/?route=1",
   "freq": 3,
   "car": 1,

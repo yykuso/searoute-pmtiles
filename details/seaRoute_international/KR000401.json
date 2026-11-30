@@ -1,6 +1,11 @@
 {
   "businessName": "DuWon Shipping（ドゥウォン商船）",
   "routeName": "境港～東海～ウラジオストク",
+  "portIds": [
+    "KR00002",
+    "RU00001",
+    "JP31001"
+  ],
   "url": "https://dwship.co.kr/ja/routes/vladivostok-sakaiminato",
   "freq": 1,
   "car": 1,

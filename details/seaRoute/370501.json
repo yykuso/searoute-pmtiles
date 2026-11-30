@@ -1,6 +1,10 @@
 {
   "businessName": "四国汽船",
   "routeName": "高松～直島（宮浦）",
+  "portIds": [
+    "JP37033",
+    "JP37015"
+  ],
   "url": "https://shikokukisen.com/routes/",
   "freq": 3,
   "car": 1,

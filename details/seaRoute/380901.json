@@ -1,6 +1,10 @@
 {
   "businessName": "津島渡船",
   "routeName": "今治～津島",
+  "portIds": [
+    "JP38023",
+    "JP38032"
+  ],
   "url": "https://www.city.imabari.ehime.jp/kanko/access/imabari-tsusima.pdf",
   "freq": 2,
   "bbox": [
@@ -8,5 +12,6 @@
     34.07010277139465,
     133.0137025620429,
     34.155376016565064
-  ]
+  ],
+  "lastChecked": "2026-11-30"
 }

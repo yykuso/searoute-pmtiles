@@ -1,6 +1,11 @@
 {
   "businessName": "久米島オーシャンジェット",
   "routeName": "本部～那覇～久米島",
+  "portIds": [
+    "JP47060",
+    "JP47022",
+    "JP47012"
+  ],
   "url": "https://ko-jet.com/%e4%b9%97%e8%88%b9%e6%a1%88%e5%86%85/route-schedule/",
   "freq": 2,
   "freqInfo": "1日1～2往復",

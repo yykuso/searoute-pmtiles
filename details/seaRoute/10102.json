@@ -1,6 +1,10 @@
 {
   "businessName": "ハートランドフェリー",
   "routeName": "利礼島（沓形）～礼文（香深）",
+  "portIds": [
+    "JP01004",
+    "JP01002"
+  ],
   "url": "https://heartlandferry.jp/timetable/",
   "note": "season",
   "freq": 1,

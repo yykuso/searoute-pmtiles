@@ -1,6 +1,11 @@
 {
   "businessName": "びわ湖疏水船",
   "routeName": "大津～山科～蹴上",
+  "portIds": [
+    "JP25007",
+    "JP26007",
+    "JP26008"
+  ],
   "note": "season",
   "freq": 1,
   "car": 0,

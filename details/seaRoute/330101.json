@@ -1,6 +1,13 @@
 {
   "businessName": "大生汽船",
   "routeName": "日生～鴻島～大多府島～頭島",
+  "portIds": [
+    "JP33002",
+    "JP33001",
+    "JP33004",
+    "JP33006",
+    "JP33005"
+  ],
   "url": "https://taiseikisen.com/service/",
   "freq": 3,
   "bbox": [

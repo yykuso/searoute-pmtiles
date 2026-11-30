@@ -1,6 +1,10 @@
 {
   "businessName": "十和田観光電鉄",
   "routeName": "十和田湖遊覧船（休屋～子ノ口）",
+  "portIds": [
+    "JP02010",
+    "JP02011"
+  ],
   "url": "https://www.toutetsu.co.jp/ship.html",
   "info": "4月～11月",
   "note": "season",

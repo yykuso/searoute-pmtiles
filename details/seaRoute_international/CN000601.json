@@ -1,6 +1,10 @@
 {
   "businessName": "Jiaodong Shipping（膠東海運）",
   "routeName": "威海～平沢",
+  "portIds": [
+    "CN00002",
+    "KR00004"
+  ],
   "url": "https://en.pdpt.or.kr/76",
   "freq": 1,
   "freqInfo": "週3往復",

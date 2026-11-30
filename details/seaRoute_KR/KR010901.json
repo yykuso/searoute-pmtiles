@@ -1,6 +1,10 @@
 {
   "businessName": "한일고속（Hanilexpress）",
   "routeName": "莞島～済州",
+  "portIds": [
+    "KR00022",
+    "KR00023"
+  ],
   "url": "https://www.hanilexpress.co.kr/main/main.do",
   "freq": 2,
   "freqInfo": "1日1.5往復",

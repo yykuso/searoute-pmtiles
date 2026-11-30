@@ -1,6 +1,10 @@
 {
   "businessName": "六口丸海運",
   "routeName": "児島～本島",
+  "portIds": [
+    "JP33021",
+    "JP37021"
+  ],
   "url": "https://mukujimaru.co.jp/service01",
   "freq": 3,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "唐津汽船",
   "routeName": "湊～神集島",
+  "portIds": [
+    "JP41008",
+    "JP41005"
+  ],
   "url": "http://web.people-i.ne.jp/~karatsu-maru/",
   "freq": 3,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "PanStar Line.com（サンスターライン）",
   "routeName": "釜山～大阪南港",
+  "portIds": [
+    "KR00001",
+    "JP27036"
+  ],
   "url": "https://www.panstarcruise.com",
   "freq": 1,
   "car": 0,

@@ -1,6 +1,12 @@
 {
   "businessName": "新日本海フェリー",
   "routeName": "敦賀～新潟～秋田～苫小牧",
+  "portIds": [
+    "JP18001",
+    "JP15004",
+    "JP05001",
+    "JP01010"
+  ],
   "url": "https://www.snf.jp/guide/time_schedule/",
   "freq": 2,
   "freqInfo": "敦賀～新潟：週1運航, 新潟～秋田～苫小牧：週6運航",

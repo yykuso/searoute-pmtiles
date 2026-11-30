@@ -1,6 +1,10 @@
 {
   "businessName": "進栄丸",
   "routeName": "神浦～池島",
+  "portIds": [
+    "JP42077",
+    "JP42078"
+  ],
   "url": "https://www.city.nagasaki.lg.jp/page/3659.html",
   "info": "日曜日欠航",
   "freq": 3,

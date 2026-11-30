@@ -1,6 +1,14 @@
 {
   "businessName": "隠岐汽船",
   "routeName": "七類・境港～知夫里島～西ノ島～中ノ島～島後島",
+  "portIds": [
+    "JP32008",
+    "JP32006",
+    "JP32002",
+    "JP32004",
+    "JP32001",
+    "JP31001"
+  ],
   "url": "https://www.oki-kisen.co.jp/timetable/",
   "freq": 3,
   "car": 1,

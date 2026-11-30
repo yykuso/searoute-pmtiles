@@ -1,6 +1,10 @@
 {
   "businessName": "出羽島連絡事業",
   "routeName": "牟岐～出羽島",
+  "portIds": [
+    "JP36010",
+    "JP36009"
+  ],
   "url": "https://www.town.tokushima-mugi.lg.jp/doc/2024020100029/",
   "freq": 3,
   "bbox": [

@@ -1,6 +1,10 @@
 {
   "businessName": "伊勢湾フェリー",
   "routeName": "鳥羽～伊良湖",
+  "portIds": [
+    "JP24008",
+    "JP23015"
+  ],
   "url": "https://www.isewanferry.co.jp/",
   "freq": 3,
   "car": 1,

@@ -1,6 +1,11 @@
 {
   "businessName": "씨월드고속훼리（Seaworld Express Ferry）",
   "routeName": "珍島～楸子～済州",
+  "portIds": [
+    "KR00027",
+    "KR00028",
+    "KR00021"
+  ],
   "url": "http://www.seaferry.co.kr/",
   "freq": 2,
   "freqInfo": "1日2往復",

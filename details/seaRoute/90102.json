@@ -1,6 +1,10 @@
 {
   "businessName": "東武興業",
   "routeName": "中禅寺湖遊覧船 千手ヶ浜コース",
+  "portIds": [
+    "JP09002",
+    "JP09005"
+  ],
   "url": "https://chuzenjiko-cruise.com/timetable.html",
   "info": "不定期便",
   "note": "season",

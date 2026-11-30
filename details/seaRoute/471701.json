@@ -1,6 +1,10 @@
 {
   "businessName": "安栄観光",
   "routeName": "石垣島～竹富島",
+  "portIds": [
+    "JP47040",
+    "JP47042"
+  ],
   "url": "https://aneikankou.co.jp/timetable",
   "freq": 3,
   "bbox": [

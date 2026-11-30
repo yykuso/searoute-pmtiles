@@ -1,6 +1,10 @@
 {
   "businessName": "ヒリゾ浜渡し組合",
   "routeName": "中木～ヒリゾ浜",
+  "portIds": [
+    "JP22024",
+    "JP22023"
+  ],
   "url": "https://nakagi.jp/",
   "info": "季節運航",
   "note": "season",

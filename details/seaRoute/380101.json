@@ -1,6 +1,10 @@
 {
   "businessName": "四国開発フェリー",
   "routeName": "東予～大阪",
+  "portIds": [
+    "JP38050",
+    "JP27019"
+  ],
   "url": "https://www.orange-ferry.co.jp/fare-price/kansai/toyo-osaka/index.html",
   "freq": 2,
   "car": 1,

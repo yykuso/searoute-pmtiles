@@ -1,6 +1,11 @@
 {
   "businessName": "宗像市",
   "routeName": "神湊～地島",
+  "portIds": [
+    "JP40015",
+    "JP40008",
+    "JP40004"
+  ],
   "url": "https://www.city.munakata.lg.jp/kiji0034191/index.html",
   "info": "地島渡船",
   "freq": 3,

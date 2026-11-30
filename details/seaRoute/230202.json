@@ -1,6 +1,12 @@
 {
   "businessName": "名鉄海上観光船",
   "routeName": "河和～日間賀島～篠島～伊良湖",
+  "portIds": [
+    "JP23007",
+    "JP23012",
+    "JP23014",
+    "JP23015"
+  ],
   "url": "https://www.meikaijo.co.jp/timetable",
   "freq": 3,
   "car": 0,

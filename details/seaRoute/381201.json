@@ -1,6 +1,11 @@
 {
   "businessName": "大三島ブルーライン",
   "routeName": "今治～大三島（宗方）～大崎上島（木江）",
+  "portIds": [
+    "JP38032",
+    "JP38015",
+    "JP34073"
+  ],
   "url": "https://omishima-bl.net/#schedule",
   "freq": 3,
   "car": 1,

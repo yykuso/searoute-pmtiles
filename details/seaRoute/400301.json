@@ -1,6 +1,12 @@
 {
   "businessName": "九州郵船",
   "routeName": "博多～壱岐島～対馬島（厳原）",
+  "portIds": [
+    "JP40025",
+    "JP42014",
+    "JP42011",
+    "JP42017"
+  ],
   "url": "https://www.kyu-you.co.jp/route/",
   "freq": 3,
   "car": 1,

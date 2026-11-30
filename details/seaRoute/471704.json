@@ -1,6 +1,11 @@
 {
   "businessName": "安栄観光",
   "routeName": "石垣島～西表島（上原）～鳩間島",
+  "portIds": [
+    "JP47040",
+    "JP47052",
+    "JP47053"
+  ],
   "url": "https://aneikankou.co.jp/timetable",
   "freq": 2,
   "bbox": [

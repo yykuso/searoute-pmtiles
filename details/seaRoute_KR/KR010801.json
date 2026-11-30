@@ -1,6 +1,10 @@
 {
   "businessName": "남해고속（南海高速）",
   "routeName": "高興（鹿洞）～済州",
+  "portIds": [
+    "KR00020",
+    "KR00021"
+  ],
   "url": "http://www.namhaegosok.co.kr/s2/s2_1.php",
   "freq": 2,
   "freqInfo": "1日1往復",

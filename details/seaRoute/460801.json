@@ -1,6 +1,10 @@
 {
   "businessName": "折田汽船",
   "routeName": "鹿児島～屋久島（宮之浦）",
+  "portIds": [
+    "JP46017",
+    "JP46038"
+  ],
   "url": "https://ferryyakusima2.com/timetable",
   "freq": 2,
   "car": 1,

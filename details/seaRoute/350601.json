@@ -1,6 +1,11 @@
 {
   "businessName": "平郡航路",
   "routeName": "柳井～平郡島",
+  "portIds": [
+    "JP35021",
+    "JP35040",
+    "JP35043"
+  ],
   "url": "https://www.city-yanai.jp/soshiki/15/heigunferry.html",
   "freq": 3,
   "car": 1,

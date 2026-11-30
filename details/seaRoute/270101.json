@@ -1,6 +1,10 @@
 {
   "businessName": "名門大洋フェリー",
   "routeName": "大阪～新門司",
+  "portIds": [
+    "JP27019",
+    "JP40014"
+  ],
   "url": "https://www.cityline.co.jp/route",
   "freq": 3,
   "car": 1,

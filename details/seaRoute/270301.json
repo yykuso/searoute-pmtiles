@@ -1,6 +1,10 @@
 {
   "businessName": "キャプテンライン",
   "routeName": "海遊館西はとば～ユニバーサルシティポート",
+  "portIds": [
+    "JP27006",
+    "JP27001"
+  ],
   "url": "https://www.mmjp.or.jp/Capt-Line/capt/timetable/timetable2311.html",
   "freq": 3,
   "bbox": [

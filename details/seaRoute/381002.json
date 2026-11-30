@@ -1,6 +1,13 @@
 {
   "businessName": "今治市",
   "routeName": "今治～宗方～大下～小大下～岡村",
+  "portIds": [
+    "JP38032",
+    "JP38015",
+    "JP38019",
+    "JP38018",
+    "JP38020"
+  ],
   "url": "https://www.city.imabari.ehime.jp/kotsus/tosen/sekizen/",
   "info": "せきぜん渡船",
   "freq": 3,

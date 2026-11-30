@@ -1,6 +1,12 @@
 {
   "businessName": "西海沿岸商船",
   "routeName": "佐世保～大島～松島～池島",
+  "portIds": [
+    "JP42049",
+    "JP42060",
+    "JP42069",
+    "JP42077"
+  ],
   "url": "https://www.saryokyo.com/member/member-01.html",
   "info": "高速船、火・金曜日以外は佐世保～大島のみ",
   "freq": 3,

@@ -1,6 +1,13 @@
 {
   "businessName": "備讃フェリー",
   "routeName": "丸亀～広島～小手島～手島",
+  "portIds": [
+    "JP37040",
+    "JP37026",
+    "JP37024",
+    "JP37023",
+    "JP37018"
+  ],
   "url": "http://bisan-ferry.jp/time_table/",
   "freq": 3,
   "car": 1,

@@ -1,6 +1,10 @@
 {
   "businessName": "名鉄海上観光船",
   "routeName": "師崎～日間賀島",
+  "portIds": [
+    "JP23013",
+    "JP23010"
+  ],
   "url": "https://www.meikaijo.co.jp/timetable",
   "freq": 3,
   "car": 1,

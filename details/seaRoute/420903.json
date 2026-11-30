@@ -1,6 +1,10 @@
 {
   "businessName": "九州商船",
   "routeName": "長崎～中通島（有川）",
+  "portIds": [
+    "JP42094",
+    "JP42066"
+  ],
   "url": "https://kyusho.co.jp/schedule",
   "info": "高速船、運休中",
   "note": "suspend",

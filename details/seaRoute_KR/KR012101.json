@@ -1,6 +1,10 @@
 {
   "businessName": "풍양카페리（Pungyang Car Ferry）",
   "routeName": "龍岩浦～蛇梁島",
+  "portIds": [
+    "KR00060",
+    "KR00048"
+  ],
   "url": "https://pyferry.com/theme/f044/index/online_03.php",
   "freq": 3,
   "freqInfo": "1日9～11往復",

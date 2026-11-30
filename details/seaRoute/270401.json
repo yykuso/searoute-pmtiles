@@ -1,6 +1,10 @@
 {
   "businessName": "大阪市営渡船",
   "routeName": "築港～桜島",
+  "portIds": [
+    "JP27003",
+    "JP27002"
+  ],
   "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000011249.html",
   "info": "天保山渡船場",
   "freq": 3,

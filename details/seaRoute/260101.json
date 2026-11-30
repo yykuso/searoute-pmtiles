@@ -1,6 +1,11 @@
 {
   "businessName": "丹後海陸交通",
   "routeName": "天橋立観光船",
+  "portIds": [
+    "JP26002",
+    "JP26003",
+    "JP26004"
+  ],
   "url": "https://www.tankai.jp/",
   "freq": 3,
   "freqInfo": "1日14～21往復",

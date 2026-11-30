@@ -1,6 +1,11 @@
 {
   "businessName": "志摩マリンレジャー",
   "routeName": "賢島～間崎島～和具",
+  "portIds": [
+    "JP24019",
+    "JP24020",
+    "JP24021"
+  ],
   "url": "https://shima-marineleisure.com/ago",
   "freq": 3,
   "car": 0,

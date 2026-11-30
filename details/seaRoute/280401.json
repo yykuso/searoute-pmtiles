@@ -1,6 +1,10 @@
 {
   "businessName": "沼島汽船",
   "routeName": "淡路島（土生）～沼島",
+  "portIds": [
+    "JP28019",
+    "JP28020"
+  ],
   "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/koutsuu/nusima1.html",
   "freq": 3,
   "shipName": "しまかぜ , しまちどり",

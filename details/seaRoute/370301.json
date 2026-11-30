@@ -1,6 +1,12 @@
 {
   "businessName": "小豆島豊島フェリー",
   "routeName": "宇野～豊島～小豆島（土庄）",
+  "portIds": [
+    "JP37005",
+    "JP37004",
+    "JP37006",
+    "JP33019"
+  ],
   "url": "https://www.shodoshima-ferry.co.jp/",
   "freq": 3,
   "car": 1,

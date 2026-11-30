@@ -1,6 +1,17 @@
 {
   "businessName": "須崎市",
   "routeName": "埋立～坂内",
+  "portIds": [
+    "JP39005",
+    "JP39008",
+    "JP39004",
+    "JP39010",
+    "JP39012",
+    "JP39011",
+    "JP39009",
+    "JP39013",
+    "JP39014"
+  ],
   "url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=3548",
   "freq": 3,
   "car": 0,

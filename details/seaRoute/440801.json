@@ -1,6 +1,10 @@
 {
   "businessName": "黒島荘",
   "routeName": "佐志生～黒島",
+  "portIds": [
+    "JP44032",
+    "JP44033"
+  ],
   "url": "https://www.usuki-kanko.com/sightseeing/%e9%bb%92%e5%b3%b6",
   "info": "渡し船",
   "note": "season",

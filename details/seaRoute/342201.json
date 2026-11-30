@@ -1,6 +1,11 @@
 {
   "businessName": "瀬戸内海汽船",
   "routeName": "広島～呉～松山",
+  "portIds": [
+    "JP34032",
+    "JP34069",
+    "JP38053"
+  ],
   "url": "https://setonaikaikisen.co.jp/#section-ride",
   "info": "スーパージェット・クルーズフェリー",
   "freq": 3,

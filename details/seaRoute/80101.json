@@ -1,6 +1,11 @@
 {
   "businessName": "取手市",
   "routeName": "小堀～取手",
+  "portIds": [
+    "JP08002",
+    "JP08004",
+    "JP08009"
+  ],
   "url": "https://www.city.toride.ibaraki.jp/mizutomidori/bunkakatsudo/kanko/kankomesho/ohorinowatashi.html",
   "info": "小堀の渡し",
   "freq": 3,

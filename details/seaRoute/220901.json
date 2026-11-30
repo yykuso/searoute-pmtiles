@@ -1,6 +1,10 @@
 {
   "businessName": "葉山マリーナー",
   "routeName": "葉山・江の島 マリンルート134",
+  "portIds": [
+    "JP14022",
+    "JP14023"
+  ],
   "note": "",
   "freq": 3,
   "car": 0,

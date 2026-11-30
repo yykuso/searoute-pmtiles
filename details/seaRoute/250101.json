@@ -1,6 +1,10 @@
 {
   "businessName": "沖島通船",
   "routeName": "堀切～沖島",
+  "portIds": [
+    "JP25001",
+    "JP25002"
+  ],
   "url": "https://montekite.com/ferry/",
   "freq": 3,
   "shipName": "おきしま",

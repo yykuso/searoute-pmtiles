@@ -1,6 +1,10 @@
 {
   "businessName": "大阪市営渡船",
   "routeName": "船町～平林北",
+  "portIds": [
+    "JP27018",
+    "JP27035"
+  ],
   "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000011261.html",
   "info": "木津川渡船場",
   "freq": 3,

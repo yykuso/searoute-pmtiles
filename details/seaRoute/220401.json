@@ -1,6 +1,10 @@
 {
   "businessName": "静岡市",
   "routeName": "井川ダム～大村",
+  "portIds": [
+    "JP22017",
+    "JP22018"
+  ],
   "url": "https://www.city.shizuoka.lg.jp/s5796/s006226.html",
   "info": "井川湖渡船(ダム航路)・季節運航",
   "note": "season",

@@ -1,6 +1,10 @@
 {
   "businessName": "豊橋市",
   "routeName": "牛川町～大村町",
+  "portIds": [
+    "JP23025",
+    "JP23026"
+  ],
   "url": "https://www.city.toyohashi.lg.jp/2923.htm",
   "info": "牛川の渡船",
   "freq": 3,

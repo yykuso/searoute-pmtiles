@@ -1,6 +1,11 @@
 {
   "businessName": "佐伯市",
   "routeName": "佐伯～大島",
+  "portIds": [
+    "JP44021",
+    "JP44024",
+    "JP44023"
+  ],
   "url": "https://www.oitasima.net/oshima/access.html",
   "freq": 3,
   "bbox": [

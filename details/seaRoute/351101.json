@@ -1,6 +1,13 @@
 {
   "businessName": "大津島巡航",
   "routeName": "徳山～大津島",
+  "portIds": [
+    "JP35007",
+    "JP35011",
+    "JP35013",
+    "JP35017",
+    "JP35014"
+  ],
   "url": "http://www.ccsnet.ne.jp/~jyunkou/link/jikoku/jikoku.html",
   "freq": 3,
   "car": 1,

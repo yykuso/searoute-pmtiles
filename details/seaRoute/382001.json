@@ -1,6 +1,15 @@
 {
   "businessName": "盛運汽船",
   "routeName": "宇和島～嘉島～戸島",
+  "portIds": [
+    "JP38066",
+    "JP38062",
+    "JP38081",
+    "JP38067",
+    "JP38069",
+    "JP38082",
+    "JP38083"
+  ],
   "url": "http://www.seiunkisen.co.jp/unkouannai.html",
   "freq": 3,
   "bbox": [

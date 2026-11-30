@@ -1,6 +1,10 @@
 {
   "businessName": "小樽観光振興公社",
   "routeName": "小樽～祝津",
+  "portIds": [
+    "JP01023",
+    "JP01024"
+  ],
   "url": "https://otaru-kankousen.jp/aobato-course/",
   "info": "4月～10月",
   "note": "season",

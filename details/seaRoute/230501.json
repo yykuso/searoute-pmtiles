@@ -1,6 +1,13 @@
 {
   "businessName": "東山ガーデン",
   "routeName": "クルーズ名古屋 中川運河ライン",
+  "portIds": [
+    "JP23017",
+    "JP23018",
+    "JP23019",
+    "JP23020",
+    "JP23021"
+  ],
   "url": "https://cruise-nagoya.jp/ticket/",
   "freq": 1,
   "shipName": "スーパーコメット",

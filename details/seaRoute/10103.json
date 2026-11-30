@@ -1,6 +1,10 @@
 {
   "businessName": "オクシリアイランドフェリー",
   "routeName": "江差～奥尻島",
+  "portIds": [
+    "JP01013",
+    "JP01012"
+  ],
   "url": "https://heartlandferry.jp/timetable/",
   "freq": 2,
   "freqInfo": "1日1～2往復",

@@ -1,6 +1,10 @@
 {
   "businessName": "Starline（스타라인）",
   "routeName": "釜山～比田勝",
+  "portIds": [
+    "KR00001",
+    "JP42001"
+  ],
   "url": "https://www.thenina.co.kr/html/?pcode=27",
   "freq": 2,
   "car": 0,

@@ -1,6 +1,12 @@
 {
   "businessName": "弓場汽船",
   "routeName": "三原～生口島",
+  "portIds": [
+    "JP34015",
+    "JP34044",
+    "JP34049",
+    "JP34041"
+  ],
   "url": "https://habushosen.jp/timetable/timetable06",
   "freq": 3,
   "car": 0,

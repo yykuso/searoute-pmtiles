@@ -1,6 +1,10 @@
 {
   "businessName": "斎島汽船",
   "routeName": "大崎下島（久比）～三角島",
+  "portIds": [
+    "JP34082",
+    "JP34084"
+  ],
   "url": "https://www.city.kure.lg.jp/soshiki/28/kouro-mikado.html",
   "freq": 3,
   "car": 0,

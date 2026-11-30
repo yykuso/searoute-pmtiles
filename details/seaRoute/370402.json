@@ -1,6 +1,10 @@
 {
   "businessName": "国際両備フェリー",
   "routeName": "岡山～小豆島（土庄）",
+  "portIds": [
+    "JP33009",
+    "JP37006"
+  ],
   "url": "https://ryobi-shodoshima.jp/timetable/timetable_okayama/",
   "freq": 3,
   "car": 1,

@@ -1,6 +1,10 @@
 {
   "businessName": "座間味村",
   "routeName": "座間味島～阿嘉島",
+  "portIds": [
+    "JP47016",
+    "JP47024"
+  ],
   "url": "https://www.vill.zamami.okinawa.jp/ship/",
   "freq": 3,
   "freqInfo": "1日4往復",

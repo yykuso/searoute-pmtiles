@@ -1,6 +1,10 @@
 {
   "businessName": "九州商船",
   "routeName": "佐世保～中通島（有川）",
+  "portIds": [
+    "JP42140",
+    "JP42066"
+  ],
   "url": "https://kyusho.co.jp/schedule",
   "info": "フェリー",
   "freq": 3,

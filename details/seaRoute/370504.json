@@ -1,6 +1,11 @@
 {
   "businessName": "四国汽船",
   "routeName": "直島（宮浦）～豊島（家浦）～犬島",
+  "portIds": [
+    "JP37015",
+    "JP37005",
+    "JP33011"
+  ],
   "url": "https://shikokukisen.com/routes/",
   "freq": 3,
   "car": 0,

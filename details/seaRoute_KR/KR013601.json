@@ -1,6 +1,10 @@
 {
   "businessName": "지도마을회（紙島村自治会）",
   "routeName": "紙島～龍南",
+  "portIds": [
+    "KR00117",
+    "KR00118"
+  ],
   "url": "https://www.tongyeong.go.kr/00973/04601/04651.web",
   "freq": 3,
   "freqInfo": "1日5往復",

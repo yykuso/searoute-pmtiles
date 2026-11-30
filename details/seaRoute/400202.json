@@ -1,6 +1,10 @@
 {
   "businessName": "阪九フェリー",
   "routeName": "泉大津～新門司",
+  "portIds": [
+    "JP40011",
+    "JP27023"
+  ],
   "url": "https://www.han9f.co.jp/izumiotsu/timetable/",
   "freq": 2,
   "car": 1,

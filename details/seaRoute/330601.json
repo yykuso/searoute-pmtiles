@@ -1,6 +1,10 @@
 {
   "businessName": "あけぼの丸",
   "routeName": "宝伝～犬島",
+  "portIds": [
+    "JP33010",
+    "JP33011"
+  ],
   "url": "https://www.city.okayama.jp/higashiku/0000011372.html",
   "freq": 3,
   "bbox": [

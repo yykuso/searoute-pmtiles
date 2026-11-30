@@ -1,6 +1,11 @@
 {
   "businessName": "斎島汽船",
   "routeName": "大崎下島～豊島～大崎下島～斎島",
+  "portIds": [
+    "JP34084",
+    "JP34087",
+    "JP34090"
+  ],
   "url": "https://www.city.kure.lg.jp/soshiki/28/kouro-ituki.html",
   "freq": 3,
   "car": 0,

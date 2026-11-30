@@ -1,6 +1,21 @@
 {
   "businessName": "미치우라 해운을（Michiura Shipping）",
   "routeName": "三千浦～樹牛島～蛇梁島（上島・下島）",
+  "portIds": [
+    "KR00043",
+    "KR00047",
+    "KR00048",
+    "KR00049",
+    "KR00050",
+    "KR00051",
+    "KR00052",
+    "KR00053",
+    "KR00054",
+    "KR00055",
+    "KR00056",
+    "KR00057",
+    "KR00058"
+  ],
   "url": "http://www.xn--oy2b52kuuk7yb91kmoa.com/sailing/course.php",
   "freq": 2,
   "freqInfo": "1日2周",

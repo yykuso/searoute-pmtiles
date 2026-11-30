@@ -1,6 +1,11 @@
 {
   "businessName": "한솔해운（Hansol Express）",
   "routeName": "統営～楸島",
+  "portIds": [
+    "KR00061",
+    "KR00071",
+    "KR00072"
+  ],
   "url": "https://hshaewoon.kr/?page_id=570",
   "freq": 3,
   "freqInfo": "1日2周",

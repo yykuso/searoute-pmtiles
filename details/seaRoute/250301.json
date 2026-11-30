@@ -1,6 +1,11 @@
 {
   "businessName": "琵琶湖汽船",
   "routeName": "ミシガンクルーズ",
+  "portIds": [
+    "JP25007",
+    "JP25008",
+    "JP25009"
+  ],
   "url": "https://www.biwakokisen.co.jp/cruise/michigan/",
   "freq": 3,
   "shipName": "ミシガン",

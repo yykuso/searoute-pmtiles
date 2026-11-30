@@ -1,6 +1,10 @@
 {
   "businessName": "King Xia Marine（金廈海運股份）",
   "routeName": "金門（水頭）～廈門（五通）",
+  "portIds": [
+    "TW00003",
+    "CN00015"
+  ],
   "url": "http://www.kingxia.com.tw/?menuid=11140&lgid=1&siteid=100527",
   "freq": 2,
   "freqInfo": "1日2～4往復",

@@ -1,6 +1,11 @@
 {
   "businessName": "志摩マリンレジャー",
   "routeName": "鳥羽～日向島",
+  "portIds": [
+    "JP24027",
+    "JP24006",
+    "JP24018"
+  ],
   "url": "https://shima-marineleisure.com/toba",
   "freq": 3,
   "car": 0,

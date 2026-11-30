@@ -9,6 +9,9 @@ const repoRoot = path.resolve(__dirname, "..");
 // 詳細ページ用の集約 JSON に含めるレイヤー（seaRoute_limited は含めない）
 const ROUTE_PAGE_LAYERS = ["seaRoute", "seaRoute_international", "seaRoute_KR"];
 const ROUTE_PAGES_OUTPUT = "lightweight/routePages.json";
+const PORTS_GEOJSON = "ports/ports.geojson";
+// 線の端からこの距離（m）以内の乗り場だけを、発着港の並び順に使う（海の途中で終わる支線の端を除くため）
+const ENDPOINT_MATCH_METERS = 1500;
 
 const DATASETS = [
   {
@@ -170,6 +173,73 @@ export function extractPorts(features) {
   return ports;
 }
 
+// ports.geojson から portId → { portId, name, placeId, coord } を作る
+export function parsePortMaster(geojson) {
+  const map = new Map();
+  for (const feature of geojson?.features ?? []) {
+    const { portId, name, placeId } = feature?.properties ?? {};
+    const coord = feature?.geometry?.coordinates;
+    if (portId && name && Array.isArray(coord)) {
+      map.set(portId, { portId, name, placeId, coord });
+    }
+  }
+  return map;
+}
+
+function distanceMeters([lon1, lat1], [lon2, lat2]) {
+  const x = (lon2 - lon1) * Math.cos(((lat1 + lat2) / 2) * (Math.PI / 180));
+  const y = lat2 - lat1;
+  return Math.hypot(x, y) * 111_320;
+}
+
+// 詳細 JSON の portIds から発着港を作る。名前と位置は乗り場マスタから取り、
+// 並びは線の端に近い乗り場の出現順。端に出てこない乗り場（出帆港が日によって変わる島の別の港など）は、
+// 同じ地名の乗り場の直後に、なければ後ろに portIds の順で入れる。
+// portIds がない、またはマスタにない ID があるときは null（呼び出し側で線の portName から作る）
+export function portsFromMaster(features, portIds, portById) {
+  if (!Array.isArray(portIds) || portIds.length === 0) {
+    return null;
+  }
+  const routePorts = portIds.map((id) => portById.get(id));
+  if (routePorts.some((p) => !p)) {
+    return null;
+  }
+  const ordered = [];
+  const add = (p) => {
+    if (!ordered.includes(p)) {
+      ordered.push(p);
+    }
+  };
+  for (const feature of features ?? []) {
+    const { start, end } = getEndpoints(feature?.geometry);
+    for (const coord of [start, end]) {
+      if (!Array.isArray(coord)) {
+        continue;
+      }
+      let best = null;
+      let bestDistance = Infinity;
+      for (const p of routePorts) {
+        const d = distanceMeters(coord, p.coord);
+        if (d < bestDistance) {
+          best = p;
+          bestDistance = d;
+        }
+      }
+      if (best && bestDistance <= ENDPOINT_MATCH_METERS) {
+        add(best);
+      }
+    }
+  }
+  for (const p of routePorts) {
+    if (ordered.includes(p)) {
+      continue;
+    }
+    const sameIndex = p.placeId ? ordered.findLastIndex((q) => q.placeId === p.placeId) : -1;
+    ordered.splice(sameIndex >= 0 ? sameIndex + 1 : ordered.length, 0, p);
+  }
+  return ordered.map((p) => ({ name: p.name, lon: round5(p.coord[0]), lat: round5(p.coord[1]) }));
+}
+
 const DETAIL_KEYS = [
   "businessName",
   "routeName",
@@ -186,7 +256,7 @@ const DETAIL_KEYS = [
   "lastChecked",
 ];
 
-export function buildRoutePageRecords(datasets) {
+export function buildRoutePageRecords(datasets, portById = new Map()) {
   const records = [];
   const layerByRouteId = new Map();
 
@@ -220,7 +290,8 @@ export function buildRoutePageRecords(datasets) {
           picked[key] = value;
         }
       }
-      records.push({ routeId, layer, ...picked, ports: extractPorts(routeFeatures) });
+      const ports = portsFromMaster(routeFeatures, detail.portIds, portById) ?? extractPorts(routeFeatures);
+      records.push({ routeId, layer, ...picked, ports });
     }
   }
 
@@ -260,7 +331,8 @@ async function generateDataset(dataset) {
 
 async function generateRoutePages(loadedDatasets) {
   const targets = loadedDatasets.filter((d) => ROUTE_PAGE_LAYERS.includes(d.layer));
-  const records = buildRoutePageRecords(targets);
+  const portById = parsePortMaster(await readJson(path.join(repoRoot, PORTS_GEOJSON)));
+  const records = buildRoutePageRecords(targets, portById);
   const output = {
     generatedAt: new Date().toISOString(),
     totalRecords: records.length,

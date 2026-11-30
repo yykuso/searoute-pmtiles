@@ -1,6 +1,10 @@
 {
   "businessName": "友ヶ島汽船",
   "routeName": "加太～友ヶ島",
+  "portIds": [
+    "JP30002",
+    "JP30001"
+  ],
   "url": "https://tomogashimakisen.com/main/",
   "info": "水曜運休",
   "freq": 3,

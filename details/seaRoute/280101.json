@@ -1,6 +1,11 @@
 {
   "businessName": "ジャンボフェリー",
   "routeName": "神戸～小豆島（坂手）～高松",
+  "portIds": [
+    "JP28009",
+    "JP37029",
+    "JP37016"
+  ],
   "url": "https://ferry.co.jp/home/kobe-takamatsu/",
   "freq": 3,
   "car": 1,

@@ -1,6 +1,10 @@
 {
   "businessName": "トライアングル",
   "routeName": "第二海堡上陸ツアー",
+  "portIds": [
+    "JP14003",
+    "JP12006"
+  ],
   "url": "https://daini-kaiho.jp/tour",
   "info": "ツアー会社経由",
   "note": "season",

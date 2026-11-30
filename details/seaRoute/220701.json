@@ -1,6 +1,11 @@
 {
   "businessName": "沼津我入道漁業協同組合",
   "routeName": "我入道の渡し",
+  "portIds": [
+    "JP22025",
+    "JP22028",
+    "JP22029"
+  ],
   "url": "https://numazukanko.jp/spot/10027",
   "info": "季節運航",
   "note": "season",

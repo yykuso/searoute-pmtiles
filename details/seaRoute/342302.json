@@ -1,6 +1,12 @@
 {
   "businessName": "瀬戸内シーライン",
   "routeName": "広島～江田島（小用）",
+  "portIds": [
+    "JP34032",
+    "JP34068",
+    "JP34034",
+    "JP34104"
+  ],
   "url": "https://setonaikaikisen.co.jp/kouro/highspeedship2/",
   "freq": 3,
   "bbox": [

@@ -1,6 +1,13 @@
 {
   "businessName": "東京水辺ライン",
   "routeName": "東京水辺ライン 特別ゆらぶら便",
+  "portIds": [
+    "JP13024",
+    "JP13030",
+    "JP13031",
+    "JP13032",
+    "JP13027"
+  ],
   "url": "https://www.tokyo-park.or.jp/water/waterbus/#a02",
   "info": "休止中, 不定期運航",
   "note": "suspend",

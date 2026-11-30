@@ -1,6 +1,10 @@
 {
   "businessName": "五島産業汽船",
   "routeName": "長崎～中通島（鯛之浦）",
+  "portIds": [
+    "JP42068",
+    "JP42094"
+  ],
   "url": "https://www.goto-sangyo.co.jp/line/line01/#line01",
   "freq": 2,
   "car": 0,

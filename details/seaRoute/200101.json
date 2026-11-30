@@ -1,6 +1,10 @@
 {
   "businessName": "野尻湖定期船",
   "routeName": "野尻湖 観光船",
+  "portIds": [
+    "JP20001",
+    "JP20004"
+  ],
   "url": "https://www.nojiriko.co.jp/service.html",
   "info": "季節運航",
   "note": "season",

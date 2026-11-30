@@ -1,6 +1,10 @@
 {
   "businessName": "사천시（泗川市）",
   "routeName": "新樹島～三千浦",
+  "portIds": [
+    "KR00042",
+    "KR00043"
+  ],
   "url": "https://www.sacheon.go.kr/life/00326/03333.web",
   "freq": 3,
   "freqInfo": "1日6往復",

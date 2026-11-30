@@ -1,6 +1,10 @@
 {
   "businessName": "坊勢渡船",
   "routeName": "坊勢島～家島（網手）",
+  "portIds": [
+    "JP28014",
+    "JP28013"
+  ],
   "url": "https://www.heart-y.ne.jp/tosen/",
   "freq": 3,
   "shipName": "あーす",

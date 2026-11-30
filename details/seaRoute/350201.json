@@ -1,6 +1,12 @@
 {
   "businessName": "岩国柱島海運",
   "routeName": "岩国～黒島～端島～柱島",
+  "portIds": [
+    "JP35012",
+    "JP35009",
+    "JP35016",
+    "JP35004"
+  ],
   "url": "https://ww4.et.tiki.ne.jp/~suisei-ihk/",
   "freq": 3,
   "bbox": [

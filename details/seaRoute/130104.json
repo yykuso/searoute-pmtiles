@@ -1,8 +1,14 @@
 {
   "businessName": "東海汽船",
   "routeName": "熱海～伊東～大島",
+  "portIds": [
+    "JP22001",
+    "JP22012",
+    "JP13005",
+    "JP13042"
+  ],
   "url": "https://www.tokaikisen.co.jp/boarding/timetable/",
-  "info": "季節運航",
+  "info": "季節運航。大島は岡田港・元町港のどちらかに発着（当日の海況で決定）",
   "note": "season",
   "freq": 1,
   "car": 0,

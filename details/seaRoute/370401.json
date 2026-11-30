@@ -1,6 +1,10 @@
 {
   "businessName": "国際両備フェリー",
   "routeName": "高松～小豆島（池田）",
+  "portIds": [
+    "JP37033",
+    "JP37010"
+  ],
   "url": "https://ryobi-shodoshima.jp/timetable/timetable_takamatsu/",
   "freq": 3,
   "car": 1,

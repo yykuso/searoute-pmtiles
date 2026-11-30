@@ -1,6 +1,12 @@
 {
   "businessName": "宿毛市",
   "routeName": "片島～鵜来島～沖の島",
+  "portIds": [
+    "JP39016",
+    "JP39018",
+    "JP39019",
+    "JP39017"
+  ],
   "url": "https://www.city.sukumo.kochi.jp/docs-05/p0325.html",
   "freq": 2,
   "bbox": [

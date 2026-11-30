@@ -1,6 +1,12 @@
 {
   "businessName": "오비도선운영회（鳥飛渡船運営会）",
   "routeName": "豊知～鳥飛島",
+  "portIds": [
+    "KR00103",
+    "KR00104",
+    "KR00105",
+    "KR00106"
+  ],
   "url": "https://www.tongyeong.go.kr/00973/04601/04651.web",
   "freq": 3,
   "freqInfo": "1日3往復",

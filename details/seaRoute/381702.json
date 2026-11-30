@@ -1,6 +1,10 @@
 {
   "businessName": "ごごしま",
   "routeName": "高浜～興居島（泊）",
+  "portIds": [
+    "JP38054",
+    "JP38086"
+  ],
   "url": "http://gogoshima-ferry.com/timetable_faretable/",
   "freq": 3,
   "car": 1,

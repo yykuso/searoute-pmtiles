@@ -1,6 +1,10 @@
 {
   "businessName": "川口汽船",
   "routeName": "呼子～小川島",
+  "portIds": [
+    "JP41016",
+    "JP41001"
+  ],
   "url": "https://www.city.karatsu.lg.jp/page/1542.html",
   "info": "小川島航路",
   "freq": 3,

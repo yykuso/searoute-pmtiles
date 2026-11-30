@@ -1,6 +1,10 @@
 {
   "businessName": "씨월드고속훼리（Seaworld Express Ferry）",
   "routeName": "木浦～済州",
+  "portIds": [
+    "KR00025",
+    "KR00026"
+  ],
   "url": "http://www.seaferry.co.kr/",
   "freq": 2,
   "freqInfo": "1日2往復",

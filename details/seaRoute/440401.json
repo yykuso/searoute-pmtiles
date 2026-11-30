@@ -1,6 +1,10 @@
 {
   "businessName": "大入島観光フェリー",
   "routeName": "佐伯～大入島",
+  "portIds": [
+    "JP44021",
+    "JP44020"
+  ],
   "url": "http://www.oitasima.net/ohnyujima/access.html",
   "freq": 3,
   "car": 1,

@@ -1,6 +1,10 @@
 {
   "businessName": "宗像市",
   "routeName": "神湊～大島",
+  "portIds": [
+    "JP40015",
+    "JP40007"
+  ],
   "url": "https://www.city.munakata.lg.jp/kiji0034191/index.html",
   "info": "大島渡船",
   "freq": 3,

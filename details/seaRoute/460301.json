@@ -1,6 +1,14 @@
 {
   "businessName": "奄美海運",
   "routeName": "鹿児島～喜界島～奄美大島～徳之島～沖永良部島",
+  "portIds": [
+    "JP46013",
+    "JP46049",
+    "JP46047",
+    "JP46050",
+    "JP46058",
+    "JP46061"
+  ],
   "url": "https://www.aline-ferry.com/amami/time/",
   "freq": 2,
   "car": 1,

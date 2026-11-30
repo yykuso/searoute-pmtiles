@@ -1,6 +1,11 @@
 {
   "businessName": "太平洋フェリー",
   "routeName": "名古屋～仙台～苫小牧",
+  "portIds": [
+    "JP23001",
+    "JP04017",
+    "JP01009"
+  ],
   "url": "https://www.taiheiyo-ferry.co.jp/koro/#jikan",
   "freq": 2,
   "car": 1,

@@ -1,6 +1,14 @@
 {
   "businessName": "野母商船",
   "routeName": "博多～宇久島～小値賀島～中通島～奈留島～福江島",
+  "portIds": [
+    "JP40025",
+    "JP42037",
+    "JP42046",
+    "JP42067",
+    "JP42087",
+    "JP42104"
+  ],
   "url": "https://www.nomo.co.jp/taiko/timetable.html",
   "freq": 2,
   "car": 1,

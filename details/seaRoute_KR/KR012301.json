@@ -1,6 +1,10 @@
 {
   "businessName": "영동해운（Yeongdong Ferry）",
   "routeName": "三徳～欲知島",
+  "portIds": [
+    "KR00079",
+    "KR00068"
+  ],
   "url": "https://yokjido.or.kr/sub3_1.html",
   "freq": 3,
   "freqInfo": "1日7往復",

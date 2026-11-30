@@ -1,6 +1,11 @@
 {
   "businessName": "琵琶湖汽船",
   "routeName": "竹生島クルーズ",
+  "portIds": [
+    "JP25010",
+    "JP25003",
+    "JP25011"
+  ],
   "url": "https://www.biwakokisen.co.jp/cruise/chikubu/",
   "freq": 3,
   "shipName": "いんたーらーけん, リオグランデ, べんてん",

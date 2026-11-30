@@ -1,6 +1,14 @@
 {
   "businessName": "瀬戸内クルージング",
   "routeName": "尾道～因島～佐木島～生口島",
+  "portIds": [
+    "JP34006",
+    "JP34009",
+    "JP34026",
+    "JP34038",
+    "JP34044",
+    "JP34049"
+  ],
   "url": "https://s-cruise.jp/timetable/",
   "freq": 3,
   "car": 0,

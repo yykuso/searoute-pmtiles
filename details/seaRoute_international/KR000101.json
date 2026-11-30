@@ -1,6 +1,11 @@
 {
   "businessName": "PanStar Line.com（サンスターライン）",
   "routeName": "釜山～比田勝～厳原",
+  "portIds": [
+    "KR00001",
+    "JP42001",
+    "JP42011"
+  ],
   "url": "https://www.panstar.jp/tsushimalink/",
   "freq": 2,
   "car": 0,

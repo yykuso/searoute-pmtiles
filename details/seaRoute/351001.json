@@ -1,6 +1,10 @@
 {
   "businessName": "牛島海運",
   "routeName": "室積～牛島",
+  "portIds": [
+    "JP35036",
+    "JP35030"
+  ],
   "url": "http://www.kvision.ne.jp/~ushima-kaiun/unkoudaiya.html",
   "freq": 3,
   "bbox": [

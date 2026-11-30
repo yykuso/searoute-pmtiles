@@ -1,6 +1,10 @@
 {
   "businessName": "むつ湾フェリー",
   "routeName": "蟹田～脇野沢",
+  "portIds": [
+    "JP02004",
+    "JP02005"
+  ],
   "url": "https://mutsuwan-ferry.jp/",
   "info": "4月～11月",
   "note": "season",

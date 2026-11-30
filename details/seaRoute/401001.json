@@ -1,6 +1,10 @@
 {
   "businessName": "糸島市",
   "routeName": "岐志～姫島",
+  "portIds": [
+    "JP40030",
+    "JP40031"
+  ],
   "url": "https://www.city.itoshima.lg.jp/s006/010/020/020/090/tosen.html",
   "freq": 3,
   "car": 0,

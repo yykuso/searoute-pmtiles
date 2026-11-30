@@ -1,6 +1,11 @@
 {
   "businessName": "オーシャントランス",
   "routeName": "東京～徳島～新門司",
+  "portIds": [
+    "JP36006",
+    "JP40013",
+    "JP13004"
+  ],
   "url": "https://www.otf.jp/schedule/",
   "info": "オーシャン東九フェリー",
   "freq": 2,

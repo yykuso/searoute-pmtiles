@@ -1,6 +1,15 @@
 {
   "businessName": "한솔해운（Hansol Express）",
   "routeName": "統営～閑山島～比珍島～小毎勿島～毎勿島",
+  "portIds": [
+    "KR00061",
+    "KR00073",
+    "KR00074",
+    "KR00075",
+    "KR00076",
+    "KR00077",
+    "KR00078"
+  ],
   "url": "https://hshaewoon.kr/?page_id=17",
   "info": "ムノオポ寄港は1日1往復",
   "freq": 3,

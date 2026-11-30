@@ -1,6 +1,14 @@
 {
   "businessName": "塩竈市",
   "routeName": "塩竈～柱島～野々島～寒風沢島～朴島",
+  "portIds": [
+    "JP04013",
+    "JP04011",
+    "JP04009",
+    "JP04012",
+    "JP04010",
+    "JP04008"
+  ],
   "url": "https://urato-island.jp/kisen/",
   "info": "市営汽船",
   "freq": 3,

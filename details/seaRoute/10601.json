@@ -1,6 +1,10 @@
 {
   "businessName": "洞爺湖汽船",
   "routeName": "洞爺湖 遊覧船",
+  "portIds": [
+    "JP01017",
+    "JP01018"
+  ],
   "url": "https://www.toyakokisen.com/price/",
   "info": "冬季は中島下船不可",
   "freq": 3,

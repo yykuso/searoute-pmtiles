@@ -1,6 +1,10 @@
 {
   "businessName": "安芸津フェリー",
   "routeName": "安芸津～大崎上島（大西）",
+  "portIds": [
+    "JP34042",
+    "JP34067"
+  ],
   "url": "https://sanyo-shosen.jp/akitsu/time.html",
   "freq": 3,
   "car": 1,

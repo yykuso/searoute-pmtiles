@@ -1,6 +1,11 @@
 {
   "businessName": "共同フェリー",
   "routeName": "御所浦島～横浦島（与一ヶ浦）～上島（小屋河内）",
+  "portIds": [
+    "JP43024",
+    "JP43018",
+    "JP43022"
+  ],
   "url": "https://kyodoferry.com/schedule.html",
   "freq": 3,
   "bbox": [

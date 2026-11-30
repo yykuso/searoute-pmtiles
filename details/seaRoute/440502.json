@@ -1,6 +1,12 @@
 {
   "businessName": "豊海運",
   "routeName": "佐伯～大入島",
+  "portIds": [
+    "JP44021",
+    "JP44016",
+    "JP44012",
+    "JP44013"
+  ],
   "url": "http://www.oitasima.net/ohnyujima/access.html",
   "info": "マリンバス2",
   "freq": 2,

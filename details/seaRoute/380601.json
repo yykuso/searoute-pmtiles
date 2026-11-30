@@ -1,6 +1,16 @@
 {
   "businessName": "芸予汽船",
   "routeName": "今治～大島～伯方島～岩城島～佐島～弓削島～生名島～因島",
+  "portIds": [
+    "JP38032",
+    "JP38024",
+    "JP38014",
+    "JP38012",
+    "JP38009",
+    "JP38008",
+    "JP38006",
+    "JP34060"
+  ],
   "url": "https://geiyokisen.com/#schedule",
   "freq": 3,
   "car": 0,

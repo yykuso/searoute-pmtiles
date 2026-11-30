@@ -1,6 +1,11 @@
 {
   "businessName": "浜名湖遊覧船",
   "routeName": "かんざんじ～フラワーパーク～みっかび瀬戸",
+  "portIds": [
+    "JP22020",
+    "JP22021",
+    "JP22022"
+  ],
   "url": "https://hamanako-yuransen.com/",
   "freq": 3,
   "bbox": [

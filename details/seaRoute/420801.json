@@ -1,6 +1,11 @@
 {
   "businessName": "竹山運輸",
   "routeName": "平戸～度島",
+  "portIds": [
+    "JP42032",
+    "JP42026",
+    "JP42027"
+  ],
   "url": "https://www.city.hirado.nagasaki.jp/kurashi/life/sumai/koutu/ferry/fe02.html",
   "freq": 3,
   "car": 1,

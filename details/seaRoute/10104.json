@@ -1,6 +1,10 @@
 {
   "businessName": "オクシリアイランドフェリー",
   "routeName": "瀬棚～奥尻島",
+  "portIds": [
+    "JP01011",
+    "JP01012"
+  ],
   "url": "https://heartlandferry.jp/timetable/",
   "info": "運航休止",
   "note": "suspend",

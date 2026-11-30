@@ -1,6 +1,12 @@
 {
   "businessName": "東武興業",
   "routeName": "中禅寺湖遊覧船 中禅寺湖一周コース",
+  "portIds": [
+    "JP09001",
+    "JP09002",
+    "JP09003",
+    "JP09004"
+  ],
   "url": "https://chuzenjiko-cruise.com/timetable.html",
   "info": "4月中旬～11月",
   "note": "season",

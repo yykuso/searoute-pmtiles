@@ -1,6 +1,10 @@
 {
   "businessName": "庄川遊覧船",
   "routeName": "小牧～大牧",
+  "portIds": [
+    "JP16007",
+    "JP16008"
+  ],
   "url": "https://shogawa-yuran.co.jp/timetable/",
   "info": "庄川峡遊覧船",
   "freq": 3,

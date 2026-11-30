@@ -1,6 +1,10 @@
 {
   "businessName": "シークルーズ",
   "routeName": "三角～前島（松島）",
+  "portIds": [
+    "JP43004",
+    "JP43010"
+  ],
   "url": "https://www.seacruise.jp/teiki/faretable",
   "info": "天草宝島ライン",
   "freq": 3,

@@ -1,6 +1,12 @@
 {
   "businessName": "周防大島町",
   "routeName": "周防大島（日前）～浮島",
+  "portIds": [
+    "JP35031",
+    "JP35026",
+    "JP35023",
+    "JP35019"
+  ],
   "url": "https://www.town.suo-oshima.lg.jp/soshiki/38/11883.html#toc10",
   "info": "町営渡船",
   "freq": 3,

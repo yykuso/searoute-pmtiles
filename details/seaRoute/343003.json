@@ -1,6 +1,10 @@
 {
   "businessName": "アクアネット広島",
   "routeName": "宮島口～宮島",
+  "portIds": [
+    "JP34047",
+    "JP34050"
+  ],
   "url": "https://www.aqua-net-h.co.jp/miyajimaguchi/",
   "freq": 3,
   "bbox": [

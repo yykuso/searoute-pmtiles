@@ -1,6 +1,13 @@
 {
   "businessName": "中島汽船",
   "routeName": "松山～睦月島～野忽那島～中島",
+  "portIds": [
+    "JP38046",
+    "JP38043",
+    "JP38047",
+    "JP38054",
+    "JP38055"
+  ],
   "url": "http://www.nakajimakisen.co.jp/contents/time-table.html",
   "freq": 3,
   "car": 1,

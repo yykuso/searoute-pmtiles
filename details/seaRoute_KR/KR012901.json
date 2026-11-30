@@ -1,6 +1,10 @@
 {
   "businessName": "장사도근포유람선（Jangsado Geunpo Cruise Ship）",
   "routeName": "近浦～長蛇島",
+  "portIds": [
+    "KR00100",
+    "KR00101"
+  ],
   "url": "http://jangsadoship.com/course/01_course.html",
   "freq": 3,
   "freqInfo": "1日2～3往復",

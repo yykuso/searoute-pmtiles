@@ -1,6 +1,10 @@
 {
   "businessName": "ひろしまリバークルーズ",
   "routeName": "平和公園～広島駅前航路",
+  "portIds": [
+    "JP34099",
+    "JP34102"
+  ],
   "note": "",
   "freq": 1,
   "car": 0,

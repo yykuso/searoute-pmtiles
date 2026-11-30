@@ -1,6 +1,12 @@
 {
   "businessName": "笠岡フェリー大福丸",
   "routeName": "笠岡～白石島～北木島",
+  "portIds": [
+    "JP33014",
+    "JP33026",
+    "JP33028",
+    "JP33024"
+  ],
   "url": "https://kasaoka-ferry.com/boarding/schedule/",
   "freq": 3,
   "car": 1,

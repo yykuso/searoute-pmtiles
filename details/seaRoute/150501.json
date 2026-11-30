@@ -1,6 +1,10 @@
 {
   "businessName": "奥只見観光",
   "routeName": "銀山平コース",
+  "portIds": [
+    "JP15014",
+    "JP15015"
+  ],
   "note": "season",
   "freq": 3,
   "car": 0,

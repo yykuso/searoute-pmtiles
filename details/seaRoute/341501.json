@@ -1,6 +1,10 @@
 {
   "businessName": "休暇村大久野島",
   "routeName": "忠海～大久野島",
+  "portIds": [
+    "JP34048",
+    "JP34037"
+  ],
   "url": "https://www.qkamura.or.jp/ohkuno/access/",
   "freq": 3,
   "bbox": [

@@ -1,6 +1,10 @@
 {
   "businessName": "渡嘉敷村",
   "routeName": "泊～渡嘉敷島",
+  "portIds": [
+    "JP47020",
+    "JP47023"
+  ],
   "url": "https://tokashiki-ferry.jp/Senpaku/portal",
   "freq": 3,
   "car": 1,

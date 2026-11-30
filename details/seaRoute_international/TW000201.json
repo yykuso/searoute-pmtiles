@@ -1,6 +1,10 @@
 {
   "businessName": "Darong Shipping（大榮海運股份）",
   "routeName": "金門（水頭）～廈門（五通）",
+  "portIds": [
+    "TW00003",
+    "CN00015"
+  ],
   "url": "https://www.darong.com.tw/calendar.aspx",
   "freq": 2,
   "freqInfo": "1日1～2往復",

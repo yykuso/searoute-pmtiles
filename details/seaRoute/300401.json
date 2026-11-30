@@ -1,6 +1,10 @@
 {
   "businessName": "初島渡船企業組合",
   "routeName": "初島～地ノ島",
+  "portIds": [
+    "JP30005",
+    "JP30006"
+  ],
   "url": "https://jinoshima.jp/price/",
   "info": "南村渡船、3～11月毎日運航、12～2月平日運航、ツアー予約制",
   "freq": 2,

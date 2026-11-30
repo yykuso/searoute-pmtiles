@@ -1,6 +1,10 @@
 {
   "businessName": "群馬県千代田町",
   "routeName": "赤岩～葛和田",
+  "portIds": [
+    "JP10001",
+    "JP11001"
+  ],
   "url": "https://www.town.chiyoda.gunma.jp/kankyo/doboku/doboku002.html",
   "info": "赤岩渡船",
   "freq": 3,

@@ -1,6 +1,17 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import tls from "node:tls";
+
+// 中間証明書を送らないサーバーがある（ブラウザや OS は補って開ける）。
+// Node 既定の証明書に OS の証明書ストアを足して、ブラウザに近い判定にする。
+if (typeof tls.getCACertificates === "function" && typeof tls.setDefaultCACertificates === "function") {
+  try {
+    tls.setDefaultCACertificates([...new Set([...tls.getCACertificates("default"), ...tls.getCACertificates("system")])]);
+  } catch {
+    // OS の証明書が読めない環境では Node 既定のまま
+  }
+}
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -52,21 +63,13 @@ async function checkUrl(url) {
   const timeout = setTimeout(() => controller.abort(), TIMEOUT_MS);
 
   try {
-    let response = await fetch(url, {
-      method: "HEAD",
-      redirect: "follow",
-      signal: controller.signal,
-      headers: { "User-Agent": USER_AGENT },
-    });
+    const headers = { "User-Agent": USER_AGENT, Accept: "text/html,application/xhtml+xml,*/*;q=0.8" };
+    let response = await fetch(url, { method: "HEAD", redirect: "follow", signal: controller.signal, headers });
 
-    // Some servers don't support HEAD properly; fall back to GET.
-    if (!response.ok && (response.status === 405 || response.status === 501)) {
-      response = await fetch(url, {
-        method: "GET",
-        redirect: "follow",
-        signal: controller.signal,
-        headers: { "User-Agent": USER_AGENT },
-      });
+    // HEAD に 403 / 404 などを返し、GET なら開けるサーバーが多いので、HEAD が失敗したら GET で確かめる
+    if (!response.ok) {
+      response = await fetch(url, { method: "GET", redirect: "follow", signal: controller.signal, headers });
+      await response.body?.cancel();
     }
 
     return { ok: response.ok, status: response.status, error: null };

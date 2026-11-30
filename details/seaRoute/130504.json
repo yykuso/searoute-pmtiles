@@ -1,6 +1,10 @@
 {
   "businessName": "商船三井さんふらわあ",
   "routeName": "大阪～志布志",
+  "portIds": [
+    "JP27013",
+    "JP46025"
+  ],
   "url": "https://www.ferry-sunflower.co.jp/route/osaka-shibushi/time/",
   "freq": 2,
   "freqInfo": "毎日運航",

@@ -1,6 +1,11 @@
 {
   "businessName": "第一マリンサービス",
   "routeName": "泊～漁～本部",
+  "portIds": [
+    "JP47063",
+    "JP47048",
+    "JP47006"
+  ],
   "url": "https://daiichi-marine.com/",
   "info": "休止中",
   "note": "suspend",

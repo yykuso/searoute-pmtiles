@@ -1,6 +1,10 @@
 {
   "businessName": "小笠原海運",
   "routeName": "竹芝～父島",
+  "portIds": [
+    "JP13002",
+    "JP13020"
+  ],
   "url": "https://www.ogasawarakaiun.co.jp/service/",
   "freq": 1,
   "freqInfo": "週1便程度",
