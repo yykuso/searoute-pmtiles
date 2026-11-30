@@ -1,6 +1,13 @@
 {
   "businessName": "信濃川ウォーターシャトル",
   "routeName": "シャトル便",
+  "portIds": [
+    "JP15005",
+    "JP15010",
+    "JP15011",
+    "JP15012",
+    "JP15013"
+  ],
   "url": "https://www.watershuttle.co.jp/common/cgi/dia/cal.cgi",
   "freq": 1,
   "shipName": "アナスタシア号, ベアトリス号",

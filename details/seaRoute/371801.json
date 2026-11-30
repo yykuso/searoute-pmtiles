@@ -1,6 +1,10 @@
 {
   "businessName": "ボートレースまるがめ",
   "routeName": "水島港フェリー桟橋～まるがめボート",
+  "portIds": [
+    "JP33045",
+    "JP37040"
+  ],
   "note": "season",
   "freq": 1,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "Weidong Ferry（威東航運）",
   "routeName": "仁川～青島",
+  "portIds": [
+    "KR00003",
+    "CN00003"
+  ],
   "url": "https://www.icpa.or.kr/icferry/eng/content/view.do?menuKey=1094&contentKey=14",
   "freq": 1,
   "freqInfo": "週3往復",

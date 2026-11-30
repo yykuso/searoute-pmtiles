@@ -1,6 +1,12 @@
 {
   "businessName": "似島汽船",
   "routeName": "広島～似島",
+  "portIds": [
+    "JP34030",
+    "JP34043",
+    "JP34045",
+    "JP34032"
+  ],
   "url": "https://ninoshimakisen.jp/time_price",
   "freq": 3,
   "car": 1,

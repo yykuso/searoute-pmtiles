@@ -1,6 +1,10 @@
 {
   "businessName": "塩竈市",
   "routeName": "寒風沢島～朴島",
+  "portIds": [
+    "JP04010",
+    "JP04008"
+  ],
   "url": "https://urato-island.jp/tosen/",
   "info": "島内間渡船",
   "freq": 3,

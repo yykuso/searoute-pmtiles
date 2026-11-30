@@ -1,6 +1,10 @@
 {
   "businessName": "国道九四フェリー",
   "routeName": "佐賀関～三崎",
+  "portIds": [
+    "JP44006",
+    "JP38060"
+  ],
   "url": "https://www.koku94.jp/operation",
   "freq": 3,
   "car": 1,

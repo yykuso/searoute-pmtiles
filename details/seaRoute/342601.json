@@ -1,6 +1,10 @@
 {
   "businessName": "さくら海運",
   "routeName": "天応～江田島（切串）",
+  "portIds": [
+    "JP34056",
+    "JP34058"
+  ],
   "url": "https://sakurakaiun.jimdofree.com/",
   "freq": 3,
   "car": 1,

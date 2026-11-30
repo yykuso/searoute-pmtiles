@@ -1,6 +1,11 @@
 {
   "businessName": "八重山観光フェリー",
   "routeName": "石垣島～西表島（上原）～鳩間島",
+  "portIds": [
+    "JP47040",
+    "JP47052",
+    "JP47053"
+  ],
   "url": "https://yaeyama.co.jp/operation.html",
   "freq": 3,
   "bbox": [

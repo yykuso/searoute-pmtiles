@@ -1,6 +1,10 @@
 {
   "businessName": "関門汽船",
   "routeName": "門司港～巌流島",
+  "portIds": [
+    "JP40003",
+    "JP35054"
+  ],
   "note": "",
   "freq": 2,
   "url": "https://www.kanmon-kisen.co.jp/route/ganryujima.html",

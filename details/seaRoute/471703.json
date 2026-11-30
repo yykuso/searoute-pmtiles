@@ -1,6 +1,15 @@
 {
   "businessName": "安栄観光",
   "routeName": "石垣島～西表島（大原）",
+  "portIds": [
+    "JP47040",
+    "JP47043",
+    "JP47051",
+    "JP47055",
+    "JP47056",
+    "JP47057",
+    "JP47042"
+  ],
   "url": "https://aneikankou.co.jp/timetable",
   "freq": 3,
   "bbox": [

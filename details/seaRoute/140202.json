@@ -1,6 +1,9 @@
 {
   "businessName": "トライアングル",
   "routeName": "浦賀西～浦賀東",
+  "portIds": [
+    "JP14005"
+  ],
   "url": "https://ponponsen.jp/",
   "info": "浦賀の渡船",
   "freq": 3,

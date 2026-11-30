@@ -1,6 +1,10 @@
 {
   "businessName": "東海汽船",
   "routeName": "熱海～大島～神津島",
+  "portIds": [
+    "JP22001",
+    "JP13005"
+  ],
   "url": "https://www.tokaikisen.co.jp/boarding/timetable/",
   "freq": 2,
   "car": 0,

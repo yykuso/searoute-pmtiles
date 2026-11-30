@@ -1,6 +1,10 @@
 {
   "businessName": "四国汽船",
   "routeName": "宇野～直島（風戸）",
+  "portIds": [
+    "JP33017",
+    "JP37012"
+  ],
   "url": "https://shikokukisen.com/routes/",
   "info": "徒歩乗船不可",
   "freq": 3,

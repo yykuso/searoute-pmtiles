@@ -1,6 +1,17 @@
 {
   "businessName": "しまなみ海運",
   "routeName": "竹原～大崎上島～大崎下島",
+  "portIds": [
+    "JP34040",
+    "JP34064",
+    "JP34071",
+    "JP34073",
+    "JP34077",
+    "JP34078",
+    "JP34086",
+    "JP34085",
+    "JP34083"
+  ],
   "url": "https://habushosen.jp/timetable/timetable03",
   "info": "運休中",
   "note": "suspend",

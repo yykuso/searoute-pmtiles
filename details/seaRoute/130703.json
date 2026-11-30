@@ -1,6 +1,10 @@
 {
   "businessName": "東京都観光汽船",
   "routeName": "東京ビックサイト・パレットタウン",
+  "portIds": [
+    "JP13002",
+    "JP13003"
+  ],
   "url": "https://www.suijobus.co.jp/price/",
   "info": "休止中",
   "note": "suspend",

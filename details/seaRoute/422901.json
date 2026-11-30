@@ -1,6 +1,10 @@
 {
   "businessName": "島原鉄道",
   "routeName": "口之津～天草下島（鬼池）",
+  "portIds": [
+    "JP42115",
+    "JP43009"
+  ],
   "url": "https://www.shimatetsu.co.jp/ferry/guide/",
   "freq": 3,
   "car": 1,

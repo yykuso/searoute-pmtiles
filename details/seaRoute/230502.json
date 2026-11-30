@@ -1,6 +1,11 @@
 {
   "businessName": "東山ガーデン",
   "routeName": "クルーズ名古屋 トリトンライン",
+  "portIds": [
+    "JP23022",
+    "JP23020",
+    "JP23021"
+  ],
   "url": "https://cruise-nagoya.jp/ticket/",
   "freq": 1,
   "shipName": "東山ガーデン1",

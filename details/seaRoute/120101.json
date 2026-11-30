@@ -1,6 +1,9 @@
 {
   "businessName": "仁右衛門島",
   "routeName": "浜波太漁～仁右衛門島",
+  "portIds": [
+    "JP12003"
+  ],
   "url": "https://niemon-jima.com/",
   "freq": 3,
   "bbox": [

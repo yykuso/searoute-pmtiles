@@ -1,6 +1,10 @@
 {
   "businessName": "장승포외도유람선（Jangseungpo Oedo Cruise）",
   "routeName": "巨済～外島",
+  "portIds": [
+    "KR00124",
+    "KR00123"
+  ],
   "url": "https://www.bluecitygeoje.com/",
   "freq": 3,
   "freqInfo": "1日5～7便",

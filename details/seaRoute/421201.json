@@ -1,6 +1,11 @@
 {
   "businessName": "黒島旅客船",
   "routeName": "相浦～高島～黒島",
+  "portIds": [
+    "JP42051",
+    "JP42048",
+    "JP42044"
+  ],
   "url": "https://kuroshimakanko.com/index.php/view/172",
   "freq": 3,
   "car": 1,

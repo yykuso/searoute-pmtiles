@@ -1,6 +1,11 @@
 {
   "businessName": "京浜フェリーボート",
   "routeName": "横浜 水上バス",
+  "portIds": [
+    "JP14001",
+    "JP14010",
+    "JP14011"
+  ],
   "url": "https://www.keihinferry.co.jp/teiki/seabus/",
   "info": "運休中",
   "note": "suspend",

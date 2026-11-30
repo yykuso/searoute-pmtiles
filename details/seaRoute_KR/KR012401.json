@@ -1,6 +1,13 @@
 {
   "businessName": "대일해운（Daeil Ferry）",
   "routeName": "統営～欲知島～牛島～蓮花島",
+  "portIds": [
+    "KR00061",
+    "KR00068",
+    "KR00080",
+    "KR00081",
+    "KR00082"
+  ],
   "url": "http://www.xn--vk1br78aera606b.com/sailing/fare.php",
   "freq": 3,
   "freqInfo": "1日3周",

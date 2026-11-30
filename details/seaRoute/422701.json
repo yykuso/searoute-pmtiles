@@ -1,6 +1,10 @@
 {
   "businessName": "やまさ海運",
   "routeName": "大牟田～島原",
+  "portIds": [
+    "JP42092",
+    "JP40032"
+  ],
   "url": "https://www.miike-shimabara-line.net/",
   "info": "三池島原ライン、休止中",
   "note": "suspend",

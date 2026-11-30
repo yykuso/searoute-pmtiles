@@ -1,6 +1,11 @@
 {
   "businessName": "岡山京橋クルーズ",
   "routeName": "京橋～犬島～豊島（唐櫃）",
+  "portIds": [
+    "JP33046",
+    "JP33011",
+    "JP37004"
+  ],
   "url": "https://okcruise.co.jp/",
   "info": "土日祝 運航",
   "freq": 2,

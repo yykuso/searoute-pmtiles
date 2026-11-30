@@ -1,6 +1,10 @@
 {
   "businessName": "원（Won）",
   "routeName": "三徳～国島",
+  "portIds": [
+    "KR00079",
+    "KR00084"
+  ],
   "url": "https://masan.mof.go.kr/ko/page.do?menuIdx=3251",
   "info": "不定期便",
   "note": "season",

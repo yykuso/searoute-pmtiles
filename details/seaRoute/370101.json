@@ -1,6 +1,10 @@
 {
   "businessName": "四国フェリー",
   "routeName": "岡山～小豆島（土庄）",
+  "portIds": [
+    "JP33009",
+    "JP37006"
+  ],
   "url": "https://www.shikokuferry.com/route3/",
   "freq": 3,
   "car": 1,

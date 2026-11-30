@@ -1,6 +1,12 @@
 {
   "businessName": "西海沿岸商船",
   "routeName": "松島～瀬戸～池島～神浦",
+  "portIds": [
+    "JP42069",
+    "JP42070",
+    "JP42077",
+    "JP42078"
+  ],
   "url": "https://www.saryokyo.com/member/member-01.html",
   "info": "フェリー",
   "freq": 3,

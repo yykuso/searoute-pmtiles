@@ -1,6 +1,11 @@
 {
   "businessName": "甑島商船",
   "routeName": "串木野～上甑島（里）～下甑島（長浜）",
+  "portIds": [
+    "JP46010",
+    "JP46008",
+    "JP46011"
+  ],
   "url": "https://www.koshikisho.co.jp/timetable",
   "freq": 2,
   "car": 1,

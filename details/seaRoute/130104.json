@@ -1,6 +1,11 @@
 {
   "businessName": "東海汽船",
   "routeName": "熱海～伊東～大島",
+  "portIds": [
+    "JP22001",
+    "JP22012",
+    "JP13005"
+  ],
   "url": "https://www.tokaikisen.co.jp/boarding/timetable/",
   "info": "季節運航",
   "note": "season",

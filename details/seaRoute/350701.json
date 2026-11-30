@@ -1,6 +1,14 @@
 {
   "businessName": "上関航運",
   "routeName": "柳井～室津～長島～祝島",
+  "portIds": [
+    "JP35021",
+    "JP35037",
+    "JP35038",
+    "JP35039",
+    "JP35041",
+    "JP35042"
+  ],
   "url": "https://www.town.kaminoseki.lg.jp/%E9%9B%A2%E5%B3%B6%E8%88%AA%E8%B7%AF.html",
   "freq": 3,
   "bbox": [

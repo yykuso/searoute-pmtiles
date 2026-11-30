@@ -1,6 +1,10 @@
 {
   "businessName": "安田産業汽船",
   "routeName": "ももち～海の中道",
+  "portIds": [
+    "JP40028",
+    "JP40021"
+  ],
   "url": "https://yasuda-gp.net/hakata/momochi_hakata",
   "freq": 3,
   "bbox": [

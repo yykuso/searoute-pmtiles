@@ -1,6 +1,10 @@
 {
   "businessName": "Japandom（Джапандом）",
   "routeName": "コルサコフ～稚内",
+  "portIds": [
+    "RU00002",
+    "JP01001"
+  ],
   "url": "https://hayate.ru/",
   "freq": 1,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "ジール",
   "routeName": "舟旅通勤（五反田～天王洲アイル）",
+  "portIds": [
+    "JP13034",
+    "JP13035"
+  ],
   "url": "https://www.suitown.jp/cruise/262/",
   "info": "休止中, 月～金曜日",
   "freq": 2,

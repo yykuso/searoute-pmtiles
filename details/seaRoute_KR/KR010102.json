@@ -1,6 +1,10 @@
 {
   "businessName": "씨스포빌（Seaspovill）",
   "routeName": "墨湖～鬱陵（道洞）",
+  "portIds": [
+    "KR00010",
+    "KR00011"
+  ],
   "url": "https://www.rome2rio.com/map/Mukho-dong/Ulleungdo",
   "freq": 2,
   "freqInfo": "1日1往復",

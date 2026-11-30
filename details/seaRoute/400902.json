@@ -1,6 +1,11 @@
 {
   "businessName": "福岡市",
   "routeName": "博多～玄界島",
+  "portIds": [
+    "JP40026",
+    "JP40025",
+    "JP40019"
+  ],
   "url": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html",
   "freq": 3,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "とかしき",
   "routeName": "三重城～ナガンヌ島",
+  "portIds": [
+    "JP47058",
+    "JP47059"
+  ],
   "url": "https://nagannu.com/timetable/",
   "info": "予約制",
   "freq": 2,

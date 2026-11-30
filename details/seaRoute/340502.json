@@ -1,6 +1,10 @@
 {
   "businessName": "おのみち渡し船",
   "routeName": "尾道（土堂）～向島",
+  "portIds": [
+    "JP34002",
+    "JP34004"
+  ],
   "url": "https://onomichijp.com/shimanami/onomichi_tosen.html",
   "info": "兼吉渡し",
   "freq": 3,

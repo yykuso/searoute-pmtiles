@@ -1,6 +1,10 @@
 {
   "businessName": "おのみち渡し船",
   "routeName": "尾道駅前～富浜",
+  "portIds": [
+    "JP34005",
+    "JP34008"
+  ],
   "url": "https://onomichijp.com/shimanami/ekimae_tosen.html",
   "info": "向島運航",
   "freq": 3,

@@ -1,6 +1,10 @@
 {
   "businessName": "下関市",
   "routeName": "下関～六連島",
+  "portIds": [
+    "JP35018",
+    "JP35024"
+  ],
   "url": "https://www.shimonoseki-port.com/154836.html",
   "freq": 3,
   "bbox": [

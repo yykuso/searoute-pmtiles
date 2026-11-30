@@ -1,6 +1,11 @@
 {
   "businessName": "富士山清水港クルーズ",
   "routeName": "清水～土肥",
+  "portIds": [
+    "JP22006",
+    "JP22008",
+    "JP22014"
+  ],
   "url": "https://www.223-ferry.or.jp/timetable",
   "info": "駿河湾フェリー",
   "freq": 3,

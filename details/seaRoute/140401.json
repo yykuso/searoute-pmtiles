@@ -1,6 +1,10 @@
 {
   "businessName": "ポートサービス",
   "routeName": "横浜 シーバス",
+  "portIds": [
+    "JP14009",
+    "JP14001"
+  ],
   "url": "https://yokohama-cruising.jp/seabass/",
   "freq": 3,
   "shipName": "シーバス５号, シーバスZERO, シーバスACE",

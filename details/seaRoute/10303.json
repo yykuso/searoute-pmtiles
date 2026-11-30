@@ -1,6 +1,10 @@
 {
   "businessName": "津軽海峡フェリー",
   "routeName": "室蘭～青森",
+  "portIds": [
+    "JP01016",
+    "JP02002"
+  ],
   "url": "https://www.tsugarukaikyo.co.jp/service/timetable/",
   "freq": 2,
   "freqInfo": "1日1往復",

@@ -1,6 +1,11 @@
 {
   "businessName": "욕지해운（Yokji Ferry）",
   "routeName": "中和～蓮花島～欲知島",
+  "portIds": [
+    "KR00083",
+    "KR00068",
+    "KR00081"
+  ],
   "url": "https://www.yokjidoferry.com/cruiseinfo/course/",
   "info": "蓮花寄港は1日1往復",
   "freq": 3,

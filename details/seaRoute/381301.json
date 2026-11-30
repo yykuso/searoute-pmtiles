@@ -1,6 +1,10 @@
 {
   "businessName": "新喜峰",
   "routeName": "北条～安居島",
+  "portIds": [
+    "JP38035",
+    "JP38042"
+  ],
   "url": "https://www.pref.ehime.jp/site/chuyo/4770.html",
   "freq": 3,
   "bbox": [

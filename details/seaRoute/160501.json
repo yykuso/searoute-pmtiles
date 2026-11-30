@@ -1,6 +1,10 @@
 {
   "businessName": "新湊観光船",
   "routeName": "富山新港遊覧航路",
+  "portIds": [
+    "JP16001",
+    "JP16009"
+  ],
   "note": "season",
   "freq": 2,
   "car": 0,

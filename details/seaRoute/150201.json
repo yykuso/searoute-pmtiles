@@ -1,6 +1,10 @@
 {
   "businessName": "へぐら航路",
   "routeName": "輪島～舳倉島",
+  "portIds": [
+    "JP17002",
+    "JP17001"
+  ],
   "url": "https://hegura.com/guide/",
   "info": "平日運航",
   "freq": 2,

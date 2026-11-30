@@ -1,6 +1,10 @@
 {
   "businessName": "大島青松園",
   "routeName": "高松～大島",
+  "portIds": [
+    "JP37053",
+    "JP37031"
+  ],
   "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/hansen/osima/shiptime.html",
   "freq": 3,
   "bbox": [

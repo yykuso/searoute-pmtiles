@@ -1,6 +1,10 @@
 {
   "businessName": "鴨池･垂水フェリー",
   "routeName": "鴨池～垂水",
+  "portIds": [
+    "JP46021",
+    "JP46022"
+  ],
   "url": "https://www.iwasaki-corp.com/kagoshima_kotsu/tarumizuferry/t-timetable/",
   "freq": 3,
   "car": 1,

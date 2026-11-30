@@ -1,6 +1,10 @@
 {
   "businessName": "なんきゅうドック",
   "routeName": "鹿児島（マリンポート）～鹿屋",
+  "portIds": [
+    "JP46068",
+    "JP46069"
+  ],
   "url": "http://nankyu-ferry.com/liner/",
   "info": "運休中",
   "note": "suspend",

@@ -1,6 +1,10 @@
 {
   "businessName": "大三島ブルーライン",
   "routeName": "大三島（宗方）～岡村島",
+  "portIds": [
+    "JP38015",
+    "JP38020"
+  ],
   "url": "https://omishima-bl.net/#schedule",
   "freq": 3,
   "car": 1,

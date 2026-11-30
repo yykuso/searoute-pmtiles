@@ -1,6 +1,10 @@
 {
   "businessName": "なんきゅうドック",
   "routeName": "山川～根占",
+  "portIds": [
+    "JP46066",
+    "JP46067"
+  ],
   "url": "http://nankyu-ferry.com/time/",
   "freq": 3,
   "car": 1,

@@ -1,6 +1,11 @@
 {
   "businessName": "野母商船",
   "routeName": "長崎～伊王島～高島",
+  "portIds": [
+    "JP42098",
+    "JP42103",
+    "JP42111"
+  ],
   "url": "https://www.nomo.co.jp/nomo/takasu-shunkan/",
   "freq": 3,
   "car": 0,

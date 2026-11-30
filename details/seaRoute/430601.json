@@ -1,6 +1,10 @@
 {
   "businessName": "三和商船",
   "routeName": "長島（蔵之元）～下島（牛深）",
+  "portIds": [
+    "JP46005",
+    "JP43031"
+  ],
   "url": "https://ezax.co.jp/time/",
   "freq": 3,
   "car": 1,

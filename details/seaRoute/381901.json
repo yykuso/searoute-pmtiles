@@ -1,6 +1,10 @@
 {
   "businessName": "田中輸送",
   "routeName": "八幡浜～大島",
+  "portIds": [
+    "JP38058",
+    "JP38061"
+  ],
   "url": "https://tanakayuso.co.jp/timetable-fares/",
   "freq": 3,
   "bike": 1,

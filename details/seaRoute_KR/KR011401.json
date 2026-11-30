@@ -1,6 +1,10 @@
 {
   "businessName": "마라도가는여객선（Marado Ferry）",
   "routeName": "済州（松岳山）～馬羅",
+  "portIds": [
+    "KR00033",
+    "KR00034"
+  ],
   "url": "http://www.maradoferry.co.kr/htm/intr01.htm",
   "freq": 3,
   "freqInfo": "1日3往復",

@@ -1,6 +1,12 @@
 {
   "businessName": "熊南総合事務組合",
   "routeName": "佐賀～佐合島～馬島～麻里府",
+  "portIds": [
+    "JP35034",
+    "JP35035",
+    "JP35033",
+    "JP35032"
+  ],
   "url": "https://www.town.tabuse.lg.jp/soshiki/35/1753.html",
   "freq": 3,
   "bbox": [

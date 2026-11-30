@@ -1,6 +1,10 @@
 {
   "businessName": "野島海運",
   "routeName": "三田尻～野島",
+  "portIds": [
+    "JP35010",
+    "JP35029"
+  ],
   "url": "https://noshimakaiun.com/",
   "freq": 3,
   "bbox": [

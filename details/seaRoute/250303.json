@@ -1,6 +1,13 @@
 {
   "businessName": "琵琶湖汽船",
   "routeName": "ぐるっとびわ湖島めぐり",
+  "portIds": [
+    "JP25007",
+    "JP25012",
+    "JP25001",
+    "JP25005",
+    "JP25003"
+  ],
   "url": "https://www.biwakokisen.co.jp/cruise/gurutto/",
   "info": "5～11月 土日運航",
   "note": "season",

@@ -1,6 +1,11 @@
 {
   "businessName": "東海汽船",
   "routeName": "東京～館山～大島",
+  "portIds": [
+    "JP13002",
+    "JP12005",
+    "JP13005"
+  ],
   "url": "https://www.tokaikisen.co.jp/boarding/timetable/",
   "info": "季節運航",
   "note": "season",

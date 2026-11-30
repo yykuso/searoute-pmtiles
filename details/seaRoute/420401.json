@@ -1,6 +1,13 @@
 {
   "businessName": "壱岐市",
   "routeName": "壱岐島～原島～長島～大島",
+  "portIds": [
+    "JP42019",
+    "JP42020",
+    "JP42021",
+    "JP42015",
+    "JP42016"
+  ],
   "url": "https://www.city.iki.nagasaki.jp/soshiki/somuka/soumuhan/mishima/985.html",
   "freq": 3,
   "car": 1,

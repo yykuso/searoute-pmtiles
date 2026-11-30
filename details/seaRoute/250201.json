@@ -1,6 +1,10 @@
 {
   "businessName": "オーミマリン",
   "routeName": "彦根～竹生島",
+  "portIds": [
+    "JP25003",
+    "JP25004"
+  ],
   "url": "https://www.ohmitetudo.co.jp/marine/time-price/chikubushima/",
   "freq": 3,
   "bbox": [

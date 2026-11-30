@@ -1,6 +1,12 @@
 {
   "businessName": "弓場汽船",
   "routeName": "三原～須波～大久野島",
+  "portIds": [
+    "JP34024",
+    "JP34093",
+    "JP34014",
+    "JP34048"
+  ],
   "url": "https://habushosen.jp/timetable/timetable08",
   "info": "運休中",
   "note": "suspend",

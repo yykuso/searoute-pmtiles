@@ -1,6 +1,10 @@
 {
   "businessName": "姫島村",
   "routeName": "伊美～姫島",
+  "portIds": [
+    "JP44001",
+    "JP44002"
+  ],
   "url": "https://www.himeshima.jp/access/",
   "freq": 3,
   "car": 1,

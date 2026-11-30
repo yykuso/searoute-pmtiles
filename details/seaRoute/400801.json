@@ -1,6 +1,10 @@
 {
   "businessName": "新宮町",
   "routeName": "新宮～相島",
+  "portIds": [
+    "JP40016",
+    "JP40018"
+  ],
   "url": "https://www.town.shingu.fukuoka.jp/soshiki/sangyo_shinko/8/1/2/1844.html",
   "freq": 3,
   "bbox": [

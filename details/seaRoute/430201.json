@@ -1,6 +1,10 @@
 {
   "businessName": "湯島商船",
   "routeName": "大矢野島（江樋戸）～湯島",
+  "portIds": [
+    "JP43007",
+    "JP43008"
+  ],
   "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/406/21239.html",
   "freq": 3,
   "bbox": [

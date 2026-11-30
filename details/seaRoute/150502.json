@@ -1,6 +1,10 @@
 {
   "businessName": "奥只見観光",
   "routeName": "尾瀬口コース",
+  "portIds": [
+    "JP15015",
+    "JP07001"
+  ],
   "note": "season",
   "freq": 1,
   "car": 0,

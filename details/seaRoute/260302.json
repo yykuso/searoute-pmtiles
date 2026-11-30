@@ -1,6 +1,11 @@
 {
   "businessName": "びわ湖疏水船",
   "routeName": "三井寺～山科～蹴上",
+  "portIds": [
+    "JP25014",
+    "JP26007",
+    "JP26008"
+  ],
   "note": "season",
   "freq": 1,
   "car": 0,

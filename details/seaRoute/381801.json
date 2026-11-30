@@ -1,6 +1,10 @@
 {
   "businessName": "青島海運",
   "routeName": "長浜～青島",
+  "portIds": [
+    "JP38057",
+    "JP38056"
+  ],
   "url": "https://www.city.ozu.ehime.jp/soshiki/nagahamash/0375.html",
   "freq": 2,
   "bbox": [

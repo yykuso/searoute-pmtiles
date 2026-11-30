@@ -1,6 +1,10 @@
 {
   "businessName": "オーミマリン",
   "routeName": "彦根～多景島",
+  "portIds": [
+    "JP25005",
+    "JP25004"
+  ],
   "url": "https://www.ohmitetudo.co.jp/marine/time-price/takeshima/",
   "info": "冬季運休",
   "note": "season",

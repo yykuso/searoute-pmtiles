@@ -1,6 +1,12 @@
 {
   "businessName": "ラクスマリーナ",
   "routeName": "霞ヶ浦広域サイクルーズ",
+  "portIds": [
+    "JP08005",
+    "JP08006",
+    "JP08007",
+    "JP08008"
+  ],
   "url": "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/jitenshanomachi/rinrinroadwotanoshimitaikata/page016687.html",
   "info": "春・秋の数日程度",
   "note": "season",

@@ -1,6 +1,10 @@
 {
   "businessName": "저림연곡도선운영회（チョリムヨンゴク渡船運営会）",
   "routeName": "達牙～烟台島",
+  "portIds": [
+    "KR00108",
+    "KR00112"
+  ],
   "url": "https://www.yeondaedo.co.kr/cruiseinfo/course/",
   "freq": 3,
   "freqInfo": "1日4～9周",

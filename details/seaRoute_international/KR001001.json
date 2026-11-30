@@ -1,6 +1,10 @@
 {
   "businessName": "Shidao International Ferry（石島国際航運）",
   "routeName": "群山～石島",
+  "portIds": [
+    "KR00005",
+    "CN00005"
+  ],
   "url": "https://www.shidaoferry.com/bbs/content.php?co_id=sub02_02",
   "info": "VPN必須",
   "freq": 1,

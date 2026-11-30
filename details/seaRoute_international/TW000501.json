@@ -1,6 +1,10 @@
 {
   "businessName": "Jinan Shipping（金安航運股份）",
   "routeName": "金門（水頭）～廈門（五通）",
+  "portIds": [
+    "TW00003",
+    "CN00015"
+  ],
   "url": "https://jinan.com.tw/#",
   "freq": 2,
   "freqInfo": "1日1～2往復",

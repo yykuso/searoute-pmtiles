@@ -1,6 +1,10 @@
 {
   "businessName": "防予フェリー",
   "routeName": "柳井～三津浜",
+  "portIds": [
+    "JP35021",
+    "JP38055"
+  ],
   "url": "https://www.suonada.co.jp/c_timetable.html",
   "freq": 3,
   "bbox": [

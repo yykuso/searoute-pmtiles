@@ -1,6 +1,12 @@
 {
   "businessName": "くるしま",
   "routeName": "波止浜～来島～小島～馬島",
+  "portIds": [
+    "JP38029",
+    "JP38027",
+    "JP38028",
+    "JP38030"
+  ],
   "url": "https://www.city.imabari.ehime.jp/kanko/access/kurushima.pdf",
   "freq": 3,
   "bbox": [

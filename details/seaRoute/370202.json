@@ -1,6 +1,10 @@
 {
   "businessName": "小豆島フェリー",
   "routeName": "高松～小豆島（土庄）",
+  "portIds": [
+    "JP37030",
+    "JP37008"
+  ],
   "url": "https://www.shikokuferry.com/route2/",
   "freq": 3,
   "car": 1,

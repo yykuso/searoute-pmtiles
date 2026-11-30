@@ -1,6 +1,10 @@
 {
   "businessName": "岩谷産業",
   "routeName": "ユニバーサルシティポート～夢洲",
+  "portIds": [
+    "JP27001",
+    "JP27032"
+  ],
   "url": "https://mahoroba2025.book.ntmg.com/",
   "info": "万博航路, 火・金・土曜日運航",
   "freq": 2,

@@ -1,6 +1,14 @@
 {
   "businessName": "種子屋久高速船",
   "routeName": "鹿児島～種子島～屋久島",
+  "portIds": [
+    "JP46019",
+    "JP46033",
+    "JP46037",
+    "JP46039",
+    "JP46065",
+    "JP46038"
+  ],
   "url": "https://www.tykousoku.jp/fare_time/",
   "freq": 3,
   "car": 0,

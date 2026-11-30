@@ -1,6 +1,10 @@
 {
   "businessName": "天龍ライン遊舟",
   "routeName": "天龍峡温泉～唐笠",
+  "portIds": [
+    "JP20002",
+    "JP20003"
+  ],
   "url": "https://tenryuline.com/",
   "info": "天竜ライン下り",
   "freq": 3,

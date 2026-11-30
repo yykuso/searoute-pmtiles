@@ -1,6 +1,10 @@
 {
   "businessName": "씨스포빌（Seaspovill）",
   "routeName": "江陵～鬱陵（苧洞）",
+  "portIds": [
+    "KR00008",
+    "KR00009"
+  ],
   "url": "https://www.rome2rio.com/map/Gangneung-Ferry-Terminal/Ulleungdo",
   "freq": 2,
   "freqInfo": "1日1往復",

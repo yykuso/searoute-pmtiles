@@ -1,6 +1,10 @@
 {
   "businessName": "串間市観光物産協会",
   "routeName": "串間～幸島",
+  "portIds": [
+    "JP45007",
+    "JP45008"
+  ],
   "url": "https://kushima-city.jp/tourism/koujima/",
   "info": "幸島渡船、予約制",
   "freq": 1,

@@ -1,6 +1,10 @@
 {
   "businessName": "東海汽船",
   "routeName": "伊東～大島",
+  "portIds": [
+    "JP22016",
+    "JP13005"
+  ],
   "url": "https://www.tokaikisen.co.jp/boarding/timetable/",
   "info": "季節運航",
   "note": "season",

@@ -1,6 +1,10 @@
 {
   "businessName": "安栄観光",
   "routeName": "石垣島～波照間島",
+  "portIds": [
+    "JP47040",
+    "JP47044"
+  ],
   "url": "https://aneikankou.co.jp/timetable",
   "freq": 2,
   "bbox": [

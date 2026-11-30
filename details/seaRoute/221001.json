@@ -1,6 +1,10 @@
 {
   "businessName": "湘南マリーナ",
   "routeName": "大磯・江の島SHONANマリンルート",
+  "portIds": [
+    "JP14024",
+    "JP14023"
+  ],
   "note": "",
   "freq": 1,
   "car": 0,

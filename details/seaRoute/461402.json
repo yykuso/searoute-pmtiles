@@ -1,6 +1,11 @@
 {
   "businessName": "甑島商船",
   "routeName": "川内～上甑島（里）～下甑島（長浜）",
+  "portIds": [
+    "JP46072",
+    "JP46008",
+    "JP46011"
+  ],
   "url": "https://www.koshikisho.co.jp/timetable",
   "freq": 2,
   "car": 0,

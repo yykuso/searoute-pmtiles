@@ -1,6 +1,10 @@
 {
   "businessName": "江崎海陸運送",
   "routeName": "瀬戸～松島（吉原）",
+  "portIds": [
+    "JP42069",
+    "JP42070"
+  ],
   "url": "https://www.ezakikaiun.com/",
   "freq": 3,
   "car": 1,

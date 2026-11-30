@@ -1,6 +1,10 @@
 {
   "businessName": "箱根遊船",
   "routeName": "九頭龍神社参拝船",
+  "portIds": [
+    "JP14017",
+    "JP14019"
+  ],
   "note": "season",
   "freq": 1,
   "url": "https://www.hakone-yuransen.jp/hakonejinja/",

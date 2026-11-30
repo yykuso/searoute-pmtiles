@@ -1,6 +1,10 @@
 {
   "businessName": "保津川遊船企業組合",
   "routeName": "保津川下り",
+  "portIds": [
+    "JP26005",
+    "JP26006"
+  ],
   "note": "",
   "freq": 1,
   "car": 0,

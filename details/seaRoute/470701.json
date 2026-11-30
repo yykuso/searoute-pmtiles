@@ -1,6 +1,13 @@
 {
   "businessName": "久米商船",
   "routeName": "泊～渡名喜島～久米島",
+  "portIds": [
+    "JP47019",
+    "JP47011",
+    "JP47012",
+    "JP47045",
+    "JP47046"
+  ],
   "url": "http://www.kumeline.com/route/",
   "freq": 2,
   "bbox": [

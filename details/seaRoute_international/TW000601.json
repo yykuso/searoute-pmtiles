@@ -1,6 +1,10 @@
 {
   "businessName": "Uniwagon Shipping（東聯航運）",
   "routeName": "基隆～石垣島",
+  "portIds": [
+    "TW00007",
+    "JP47061"
+  ],
   "url": "https://yaimaline.com/map.html",
   "info": "Yaima Line",
   "freq": 1,

@@ -1,6 +1,11 @@
 {
   "businessName": "にじ観光",
   "routeName": "本島～高見島～粟島",
+  "portIds": [
+    "JP37021",
+    "JP37039",
+    "JP37045"
+  ],
   "url": "https://setouchi-artfest.jp/access/island/",
   "freq": 3,
   "bbox": [

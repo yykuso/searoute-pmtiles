@@ -1,6 +1,15 @@
 {
   "businessName": "三島村",
   "routeName": "鹿児島～竹島～硫黄島～黒島",
+  "portIds": [
+    "JP46015",
+    "JP46030",
+    "JP46031",
+    "JP46028",
+    "JP46029",
+    "JP46070",
+    "JP46071"
+  ],
   "url": "https://mishimamura.com/ferry/",
   "freq": 1,
   "car": 1,

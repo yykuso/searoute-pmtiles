@@ -1,6 +1,10 @@
 {
   "businessName": "アクアネット広島",
   "routeName": "マリーナホップ～宮島",
+  "portIds": [
+    "JP34100",
+    "JP34050"
+  ],
   "url": "https://www.aqua-net-h.co.jp/route_other/#marina_section",
   "info": "運休中",
   "note": "suspend",

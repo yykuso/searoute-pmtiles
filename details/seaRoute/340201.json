@@ -1,6 +1,10 @@
 {
   "businessName": "走島汽船",
   "routeName": "鞆～走島",
+  "portIds": [
+    "JP34033",
+    "JP34020"
+  ],
   "url": "https://tomotetsu.co.jp/business/ferry/",
   "freq": 3,
   "car": 1,

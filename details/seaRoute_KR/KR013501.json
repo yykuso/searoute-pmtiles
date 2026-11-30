@@ -1,6 +1,10 @@
 {
   "businessName": "화도페리（Hwado Ferry）",
   "routeName": "屯徳～花島",
+  "portIds": [
+    "KR00115",
+    "KR00116"
+  ],
   "url": "http://xn--v69a02lnos9mn.kr/_sub01/sub01_04.html",
   "freq": 3,
   "freqInfo": "1日5往復",

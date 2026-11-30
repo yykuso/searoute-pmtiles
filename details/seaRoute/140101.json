@@ -1,6 +1,10 @@
 {
   "businessName": "東京湾フェリー",
   "routeName": "金谷～久里浜",
+  "portIds": [
+    "JP14002",
+    "JP12002"
+  ],
   "url": "https://www.tokyowanferry.com/diagram/schedule/",
   "freq": 3,
   "car": 1,

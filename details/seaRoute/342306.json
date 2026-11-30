@@ -1,6 +1,14 @@
 {
   "businessName": "瀬戸内シーライン",
   "routeName": "SEA SPICA うさぎコース",
+  "portIds": [
+    "JP34031",
+    "JP34034",
+    "JP34069",
+    "JP34048",
+    "JP34049",
+    "JP34006"
+  ],
   "freq": 1,
   "car": 0,
   "bike": 0,

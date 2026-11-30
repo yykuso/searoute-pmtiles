@@ -1,6 +1,11 @@
 {
   "businessName": "東京都観光汽船",
   "routeName": "TOKYO CRUISE",
+  "portIds": [
+    "JP13023",
+    "JP13024",
+    "JP13002"
+  ],
   "url": "https://www.suijobus.co.jp/price/",
   "freq": 3,
   "bbox": [

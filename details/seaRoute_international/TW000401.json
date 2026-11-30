@@ -1,6 +1,10 @@
 {
   "businessName": "Kun Long Shipping（坤龍航運股份）",
   "routeName": "金門（水頭）～廈門（五通）",
+  "portIds": [
+    "TW00003",
+    "CN00015"
+  ],
   "url": "https://kmos.com.tw/msg.php?id=28",
   "freq": 2,
   "freqInfo": "1日1～2往復",

@@ -1,6 +1,10 @@
 {
   "businessName": "大分第一ホーバードライブ",
   "routeName": "大分～大分空港",
+  "portIds": [
+    "JP44007",
+    "JP44031"
+  ],
   "url": "https://hoverdrive.jp/ja/",
   "freq": 3,
   "freqInfo": "1日4往復",

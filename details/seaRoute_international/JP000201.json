@@ -1,6 +1,10 @@
 {
   "businessName": "カメリアライン",
   "routeName": "博多～釜山",
+  "portIds": [
+    "JP40025",
+    "KR00001"
+  ],
   "url": "https://www.camellia-line.co.jp/dia/",
   "freq": 2,
   "car": 1,

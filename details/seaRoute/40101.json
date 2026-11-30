@@ -1,6 +1,10 @@
 {
   "businessName": "シーパル女川汽船",
   "routeName": "女川～江島",
+  "portIds": [
+    "JP04004",
+    "JP04007"
+  ],
   "url": "http://seapal-kisen.co.jp/price/",
   "freq": 3,
   "car": 0,

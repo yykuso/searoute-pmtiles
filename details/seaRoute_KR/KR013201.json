@@ -1,6 +1,10 @@
 {
   "businessName": "협동어촌（協同漁村）",
   "routeName": "三徳～昆里島",
+  "portIds": [
+    "KR00079",
+    "KR00107"
+  ],
   "url": "https://www.tongyeong.go.kr/00973/04601/04651.web",
   "freq": 3,
   "freqInfo": "1日8往復",

@@ -1,6 +1,10 @@
 {
   "businessName": "津エアポートライン",
   "routeName": "津～中部国際空港",
+  "portIds": [
+    "JP24001",
+    "JP23002"
+  ],
   "url": "https://tsu-airportline.co.jp/",
   "freq": 3,
   "car": 0,

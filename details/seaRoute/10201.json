@@ -1,6 +1,11 @@
 {
   "businessName": "羽幌沿海フェリー",
   "routeName": "羽幌～焼尻島～天売島",
+  "portIds": [
+    "JP01007",
+    "JP01005",
+    "JP01006"
+  ],
   "url": "https://haboro-enkai.com/timetable/",
   "freq": 3,
   "freqInfo": "1日1～6往復",

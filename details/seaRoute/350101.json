@@ -1,6 +1,10 @@
 {
   "businessName": "周防灘フェリー",
   "routeName": "徳山～竹田津",
+  "portIds": [
+    "JP35007",
+    "JP44003"
+  ],
   "url": "https://www.suonada.co.jp/c_timetable.html",
   "freq": 3,
   "bbox": [

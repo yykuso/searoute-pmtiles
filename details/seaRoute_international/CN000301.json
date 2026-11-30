@@ -1,6 +1,10 @@
 {
   "businessName": "Qin-in Shipping（秦仁海運）",
   "routeName": "秦皇島～仁川",
+  "portIds": [
+    "KR00006",
+    "CN00008"
+  ],
   "url": "https://www.qininferry.com/pages/Vessel_vesselCalendar.php",
   "freq": 1,
   "freqInfo": "週2往復",

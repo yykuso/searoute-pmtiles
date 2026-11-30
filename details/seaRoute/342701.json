@@ -1,6 +1,10 @@
 {
   "businessName": "上村汽船",
   "routeName": "広島～江田島（切串）",
+  "portIds": [
+    "JP34029",
+    "JP34058"
+  ],
   "url": "http://kamimurakisen.com/jikokuhyou.html",
   "freq": 3,
   "bbox": [

@@ -1,6 +1,14 @@
 {
   "businessName": "한산농업협동조합（閑山農業協同組合）",
   "routeName": "統営～閑山島",
+  "portIds": [
+    "KR00061",
+    "KR00094",
+    "KR00095",
+    "KR00096",
+    "KR00097",
+    "KR00098"
+  ],
   "url": "https://www.badaland.com/01483/01485/05491.web",
   "info": "クァナム寄港は1日2往復",
   "freq": 3,

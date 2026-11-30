@@ -1,6 +1,10 @@
 {
   "businessName": "Fujian Cross Strait Ferry（福建海峡高速客滚航运）",
   "routeName": "平潭～台北",
+  "portIds": [
+    "CN00016",
+    "TW00004"
+  ],
   "url": "https://www.taiwancsf.com/",
   "info": "休止中",
   "note": "suspend",

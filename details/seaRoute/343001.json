@@ -1,6 +1,10 @@
 {
   "businessName": "アクアネット広島",
   "routeName": "平和公園～宮島",
+  "portIds": [
+    "JP34099",
+    "JP34050"
+  ],
   "url": "https://www.aqua-net-h.co.jp/time_table/#timeTable-01",
   "freq": 3,
   "bbox": [

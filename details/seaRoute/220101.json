@@ -1,6 +1,10 @@
 {
   "businessName": "富士急マリンリゾート",
   "routeName": "熱海～初島",
+  "portIds": [
+    "JP22001",
+    "JP22003"
+  ],
   "url": "https://www.hatsushima.jp/access/",
   "freq": 3,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "一本松海運",
   "routeName": "落語家と行くなにわ探検クルーズ（川のゆめ咲線コース）",
+  "portIds": [
+    "JP27001",
+    "JP27028"
+  ],
   "note": "",
   "freq": 1,
   "car": 0,

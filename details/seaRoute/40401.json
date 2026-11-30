@@ -1,6 +1,10 @@
 {
   "businessName": "金華山観光クルーズ",
   "routeName": "鮎川～金華山",
+  "portIds": [
+    "JP04020",
+    "JP04021"
+  ],
   "url": "http://kinkasan.com/",
   "freq": 2,
   "car": 0,

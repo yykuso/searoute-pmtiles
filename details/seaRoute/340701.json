@@ -1,6 +1,14 @@
 {
   "businessName": "土生商船",
   "routeName": "三原～佐木島（鷺）～因島～生名島（立石）",
+  "portIds": [
+    "JP34015",
+    "JP34025",
+    "JP34036",
+    "JP34053",
+    "JP34060",
+    "JP38003"
+  ],
   "url": "https://habushosen.jp/timetable/timetable02",
   "freq": 3,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "アクアネット広島",
   "routeName": "大野～宮島",
+  "portIds": [
+    "JP34101",
+    "JP34050"
+  ],
   "url": "https://www.aqua-net-h.co.jp/route_other/#ono_section",
   "freq": 3,
   "bbox": [

@@ -1,6 +1,10 @@
 {
   "businessName": "大東丸観光",
   "routeName": "和部～渡鹿野島",
+  "portIds": [
+    "JP24014",
+    "JP24016"
+  ],
   "url": "https://www.watakano.net/access.html",
   "freq": 3,
   "bbox": [

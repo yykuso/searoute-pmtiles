@@ -1,6 +1,10 @@
 {
   "businessName": "塩竈市",
   "routeName": "野々島～桂島",
+  "portIds": [
+    "JP04012",
+    "JP04009"
+  ],
   "url": "https://urato-island.jp/tosen/",
   "info": "島内間渡船",
   "freq": 3,

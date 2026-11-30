@@ -1,6 +1,10 @@
 {
   "businessName": "씨스포빌（Seaspovill）",
   "routeName": "鬱陵（道洞）～独島",
+  "portIds": [
+    "KR00011",
+    "KR00012"
+  ],
   "url": "https://www.rome2rio.com/map/Ulleungdo/Dokdo-Station",
   "info": "不定期運航",
   "note": "season",

@@ -1,6 +1,10 @@
 {
   "businessName": "ユニバーサルクルーズ",
   "routeName": "ユニバーサルシティポート～夢洲",
+  "portIds": [
+    "JP27001",
+    "JP27031"
+  ],
   "url": "https://watercityportal.jp/expo-shuttle",
   "info": "万博航路",
   "freq": 3,

@@ -1,6 +1,10 @@
 {
   "businessName": "豊島フェリー",
   "routeName": "高松～豊島（唐櫃）",
+  "portIds": [
+    "JP37004",
+    "JP37033"
+  ],
   "url": "https://t-ferry.com/schedule/",
   "info": "火曜日運休",
   "freq": 3,

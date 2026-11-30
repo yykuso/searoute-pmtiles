@@ -1,6 +1,10 @@
 {
   "businessName": "上島町",
   "routeName": "生名島（立石）～因島（長崎）",
+  "portIds": [
+    "JP38003",
+    "JP34061"
+  ],
   "url": "https://www.town.kamijima.lg.jp/site/access/5639.html",
   "freq": 3,
   "car": 1,

@@ -1,6 +1,12 @@
 {
   "businessName": "東海汽船",
   "routeName": "東京～三宅島～御蔵島～八丈島",
+  "portIds": [
+    "JP13002",
+    "JP13015",
+    "JP13016",
+    "JP13017"
+  ],
   "url": "https://www.tokaikisen.co.jp/boarding/timetable/",
   "freq": 2,
   "car": 0,

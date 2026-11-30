@@ -1,6 +1,10 @@
 {
   "businessName": "青函フェリー",
   "routeName": "函館～青森",
+  "portIds": [
+    "JP01015",
+    "JP02002"
+  ],
   "url": "https://www.seikan-ferry.co.jp/schedule/",
   "freq": 3,
   "freqInfo": "1日8往復",

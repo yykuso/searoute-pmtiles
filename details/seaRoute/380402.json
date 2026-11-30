@@ -1,6 +1,10 @@
 {
   "businessName": "宇和島運輸",
   "routeName": "八幡浜～臼杵",
+  "portIds": [
+    "JP38059",
+    "JP44008"
+  ],
   "url": "https://www.uwajimaunyu.co.jp/timetable/",
   "freq": 3,
   "car": 1,

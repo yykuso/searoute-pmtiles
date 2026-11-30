@@ -1,6 +1,11 @@
 {
   "businessName": "阿寒湖観光汽船",
   "routeName": "阿寒湖 遊覧船",
+  "portIds": [
+    "JP01019",
+    "JP01020",
+    "JP01021"
+  ],
   "url": "https://www.akankisen.com/exBoat1.html",
   "info": "4月～11月",
   "note": "season",

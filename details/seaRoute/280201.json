@@ -1,6 +1,10 @@
 {
   "businessName": "こうべ未来都市機構",
   "routeName": "神戸空港～関西空港",
+  "portIds": [
+    "JP28016",
+    "JP27024"
+  ],
   "url": "https://www.kobe-access.jp/time",
   "freq": 3,
   "shipName": "umi, sora",

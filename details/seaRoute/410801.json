@@ -1,6 +1,10 @@
 {
   "businessName": "金子廻漕店",
   "routeName": "浦の崎～福島",
+  "portIds": [
+    "JP41012",
+    "JP42034"
+  ],
   "url": "https://www.city-matsuura.jp/top/soshikikarasagasu/sangyoushinkou/kigyotaisakushitsu/2_1/1015.html",
   "freq": 3,
   "bbox": [

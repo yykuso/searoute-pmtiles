@@ -1,6 +1,10 @@
 {
   "businessName": "JR西日本宮島フェリー",
   "routeName": "宮島口～宮島",
+  "portIds": [
+    "JP34047",
+    "JP34052"
+  ],
   "url": "https://jr-miyajimaferry.co.jp/timetable/",
   "freq": 3,
   "car": 1,

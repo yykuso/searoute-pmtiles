@@ -1,6 +1,11 @@
 {
   "businessName": "鷹島汽船",
   "routeName": "今福～飛島～鷹島",
+  "portIds": [
+    "JP42036",
+    "JP42031",
+    "JP42028"
+  ],
   "url": "https://www.saryokyo.com/member/member-04.html",
   "freq": 3,
   "car": 1,

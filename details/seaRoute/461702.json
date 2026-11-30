@@ -1,6 +1,14 @@
 {
   "businessName": "瀬戸内町",
   "routeName": "古仁屋～請島～与路島",
+  "portIds": [
+    "JP46055",
+    "JP46056",
+    "JP46057",
+    "JP46052",
+    "JP46073",
+    "JP46074"
+  ],
   "url": "https://www.town.setouchi.lg.jp/senpaku/jikokuhyou.html",
   "freq": 2,
   "car": 0,

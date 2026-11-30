@@ -1,6 +1,10 @@
 {
   "businessName": "紀の松島観光",
   "routeName": "紀の松島めぐり",
+  "portIds": [
+    "JP30008",
+    "JP30009"
+  ],
   "note": "",
   "freq": 3,
   "car": 0,

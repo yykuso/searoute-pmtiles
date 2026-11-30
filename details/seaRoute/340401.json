@@ -1,6 +1,14 @@
 {
   "businessName": "備後商船",
   "routeName": "常石～百島～満越～向島～戸崎～尾道",
+  "portIds": [
+    "JP34018",
+    "JP34021",
+    "JP34016",
+    "JP34011",
+    "JP34010",
+    "JP34006"
+  ],
   "url": "http://bingoshosen.co.jp/fare/",
   "freq": 3,
   "car": 1,

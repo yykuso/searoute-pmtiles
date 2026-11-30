@@ -1,6 +1,10 @@
 {
   "businessName": "酒田市",
   "routeName": "酒田～飛島",
+  "portIds": [
+    "JP06002",
+    "JP06001"
+  ],
   "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/teikisen/index.html",
   "freq": 2,
   "freqInfo": "1日1～2往復",

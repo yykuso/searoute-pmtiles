@@ -1,6 +1,11 @@
 {
   "businessName": "Dae-A Express Shipping（大亜高速海運）",
   "routeName": "釜山～比田勝",
+  "portIds": [
+    "KR00001",
+    "JP42001",
+    "JP42011"
+  ],
   "url": "https://www.daea.com/info/schedule",
   "info": "月・水・金～日曜・祝日運航",
   "freq": 1,

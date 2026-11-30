@@ -1,6 +1,10 @@
 {
   "businessName": "杢兵衛造船所",
   "routeName": "琵琶湖博物館クルーズ（おごと温泉港～草津烏丸半島港）",
+  "portIds": [
+    "JP25012",
+    "JP25013"
+  ],
   "url": "https://lakewest.jp/",
   "info": "休止中",
   "note": "suspend",

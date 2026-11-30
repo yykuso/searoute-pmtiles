@@ -1,6 +1,10 @@
 {
   "businessName": "観音寺市",
   "routeName": "観音寺～伊吹島",
+  "portIds": [
+    "JP37051",
+    "JP37050"
+  ],
   "url": "https://www.city.kanonji.kagawa.jp/soshiki/14/423.html",
   "freq": 3,
   "car": 0,

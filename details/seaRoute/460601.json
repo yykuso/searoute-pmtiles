@@ -1,6 +1,10 @@
 {
   "businessName": "コスモライン",
   "routeName": "鹿児島～種子島（西之表）",
+  "portIds": [
+    "JP46014",
+    "JP46032"
+  ],
   "url": "https://cosmoline.jp/",
   "freq": 2,
   "car": 1,

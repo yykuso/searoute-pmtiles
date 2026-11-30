@@ -1,6 +1,10 @@
 {
   "businessName": "深日洲本ライナー",
   "routeName": "深日～淡路島（洲本）",
+  "portIds": [
+    "JP27025",
+    "JP28018"
+  ],
   "url": "https://fuke-sumotoliner.com/fare-time/",
   "info": "期間限定",
   "note": "season",

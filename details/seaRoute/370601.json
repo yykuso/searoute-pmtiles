@@ -1,6 +1,12 @@
 {
   "businessName": "豊島フェリー",
   "routeName": "高松～直島（本村）～豊島（家浦）",
+  "portIds": [
+    "JP37005",
+    "JP37014",
+    "JP37033",
+    "JP37052"
+  ],
   "url": "https://www.t-ferry.com/schedule/",
   "freq": 3,
   "car": 0,

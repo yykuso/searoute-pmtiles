@@ -1,6 +1,10 @@
 {
   "businessName": "今治市",
   "routeName": "大島（幸）～津島",
+  "portIds": [
+    "JP38023",
+    "JP38025"
+  ],
   "url": "https://www.city.imabari.ehime.jp/kotsus/tosen/sazanami/",
   "info": "さざなみ渡船",
   "freq": 3,

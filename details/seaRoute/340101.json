@@ -1,6 +1,10 @@
 {
   "businessName": "福山市",
   "routeName": "鞆～仙酔島",
+  "portIds": [
+    "JP34019",
+    "JP34017"
+  ],
   "url": "https://www.city.fukuyama.hiroshima.jp/soshiki/kanko/91534.html",
   "freq": 3,
   "bbox": [

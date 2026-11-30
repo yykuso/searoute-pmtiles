@@ -1,6 +1,11 @@
 {
   "businessName": "北九州市",
   "routeName": "小倉～馬島～藍島",
+  "portIds": [
+    "JP40010",
+    "JP40002",
+    "JP40001"
+  ],
   "url": "https://www.city.kitakyushu.lg.jp/contents/924_10230.html",
   "freq": 3,
   "bbox": [

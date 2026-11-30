@@ -1,6 +1,11 @@
 {
   "businessName": "ケーエムシーコーポレーション",
   "routeName": "みなとみらい～羽田",
+  "portIds": [
+    "JP14012",
+    "JP13036",
+    "JP13024"
+  ],
   "url": "https://reservedcruise.com/yokohama-cruise/teikibin/",
   "freq": 1,
   "shipName": "Jet sailor",

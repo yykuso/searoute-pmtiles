@@ -1,6 +1,10 @@
 {
   "businessName": "萩海運",
   "routeName": "萩～相島",
+  "portIds": [
+    "JP35003",
+    "JP35052"
+  ],
   "url": "https://hagikaiun.co.jp/aishima/time-table.html",
   "freq": 3,
   "car": 1,

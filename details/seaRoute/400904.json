@@ -1,6 +1,10 @@
 {
   "businessName": "福岡市",
   "routeName": "姪浜～小呂島",
+  "portIds": [
+    "JP40027",
+    "JP40035"
+  ],
   "url": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html",
   "freq": 2,
   "car": 0,

@@ -1,6 +1,10 @@
 {
   "businessName": "津軽海峡フェリー",
   "routeName": "函館～大間",
+  "portIds": [
+    "JP01014",
+    "JP02001"
+  ],
   "url": "https://www.tsugarukaikyo.co.jp/service/timetable/",
   "freq": 2,
   "freqInfo": "1日2～3往復",

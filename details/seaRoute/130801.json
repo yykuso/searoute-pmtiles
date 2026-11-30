@@ -1,6 +1,15 @@
 {
   "businessName": "東京水辺ライン",
   "routeName": "東京水辺ライン 浅草・お台場クルーズ",
+  "portIds": [
+    "JP13026",
+    "JP13023",
+    "JP13027",
+    "JP13028",
+    "JP13029",
+    "JP13002",
+    "JP13024"
+  ],
   "url": "https://www.tokyo-park.or.jp/water/waterbus/#a02",
   "freq": 1,
   "info": "水～日曜日",

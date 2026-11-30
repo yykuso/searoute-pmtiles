@@ -1,6 +1,10 @@
 {
   "businessName": "사량수산업협동조합（蛇梁水産業協同組合）",
   "routeName": "カオチ～蛇梁島",
+  "portIds": [
+    "KR00059",
+    "KR00052"
+  ],
   "url": "https://www.saryang-suhyup.co.kr/ferry/timetable.php",
   "freq": 3,
   "freqInfo": "1日6～11往復",

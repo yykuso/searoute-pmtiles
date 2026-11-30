@@ -1,6 +1,10 @@
 {
   "businessName": "日豊汽船",
   "routeName": "浦城～島浦島（宇治）",
+  "portIds": [
+    "JP45002",
+    "JP45001"
+  ],
   "url": "https://www.city.nobeoka.miyazaki.jp/soshiki/4/2870.html",
   "freq": 3,
   "bbox": [

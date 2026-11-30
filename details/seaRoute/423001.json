@@ -1,6 +1,10 @@
 {
   "businessName": "対州海運",
   "routeName": "対馬島（厳原）～博多",
+  "portIds": [
+    "JP42011",
+    "JP40025"
+  ],
   "url": "http://www.taishu-kk.co.jp/ferry/",
   "info": "RORO船",
   "freq": 2,
