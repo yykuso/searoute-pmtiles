@@ -2,10 +2,9 @@
   "businessName": "九州商船",
   "routeName": "佐世保～宇久島～小値賀島",
   "portIds": [
-    "JP42050",
+    "JP42140",
     "JP42037",
-    "JP42046",
-    "JP42126"
+    "JP42046"
   ],
   "url": "https://kyusho.co.jp/schedule",
   "info": "フェリー",

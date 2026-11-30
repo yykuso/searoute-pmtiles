@@ -2,7 +2,8 @@
   "businessName": "土庄町",
   "routeName": "小豆島（小江）～沖之島",
   "portIds": [
-    "JP37054"
+    "JP37054",
+    "JP37057"
   ],
   "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/kensetsu/4/1/464.html",
   "freq": 3,

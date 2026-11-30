@@ -35,7 +35,7 @@ test("reverseFeatureLine: 部分と点の順を反転し、数値の表記と行
 
 test("serializePorts / parsePorts: 往復で変わらず、guide も残る", () => {
   const ports = [
-    { portId: "JP13002", name: "東京", source: "ksj", coord: [139.7, 35.6] },
+    { portId: "JP13002", name: "東京", source: "own", coord: [139.7, 35.6] },
     { portId: "JP01001", name: "稚内", placeId: "wakkanai-hokkaido", source: "own", guide: "フェリーターミナル 2 階", info: "x", coord: [141.6, 45.4] },
   ];
   const text = C.serializePorts(ports);
@@ -55,6 +55,13 @@ test("地名：regionSlug / isValidPlaceId / serializePlaces", () => {
   ]);
   assert.deepEqual(JSON.parse(text).map((p) => Object.keys(p).join()), ["placeId,name,kind,region", "placeId,name,kind,region"]);
   assert.equal(JSON.parse(text)[0].placeId, "a-tokyo");
+  // page は true のときだけ書く（港ページを作る地名の印）
+  const withPage = JSON.parse(C.serializePlaces([
+    { placeId: "a-tokyo", name: "A", kind: "island", region: "13", page: true },
+    { placeId: "b-tokyo", name: "B", kind: "town", region: "13", page: false },
+  ]));
+  assert.deepEqual(withPage.map((p) => Object.keys(p).join()), ["placeId,name,kind,region,page", "placeId,name,kind,region"]);
+  assert.equal(withPage[0].page, true);
 });
 
 test("computePlaceIssues: 地名なし・未登録の地名・乗り場のない地名", () => {
@@ -129,10 +136,10 @@ test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () 
   });
   const ports = [
     { portId: "JP23001", name: "師崎", source: "own", coord: [137.0, 34.7] },
-    { portId: "JP23002", name: "西港", source: "ksj", coord: [137.0, 34.72] },
-    { portId: "JP23003", name: "東港", source: "ksj", coord: [137.0005, 34.7] }, // 師崎の近くの同名
+    { portId: "JP23002", name: "西港", source: "own", coord: [137.0, 34.72] },
+    { portId: "JP23003", name: "東港", source: "own", coord: [137.0005, 34.7] }, // 師崎の近くの同名
     { portId: "JP23004", name: "仮", source: "draft", coord: [137.1, 34.8] },
-    { portId: "JP23005", name: "使われない", source: "ksj", coord: [138, 35] },
+    { portId: "JP23005", name: "使われない", source: "own", coord: [138, 35] },
   ];
   const layers = [
     {
@@ -161,4 +168,79 @@ test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () 
   assert.match(byKey("draft:JP23004").reasons[0], /仮名/);
   assert.equal(byKey("draft:JP23004").priority, 0);
   assert.equal(issues.find((i) => i.key === "unused:JP23003").reviewed, true);
+});
+
+test("setDetailField: 既存の項目は位置を保ち、新しい項目は決まった位置に入れ、空なら消す", () => {
+  const d = { businessName: "A", routeName: "B", portIds: [], url: "u", freq: 2, bbox: [0, 0, 1, 1], lastChecked: "2026-01-01" };
+  assert.deepEqual(Object.keys(C.setDetailField(d, "freqInfo", "1日3便")), ["businessName", "routeName", "portIds", "url", "freq", "freqInfo", "bbox", "lastChecked"]);
+  assert.deepEqual(Object.keys(C.setDetailField(d, "info", "x")), ["businessName", "routeName", "portIds", "url", "info", "freq", "bbox", "lastChecked"]);
+  assert.equal(C.setDetailField(d, "freq", 3).freq, 3);
+  assert.equal("url" in C.setDetailField(d, "url", ""), false);
+  assert.equal(d.freqInfo, undefined); // 元は変えない
+});
+
+test("computeRouteItems: 確認日が古い順に並べ、問題点を拾う", () => {
+  const f = (routeId, coords, props = {}) => ({ properties: { routeId, portName1: "a", portName2: "b", ...props }, geometry: { type: "LineString", coordinates: coords } });
+  const layers = [{ layer: "seaRoute", features: [
+    f(1, [[130, 33], [131, 34]], { businessName: "A", routeName: "r1", freq: 3 }),
+    f(2, [[130, 33], [130.5, 33.5]], { businessName: "B", routeName: "r2", freq: 1 }),
+    f(3, [[1, 1], [2, 2]]),
+  ] }];
+  const details = new Map([
+    ["seaRoute/1", { businessName: "A", routeName: "r1", portIds: ["X"], url: "https://a", freq: 3, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" }],
+    ["seaRoute/2", { businessName: "B", routeName: "r2", portIds: [], url: "https://b", freq: 1, bbox: [130, 33, 131, 34], lastChecked: "2025-01-01" }],
+    ["seaRoute/9", { businessName: "C", routeName: "r9", portIds: ["Y"], url: "", freq: 1 }],
+  ]);
+  const urlReport = { results: [{ layer: "details/seaRoute", routeId: "2", url: "https://b", ok: false, status: 404 }] };
+  const items = C.computeRouteItems({ layers, details, urlReport, today: "2026-11-30", staleDays: 180 });
+  assert.deepEqual(items.map((i) => i.routeId), ["3", "9", "2", "1"]);
+  const by = (id) => items.find((i) => i.routeId === id);
+  assert.deepEqual(by("1").problems, []);
+  assert.equal(by("1").reviewed, true);
+  assert.equal(by("2").reviewed, false);
+  assert.deepEqual(by("2").problems, ["主な港がない", "bbox が線と合わない", "URL に届かない（404）"]);
+  assert.deepEqual(by("3").problems, ["詳細データがない"]);
+  assert.deepEqual(by("9").problems, ["線がない", "空の項目：url", "確認日がない"]);
+  // 廃止した航路は線がなくても問題にしない
+  details.set("seaRoute/8", { businessName: "D", routeName: "r8", url: "", freq: 1, status: "closed", closedDate: "2023-10-15" });
+  const closed = C.computeRouteItems({ layers, details, today: "2026-11-30" }).find((i) => i.routeId === "8");
+  assert.deepEqual([closed.problems, closed.reviewed, closed.reasons], [[], true, ["廃止 2023-10-15"]]);
+});
+
+test("setLineProperty: properties の 1 項目だけ変え、座標の表記は保つ", () => {
+  const line = featureLine(1, 1, "A{", "B", "[ [ [ 140.000000000000001, 35.1 ], [ 140.5, 35.2 ] ] ]");
+  const withNote = C.setLineProperty(line, "note", "suspend");
+  assert.ok(withNote.includes('"portName2": "B", "note": "suspend" }'));
+  assert.ok(withNote.includes("140.000000000000001"));
+  assert.equal(C.setLineProperty(withNote, "note", ""), line);
+  assert.ok(C.setLineProperty(line, "lineId", 7).includes('"lineId": 7,'));
+});
+
+test("lineDiffs: 線と details で違う項目（空と未設定は同じ扱い）", () => {
+  const f = (props) => ({ properties: props });
+  const features = [f({ routeName: "r", freq: 2, note: "suspend" }), f({ routeName: "r", freq: 3, note: "suspend" })];
+  // freq は区間ごとに違ってよい。details は最大値と比べる
+  assert.deepEqual(C.lineDiffs(features, { routeName: "r", freq: 3, note: "suspend" }), []);
+  assert.deepEqual(C.lineDiffs(features, { routeName: "r", freq: 2, note: "suspend" }), [{ field: "freq", detail: 2, lines: [2, 3], expected: 3 }]);
+  assert.deepEqual(C.lineDiffs([f({ routeName: "r", freq: 2 })], { routeName: "r", freq: 1 }), [{ field: "freq", detail: 1, lines: [2], expected: 2 }]);
+  assert.deepEqual(C.lineDiffs([f({ routeName: "r", car: "" })], { routeName: "r" }).map((x) => x.field), []);
+  assert.deepEqual(C.lineDiffs([f({ routeName: "r" })], { routeName: "r", note: "season" }).map((x) => x.field), ["note"]);
+});
+
+test("createForeignOnly: 日本国外で完結する航路・乗り場・地名を見分ける", () => {
+  const details = new Map([
+    ["seaRoute_international/1", { portIds: ["JP40001", "KR00001"] }], // 博多～釜山
+    ["seaRoute_KR/2", { portIds: ["KR00001", "KR00002"] }], // 釜山～巨済（国内）
+    ["seaRoute_KR/3", { portIds: ["KR00003"] }],
+    ["seaRoute/4", { status: "closed" }],
+  ]);
+  const ports = [
+    { portId: "KR00001", placeId: "busan-kr" },
+    { portId: "KR00002", placeId: "geoje-kr" },
+    { portId: "KR00003", placeId: "busan-kr" },
+  ];
+  const f = C.createForeignOnly({ details, ports });
+  assert.deepEqual([...details.values()].map((d) => f.route(d)), [false, true, true, false]);
+  assert.deepEqual(["JP40001", "KR00001", "KR00002"].map(f.port), [false, false, true]);
+  assert.deepEqual(["busan-kr", "geoje-kr", "none-kr"].map(f.place), [false, true, false]);
 });

@@ -2,13 +2,10 @@
   "businessName": "九州商船",
   "routeName": "佐世保～中通島（有川）～小値賀島～宇久島",
   "portIds": [
-    "JP42049",
+    "JP42140",
     "JP42066",
     "JP42046",
-    "JP42037",
-    "JP42125",
-    "JP42126",
-    "JP42127"
+    "JP42037"
   ],
   "url": "https://kyusho.co.jp/schedule",
   "info": "高速船",

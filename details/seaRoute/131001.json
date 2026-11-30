@@ -2,7 +2,8 @@
   "businessName": "東京湾クルージング",
   "routeName": "舟旅通勤 BLUE FERRY（晴海五丁目～日の出）",
   "portIds": [
-    "JP13002"
+    "JP13038",
+    "JP13041"
   ],
   "url": "https://blue-ferry.mobi/",
   "info": "火・木曜日",

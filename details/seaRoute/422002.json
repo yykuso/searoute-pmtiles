@@ -2,10 +2,9 @@
   "businessName": "木口汽船",
   "routeName": "福江島～椛島",
   "portIds": [
-    "JP42107",
+    "JP42104",
     "JP42091",
-    "JP42093",
-    "JP42133"
+    "JP42093"
   ],
   "url": "https://www.kiguchi-kisen.jp/contents/timetable/",
   "freq": 3,

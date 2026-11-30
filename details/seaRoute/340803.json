@@ -3,11 +3,10 @@
   "routeName": "三原～須波～大久野島",
   "portIds": [
     "JP34024",
-    "JP34093",
-    "JP34014",
-    "JP34048"
+    "JP34015",
+    "JP34103"
   ],
-  "url": "https://habushosen.jp/timetable/timetable08",
+  "url": "https://habushosen.jp/",
   "info": "運休中",
   "note": "suspend",
   "freq": 2,
@@ -16,5 +15,6 @@
     34.30385283603696,
     133.09817305346945,
     34.39760377824882
-  ]
+  ],
+  "lastChecked": "2026-11-30"
 }

@@ -72,6 +72,39 @@
     return line.slice(0, start) + formatCoords(reversed) + line.slice(end);
   }
 
+  /** 地物 1 行の "properties": { … } の範囲（文字列中の括弧は数えない） */
+  function propertiesRange(line) {
+    const key = '"properties": ';
+    const start = line.indexOf(key) + key.length;
+    let depth = 0;
+    let inStr = false;
+    for (let i = start; i < line.length; i++) {
+      const ch = line[i];
+      if (inStr) {
+        if (ch === "\\") i++;
+        else if (ch === '"') inStr = false;
+      } else if (ch === '"') inStr = true;
+      else if (ch === "{") depth++;
+      else if (ch === "}" && --depth === 0) return [start, i + 1];
+    }
+    throw new Error("properties が見つからない");
+  }
+
+  /** QGIS と同じ形（{ "k": v, … }）で properties を書く */
+  function formatProperties(props) {
+    const body = Object.entries(props).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(", ");
+    return body ? `{ ${body} }` : "{ }";
+  }
+
+  /** 地物 1 行の properties の 1 項目を変える（空なら消す、新しい項目は末尾）。ほかの部分の表記は変えない */
+  function setLineProperty(line, key, value) {
+    const [start, end] = propertiesRange(line);
+    const props = JSON.parse(line.slice(start, end));
+    if (value === undefined || value === null || value === "") delete props[key];
+    else props[key] = value;
+    return line.slice(0, start) + formatProperties(props) + line.slice(end);
+  }
+
   // ---- 乗り場マスター ----
 
   function parsePorts(geojson) {
@@ -140,7 +173,8 @@
   function serializePlaces(places) {
     const sorted = [...places]
       .sort((a, b) => a.placeId.localeCompare(b.placeId))
-      .map((p) => ({ placeId: p.placeId, name: p.name, kind: p.kind, region: p.region }));
+      // page: 港ページを作る地名の印。true のときだけ書く
+      .map((p) => ({ placeId: p.placeId, name: p.name, kind: p.kind, region: p.region, ...(p.page === true ? { page: true } : {}) }));
     return `${JSON.stringify(sorted, null, 2)}\n`;
   }
 
@@ -191,6 +225,177 @@
       }
     }
     return issues;
+  }
+
+  // ---- 日本に関わるか ----
+
+  const isJapanPortId = (portId) => String(portId).startsWith("JP");
+
+  /**
+   * 日本国外で完結するものを見分ける関数を作る。港ページは日本の島・まちが対象なので、確認も日本に関わる分に絞る。
+   * - 航路：主な港・条件付きの港に日本の乗り場が 1 つもない（港が空なら判断しない）
+   * - 乗り場：日本の乗り場ではなく、日本の乗り場を含む航路にも使われていない
+   * - 地名：乗り場がすべて国外完結
+   */
+  function createForeignOnly({ details, ports }) {
+    const japanRelated = new Set();
+    for (const d of details.values()) {
+      const ids = routePortIds(d);
+      if (ids.some(isJapanPortId)) ids.forEach((id) => japanRelated.add(id));
+    }
+    const portForeign = (portId) => !isJapanPortId(portId) && !japanRelated.has(portId);
+    const portsByPlace = new Map();
+    for (const p of ports) if (p.placeId) portsByPlace.set(p.placeId, [...(portsByPlace.get(p.placeId) ?? []), p.portId]);
+    return {
+      route(detail) {
+        const ids = routePortIds(detail);
+        return ids.length > 0 && !ids.some(isJapanPortId);
+      },
+      port: portForeign,
+      place(placeId) {
+        const ids = portsByPlace.get(placeId) ?? [];
+        return ids.length > 0 && ids.every(portForeign);
+      },
+    };
+  }
+
+  // ---- 航路の詳細データ ----
+
+  /** details の項目の並び（既存ファイルの並びに合わせる。新しい項目はこの順で差し込む） */
+  const DETAIL_FIELD_ORDER = [
+    "businessName", "routeName", "portIds", "altPorts", "url", "info", "note", "freq", "freqInfo",
+    "car", "bike", "bicycle", "shipName", "status", "closedDate", "bbox", "lastChecked",
+  ];
+
+  const isEmptyValue = (v) => v === undefined || v === null || v === "";
+
+  /** 地図の線（geojson）にも持っていて、details と揃えておく項目。地図の表示は geojson、一覧は details から作られる */
+  const LINE_SYNC_FIELDS = ["businessName", "routeName", "freq", "car", "bike", "bicycle", "note"];
+
+  /**
+   * 線と details で値が違う項目。[{ field, detail, lines: [線の値…], expected }]
+   * freq は区間ごとに線の太さを変えていることがあるので、details は線の最大値と比べる。
+   */
+  function lineDiffs(features, detail) {
+    if (!detail || !features.length) return [];
+    const norm = (v) => (isEmptyValue(v) ? null : v);
+    const out = [];
+    for (const field of LINE_SYNC_FIELDS) {
+      const want = norm(detail[field]);
+      const values = [...new Set(features.map((f) => norm(f.properties[field])))];
+      if (field === "freq" && values.length > 1) {
+        const max = Math.max(...values.filter((v) => typeof v === "number"));
+        if (max !== want) out.push({ field, detail: want, lines: values, expected: max });
+        continue;
+      }
+      if (values.some((v) => v !== want)) out.push({ field, detail: want, lines: values, expected: values.length === 1 ? values[0] : undefined });
+    }
+    return out;
+  }
+
+  /** 項目を設定した新しい details を返す。空なら消す。既存の項目は位置を保ち、新しい項目は DETAIL_FIELD_ORDER の位置に入れる */
+  function setDetailField(detail, key, value) {
+    const src = detail ?? {};
+    if (isEmptyValue(value)) {
+      const { [key]: _drop, ...rest } = src;
+      return rest;
+    }
+    if (key in src) return { ...src, [key]: value };
+    const rank = DETAIL_FIELD_ORDER.indexOf(key);
+    const out = {};
+    let placed = false;
+    for (const [k, v] of Object.entries(src)) {
+      const r = DETAIL_FIELD_ORDER.indexOf(k);
+      if (!placed && rank !== -1 && r !== -1 && r > rank) { out[key] = value; placed = true; }
+      out[k] = v;
+    }
+    if (!placed) out[key] = value;
+    return out;
+  }
+
+  function computeBbox(features) {
+    const b = [Infinity, Infinity, -Infinity, -Infinity];
+    const visit = (c) => {
+      if (typeof c[0] === "number") {
+        b[0] = Math.min(b[0], c[0]); b[1] = Math.min(b[1], c[1]);
+        b[2] = Math.max(b[2], c[0]); b[3] = Math.max(b[3], c[1]);
+      } else c.forEach(visit);
+    };
+    for (const f of features) if (f.geometry?.coordinates) visit(f.geometry.coordinates);
+    return b[0] === Infinity ? null : b;
+  }
+
+  /** "YYYY-MM-DD" から today（同じ形式）までの日数。日付がなければ null */
+  function daysSince(date, today) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? "")) return null;
+    return Math.round((Date.parse(today) - Date.parse(date)) / 86400000);
+  }
+
+  /** url-health-report.json を "layer/routeId" -> 結果 の Map にする */
+  function indexUrlReport(report) {
+    const m = new Map();
+    for (const r of report?.results ?? []) m.set(routeKey(String(r.layer).replace(/^details\//, ""), r.routeId), r);
+    return m;
+  }
+
+  /**
+   * 全航路の一覧と、機械的に分かる問題点。
+   * reviewed は「確認日が staleDays 日以内」。問題点は problems に入れる。
+   */
+  function computeRouteItems({ layers, details, urlReport, today, staleDays = 180 }) {
+    const byRoute = new Map();
+    for (const l of layers) {
+      for (const f of l.features) {
+        const key = routeKey(l.layer, f.properties.routeId);
+        if (!byRoute.has(key)) byRoute.set(key, { layer: l.layer, routeId: String(f.properties.routeId), features: [] });
+        byRoute.get(key).features.push(f);
+      }
+    }
+    for (const key of details.keys()) {
+      if (!byRoute.has(key)) {
+        const [layer, routeId] = key.split("/");
+        byRoute.set(key, { layer, routeId, features: [] });
+      }
+    }
+    const urls = indexUrlReport(urlReport);
+    const items = [];
+    for (const [key, r] of byRoute) {
+      const d = details.get(key);
+      const problems = [];
+      // 廃止した航路は線を消して詳細だけ残す決まりなので、問題点は見ない
+      const closed = d?.status === "closed";
+      if (!d) problems.push("詳細データがない");
+      if (!r.features.length && !closed) problems.push("線がない");
+      if (d && !closed) {
+        const empty = ["businessName", "routeName", "url", "freq"].filter((k) => isEmptyValue(d[k]));
+        if (empty.length) problems.push(`空の項目：${empty.join(", ")}`);
+        if (!(d.portIds ?? []).length) problems.push("主な港がない");
+        const bbox = computeBbox(r.features);
+        if (bbox && (!Array.isArray(d.bbox) || d.bbox.some((v, i) => Math.abs(v - bbox[i]) > 1e-9))) problems.push("bbox が線と合わない");
+        const u = urls.get(key);
+        if (u && !u.ok && u.url === d.url) problems.push(`URL に届かない（${u.status ?? u.error ?? "不明"}）`);
+        const diffs = lineDiffs(r.features, d);
+        if (diffs.length) problems.push(`地図の線と違う：${diffs.map((x) => x.field).join(", ")}`);
+        if (isEmptyValue(d.lastChecked)) problems.push("確認日がない");
+      }
+      const age = daysSince(d?.lastChecked, today);
+      items.push({
+        key: `route:${key}`,
+        type: "route",
+        layer: r.layer,
+        routeId: r.routeId,
+        name: d ? `${d.businessName ?? ""} ${d.routeName ?? ""}`.trim() : r.features[0]?.properties.portName1 ?? "",
+        businessName: d?.businessName,
+        routeName: d?.routeName,
+        lastChecked: d?.lastChecked ?? null,
+        problems,
+        reasons: closed ? [`廃止 ${d.closedDate ?? ""}`.trim(), ...problems] : d?.lastChecked ? [`確認日 ${d.lastChecked}（${age} 日前）`, ...problems] : problems,
+        reviewed: closed || (age !== null && age <= staleDays),
+      });
+    }
+    // 確認日が古い順（なしが先頭）、同じなら layer・routeId 順
+    items.sort((a, b) => (a.lastChecked ?? "").localeCompare(b.lastChecked ?? "") || a.layer.localeCompare(b.layer) || a.routeId.localeCompare(b.routeId, undefined, { numeric: true }));
+    return items;
   }
 
   // ---- 確認リスト ----
@@ -328,6 +533,9 @@
     getEndpoints,
     parseLayerText,
     reverseFeatureLine,
+    setLineProperty,
+    LINE_SYNC_FIELDS,
+    lineDiffs,
     parsePorts,
     serializePorts,
     nextPortId,
@@ -340,5 +548,12 @@
     isValidPlaceId,
     serializePlaces,
     computePlaceIssues,
+    DETAIL_FIELD_ORDER,
+    setDetailField,
+    computeBbox,
+    daysSince,
+    computeRouteItems,
+    isJapanPortId,
+    createForeignOnly,
   };
 });

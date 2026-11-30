@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractPorts, buildRoutePageRecords } from "./generate-lightweight-json.mjs";
+import { extractPorts, buildRoutePageRecords, portsFromMaster, parsePortMaster } from "./generate-lightweight-json.mjs";
 
 const multi = (portName1, portName2, a, b) => ({
   type: "Feature",
@@ -67,4 +67,73 @@ test("buildRoutePageRecords: 異なるレイヤーで routeId 重複なら throw
       ]),
     /555/
   );
+});
+
+const port = (portId, name, lon, lat, placeId) => [portId, { portId, name, placeId, coord: [lon, lat] }];
+
+test("portsFromMaster: 線の端に近い順に並べ、名前と位置は乗り場マスタから取る", () => {
+  const portById = new Map([port("A1", "日生", 134.0, 34.0), port("B1", "鴻島", 134.1, 34.0), port("C1", "頭島", 134.2, 34.0)]);
+  const features = [
+    // 線の端は乗り場から少しずれている。portName は表示に使わない
+    { properties: { portName1: "日生港", portName2: "鴻島" }, geometry: { type: "LineString", coordinates: [[134.0001, 34.0001], [134.1002, 34.0]] } },
+    // 海の途中で終わる支線の端（どの乗り場からも 1.5km 超）は並び順に使わない
+    { properties: { portName1: "日生", portName2: "頭島" }, geometry: { type: "LineString", coordinates: [[134.05, 33.95], [134.06, 33.95]] } },
+  ];
+  const ports = portsFromMaster(features, ["C1", "B1", "A1"], portById);
+  assert.deepEqual(ports, [
+    { name: "日生", lon: 134, lat: 34 },
+    { name: "鴻島", lon: 134.1, lat: 34 },
+    // 線の端に出てこない乗り場は portIds の順で後ろに付ける
+    { name: "頭島", lon: 134.2, lat: 34 },
+  ]);
+});
+
+test("portsFromMaster: portIds がない・マスタにない ID があるときは null", () => {
+  const portById = new Map([port("A1", "日生", 134.0, 34.0)]);
+  assert.equal(portsFromMaster([], undefined, portById), null);
+  assert.equal(portsFromMaster([], [], portById), null);
+  assert.equal(portsFromMaster([], ["A1", "ZZ"], portById), null);
+});
+
+test("buildRoutePageRecords: portIds があれば乗り場マスタ、なければ線の portName から", () => {
+  const portById = new Map([port("A1", "稚内港", 141.0, 45.0), port("B1", "鴛泊港", 141.2, 45.2)]);
+  const records = buildRoutePageRecords(
+    [
+      {
+        layer: "seaRoute",
+        features: [
+          multi("稚内", "鴛泊", [141.0, 45.0], [141.2, 45.2]),
+          { properties: { routeId: 20202, portName1: "X" }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } },
+        ],
+        detailsMap: new Map([["10101", { portIds: ["B1", "A1"] }]]),
+      },
+    ],
+    portById
+  );
+  assert.deepEqual(records[0].ports.map((p) => p.name), ["稚内港", "鴛泊港"]);
+  assert.equal(records[0].portIds, undefined);
+  assert.deepEqual(records[1].ports, [{ name: "X", lon: 1, lat: 2 }]);
+});
+
+test("parsePortMaster: ports.geojson から portId → 乗り場", () => {
+  const map = parsePortMaster({
+    type: "FeatureCollection",
+    features: [{ type: "Feature", properties: { portId: "A1", name: "日生" }, geometry: { type: "Point", coordinates: [134, 34] } }],
+  });
+  assert.deepEqual(map.get("A1"), { portId: "A1", name: "日生", placeId: undefined, coord: [134, 34] });
+});
+
+test("portsFromMaster: 線の端に出てこない乗り場は同じ地名の乗り場の直後に入れる", () => {
+  const portById = new Map([
+    port("T", "竹芝", 139.76, 35.65, "takeshiba"),
+    port("OK", "大島（岡田）", 139.39, 34.79, "oshima"),
+    port("MO", "大島（元町）", 139.35, 34.75, "oshima"),
+    port("TO", "利島", 139.28, 34.53, "toshima"),
+  ]);
+  const features = [
+    { properties: {}, geometry: { type: "LineString", coordinates: [[139.76, 35.65], [139.39, 34.79]] } },
+    { properties: {}, geometry: { type: "LineString", coordinates: [[139.39, 34.79], [139.28, 34.53]] } },
+  ];
+  const names = portsFromMaster(features, ["T", "OK", "TO", "MO"], portById).map((p) => p.name);
+  assert.deepEqual(names, ["竹芝", "大島（岡田）", "大島（元町）", "利島"]);
 });

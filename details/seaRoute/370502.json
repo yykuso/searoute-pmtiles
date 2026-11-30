@@ -2,8 +2,8 @@
   "businessName": "四国汽船",
   "routeName": "宇野～直島（宮浦）",
   "portIds": [
-    "JP33015",
-    "JP37015"
+    "JP37015",
+    "JP33015"
   ],
   "url": "https://shikokukisen.com/routes/",
   "freq": 3,

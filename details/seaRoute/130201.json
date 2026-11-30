@@ -6,9 +6,11 @@
     "JP13006",
     "JP13008",
     "JP13010",
-    "JP13013"
+    "JP13014",
+    "JP13044"
   ],
   "url": "https://shinshin-kisen.jp/service/index.html",
+  "info": "式根島は野伏港・小浜港、神津島は前浜港・多幸港のどちらかに発着（当日の海況で決定）",
   "freq": 2,
   "car": 1,
   "bike": 1,

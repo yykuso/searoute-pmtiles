@@ -1,19 +1,17 @@
 {
   "businessName": "坂井幸人",
   "routeName": "牛滝～仏ヶ浦",
-  "portIds": [
-    "JP02007",
-    "JP02009"
-  ],
   "url": "https://www.google.com/search?q=%E5%A4%A2%E3%81%AE%E6%B5%B7%E4%B8%AD%E5%8F%B7",
-  "info": "運航休止",
-  "note": "suspend",
+  "info": "2023年10月15日で運航終了",
   "freq": 1,
   "shipName": "夢の海中号",
+  "status": "closed",
+  "closedDate": "2023-10-15",
   "bbox": [
     140.7962088559384,
     41.29215245363928,
     140.8036040935603,
     41.31143599174226
-  ]
+  ],
+  "lastChecked": "2026-11-30"
 }

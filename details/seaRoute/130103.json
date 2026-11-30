@@ -3,9 +3,11 @@
   "routeName": "熱海～大島～神津島",
   "portIds": [
     "JP22001",
-    "JP13005"
+    "JP13005",
+    "JP13042"
   ],
   "url": "https://www.tokaikisen.co.jp/boarding/timetable/",
+  "info": "大島は岡田港・元町港のどちらかに発着（当日の海況で決定）",
   "freq": 2,
   "car": 0,
   "bike": 0,
