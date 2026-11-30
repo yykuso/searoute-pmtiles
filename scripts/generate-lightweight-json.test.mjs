@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractPorts, buildRoutePageRecords, portsFromMaster, parsePortMaster, buildPortData } from "./generate-lightweight-json.mjs";
+import { extractPorts, buildRoutePageRecords, portsFromMaster, parsePortMaster, buildPortData, buildPortPages } from "./generate-lightweight-json.mjs";
 
 const multi = (portName1, portName2, a, b) => ({
   type: "Feature",
@@ -153,4 +153,56 @@ test("buildPortData: portId・portName・座標だけを残し、不完全な乗
       { type: "Feature", properties: { portId: "JP01001", portName: "稚内" }, geometry: { type: "Point", coordinates: [141.682986, 45.415404] } },
     ],
   });
+});
+
+test("buildPortPages: 航路 2 本以上か page: true の地名にページを作り、行き先の地名と乗り場をまとめる", () => {
+  const pt = (portId, name, placeId, lon, extra = {}) => ({ type: "Feature", properties: { portId, name, placeId, ...extra }, geometry: { type: "Point", coordinates: [lon, 34] } });
+  const portsGeojson = { features: [
+    pt("JP01", "A港", "a", 1, { guide: "待合所の横" }),
+    pt("JP02", "B港", "b", 2),
+    pt("JP03", "C港", "c", 3),
+    pt("JP04", "A東", "a", 1.1),
+  ] };
+  const places = [
+    { placeId: "a", name: "A", kind: "town", region: "01" },
+    { placeId: "b", name: "B", kind: "island", region: "01" },
+    { placeId: "c", name: "C", kind: "island", region: "01", page: true },
+  ];
+  const line = (routeId) => ({ properties: { routeId } });
+  const datasets = [{
+    layer: "seaRoute",
+    features: [line(1), line(2), line(3), line(4)],
+    detailsMap: new Map([
+      ["1", { portIds: ["JP01", "JP02"] }],
+      ["2", { portIds: ["JP04", "JP02", "JP03"] }],
+      ["3", { portIds: ["JP01", "JP03"], status: "closed" }],
+      ["4", {}],
+    ]),
+  }];
+  const { places: list, pages } = buildPortPages(datasets, portsGeojson, places);
+  assert.deepEqual(list, [
+    { placeId: "a", name: "A", kind: "town", region: "01", hasPage: true, routeIds: ["1", "2"] },
+    { placeId: "b", name: "B", kind: "island", region: "01", hasPage: true, routeIds: ["1", "2"] },
+    { placeId: "c", name: "C", kind: "island", region: "01", featured: true, hasPage: true, routeIds: ["2"] },
+  ]);
+  const a = pages.find((p) => p.placeId === "a");
+  assert.deepEqual(a.ports.map((p) => p.portId), ["JP01", "JP04"]);
+  assert.equal(a.ports[0].guide, "待合所の横");
+  assert.deepEqual(a.routes, [
+    { routeId: "1", layer: "seaRoute", portIds: ["JP01"], dests: ["b"] },
+    { routeId: "2", layer: "seaRoute", portIds: ["JP04"], dests: ["b", "c"] },
+  ]);
+  assert.deepEqual(a.destPorts.map((p) => p.portId), ["JP02", "JP03"]);
+});
+
+test("buildPortPages: 航路が 1 本だけで page: true でもない地名はページを作らない", () => {
+  const portsGeojson = { features: [
+    { properties: { portId: "JP01", name: "A港", placeId: "a" }, geometry: { coordinates: [1, 34] } },
+    { properties: { portId: "JP02", name: "B港", placeId: "b" }, geometry: { coordinates: [2, 34] } },
+  ] };
+  const places = [{ placeId: "a", name: "A", kind: "town", region: "01" }, { placeId: "b", name: "B", kind: "town", region: "01" }];
+  const datasets = [{ layer: "seaRoute", features: [{ properties: { routeId: 1 } }], detailsMap: new Map([["1", { portIds: ["JP01", "JP02"] }]]) }];
+  const { places: list, pages } = buildPortPages(datasets, portsGeojson, places);
+  assert.deepEqual(list.map((p) => p.hasPage), [false, false]);
+  assert.deepEqual(pages, []);
 });
