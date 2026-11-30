@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>港データ確認ツール</title>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; color: #1f2937; }
+    #app { display: grid; grid-template-columns: 400px 1fr; height: 100vh; }
+    #side { display: flex; flex-direction: column; border-right: 1px solid #d1d5db; min-height: 0; }
+    header { padding: 8px; border-bottom: 1px solid #e5e7eb; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    header h1 { font-size: 14px; margin: 0 8px 0 0; }
+    button { font: inherit; padding: 3px 8px; border: 1px solid #9ca3af; background: #fff; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #f3f4f6; }
+    button.primary { background: #2563eb; color: #fff; border-color: #2563eb; }
+    button.on { background: #fde68a; border-color: #d97706; }
+    button:disabled { opacity: .5; cursor: default; }
+    #tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 6px 8px; border-bottom: 1px solid #e5e7eb; }
+    #tabs button.active { background: #1f2937; color: #fff; border-color: #1f2937; }
+    #filters { padding: 4px 8px; border-bottom: 1px solid #e5e7eb; display: flex; gap: 8px; align-items: center; }
+    #filters input[type=search] { flex: 1; padding: 3px 6px; }
+    #list { overflow-y: auto; flex: 1 1 40%; min-height: 120px; }
+    .item { padding: 6px 8px; border-bottom: 1px solid #f3f4f6; cursor: pointer; }
+    .item:hover { background: #f9fafb; }
+    .item.selected { background: #dbeafe; }
+    .item.reviewed { color: #9ca3af; }
+    .item .t { font-weight: 600; }
+    .item .r { font-size: 12px; color: #b45309; }
+    .item.reviewed .r { color: #9ca3af; }
+    #panel { flex: 1 1 60%; overflow-y: auto; border-top: 2px solid #d1d5db; padding: 8px; min-height: 0; }
+    #panel h2 { font-size: 13px; margin: 10px 0 4px; }
+    #panel h2:first-child { margin-top: 0; }
+    .row { display: flex; gap: 6px; align-items: center; margin: 3px 0; }
+    .row label { width: 84px; color: #6b7280; flex: none; }
+    .row input, .row select { flex: 1; font: inherit; padding: 2px 4px; }
+    .ports li { display: flex; gap: 4px; align-items: center; padding: 2px 0; }
+    .ports li span { flex: 1; }
+    .ports { list-style: none; padding: 0; margin: 0; }
+    .src { font-size: 11px; padding: 0 4px; border-radius: 3px; color: #fff; }
+    .src-own { background: #059669; } .src-ksj { background: #d97706; } .src-draft { background: #dc2626; }
+    .muted { color: #6b7280; }
+    .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    #map { position: relative; }
+    #mapHint { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); background: #fde68a; padding: 4px 10px; border-radius: 4px; z-index: 2; display: none; }
+    .lbl { background: rgba(255,255,255,.9); border: 1px solid #374151; border-radius: 3px; padding: 0 4px; font-size: 12px; white-space: nowrap; pointer-events: none; }
+    .lbl.end { border-color: #ea580c; color: #9a3412; }
+    .lbl.route { border-color: #2563eb; color: #1e3a8a; font-weight: 600; }
+    .lbl.alt { border-color: #9333ea; color: #581c87; }
+    .ports input.note { flex: 1; min-width: 0; font: inherit; padding: 1px 4px; }
+    textarea { flex: 1; font: inherit; padding: 2px 4px; resize: vertical; }
+    .drag { width: 18px; height: 18px; border-radius: 50%; background: #2563eb; border: 3px solid #fff; box-shadow: 0 0 0 2px #2563eb; cursor: move; }
+    #status { padding: 4px 8px; font-size: 12px; color: #6b7280; border-top: 1px solid #e5e7eb; }
+  </style>
+</head>
+<body>
+<div id="app">
+  <div id="side">
+    <header>
+      <h1>港データ確認ツール</h1>
+      <button id="open" class="primary">フォルダを開く</button>
+      <button id="save" disabled>保存</button>
+      <button id="bg">背景：航空写真</button>
+    </header>
+    <div id="tabs"></div>
+    <div id="filters">
+      <input id="q" type="search" placeholder="名前・ID・routeId で絞り込み">
+      <label><input id="showReviewed" type="checkbox"> 確認済みも表示</label>
+    </div>
+    <div id="list"><p class="muted" style="padding:8px">searoute-pmtiles のフォルダを開いてください。</p></div>
+    <div id="panel"></div>
+    <div id="status"></div>
+  </div>
+  <div id="map"><div id="mapHint"></div></div>
+</div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="port-review-core.js"></script>
+<script>
+const C = window.PortReviewCore;
+const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
+const TABS = [
+  { id: "endpoint", label: "照合" },
+  { id: "draftName", label: "draft 名前" },
+  { id: "draft", label: "draft 位置" },
+  { id: "single", label: "乗り場 1 件" },
+  { id: "unused", label: "未使用" },
+  { id: "ksj", label: "ksj 位置" },
+  { id: "noplace", label: "地名の確認" },
+  { id: "place", label: "地名" },
+];
+
+const state = {
+  root: null,
+  layers: [],            // { layer, eol, lines, features, dirty }
+  details: new Map(),    // "layer/routeId" -> detail
+  dirtyDetails: new Set(),
+  ports: [],
+  portsDirty: false,
+  review: { reviewed: {} },
+  reviewDirty: false,
+  retired: [],           // 削除した乗り場 ID（再利用しない）
+  retiredDirty: false,
+  places: [],            // 地名マスター { placeId, name, kind, region }
+  placesDirty: false,
+  placeId: null,         // 選択中の地名
+  issues: [],
+  tab: "endpoint",
+  selectedKey: null,
+  route: null,           // { layer, routeId, lineIndex? }
+  portId: null,
+  addMode: false,
+  bg: "photo",
+};
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const portById = () => new Map(state.ports.map((p) => [p.portId, p]));
+
+// ---------------- 地図 ----------------
+
+const map = new maplibregl.Map({
+  container: "map",
+  center: [137, 37],
+  zoom: 5,
+  maxZoom: 19,
+  style: {
+    version: 8,
+    sources: {
+      photo: { type: "raster", tiles: ["https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg"], tileSize: 256, maxzoom: 18,
+        attribution: "<a href='https://maps.gsi.go.jp/development/ichiran.html' target='_blank'>国土地理院</a>" },
+      osm: { type: "raster", tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"], tileSize: 256, maxzoom: 19,
+        attribution: "© <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap</a> contributors" },
+    },
+    layers: [
+      { id: "photo", type: "raster", source: "photo" },
+      { id: "osm", type: "raster", source: "osm", layout: { visibility: "none" } },
+    ],
+  },
+});
+map.addControl(new maplibregl.NavigationControl(), "top-right");
+map.addControl(new maplibregl.ScaleControl(), "bottom-left");
+const mapReady = new Promise((resolve) => map.on("load", resolve));
+
+const empty = { type: "FeatureCollection", features: [] };
+let labelMarkers = [];
+let dragMarker = null;
+const hoverPopup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8 });
+
+mapReady.then(() => {
+  map.addSource("lines", { type: "geojson", data: empty });
+  map.addSource("routeLines", { type: "geojson", data: empty });
+  map.addSource("focusLine", { type: "geojson", data: empty });
+  map.addSource("ports", { type: "geojson", data: empty });
+  map.addLayer({ id: "lines", type: "line", source: "lines", paint: { "line-color": "#ffffff", "line-opacity": 0.6, "line-width": 1.5 } });
+  map.addLayer({ id: "routeLines", type: "line", source: "routeLines", paint: { "line-color": "#2563eb", "line-width": 4 } });
+  map.addLayer({ id: "focusLine", type: "line", source: "focusLine", paint: { "line-color": "#f97316", "line-width": 5 } });
+  map.addLayer({
+    id: "ports", type: "circle", source: "ports",
+    paint: {
+      "circle-radius": ["match", ["get", "inRoute"], ["main", "alt"], 7, 5],
+      "circle-color": ["match", ["get", "source"], "own", "#059669", "ksj", "#d97706", "#dc2626"],
+      "circle-stroke-color": ["match", ["get", "inRoute"], "main", "#2563eb", "alt", "#9333ea", "#ffffff"],
+      "circle-stroke-width": ["match", ["get", "inRoute"], ["main", "alt"], 3, 1.5],
+    },
+  });
+  map.on("mouseenter", "ports", (e) => {
+    map.getCanvas().style.cursor = "pointer";
+    const p = e.features[0].properties;
+    hoverPopup.setLngLat(e.lngLat).setHTML(`${esc(p.portId)} ${esc(p.name)}（${esc(p.source)}）`).addTo(map);
+  });
+  map.on("mouseleave", "ports", () => { map.getCanvas().style.cursor = ""; hoverPopup.remove(); });
+  map.on("click", "ports", (e) => {
+    const portId = e.features[0].properties.portId;
+    if (state.addMode && state.route) addPortToRoute(portId);
+    else selectPort(portId);
+  });
+  map.on("contextmenu", (e) => createPortAt([e.lngLat.lng, e.lngLat.lat]));
+});
+
+function setBackground(bg) {
+  state.bg = bg;
+  map.setLayoutProperty("photo", "visibility", bg === "photo" ? "visible" : "none");
+  map.setLayoutProperty("osm", "visibility", bg === "osm" ? "visible" : "none");
+  map.setPaintProperty("lines", "line-color", bg === "photo" ? "#ffffff" : "#6b7280");
+  $("bg").textContent = `背景：${bg === "photo" ? "航空写真" : "地図（OSM）"}`;
+}
+$("bg").onclick = () => setBackground(state.bg === "photo" ? "osm" : "photo");
+
+function routeFeatures(layer, routeId) {
+  return state.layers.find((l) => l.layer === layer)?.features.filter((f) => String(f.properties.routeId) === String(routeId)) ?? [];
+}
+
+function refreshMap() {
+  if (!map.getSource("ports")) return;
+  const route = state.route;
+  const routeDetail = route ? state.details.get(C.routeKey(route.layer, route.routeId)) : null;
+  // 地名を選んでいるときは、その地名の乗り場を強調する
+  const routeIds = new Set(
+    routeDetail?.portIds ?? (state.placeId ? state.ports.filter((p) => p.placeId === state.placeId).map((p) => p.portId) : []),
+  );
+  const altIds = new Set((routeDetail?.altPorts ?? []).map((a) => a.portId));
+  map.getSource("lines").setData({ type: "FeatureCollection", features: state.layers.flatMap((l) => l.features).map(stripFeature) });
+  map.getSource("ports").setData({
+    type: "FeatureCollection",
+    features: state.ports.map((p) => ({
+      type: "Feature",
+      properties: { portId: p.portId, name: p.name, source: p.source, inRoute: routeIds.has(p.portId) ? "main" : altIds.has(p.portId) ? "alt" : "" },
+      geometry: { type: "Point", coordinates: p.coord },
+    })),
+  });
+  const rf = route ? routeFeatures(route.layer, route.routeId) : [];
+  map.getSource("routeLines").setData({ type: "FeatureCollection", features: rf.map(stripFeature) });
+  const focus = route?.lineIndex != null ? rf.filter((f) => f.lineIndex === route.lineIndex) : [];
+  map.getSource("focusLine").setData({ type: "FeatureCollection", features: focus.map(stripFeature) });
+
+  labelMarkers.forEach((m) => m.remove());
+  labelMarkers = [];
+  const byId = portById();
+  for (const id of routeIds) {
+    const p = byId.get(id);
+    if (p) addLabel(p.coord, p.name, "route", [0, -14]);
+  }
+  for (const a of routeDetail?.altPorts ?? []) {
+    const p = byId.get(a.portId);
+    if (p) addLabel(p.coord, `${p.name}（${a.note || "条件付き"}）`, "alt", [0, -14]);
+  }
+  for (const f of focus.length ? focus : rf) {
+    const ends = C.getEndpoints(f.geometry);
+    if (!ends) continue;
+    addLabel(ends[0], `始: ${f.properties.portName1}`, "end", [0, 16]);
+    addLabel(ends[1], `終: ${f.properties.portName2}`, "end", [0, 16]);
+  }
+
+  if (dragMarker) { dragMarker.remove(); dragMarker = null; }
+  const sel = state.portId && byId.get(state.portId);
+  if (sel) {
+    const el = document.createElement("div");
+    el.className = "drag";
+    el.title = "ドラッグで待合所へ移動";
+    dragMarker = new maplibregl.Marker({ element: el, draggable: true }).setLngLat(sel.coord).addTo(map);
+    dragMarker.on("dragend", () => {
+      const { lng, lat } = dragMarker.getLngLat();
+      sel.coord = [round(lng), round(lat)];
+      if (sel.source !== "own") sel.source = "own";
+      markPortsDirty();
+    });
+  }
+}
+const round = (v) => Math.round(v * 1e8) / 1e8;
+const stripFeature = (f) => ({ type: "Feature", properties: { routeId: f.properties.routeId }, geometry: f.geometry });
+function addLabel(coord, text, cls, offset) {
+  const el = document.createElement("div");
+  el.className = `lbl ${cls}`;
+  el.textContent = text;
+  labelMarkers.push(new maplibregl.Marker({ element: el, offset }).setLngLat(coord).addTo(map));
+}
+
+function fitTo(coords, maxZoom = 16) {
+  if (!coords.length) return;
+  const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
+  coords.forEach((c) => b.extend(c));
+  map.fitBounds(b, { padding: 80, maxZoom, duration: 600 });
+}
+
+// ---------------- 読み込み・保存 ----------------
+
+async function readText(dir, name) {
+  return (await (await dir.getFileHandle(name)).getFile()).text();
+}
+async function writeText(dir, name, text) {
+  const w = await (await dir.getFileHandle(name, { create: true })).createWritable();
+  await w.write(text);
+  await w.close();
+}
+
+$("open").onclick = async () => {
+  if (!window.showDirectoryPicker) { alert("このブラウザはフォルダの読み書きに対応していません（Chrome / Edge を使ってください）"); return; }
+  try {
+    const root = await window.showDirectoryPicker({ mode: "readwrite" });
+    await load(root);
+  } catch (e) {
+    if (e.name !== "AbortError") { console.error(e); alert(`読み込みに失敗：${e.message}`); }
+  }
+};
+
+async function load(root) {
+  status("読み込み中…");
+  const geojsonDir = await root.getDirectoryHandle("geojson");
+  const detailsDir = await root.getDirectoryHandle("details");
+  const portsDir = await root.getDirectoryHandle("ports");
+  state.layers = [];
+  state.details = new Map();
+  for (const layer of LAYERS) {
+    const parsed = C.parseLayerText(await readText(geojsonDir, `${layer}.geojson`));
+    state.layers.push({ layer, ...parsed, dirty: false });
+    const dir = await detailsDir.getDirectoryHandle(layer);
+    for await (const [name, handle] of dir.entries()) {
+      if (handle.kind !== "file" || !name.endsWith(".json")) continue;
+      state.details.set(`${layer}/${name.slice(0, -5)}`, JSON.parse(await (await handle.getFile()).text()));
+    }
+  }
+  state.ports = C.parsePorts(JSON.parse(await readText(portsDir, "ports.geojson")));
+  try { state.review = JSON.parse(await readText(portsDir, "review-state.json")); } catch { state.review = { reviewed: {} }; }
+  try { state.retired = JSON.parse(await readText(portsDir, "retired.json")); } catch { state.retired = []; }
+  try { state.places = JSON.parse(await readText(portsDir, "places.json")); } catch { state.places = []; }
+  state.placesDirty = false;
+  state.root = root;
+  state.dirtyDetails.clear();
+  state.portsDirty = false;
+  state.reviewDirty = false;
+  state.retiredDirty = false;
+  await mapReady;
+  recompute();
+  status(`乗り場 ${state.ports.length} 件・航路 ${state.details.size} 件を読み込みました`);
+}
+
+$("save").onclick = save;
+document.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key === "s") { e.preventDefault(); save(); }
+  if (e.key === "Escape" && state.addMode) toggleAddMode(false);
+});
+window.addEventListener("beforeunload", (e) => { if (dirtyCount()) { e.preventDefault(); e.returnValue = ""; } });
+
+function dirtyCount() {
+  return state.dirtyDetails.size + state.layers.filter((l) => l.dirty).length + (state.portsDirty ? 1 : 0) + (state.reviewDirty ? 1 : 0) + (state.retiredDirty ? 1 : 0) + (state.placesDirty ? 1 : 0);
+}
+
+async function save() {
+  if (!state.root || !dirtyCount()) return;
+  try {
+    const portsDir = await state.root.getDirectoryHandle("ports");
+    if (state.portsDirty) await writeText(portsDir, "ports.geojson", C.serializePorts(state.ports));
+    if (state.reviewDirty) await writeText(portsDir, "review-state.json", `${JSON.stringify(state.review, null, 2)}\n`);
+    if (state.retiredDirty) await writeText(portsDir, "retired.json", `${JSON.stringify(state.retired, null, 2)}\n`);
+    if (state.placesDirty) await writeText(portsDir, "places.json", C.serializePlaces(state.places));
+    const detailsDir = await state.root.getDirectoryHandle("details");
+    for (const key of state.dirtyDetails) {
+      const [layer, routeId] = key.split("/");
+      await writeText(await detailsDir.getDirectoryHandle(layer), `${routeId}.json`, `${JSON.stringify(state.details.get(key), null, 2)}\n`);
+    }
+    const geojsonDir = await state.root.getDirectoryHandle("geojson");
+    for (const l of state.layers.filter((x) => x.dirty)) await writeText(geojsonDir, `${l.layer}.geojson`, l.lines.join(l.eol));
+    const n = dirtyCount();
+    state.dirtyDetails.clear();
+    state.layers.forEach((l) => (l.dirty = false));
+    state.portsDirty = false;
+    state.reviewDirty = false;
+    state.retiredDirty = false;
+    state.placesDirty = false;
+    updateSaveButton();
+    status(`${n} ファイルを保存しました`);
+  } catch (e) {
+    console.error(e);
+    alert(`保存に失敗：${e.message}`);
+  }
+}
+
+function updateSaveButton() {
+  const n = dirtyCount();
+  $("save").disabled = n === 0;
+  $("save").textContent = n ? `保存（${n}）` : "保存";
+  $("save").className = n ? "primary" : "";
+}
+function markPortsDirty() { state.portsDirty = true; recompute(); }
+function markDetailDirty(key) { state.dirtyDetails.add(key); recompute(); }
+function status(text) { $("status").textContent = text; }
+
+// ---------------- 確認リスト ----------------
+
+function recompute() {
+  state.issues = C.computeIssues({ layers: state.layers, details: state.details, ports: state.ports, reviewed: state.review.reviewed });
+  renderTabs();
+  renderList();
+  renderPanel();
+  refreshMap();
+  updateSaveButton();
+}
+
+function itemsForTab(tab) {
+  if (tab === "ksj") {
+    return state.ports.filter((p) => p.source === "ksj").map((p) => ({
+      key: `ksj:${p.portId}`, type: "ksj", portId: p.portId, name: p.name, coord: p.coord, reasons: ["国土数値情報の位置"], reviewed: false,
+    }));
+  }
+  if (tab === "place") {
+    const counts = new Map();
+    for (const p of state.ports) if (p.placeId) counts.set(p.placeId, (counts.get(p.placeId) ?? 0) + 1);
+    return [...state.places].sort((a, b) => a.placeId.localeCompare(b.placeId)).map((pl) => ({
+      key: `place:${pl.placeId}`, type: "place", placeId: pl.placeId, name: pl.name,
+      reasons: [`${pl.kind === "island" ? "島" : "まち"}・乗り場 ${counts.get(pl.placeId) ?? 0}`], reviewed: false,
+    }));
+  }
+  if (tab === "noplace") return C.computePlaceIssues(state.ports, state.places);
+  if (tab === "draftName") return state.issues.filter((i) => i.type === "draft" && i.priority === 0);
+  if (tab === "draft") return state.issues.filter((i) => i.type === "draft" && i.priority !== 0);
+  return state.issues.filter((i) => i.type === tab);
+}
+
+function visibleItems() {
+  const q = $("q").value.trim();
+  return itemsForTab(state.tab).filter((i) => {
+    if (!$("showReviewed").checked && i.reviewed) return false;
+    if (!q) return true;
+    return [i.name, i.portId, i.routeId, i.assignedPortId, i.layer, i.placeId].some((v) => String(v ?? "").includes(q));
+  });
+}
+
+function renderTabs() {
+  $("tabs").innerHTML = "";
+  for (const t of TABS) {
+    const open = itemsForTab(t.id).filter((i) => !i.reviewed).length;
+    const b = document.createElement("button");
+    b.textContent = `${t.label} ${open}`;
+    b.className = state.tab === t.id ? "active" : "";
+    b.onclick = () => { state.tab = t.id; renderTabs(); renderList(); };
+    $("tabs").appendChild(b);
+  }
+}
+$("q").oninput = renderList;
+$("showReviewed").onchange = renderList;
+
+function itemTitle(i) {
+  if (i.type === "endpoint") return `${i.layer} ${i.routeId}（line ${i.lineId}・${i.end === 0 ? "始点" : "終点"}）${i.name}`;
+  if (i.type === "single") return `${i.layer} ${i.routeId} ${i.name ?? ""}`;
+  if (i.type === "place" || i.type === "emptyplace" || i.type === "badplace") return `${i.name}（${i.placeId}）`;
+  return `${i.portId} ${i.name}`;
+}
+
+function renderList() {
+  const items = visibleItems();
+  const list = $("list");
+  list.innerHTML = "";
+  if (!items.length) { list.innerHTML = `<p class="muted" style="padding:8px">${state.root ? "項目はありません" : "フォルダを開いてください。"}</p>`; return; }
+  const frag = document.createDocumentFragment();
+  for (const i of items.slice(0, 500)) {
+    const div = document.createElement("div");
+    div.className = `item${i.key === state.selectedKey ? " selected" : ""}${i.reviewed ? " reviewed" : ""}`;
+    div.innerHTML = `<div class="t">${esc(itemTitle(i))}</div><div class="r">${esc(i.reasons.join(" / "))}</div>`;
+    div.onclick = () => selectItem(i);
+    frag.appendChild(div);
+  }
+  list.appendChild(frag);
+  if (items.length > 500) list.insertAdjacentHTML("beforeend", `<p class="muted" style="padding:8px">ほか ${items.length - 500} 件（絞り込んでください）</p>`);
+}
+
+function selectItem(i) {
+  state.selectedKey = i.key;
+  toggleAddMode(false, true);
+  state.placeId = null;
+  if (i.type === "place" || i.type === "emptyplace" || i.type === "badplace") {
+    selectPlace(i.placeId);
+    renderList();
+    return;
+  }
+  if (i.type === "endpoint" || i.type === "single") {
+    const rf = routeFeatures(i.layer, i.routeId);
+    const lineIndex = i.type === "endpoint" ? rf.find((f) => f.properties.lineId === i.lineId && endpointMatches(f, i))?.lineIndex : null;
+    state.route = { layer: i.layer, routeId: i.routeId, lineIndex };
+    state.portId = null;
+    const coords = [];
+    const target = lineIndex != null ? rf.filter((f) => f.lineIndex === lineIndex) : rf;
+    target.forEach((f) => { const e = C.getEndpoints(f.geometry); if (e) coords.push(...e); });
+    if (i.type === "endpoint") {
+      const p = portById().get(i.assignedPortId);
+      if (p) coords.push(p.coord);
+    }
+    fitTo(coords, 15);
+  } else {
+    state.portId = i.portId;
+    const users = routesUsing(i.portId);
+    state.route = users.length === 1 ? { ...users[0], lineIndex: null } : null;
+    map.flyTo({ center: i.coord, zoom: 16, duration: 600 });
+  }
+  renderList();
+  renderPanel();
+  refreshMap();
+}
+function endpointMatches(f, i) {
+  const e = C.getEndpoints(f.geometry);
+  return e && e[i.end][0] === i.coord[0] && e[i.end][1] === i.coord[1];
+}
+
+function routesUsing(portId) {
+  const out = [];
+  for (const [key, d] of state.details) {
+    if (C.routePortIds(d).includes(portId)) {
+      const [layer, routeId] = key.split("/");
+      const alt = (d.altPorts ?? []).find((a) => a.portId === portId);
+      out.push({ layer, routeId, routeName: d.routeName, businessName: d.businessName, alt });
+    }
+  }
+  return out;
+}
+
+function currentItem() {
+  return [...state.issues, ...itemsForTab("ksj"), ...itemsForTab("noplace"), ...itemsForTab("place")]
+    .find((i) => i.key === state.selectedKey) ?? null;
+}
+
+function setReviewed(key, value) {
+  if (value) state.review.reviewed[key] = new Date().toISOString().slice(0, 10);
+  else delete state.review.reviewed[key];
+  state.reviewDirty = true;
+  recompute();
+}
+
+function selectNext() {
+  const items = visibleItems();
+  const idx = items.findIndex((i) => i.key === state.selectedKey);
+  const next = items[idx + 1] ?? items.find((i) => !i.reviewed && i.key !== state.selectedKey);
+  if (next) selectItem(next);
+}
+
+// ---------------- 詳細パネル ----------------
+
+function renderPanel() {
+  const panel = $("panel");
+  if (!state.root) { panel.innerHTML = ""; return; }
+  const item = currentItem();
+  let html = "";
+  if (item) {
+    html += `<h2>${esc(itemTitle(item))}</h2><div class="r" style="color:#b45309">${esc(item.reasons.join(" / "))}</div>`;
+  }
+  if (state.placeId) html += placeSection();
+  if (state.route) html += routeSection();
+  if (state.portId) html += portSection();
+  if (item && item.type !== "ksj") {
+    html += `<div class="actions">
+      <button id="rv" class="primary">${item.reviewed ? "確認済みを取り消す" : "確認済みにして次へ"}</button>
+      <button id="nx">次へ</button></div>`;
+  } else if (item) {
+    html += `<div class="actions"><button id="nx">次へ</button></div>`;
+  }
+  if (!item && !state.route && !state.portId && !state.placeId) html = `<p class="muted">左の一覧から項目を選んでください。地図上の乗り場をクリックすると編集、右クリックで乗り場を追加します。</p>`;
+  panel.innerHTML = html;
+  bindPanel(item);
+}
+
+function routeSection() {
+  const { layer, routeId, lineIndex } = state.route;
+  const key = C.routeKey(layer, routeId);
+  const d = state.details.get(key);
+  if (!d) return `<p>details がありません：${esc(key)}</p>`;
+  const byId = portById();
+  const rows = (d.portIds ?? []).map((id, n) => {
+    const p = byId.get(id);
+    return `<li><span>${esc(id)} ${esc(p?.name ?? "（不明）")} ${p ? `<span class="src src-${p.source}">${p.source}</span>` : ""}</span>
+      <button data-act="up" data-n="${n}" ${n === 0 ? "disabled" : ""}>↑</button>
+      <button data-act="down" data-n="${n}" ${n === d.portIds.length - 1 ? "disabled" : ""}>↓</button>
+      <button data-act="pick" data-id="${esc(id)}">編集</button>
+      <button data-act="rm" data-n="${n}">外す</button></li>`;
+  }).join("");
+  const altRows = (d.altPorts ?? []).map((a, n) => {
+    const p = byId.get(a.portId);
+    return `<li><span style="flex:none">${esc(a.portId)} ${esc(p?.name ?? "（不明）")}</span>
+      <input class="note" data-alt="${n}" value="${esc(a.note ?? "")}" placeholder="条件（例：荒天時はこちらに発着）">
+      <button data-act="pick" data-id="${esc(a.portId)}">編集</button>
+      <button data-act="rmAlt" data-n="${n}">外す</button></li>`;
+  }).join("");
+  const addButton = (mode, label) =>
+    `<button data-mode="${mode}" class="${state.addMode === mode ? "on" : ""}">${state.addMode === mode ? "追加モード中（Esc で終了）" : label}</button>`;
+  const lines = routeFeatures(layer, routeId).map((f) =>
+    `<li><span>line ${f.properties.lineId}：${esc(f.properties.portName1)} → ${esc(f.properties.portName2)}</span>
+      <button data-act="focus" data-line="${f.lineIndex}" class="${f.lineIndex === lineIndex ? "on" : ""}">表示</button>
+      <button data-act="flip" data-line="${f.lineIndex}">向きを反転</button></li>`).join("");
+  return `<h2>航路 ${esc(layer)} / ${routeId}</h2>
+    <div>${esc(d.businessName)} ${esc(d.routeName)}</div>
+    <h2>主な港（portIds）</h2><ul class="ports">${rows || "<li class='muted'>なし</li>"}</ul>
+    <div class="actions">${addButton("main", "地図の乗り場をクリックして追加")}</div>
+    <h2>条件付きの港（altPorts）</h2>
+    <div class="muted">荒天時・季節・一部の便だけ使う港など。条件は自由に書く。</div>
+    <ul class="ports">${altRows || "<li class='muted'>なし</li>"}</ul>
+    <div class="actions">${addButton("alt", "地図の乗り場をクリックして条件付きで追加")}</div>
+    <h2>線</h2><ul class="ports">${lines}</ul>`;
+}
+
+function portSection() {
+  const p = portById().get(state.portId);
+  if (!p) return "";
+  const users = routesUsing(p.portId);
+  return `<h2>乗り場 ${esc(p.portId)}</h2>
+    <div class="row"><label>名前</label><input id="pName" value="${esc(p.name)}"></div>
+    <div class="row"><label>出典</label><select id="pSource">${["own", "ksj", "draft"].map((s) => `<option ${s === p.source ? "selected" : ""}>${s}</option>`).join("")}</select></div>
+    <div class="row"><label>地名</label><input id="pPlace" list="placeOptions" value="${esc(p.placeId ?? "")}" placeholder="地名 ID を選ぶ（例 himakajima-aichi）"></div>
+    <datalist id="placeOptions">${state.places.map((pl) => `<option value="${esc(pl.placeId)}">${esc(pl.name)}</option>`).join("")}</datalist>
+    <div class="row"><label></label><span class="muted" style="flex:1">${esc(placeLabel(p.placeId))}</span>
+      ${p.placeId && placeById(p.placeId) ? `<button id="pOpenPlace">地名を開く</button>` : ""}<button id="pNewPlace">新しい地名</button></div>
+    <div class="row"><label>乗り場の案内</label><textarea id="pGuide" rows="2" placeholder="分かりにくい乗り場だけ。例：漁協の裏の岸壁。待合所はなし">${esc(p.guide ?? "")}</textarea></div>
+    <div class="row"><label>補足</label><input id="pInfo" value="${esc(p.info ?? "")}" placeholder="同名の乗り場の区別など（内部用）"></div>
+    <div class="muted">位置：${p.coord[1].toFixed(6)}, ${p.coord[0].toFixed(6)}（青い点をドラッグで移動すると own になります）</div>
+    <h2>使っている航路（${users.length}）</h2>
+    <ul class="ports">${users.map((u) => `<li><span>${esc(u.layer)} ${u.routeId} ${esc(u.businessName)} ${esc(u.routeName)}${u.alt ? `（条件付き：${esc(u.alt.note || "未記入")}）` : ""}</span><button data-act="route" data-layer="${esc(u.layer)}" data-route="${u.routeId}">開く</button></li>`).join("") || "<li class='muted'>なし</li>"}</ul>
+    <div class="actions"><button id="pZoom">ここへ移動</button>${users.length ? "" : `<button id="pDel">この乗り場を削除</button>`}</div>`;
+}
+
+function bindPanel(item) {
+  const panel = $("panel");
+  bindPlaceSection();
+  panel.querySelectorAll("button[data-act]").forEach((b) => (b.onclick = () => panelAction(b.dataset)));
+  panel.querySelectorAll("button[data-mode]").forEach((b) => (b.onclick = () => toggleAddMode(state.addMode === b.dataset.mode ? false : b.dataset.mode)));
+  panel.querySelectorAll("input[data-alt]").forEach((input) => (input.onchange = () => {
+    const key = C.routeKey(state.route.layer, state.route.routeId);
+    const a = state.details.get(key).altPorts[Number(input.dataset.alt)];
+    const v = input.value.trim();
+    if (v) a.note = v; else delete a.note;
+    markDetailDirty(key);
+  }));
+  if ($("rv")) $("rv").onclick = () => { const was = item.reviewed; setReviewed(item.key, !was); if (!was) selectNext(); };
+  if ($("nx")) $("nx").onclick = selectNext;
+  const p = state.portId && portById().get(state.portId);
+  if (p) {
+    $("pName").onchange = (e) => { p.name = e.target.value.trim() || p.name; markPortsDirty(); };
+    $("pSource").onchange = (e) => { p.source = e.target.value; markPortsDirty(); };
+    $("pPlace").onchange = (e) => {
+      const v = e.target.value.trim();
+      if (v && !placeById(v) && !confirm(`地名 ${v} は未登録です。このまま設定しますか？（「新しい地名」で登録できます）`)) { e.target.value = p.placeId ?? ""; return; }
+      if (v) p.placeId = v; else delete p.placeId;
+      markPortsDirty();
+    };
+    if ($("pOpenPlace")) $("pOpenPlace").onclick = () => selectPlace(p.placeId);
+    $("pNewPlace").onclick = () => {
+      const place = createPlace(C.regionOf(p.portId), p.name);
+      if (place) { p.placeId = place.placeId; markPortsDirty(); }
+    };
+    $("pGuide").onchange = (e) => { const v = e.target.value.trim(); if (v) p.guide = v; else delete p.guide; markPortsDirty(); };
+    $("pInfo").onchange = (e) => { const v = e.target.value.trim(); if (v) p.info = v; else delete p.info; markPortsDirty(); };
+    $("pZoom").onclick = () => map.flyTo({ center: p.coord, zoom: 17, duration: 600 });
+    if ($("pDel")) $("pDel").onclick = () => {
+      if (!confirm(`${p.portId} ${p.name} を削除します。ID は再利用されません。よろしいですか？`)) return;
+      state.ports = state.ports.filter((x) => x !== p);
+      state.retired.push(p.portId);
+      state.retiredDirty = true;
+      state.portId = null;
+      markPortsDirty();
+    };
+  }
+}
+
+function panelAction(ds) {
+  const route = state.route;
+  const key = route && C.routeKey(route.layer, route.routeId);
+  const d = key && state.details.get(key);
+  const ids = d?.portIds;
+  const n = Number(ds.n);
+  switch (ds.act) {
+    case "up": [ids[n - 1], ids[n]] = [ids[n], ids[n - 1]]; markDetailDirty(key); break;
+    case "down": [ids[n + 1], ids[n]] = [ids[n], ids[n + 1]]; markDetailDirty(key); break;
+    case "rm": ids.splice(n, 1); markDetailDirty(key); break;
+    case "rmAlt":
+      d.altPorts.splice(n, 1);
+      if (!d.altPorts.length) delete d.altPorts;
+      markDetailDirty(key);
+      break;
+    case "pick": selectPort(ds.id); break;
+    case "focus": state.route.lineIndex = Number(ds.line); refreshMap(); renderPanel(); break;
+    case "flip": flipLine(route.layer, Number(ds.line)); break;
+    case "route": state.route = { layer: ds.layer, routeId: ds.route, lineIndex: null }; renderPanel(); refreshMap();
+      fitTo(routeFeatures(ds.layer, ds.route).flatMap((f) => C.getEndpoints(f.geometry) ?? []), 15); break;
+  }
+}
+
+/** @param {false | "main" | "alt"} mode */
+function toggleAddMode(mode, silent) {
+  state.addMode = mode;
+  $("mapHint").style.display = mode ? "block" : "none";
+  $("mapHint").textContent = mode === "alt" ? "条件付きで追加する乗り場をクリック（Esc で終了）" : "追加する乗り場をクリック（Esc で終了）";
+  if (!silent) renderPanel();
+}
+
+/** キーの順を保ったまま afterKey の直後に key を入れる（details の差分を読みやすくする） */
+function insertAfter(obj, afterKey, key, value) {
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) {
+    out[k] = v;
+    if (k === afterKey) out[key] = value;
+  }
+  if (!(key in out)) out[key] = value;
+  return out;
+}
+
+function addPortToRoute(portId) {
+  const key = C.routeKey(state.route.layer, state.route.routeId);
+  let d = state.details.get(key);
+  if (C.routePortIds(d).includes(portId)) { status(`${portId} は既にこの航路に入っています`); return; }
+  if (state.addMode === "alt") {
+    if (!d.altPorts) { d = insertAfter(d, "portIds", "altPorts", []); state.details.set(key, d); }
+    d.altPorts.push({ portId });
+    status(`${portId} を条件付きで追加しました。条件を入力してください`);
+  } else {
+    d.portIds ??= [];
+    d.portIds.push(portId);
+    status(`${portId} を追加しました（順番は ↑↓ で調整）`);
+  }
+  markDetailDirty(key);
+}
+
+// ---------------- 地名 ----------------
+
+const placeById = (placeId) => state.places.find((pl) => pl.placeId === placeId);
+function placeLabel(placeId) {
+  if (!placeId) return "地名なし";
+  const pl = placeById(placeId);
+  return pl ? `${pl.name}（${pl.kind === "island" ? "島" : "まち"}）` : "未登録の地名 ID";
+}
+
+function selectPlace(placeId) {
+  state.placeId = placeId;
+  state.portId = null;
+  state.route = null;
+  const coords = state.ports.filter((p) => p.placeId === placeId).map((p) => p.coord);
+  if (coords.length) fitTo(coords, 15);
+  renderPanel();
+  refreshMap();
+}
+
+function placeSection() {
+  const pl = placeById(state.placeId);
+  if (!pl) return `<p>地名がありません：${esc(state.placeId)}</p>`;
+  const ports = state.ports.filter((p) => p.placeId === pl.placeId);
+  return `<h2>地名 ${esc(pl.placeId)}</h2>
+    <div class="row"><label>名前</label><input id="plName" value="${esc(pl.name)}"></div>
+    <div class="row"><label>種別</label><select id="plKind"><option value="island" ${pl.kind === "island" ? "selected" : ""}>島</option><option value="town" ${pl.kind === "town" ? "selected" : ""}>まち</option></select></div>
+    <div class="row"><label>地域</label><span>${esc(pl.region)}</span></div>
+    <div class="muted">ページの URL：/port/${esc(pl.placeId)}/（公開後は ID を変えない）</div>
+    <h2>乗り場（${ports.length}）</h2>
+    <ul class="ports">${ports.map((p) => `<li><span>${esc(p.portId)} ${esc(p.name)} <span class="src src-${p.source}">${p.source}</span></span><button data-act="pick" data-id="${esc(p.portId)}">編集</button></li>`).join("") || "<li class='muted'>なし</li>"}</ul>
+    <div class="actions"><button id="plRename">ID を変更</button>${ports.length ? "" : `<button id="plDel">この地名を削除</button>`}</div>`;
+}
+
+function bindPlaceSection() {
+  const pl = state.placeId && placeById(state.placeId);
+  if (!pl || !$("plName")) return;
+  $("plName").onchange = (e) => { pl.name = e.target.value.trim() || pl.name; markPlacesDirty(); };
+  $("plKind").onchange = (e) => { pl.kind = e.target.value; markPlacesDirty(); };
+  $("plRename").onclick = () => {
+    const next = prompt(`新しい地名 ID（末尾は -${C.regionSlug(pl.region)}）`, pl.placeId)?.trim();
+    if (!next || next === pl.placeId) return;
+    if (!C.isValidPlaceId(next, pl.region)) { alert("小文字英数字とハイフンで、末尾を地域にしてください"); return; }
+    if (placeById(next)) { alert("その ID は既にあります"); return; }
+    for (const p of state.ports) if (p.placeId === pl.placeId) p.placeId = next;
+    pl.placeId = next;
+    state.placeId = next;
+    state.portsDirty = true;
+    markPlacesDirty();
+  };
+  if ($("plDel")) $("plDel").onclick = () => {
+    if (!confirm(`地名 ${pl.name}（${pl.placeId}）を削除しますか？`)) return;
+    state.places = state.places.filter((x) => x !== pl);
+    state.placeId = null;
+    markPlacesDirty();
+  };
+}
+
+/** 新しい地名を登録する。名前・種別・ローマ字を聞いて ID を作る */
+function createPlace(region, defaultName) {
+  const name = prompt("地名（島名かまちの名前。例：日間賀島、函館）", defaultName ?? "")?.trim();
+  if (!name) return null;
+  const kind = confirm(`「${name}」は島ですか？（OK＝島 / キャンセル＝まち）`) ? "island" : "town";
+  const slug = prompt(`ローマ字（例 himakajima）。ID は「ローマ字-${C.regionSlug(region)}」になります`)?.trim().toLowerCase();
+  if (!slug) return null;
+  const placeId = `${slug}-${C.regionSlug(region)}`;
+  if (!C.isValidPlaceId(placeId, region)) { alert("ローマ字は小文字英数字とハイフンで入力してください"); return null; }
+  if (placeById(placeId)) { alert(`${placeId} は既にあります。既存の地名を選んでください`); return null; }
+  const place = { placeId, name, kind, region };
+  state.places.push(place);
+  state.placesDirty = true;
+  status(`地名 ${name}（${placeId}）を登録しました`);
+  return place;
+}
+
+function markPlacesDirty() { state.placesDirty = true; recompute(); }
+
+function selectPort(portId) {
+  state.portId = portId;
+  renderPanel();
+  refreshMap();
+}
+
+function flipLine(layer, lineIndex) {
+  const l = state.layers.find((x) => x.layer === layer);
+  const f = l.features.find((x) => x.lineIndex === lineIndex);
+  const line = l.lines[lineIndex];
+  const comma = line.endsWith(",");
+  const next = C.reverseFeatureLine(line);
+  const parsed = JSON.parse(comma ? next.slice(0, -1) : next);
+  l.lines[lineIndex] = next;
+  f.geometry = parsed.geometry;
+  l.dirty = true;
+  status(`line ${f.properties.lineId} の向きを反転しました`);
+  recompute();
+}
+
+function createPortAt(coord) {
+  if (!state.root) return;
+  const nearest = state.ports
+    .map((p) => ({ p, d: C.distanceMeters(coord, p.coord) }))
+    .sort((a, b) => a.d - b.d)[0];
+  const name = prompt("新しい乗り場の名前（待合所の位置として own で作ります）");
+  if (!name) return;
+  const region = prompt("地域コード（都道府県 2 桁、海外は国コード 2 文字）", nearest ? C.regionOf(nearest.p.portId) : "");
+  if (!region) return;
+  let portId;
+  try {
+    portId = C.nextPortId([...state.ports.map((p) => p.portId), ...state.retired], region.trim());
+  } catch (e) { alert(e.message); return; }
+  state.ports.push({ portId, name: name.trim(), source: "own", coord: [round(coord[0]), round(coord[1])] });
+  state.portId = portId;
+  status(`${portId} ${name} を追加しました`);
+  markPortsDirty();
+  if (state.route && confirm(`表示中の航路（${state.route.routeId}）の portIds にも追加しますか？`)) addPortToRoute(portId);
+}
+</script>
+</body>
+</html>
