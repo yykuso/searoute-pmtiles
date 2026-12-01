@@ -12,6 +12,16 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "wikipedia": [
+    {
+      "title": "高見島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%A6%8B%E5%B3%B6"
+    },
+    {
+      "title": "佐柳島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%9F%B3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.62364778769677,
     34.2722419543179,

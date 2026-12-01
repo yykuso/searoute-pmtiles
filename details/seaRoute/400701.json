@@ -13,6 +13,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "ニューじのしま",
+  "durationInfo": "約15分（第2・第4水曜の車両航送フェリーは約70分）",
+  "wikipedia": [
+    {
+      "title": "地島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.4834903753218,
     33.85337107376633,

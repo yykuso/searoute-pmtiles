@@ -16,6 +16,17 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "笠岡～高島 約30分、笠岡～白石島 約35分、笠岡～北木島 約50分、笠岡～真鍋島 約1時間5分",
+  "wikipedia": [
+    {
+      "title": "三洋汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B4%8B%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "真鍋島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%8D%8B%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.4982282985309,
     34.355400234156036,

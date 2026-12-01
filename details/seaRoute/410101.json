@@ -8,6 +8,13 @@
   "url": "https://www.jf-sagagenkai.or.jp/news/%E9%AB%98%E5%B3%B6%E8%88%AA%E8%B7%AF%E6%99%82%E5%88%BB%E8%A1%A8/",
   "freq": 3,
   "shipName": "ドリームラインたかしま",
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "高島 (佐賀県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B3%B6_(%E4%BD%90%E8%B3%80%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     129.97659909810096,
     33.45047239279165,

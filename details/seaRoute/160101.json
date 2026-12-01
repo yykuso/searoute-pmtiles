@@ -12,6 +12,12 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "こしのかた, 海竜",
+  "wikipedia": [
+    {
+      "title": "富山県営渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E5%96%B6%E6%B8%A1%E8%88%B9"
+    }
+  ],
   "bbox": [
     137.11193321641494,
     36.77289701747758,

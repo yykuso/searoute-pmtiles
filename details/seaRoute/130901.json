@@ -5,14 +5,15 @@
     "JP13033",
     "JP13025"
   ],
-  "url": "https://www.suitown.jp/cruise/274/",
-  "info": "火・水・木・金曜日",
+  "url": "https://nihonbashieliner.com/guide/",
+  "info": "毎月第2水曜日運休（第3水曜日の月もある）",
   "freq": 2,
   "car": 0,
   "bike": 0,
   "bicycle": 1,
-  "freqInfo": "1日10～15便",
+  "freqInfo": "1日11往復",
   "shipName": "Nihonbashi e-LINER",
+  "durationInfo": "約25分",
   "bbox": [
     139.7748032438945,
     35.6548066815284,

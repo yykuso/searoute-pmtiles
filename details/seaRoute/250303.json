@@ -12,6 +12,25 @@
   "info": "5～11月 土日運航",
   "note": "season",
   "freq": 1,
+  "durationInfo": "一周 約8時間15分",
+  "wikipedia": [
+    {
+      "title": "琵琶湖汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "沖島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E5%B3%B6"
+    },
+    {
+      "title": "多景島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%99%AF%E5%B3%B6"
+    },
+    {
+      "title": "竹生島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%9F%E5%B3%B6"
+    }
+  ],
   "bbox": [
     135.86770436704842,
     35.012215543695795,

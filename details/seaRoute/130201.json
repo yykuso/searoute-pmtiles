@@ -16,6 +16,29 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "フェリーあぜりあ",
+  "durationInfo": "下田～利島 約1時間35分、下田～神津島 約2時間20分（一周 約7時間）",
+  "wikipedia": [
+    {
+      "title": "神新汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%96%B0%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "利島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%B3%B6"
+    },
+    {
+      "title": "新島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B3%B6"
+    },
+    {
+      "title": "式根島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BC%8F%E6%A0%B9%E5%B3%B6"
+    },
+    {
+      "title": "神津島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%B4%A5%E5%B3%B6"
+    }
+  ],
   "bbox": [
     138.94915604809833,
     34.200562452591996,

@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "興居島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%88%E5%B1%85%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.68140311151677,
     33.8823399461617,

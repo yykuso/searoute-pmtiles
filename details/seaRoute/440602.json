@@ -8,6 +8,17 @@
   ],
   "url": "https://www.oitasima.net/yakatajima/access.html",
   "freq": 3,
+  "durationInfo": "蒲江～屋形島 約10分、屋形島～深島 約20分、蒲江～深島 約30分",
+  "wikipedia": [
+    {
+      "title": "屋形島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E5%B3%B6"
+    },
+    {
+      "title": "深島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E5%B3%B6"
+    }
+  ],
   "bbox": [
     131.90272585890733,
     32.72289632389493,

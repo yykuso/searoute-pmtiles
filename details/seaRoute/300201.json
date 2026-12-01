@@ -8,6 +8,13 @@
   "url": "https://tomogashimakisen.com/main/",
   "info": "水曜運休",
   "freq": 3,
+  "durationInfo": "約20分",
+  "wikipedia": [
+    {
+      "title": "友ヶ島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%8B%E3%83%B6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     135.0090085484438,
     34.27577075353019,

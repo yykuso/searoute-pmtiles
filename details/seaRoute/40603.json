@@ -12,6 +12,16 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "第一うしお丸",
+  "wikipedia": [
+    {
+      "title": "野々島 (宮城県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E3%80%85%E5%B3%B6_(%E5%AE%AE%E5%9F%8E%E7%9C%8C)"
+    },
+    {
+      "title": "寒風沢島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E9%A2%A8%E6%B2%A2%E5%B3%B6"
+    }
+  ],
   "bbox": [
     141.11586006412273,
     38.33766232719781,

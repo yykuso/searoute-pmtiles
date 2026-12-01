@@ -12,6 +12,13 @@
   "bike": 0,
   "bicycle": 0,
   "shipName": "宮古うみねこ丸",
+  "durationInfo": "出崎～浄土ヶ浜 約10分、浄土ヶ浜～出崎（遊覧） 約30分",
+  "wikipedia": [
+    {
+      "title": "岩手県北自動車",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%89%8B%E7%9C%8C%E5%8C%97%E8%87%AA%E5%8B%95%E8%BB%8A"
+    }
+  ],
   "bbox": [
     141.97319079539872,
     39.639069445989094,

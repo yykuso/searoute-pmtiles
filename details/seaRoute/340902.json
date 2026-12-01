@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約15分",
+  "wikipedia": [
+    {
+      "title": "大崎上島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E4%B8%8A%E5%B3%B6"
+    },
+    {
+      "title": "大崎下島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E4%B8%8B%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.85317931120196,
     34.18884638410355,

@@ -14,6 +14,12 @@
   "bicycle": 1,
   "freqInfo": "週1～2往復",
   "shipName": "YAIMAMARU（やいま丸）",
+  "wikipedia": [
+    {
+      "title": "石垣島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     121.74380821225375,
     24.32781971493872,

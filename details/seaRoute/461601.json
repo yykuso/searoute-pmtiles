@@ -11,6 +11,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "下島（中田）～獅子島（片側）約30分、獅子島（片側）～諸浦島 約20分、全区間 約55分",
+  "wikipedia": [
+    {
+      "title": "天長フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%95%B7%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "獅子島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8D%85%E5%AD%90%E5%B3%B6"
+    },
+    {
+      "title": "諸浦島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%B8%E6%B5%A6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.16330514537387,
     32.25485346232169,

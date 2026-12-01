@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "シルバープリンセス, シルバーティアラ, シルバーブリーズ, シルバーエイト",
+  "durationInfo": "約7時間15分～8時間",
+  "wikipedia": [
+    {
+      "title": "川崎近海汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E8%BF%91%E6%B5%B7%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     141.50613580446054,
     40.54840073556953,

@@ -9,6 +9,13 @@
   "info": "松島航路",
   "freq": 3,
   "shipName": "新栄",
+  "durationInfo": "約15分",
+  "wikipedia": [
+    {
+      "title": "松島 (佐賀県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6_(%E4%BD%90%E8%B3%80%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     129.84034951390777,
     33.5396968092132,

@@ -7,6 +7,17 @@
   ],
   "url": "https://yaeyama.co.jp/operation.html",
   "freq": 3,
+  "durationInfo": "約25～30分",
+  "wikipedia": [
+    {
+      "title": "八重山観光フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%87%8D%E5%B1%B1%E8%A6%B3%E5%85%89%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "黒島 (沖縄県竹富町)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%B3%B6_%28%E6%B2%96%E7%B8%84%E7%9C%8C%E7%AB%B9%E5%AF%8C%E7%94%BA%29"
+    }
+  ],
   "bbox": [
     124.00029058428922,
     24.254000765976432,

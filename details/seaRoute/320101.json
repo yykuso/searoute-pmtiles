@@ -14,6 +14,25 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "フェリー 七類～西郷（島後） 約2時間25分、西郷～菱浦（中ノ島） 約1時間10分、菱浦～別府（西ノ島） 約15分、別府～来居（知夫里島） 約30分",
+  "wikipedia": [
+    {
+      "title": "隠岐汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9A%A0%E5%B2%90%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "島後",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%BE%8C"
+    },
+    {
+      "title": "西ノ島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%83%8E%E5%B3%B6"
+    },
+    {
+      "title": "知夫里島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%A4%AB%E9%87%8C%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.03950271841595,
     35.54582211613665,

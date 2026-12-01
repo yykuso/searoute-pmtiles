@@ -11,6 +11,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "第8大入島",
+  "durationInfo": "約7分",
+  "wikipedia": [
+    {
+      "title": "大入島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%85%A5%E5%B3%B6"
+    }
+  ],
   "bbox": [
     131.90329771946392,
     32.97822475851737,

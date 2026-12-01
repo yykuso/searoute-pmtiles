@@ -13,6 +13,25 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "丸亀～広島 旅客船 約21分、フェリー 約45分、丸亀～手島 旅客船 約30～40分",
+  "wikipedia": [
+    {
+      "title": "備讃フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E8%AE%83%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "広島 (香川県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+    },
+    {
+      "title": "小手島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%89%8B%E5%B3%B6"
+    },
+    {
+      "title": "手島 (香川県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%B3%B6_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     133.652909811887,
     34.29531533090527,

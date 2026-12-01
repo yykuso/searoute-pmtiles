@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "伊江島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%B1%9F%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.80161116741156,
     26.6412395036877,

@@ -12,6 +12,17 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "おがさわら丸",
+  "durationInfo": "約24時間",
+  "wikipedia": [
+    {
+      "title": "小笠原海運",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E6%B5%B7%E9%81%8B"
+    },
+    {
+      "title": "父島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%88%B6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.71932605161817,
     27.08039246865364,

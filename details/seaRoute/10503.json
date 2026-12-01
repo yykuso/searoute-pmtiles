@@ -9,11 +9,18 @@
   ],
   "url": "https://www.snf.jp/guide/time_schedule/",
   "freq": 2,
-  "freqInfo": "敦賀～新潟：週1運航, 新潟～秋田～苫小牧：週6運航",
+  "freqInfo": "各区間 週3便程度",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
   "shipName": "らいらっく, ゆうかり",
+  "durationInfo": "敦賀～新潟 約11時間30分～12時間30分、新潟～秋田 約6時間35分～6時間55分、秋田～苫小牧 約10時間30分～12時間5分",
+  "wikipedia": [
+    {
+      "title": "新日本海フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     135.9223399733356,
     35.6753291414417,

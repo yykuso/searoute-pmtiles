@@ -13,6 +13,21 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "おろろん2, さんらいなぁ2",
+  "durationInfo": "高速船 羽幌～焼尻 約35分、羽幌～天売 約1時間、フェリー 羽幌～焼尻 約1時間、羽幌～天売 約1時間35分～1時間45分",
+  "wikipedia": [
+    {
+      "title": "羽幌沿海フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%B9%8C%E6%B2%BF%E6%B5%B7%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "焼尻島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%84%BC%E5%B0%BB%E5%B3%B6"
+    },
+    {
+      "title": "天売島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%A3%B2%E5%B3%B6"
+    }
+  ],
   "bbox": [
     141.32770072472331,
     44.37164745456997,

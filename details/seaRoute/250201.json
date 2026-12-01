@@ -7,6 +7,17 @@
   ],
   "url": "https://www.ohmitetudo.co.jp/marine/time-price/chikubushima/",
   "freq": 3,
+  "durationInfo": "約40分",
+  "wikipedia": [
+    {
+      "title": "オーミマリン",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%9F%E3%83%9E%E3%83%AA%E3%83%B3"
+    },
+    {
+      "title": "竹生島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%9F%E5%B3%B6"
+    }
+  ],
   "bbox": [
     136.14366992668704,
     35.28330805482989,

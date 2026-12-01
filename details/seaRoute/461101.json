@@ -10,6 +10,12 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "wikipedia": [
+    {
+      "title": "鴨池・垂水フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E6%B1%A0%E3%83%BB%E5%9E%82%E6%B0%B4%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     130.56085008789051,
     31.483758502333558,

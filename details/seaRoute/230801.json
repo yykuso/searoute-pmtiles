@@ -9,6 +9,12 @@
   "info": "牛川の渡船",
   "freq": 3,
   "shipName": "ちぎり丸",
+  "wikipedia": [
+    {
+      "title": "牛川の渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E5%B7%9D%E3%81%AE%E6%B8%A1%E8%88%B9"
+    }
+  ],
   "bbox": [
     137.40702382983912,
     34.77694634733602,

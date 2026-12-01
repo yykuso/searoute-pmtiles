@@ -11,6 +11,17 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "約30分（博多発の直行便は約20分）",
+  "wikipedia": [
+    {
+      "title": "福岡市営渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%96%B6%E6%B8%A1%E8%88%B9"
+    },
+    {
+      "title": "志賀島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E8%B3%80%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.313533289169,
     33.603925921671646,

@@ -13,6 +13,13 @@
   "bike": 0,
   "bicycle": 0,
   "shipName": "家島ライフ, 高福ライナー, まうら, まうらⅡ",
+  "durationInfo": "姫路～真浦 約27分、姫路～宮 約35分（中型船の便は約40～45分）",
+  "wikipedia": [
+    {
+      "title": "家島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%B6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.52788923028652,
     34.67745533086592,

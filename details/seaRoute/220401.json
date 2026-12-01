@@ -1,6 +1,6 @@
 {
   "businessName": "静岡市",
-  "routeName": "井川ダム～大村",
+  "routeName": "井川ダム～井川本村",
   "portIds": [
     "JP22017",
     "JP22018"
@@ -10,6 +10,7 @@
   "note": "season",
   "freq": 3,
   "shipName": "赤石丸",
+  "durationInfo": "約15分",
   "bbox": [
     138.22475149352888,
     35.21124634405378,

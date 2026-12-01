@@ -13,6 +13,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "希海",
+  "durationInfo": "約1時間25分",
+  "wikipedia": [
+    {
+      "title": "舳倉島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%B3%E5%80%89%E5%B3%B6"
+    }
+  ],
   "bbox": [
     136.90159673807855,
     37.40079852907268,

@@ -17,6 +17,25 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "橘丸",
+  "durationInfo": "東京～三宅島 約6時間30分（夜行）、東京～八丈島 約10時間20分（夜行）",
+  "wikipedia": [
+    {
+      "title": "東海汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "三宅島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E5%B3%B6"
+    },
+    {
+      "title": "御蔵島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E8%94%B5%E5%B3%B6"
+    },
+    {
+      "title": "八丈島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%B8%88%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.56021644028905,
     33.122378097851815,

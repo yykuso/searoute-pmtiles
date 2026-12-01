@@ -10,6 +10,13 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "神集島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E9%9B%86%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.95657610482058,
     33.52416385295942,

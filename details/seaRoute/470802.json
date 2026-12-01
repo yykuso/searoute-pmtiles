@@ -9,6 +9,17 @@
   "freq": 3,
   "freqInfo": "1日4往復",
   "shipName": "みつしま",
+  "durationInfo": "約15分",
+  "wikipedia": [
+    {
+      "title": "座間味島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E9%96%93%E5%91%B3%E5%B3%B6"
+    },
+    {
+      "title": "阿嘉島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%98%89%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.28538736124062,
     26.189662428093232,

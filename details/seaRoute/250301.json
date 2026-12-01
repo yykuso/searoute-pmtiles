@@ -9,6 +9,13 @@
   "url": "https://www.biwakokisen.co.jp/cruise/michigan/",
   "freq": 3,
   "shipName": "ミシガン",
+  "durationInfo": "Michigan 60 約60分、Michigan 90 約90分、Michigan Night 約90分",
+  "wikipedia": [
+    {
+      "title": "琵琶湖汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     135.86771015713276,
     35.0065832390027,

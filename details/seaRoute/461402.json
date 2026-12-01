@@ -11,6 +11,17 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "川内～下甑島（長浜）約1時間35分（上甑島（里）経由）",
+  "wikipedia": [
+    {
+      "title": "甑島商船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%91%E5%B3%B6%E5%95%86%E8%88%B9"
+    },
+    {
+      "title": "甑島列島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%91%E5%B3%B6%E5%88%97%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.73902915624654,
     31.70243870583631,

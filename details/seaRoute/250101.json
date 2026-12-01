@@ -8,6 +8,12 @@
   "url": "https://montekite.com/ferry/",
   "freq": 3,
   "shipName": "おきしま",
+  "wikipedia": [
+    {
+      "title": "沖島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E5%B3%B6"
+    }
+  ],
   "bbox": [
     136.05708789820363,
     35.193615720187964,

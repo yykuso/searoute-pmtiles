@@ -7,6 +7,17 @@
   ],
   "url": "https://aneikankou.co.jp/timetable",
   "freq": 3,
+  "durationInfo": "約15～20分",
+  "wikipedia": [
+    {
+      "title": "安栄観光",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%A0%84%E8%A6%B3%E5%85%89"
+    },
+    {
+      "title": "竹富島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%AF%8C%E5%B3%B6"
+    }
+  ],
   "bbox": [
     124.09371767325605,
     24.332521753127317,

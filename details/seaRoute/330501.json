@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約5分",
+  "wikipedia": [
+    {
+      "title": "前島 (岡山県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B3%B6_(%E5%B2%A1%E5%B1%B1%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     134.16391084998855,
     34.60743062182621,

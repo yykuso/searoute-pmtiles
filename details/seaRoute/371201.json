@@ -11,6 +11,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "丸亀～本島 約30～35分、丸亀～牛島 約15分（牛島経由便は丸亀～本島 約20分）",
+  "wikipedia": [
+    {
+      "title": "本島汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%B3%B6%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "牛島 (香川県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E5%B3%B6_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+    },
+    {
+      "title": "本島 (香川県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%B3%B6_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     133.7818366919921,
     34.295239610429235,

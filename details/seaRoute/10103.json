@@ -7,11 +7,18 @@
   ],
   "url": "https://heartlandferry.jp/timetable/",
   "freq": 2,
-  "freqInfo": "1日1～2往復",
+  "freqInfo": "1日1～3便",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
   "shipName": "カランセ奥尻",
+  "durationInfo": "約2時間10分～2時間20分",
+  "wikipedia": [
+    {
+      "title": "奥尻島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%B0%BB%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.51724555846215,
     41.86849620029569,

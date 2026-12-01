@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約60分",
+  "wikipedia": [
+    {
+      "title": "九州商船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E5%95%86%E8%88%B9"
+    }
+  ],
   "bbox": [
     130.37334787559317,
     32.75684261832852,

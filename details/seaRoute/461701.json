@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約25分",
+  "wikipedia": [
+    {
+      "title": "瀬戸内町",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E7%94%BA"
+    },
+    {
+      "title": "加計呂麻島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.24605672478387,
     28.102714208013662,

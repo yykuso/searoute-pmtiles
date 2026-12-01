@@ -14,6 +14,20 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "いのり",
+  "wikipedia": [
+    {
+      "title": "九州商船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E5%95%86%E8%88%B9"
+    },
+    {
+      "title": "宇久島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%B9%85%E5%B3%B6"
+    },
+    {
+      "title": "小値賀島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%A4%E8%B3%80%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.06284122840182,
     33.09775807420758,

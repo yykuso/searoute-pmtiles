@@ -1,6 +1,6 @@
 {
   "businessName": "対馬市",
-  "routeName": "仁位～卯麦～佐志賀～嵯峨～貝鮒～水崎～加志々～長坂浦",
+  "routeName": "仁位～卯麦～佐志賀～嵯峨～貝鮒～水崎～加志々～長板浦",
   "portIds": [
     "JP42003",
     "JP42002",
@@ -14,6 +14,13 @@
   "url": "https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/nakatsushima/chiikisinkou/tokaisen/851.html",
   "info": "平日運航",
   "freq": 2,
+  "durationInfo": "仁位～長坂浦 約50～90分（停泊地を通る数で変わる）",
+  "wikipedia": [
+    {
+      "title": "対馬",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E9%A6%AC"
+    }
+  ],
   "bbox": [
     129.26611476238682,
     34.28454623031766,

@@ -14,6 +14,25 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "尾道～因島（重井東） 約20分、尾道～佐木島（須ノ上） 約26分、尾道～生口島（瀬戸田） 約40～45分",
+  "wikipedia": [
+    {
+      "title": "瀬戸内クルージング",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0"
+    },
+    {
+      "title": "因島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%A0%E5%B3%B6"
+    },
+    {
+      "title": "佐木島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%9C%A8%E5%B3%B6"
+    },
+    {
+      "title": "生口島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%8F%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.08375585554728,
     34.30480750916204,

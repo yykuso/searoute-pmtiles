@@ -8,6 +8,13 @@
   "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/koutsuu/nusima1.html",
   "freq": 3,
   "shipName": "しまかぜ , しまちどり",
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "沼島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.80208146884473,
     34.1700312041944,

@@ -12,6 +12,13 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "三原～沢 約25分、三原～瀬戸田 約28分",
+  "wikipedia": [
+    {
+      "title": "生口島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%8F%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.08185684516758,
     34.305422533221005,

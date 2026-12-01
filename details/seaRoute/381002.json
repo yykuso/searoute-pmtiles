@@ -15,6 +15,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "第二せきぜん, とびしま",
+  "durationInfo": "第二せきぜん 今治～岡村 約60～80分、とびしま 今治～岡村 約58分（今治～宗方 約34分）",
+  "wikipedia": [
+    {
+      "title": "大下島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%8B%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.8844084524342,
     34.070504453269095,

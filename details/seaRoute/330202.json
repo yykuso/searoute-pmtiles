@@ -12,6 +12,20 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "wikipedia": [
+    {
+      "title": "三洋汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B4%8B%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "真鍋島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%8D%8B%E5%B3%B6"
+    },
+    {
+      "title": "佐柳島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%9F%B3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.57720569342587,
     34.335246005823215,

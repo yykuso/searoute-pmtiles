@@ -16,6 +16,20 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "シーキャット, マーメイドⅡ",
+  "wikipedia": [
+    {
+      "title": "網地島ライン",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B6%B2%E5%9C%B0%E5%B3%B6%E3%83%A9%E3%82%A4%E3%83%B3"
+    },
+    {
+      "title": "田代島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%BB%A3%E5%B3%B6"
+    },
+    {
+      "title": "網地島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B6%B2%E5%9C%B0%E5%B3%B6"
+    }
+  ],
   "bbox": [
     141.3090759298335,
     38.25689126669901,

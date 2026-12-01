@@ -8,6 +8,21 @@
   ],
   "url": "https://yaeyama.co.jp/operation.html",
   "freq": 3,
+  "durationInfo": "石垣島～西表島（上原） 約45～50分（鳩間島経由は約70～80分）、西表島（上原）～鳩間島 約10～15分",
+  "wikipedia": [
+    {
+      "title": "八重山観光フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%87%8D%E5%B1%B1%E8%A6%B3%E5%85%89%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "西表島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6"
+    },
+    {
+      "title": "鳩間島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%A9%E9%96%93%E5%B3%B6"
+    }
+  ],
   "bbox": [
     123.80063673966279,
     24.333222402990092,

@@ -16,6 +16,13 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "今治～因島 約70～80分",
+  "wikipedia": [
+    {
+      "title": "芸予汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B8%E4%BA%88%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     133.004827705949,
     34.06949731278198,

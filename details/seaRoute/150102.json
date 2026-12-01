@@ -5,7 +5,7 @@
     "JP15009",
     "JP15007"
   ],
-  "url": "https://www.sadokisen.co.jp/reservation/timetables/?route=1",
+  "url": "https://www.sadokisen.co.jp/reservation/timetables/?route=2",
   "info": "3月～11月",
   "note": "season",
   "freq": 2,
@@ -13,6 +13,16 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "こがね丸",
+  "wikipedia": [
+    {
+      "title": "佐渡汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "佐渡島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E5%B3%B6"
+    }
+  ],
   "bbox": [
     138.24852217124388,
     37.18344033852018,

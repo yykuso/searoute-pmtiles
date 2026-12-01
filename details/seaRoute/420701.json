@@ -11,6 +11,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "平戸～的山大島 約40分",
+  "wikipedia": [
+    {
+      "title": "的山大島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9A%84%E5%B1%B1%E5%A4%A7%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.52682289490238,
     33.36227055432435,

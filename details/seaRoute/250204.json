@@ -10,6 +10,16 @@
   "info": "季節運航",
   "note": "season",
   "freq": 2,
+  "wikipedia": [
+    {
+      "title": "オーミマリン",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%9F%E3%83%9E%E3%83%AA%E3%83%B3"
+    },
+    {
+      "title": "水島 (福井県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%B3%B6_(%E7%A6%8F%E4%BA%95%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     136.0286785918903,
     35.72950174273896,

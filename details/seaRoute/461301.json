@@ -13,6 +13,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "鹿児島～竹島 約3時間、鹿児島～硫黄島 約3時間55分、鹿児島～黒島（大里）約5時間20分",
+  "wikipedia": [
+    {
+      "title": "三島村",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E6%9D%91"
+    }
+  ],
   "bbox": [
     129.90092775818016,
     30.76655328916544,

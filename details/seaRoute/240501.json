@@ -9,6 +9,13 @@
   "url": "https://www.city.shima.mie.jp/kakuka/kensetsubu/kensetsuseibika/shiunkosen.html",
   "info": "運航日注意、県道船",
   "freq": 1,
+  "durationInfo": "渡鹿野島～三ヶ所 約10分、三ヶ所～的矢 約5分",
+  "wikipedia": [
+    {
+      "title": "渡鹿野島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E9%B9%BF%E9%87%8E%E5%B3%B6"
+    }
+  ],
   "bbox": [
     136.86480833549945,
     34.35859800656761,

@@ -11,6 +11,13 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "約48分（相浦寄港の便は約67分）",
+  "wikipedia": [
+    {
+      "title": "平戸島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%88%B8%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.452449523768,
     33.09926554808609,

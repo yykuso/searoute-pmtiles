@@ -11,6 +11,21 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "長崎～伊王島 約20～27分、伊王島～高島 約12～18分、長崎～高島 約33～39分",
+  "wikipedia": [
+    {
+      "title": "野母商船",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%8D%E5%95%86%E8%88%B9"
+    },
+    {
+      "title": "伊王島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E7%8E%8B%E5%B3%B6"
+    },
+    {
+      "title": "高島 (長崎県長崎市)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C%E9%95%B7%E5%B4%8E%E5%B8%82)"
+    }
+  ],
   "bbox": [
     129.75688799227765,
     32.656997117774125,

@@ -9,6 +9,17 @@
   ],
   "url": "https://ww4.et.tiki.ne.jp/~suisei-ihk/",
   "freq": 3,
+  "durationInfo": "岩国～黒島 約37分、岩国～端島 約50分、岩国～柱島 約1時間（直行便は約40分）",
+  "wikipedia": [
+    {
+      "title": "柱島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%B1%E5%B3%B6"
+    },
+    {
+      "title": "黒島 (山口県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%B3%B6_(%E5%B1%B1%E5%8F%A3%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     132.23218835976112,
     33.9971356228735,

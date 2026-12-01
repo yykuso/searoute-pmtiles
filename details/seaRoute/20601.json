@@ -14,6 +14,13 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "第一八甲田, 第二八甲田, 第三八甲田, 第一観光丸",
+  "durationInfo": "約50分",
+  "wikipedia": [
+    {
+      "title": "十和田観光電鉄",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E8%A6%B3%E5%85%89%E9%9B%BB%E9%89%84"
+    }
+  ],
   "bbox": [
     140.87473680617794,
     40.426768378596556,

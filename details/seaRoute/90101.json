@@ -13,6 +13,13 @@
   "freq": 2,
   "freqInfo": "1日5～7周",
   "shipName": "男体, けごん",
+  "durationInfo": "一周 約55分",
+  "wikipedia": [
+    {
+      "title": "東武興業",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%AD%A6%E8%88%88%E6%A5%AD"
+    }
+  ],
   "bbox": [
     139.45515210893896,
     36.723569089270974,

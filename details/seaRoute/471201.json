@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "高速船 約12分、フェリー 約30分",
+  "wikipedia": [
+    {
+      "title": "津堅島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%A0%85%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.92299203932689,
     26.24422187342466,

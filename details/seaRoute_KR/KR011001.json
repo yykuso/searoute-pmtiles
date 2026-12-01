@@ -10,6 +10,16 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "송림블루오션（SONGLIM BLUE OCEAN）",
+  "wikipedia": [
+    {
+      "title": "済州島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%88%E5%B7%9E%E5%B3%B6"
+    },
+    {
+      "title": "楸子群島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A5%B8%E5%AD%90%E7%BE%A4%E5%B3%B6"
+    }
+  ],
   "bbox": [
     126.32819177470648,
     33.520280541290205,

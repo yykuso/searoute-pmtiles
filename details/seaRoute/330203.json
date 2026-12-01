@@ -14,6 +14,13 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "笠岡～飛島 約35～40分、笠岡～六島 約1時間",
+  "wikipedia": [
+    {
+      "title": "三洋汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B4%8B%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     133.50086365716686,
     34.303511042575266,

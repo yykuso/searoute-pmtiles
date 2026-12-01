@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "とびしま",
+  "durationInfo": "約1時間15分",
+  "wikipedia": [
+    {
+      "title": "飛島 (山形県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E5%B3%B6_(%E5%B1%B1%E5%BD%A2%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     139.54709389273341,
     38.9139196297607,

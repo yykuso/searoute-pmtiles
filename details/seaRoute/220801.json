@@ -8,6 +8,13 @@
   "url": "https://www.marinepark.jp/enjoy/information/",
   "freq": 3,
   "shipName": "アワシマ13号, アワシマ15号, アワシマ16号",
+  "durationInfo": "約3分",
+  "wikipedia": [
+    {
+      "title": "淡島 (沼津市)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B7%A1%E5%B3%B6_(%E6%B2%BC%E6%B4%A5%E5%B8%82)"
+    }
+  ],
   "bbox": [
     138.89012404536737,
     35.03275581062794,

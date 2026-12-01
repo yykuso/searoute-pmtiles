@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "へぐり",
+  "durationInfo": "柳井～平郡西 約1時間、柳井～平郡東 約1時間40分",
+  "wikipedia": [
+    {
+      "title": "平郡島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%83%A1%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.13329537669378,
     33.76185664058567,

@@ -11,6 +11,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "高松～女木島 約20分、高松～男木島 約40分",
+  "wikipedia": [
+    {
+      "title": "雌雄島海運",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9B%8C%E9%9B%84%E5%B3%B6%E6%B5%B7%E9%81%8B"
+    },
+    {
+      "title": "女木島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E6%9C%A8%E5%B3%B6"
+    },
+    {
+      "title": "男木島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E6%9C%A8%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.04973234234467,
     34.35290994539755,

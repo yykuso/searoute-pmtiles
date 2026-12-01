@@ -8,6 +8,20 @@
   ],
   "url": "https://www.town.ojika.lg.jp/soshiki/mirai/4/216.html",
   "freq": 3,
+  "wikipedia": [
+    {
+      "title": "六島 (長崎県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C)"
+    },
+    {
+      "title": "野崎島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%B4%8E%E5%B3%B6"
+    },
+    {
+      "title": "小値賀島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%A4%E8%B3%80%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.058378661845,
     33.15593460296853,

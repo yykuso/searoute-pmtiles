@@ -15,6 +15,16 @@
   "bike": 0,
   "bicycle": 0,
   "shipName": "セブンアイランド結, セブンアイランド愛, セブンアイランド友, セブンアイランド大漁",
+  "wikipedia": [
+    {
+      "title": "東海汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "伊豆大島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E5%A4%A7%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.38571370392953,
     34.79037883039846,

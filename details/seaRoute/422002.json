@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "福江～本窯 約25分、福江～伊福貴 約20～35分",
+  "wikipedia": [
+    {
+      "title": "木口汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%8F%A3%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "椛島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A4%9B%E5%B3%B6"
+    }
+  ],
   "bbox": [
     128.8504261471223,
     32.69657437703634,

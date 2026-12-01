@@ -8,6 +8,16 @@
   "url": "https://www.shikokuferry.com/18602",
   "info": "金土日祝 運航",
   "freq": 3,
+  "wikipedia": [
+    {
+      "title": "小豆島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6"
+    },
+    {
+      "title": "犬島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.08683376442764,
     34.490035677768574,

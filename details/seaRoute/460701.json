@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "鹿児島～種子島 約3時間40分、種子島～屋久島 約2時間（下りは種子島で停泊し鹿児島～宮之浦 約13時間、夜行）",
+  "wikipedia": [
+    {
+      "title": "種子島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%AD%90%E5%B3%B6"
+    },
+    {
+      "title": "屋久島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.51665079009328,
     30.430720589384126,

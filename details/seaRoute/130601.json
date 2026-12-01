@@ -8,6 +8,16 @@
   "url": "https://www.niijima.com/shoukai/access/nishiki/unkou.html",
   "freq": 3,
   "shipName": "にしき",
+  "wikipedia": [
+    {
+      "title": "新島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B3%B6"
+    },
+    {
+      "title": "式根島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BC%8F%E6%A0%B9%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.2149860521469,
     34.33378137530762,

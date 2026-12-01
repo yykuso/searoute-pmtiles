@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "AN QI 6 HAO（安麒6號）",
+  "wikipedia": [
+    {
+      "title": "南竿郷",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E7%AB%BF%E9%83%B7"
+    }
+  ],
   "bbox": [
     119.56824118956743,
     26.094821193547343,

@@ -12,6 +12,13 @@
   "bicycle": 1,
   "freqInfo": "1日1便",
   "shipName": "はまゆう, 星希",
+  "durationInfo": "下関発 約12時間15分、釜山発 約10時間45分（夜行）",
+  "wikipedia": [
+    {
+      "title": "関釜フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%87%9C%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     129.05111866879344,
     33.90420334866689,

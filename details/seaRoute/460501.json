@@ -12,6 +12,21 @@
   "car": 0,
   "bike": 0,
   "bicycle": 0,
+  "durationInfo": "鹿児島～種子島 約1時間35～40分、鹿児島～屋久島 約1時間50分～2時間（種子島経由は約2時間35分～2時間50分）、種子島～屋久島 約50～55分",
+  "wikipedia": [
+    {
+      "title": "種子屋久高速船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%AD%90%E5%B1%8B%E4%B9%85%E9%AB%98%E9%80%9F%E8%88%B9"
+    },
+    {
+      "title": "種子島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%AD%90%E5%B3%B6"
+    },
+    {
+      "title": "屋久島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.56415828964236,
     30.315224209503288,

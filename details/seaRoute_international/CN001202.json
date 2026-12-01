@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "AN QI 2 HAO（安麒2號）",
+  "wikipedia": [
+    {
+      "title": "北竿郷",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E7%AB%BF%E9%83%B7"
+    }
+  ],
   "bbox": [
     119.87285527871207,
     26.205352012060786,

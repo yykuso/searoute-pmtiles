@@ -2,13 +2,20 @@
   "businessName": "藤沢市観光センター",
   "routeName": "片瀬海岸～江の島",
   "portIds": [
-    "JP14013",
-    "JP14014"
+    "JP14014",
+    "JP14013"
   ],
   "url": "https://www.fujisawa-kanko.jp/access/bentenmaru.html",
   "info": "べんてん丸",
   "freq": 3,
   "shipName": "べんてん丸",
+  "durationInfo": "約6分",
+  "wikipedia": [
+    {
+      "title": "江の島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E3%81%AE%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.47460254848863,
     35.29995793876116,

@@ -14,6 +14,21 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "三原～佐木島（鷺） 約13分、三原～因島（土生） 約35～37分、三原～生名島（立石） 約40分",
+  "wikipedia": [
+    {
+      "title": "佐木島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%9C%A8%E5%B3%B6"
+    },
+    {
+      "title": "因島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%A0%E5%B3%B6"
+    },
+    {
+      "title": "生名島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%90%8D%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.08171862666947,
     34.27833416447441,

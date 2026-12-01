@@ -9,6 +9,12 @@
   "info": "季節運航",
   "note": "season",
   "freq": 1,
+  "wikipedia": [
+    {
+      "title": "千鳥観光汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%B3%A5%E8%A6%B3%E5%85%89%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     138.7882055039172,
     35.02117651234984,

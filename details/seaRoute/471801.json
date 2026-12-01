@@ -1,6 +1,6 @@
 {
   "businessName": "船浮海運",
-  "routeName": "西之表島（白浜）～西之表島（船浮）",
+  "routeName": "西表島（白浜）～西表島（船浮）",
   "portIds": [
     "JP47039",
     "JP47041"
@@ -8,6 +8,17 @@
   "url": "https://funaukikaiun.wixsite.com/top-jp",
   "freq": 3,
   "bicycle": 1,
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "船浮",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%B5%AE"
+    },
+    {
+      "title": "西表島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6"
+    }
+  ],
   "bbox": [
     123.7290821263874,
     24.336376479157792,

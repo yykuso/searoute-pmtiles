@@ -11,6 +11,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "いそかぜ 知夫里島～中ノ島 約18分、中ノ島～西ノ島 約7分、西ノ島～知夫里島 約17～27分、フェリーどうぜん 中ノ島～西ノ島 約15分、西ノ島～知夫里島 約31分",
+  "wikipedia": [
+    {
+      "title": "知夫里島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%A4%AB%E9%87%8C%E5%B3%B6"
+    },
+    {
+      "title": "西ノ島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%83%8E%E5%B3%B6"
+    },
+    {
+      "title": "中ノ島 (島根県)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E3%83%8E%E5%B3%B6_(%E5%B3%B6%E6%A0%B9%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     133.03993352008206,
     36.0248066387047,

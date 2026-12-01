@@ -10,6 +10,13 @@
   "url": "https://www.hakone-yuransen.jp/timetable/",
   "freq": 3,
   "shipName": "SORAKAZE, 大茶会",
+  "durationInfo": "箱根関所跡～元箱根 約10分、元箱根～箱根園 約15分、箱根園～湖尻 約15分、箱根関所跡～湖尻 約40分",
+  "wikipedia": [
+    {
+      "title": "芦ノ湖遊覧船",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E3%83%8E%E6%B9%96%E9%81%8A%E8%A6%A7%E8%88%B9"
+    }
+  ],
   "car": 0,
   "bike": 0,
   "bicycle": 0,

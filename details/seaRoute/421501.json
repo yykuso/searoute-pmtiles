@@ -11,6 +11,12 @@
   "url": "http://segawakisen.co.jp/segawajikokuhyo.html",
   "info": "日曜・祝日は佐世保～横瀬西のみ",
   "freq": 3,
+  "wikipedia": [
+    {
+      "title": "瀬川汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E5%B7%9D%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     129.7047344128425,
     33.049659313573784,

@@ -12,6 +12,16 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "すずかぜ",
+  "wikipedia": [
+    {
+      "title": "野々島 (宮城県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E3%80%85%E5%B3%B6_(%E5%AE%AE%E5%9F%8E%E7%9C%8C)"
+    },
+    {
+      "title": "桂島 (宮城県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E5%B3%B6_(%E5%AE%AE%E5%9F%8E%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     141.10277139401578,
     38.333279671176214,

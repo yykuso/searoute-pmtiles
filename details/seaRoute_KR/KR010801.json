@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "아리온제주（Arion Jeju）",
+  "wikipedia": [
+    {
+      "title": "済州島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%88%E5%B7%9E%E5%B3%B6"
+    }
+  ],
   "bbox": [
     126.53487957907025,
     33.52004441188572,

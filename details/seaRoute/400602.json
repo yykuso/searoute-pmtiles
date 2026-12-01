@@ -8,6 +8,17 @@
   ],
   "url": "https://www.city.kitakyushu.lg.jp/contents/924_10230.html",
   "freq": 3,
+  "durationInfo": "小倉～馬島 約25分、小倉～藍島 約40分",
+  "wikipedia": [
+    {
+      "title": "馬島 (福岡県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E5%B3%B6_(%E7%A6%8F%E5%B2%A1%E7%9C%8C)"
+    },
+    {
+      "title": "藍島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%97%8D%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.8183390626958,
     33.88842772459097,

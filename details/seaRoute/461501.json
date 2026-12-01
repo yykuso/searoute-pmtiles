@@ -10,6 +10,13 @@
   "car": 0,
   "bike": 0,
   "bicycle": 0,
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "獅子島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8D%85%E5%AD%90%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.226172087,
     32.19129859179218,

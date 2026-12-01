@@ -9,6 +9,17 @@
   "url": "https://www.biwakokisen.co.jp/cruise/chikubu/",
   "freq": 3,
   "shipName": "いんたーらーけん, リオグランデ, べんてん",
+  "durationInfo": "長浜～竹生島 約35分、今津～竹生島 約25～30分",
+  "wikipedia": [
+    {
+      "title": "琵琶湖汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "竹生島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%9F%E5%B3%B6"
+    }
+  ],
   "bbox": [
     136.03614661010985,
     35.36912793208347,

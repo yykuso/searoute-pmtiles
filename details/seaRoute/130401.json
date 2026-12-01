@@ -14,6 +14,21 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "くろしお丸",
+  "durationInfo": "約3時間",
+  "wikipedia": [
+    {
+      "title": "伊豆諸島開発",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E8%AB%B8%E5%B3%B6%E9%96%8B%E7%99%BA"
+    },
+    {
+      "title": "八丈島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%B8%88%E5%B3%B6"
+    },
+    {
+      "title": "青ヶ島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E3%83%B6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.7467890551997,
     32.44639490832958,

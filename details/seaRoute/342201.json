@@ -12,6 +12,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "高速船 約80～90分、フェリー 約2時間40分",
+  "wikipedia": [
+    {
+      "title": "瀬戸内海汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E6%B5%B7%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     132.45586300173923,
     33.889534940808694,

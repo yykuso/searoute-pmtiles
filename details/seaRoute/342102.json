@@ -10,6 +10,13 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "三角島 (広島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E5%B3%B6_%28%E5%BA%83%E5%B3%B6%E7%9C%8C%29"
+    }
+  ],
   "bbox": [
     132.81900175284866,
     34.187836107224875,

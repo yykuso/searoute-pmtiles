@@ -11,6 +11,13 @@
   "url": "http://www.oitasima.net/ohnyujima/access.html",
   "info": "マリンバス1",
   "freq": 3,
+  "durationInfo": "佐伯～片神 約15分",
+  "wikipedia": [
+    {
+      "title": "大入島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%85%A5%E5%B3%B6"
+    }
+  ],
   "bbox": [
     131.903097078748,
     32.97879976544692,

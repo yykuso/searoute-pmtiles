@@ -8,6 +8,17 @@
   ],
   "url": "https://setonaikaikisen.co.jp/kouro/highspeedship/",
   "freq": 3,
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "瀬戸内シーライン",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%B7%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%B3"
+    },
+    {
+      "title": "厳島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.32259900592334,
     34.303689024112536,

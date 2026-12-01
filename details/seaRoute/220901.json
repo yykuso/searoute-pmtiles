@@ -11,8 +11,9 @@
   "bike": 0,
   "bicycle": 0,
   "url": "https://hayamamarina.com/sea-taxi/",
-  "freqInfo": "1日3便",
+  "freqInfo": "1日3往復",
   "shipName": "FALCON",
+  "durationInfo": "約30分",
   "bbox": [
     139.48662753805277,
     35.281803132978965,

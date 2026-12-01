@@ -9,6 +9,17 @@
   "info": "冬季運休",
   "note": "season",
   "freq": 2,
+  "durationInfo": "約20分",
+  "wikipedia": [
+    {
+      "title": "オーミマリン",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%9F%E3%83%9E%E3%83%AA%E3%83%B3"
+    },
+    {
+      "title": "多景島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%99%AF%E5%B3%B6"
+    }
+  ],
   "bbox": [
     136.17836924931112,
     35.28277093565747,

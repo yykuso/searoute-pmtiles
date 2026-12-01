@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約5分",
+  "wikipedia": [
+    {
+      "title": "岩城島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9F%8E%E5%B3%B6"
+    },
+    {
+      "title": "生口島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%8F%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.1440440186997,
     34.27931615171148,

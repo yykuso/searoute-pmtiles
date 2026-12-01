@@ -1,6 +1,6 @@
 {
   "businessName": "塩竈市",
-  "routeName": "塩竈～柱島～野々島～寒風沢島～朴島",
+  "routeName": "塩竈～桂島～野々島～寒風沢島～朴島",
   "portIds": [
     "JP04013",
     "JP04011",
@@ -16,6 +16,29 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "うらと, しおね, しおじ",
+  "durationInfo": "塩竈～桂島 約18分、塩竈～野々島 約22～25分、塩竈～寒風沢島 約35～37分、塩竈～朴島 約40～45分",
+  "wikipedia": [
+    {
+      "title": "浦戸諸島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E6%88%B8%E8%AB%B8%E5%B3%B6"
+    },
+    {
+      "title": "桂島 (宮城県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E5%B3%B6_(%E5%AE%AE%E5%9F%8E%E7%9C%8C)"
+    },
+    {
+      "title": "野々島 (宮城県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E3%80%85%E5%B3%B6_(%E5%AE%AE%E5%9F%8E%E7%9C%8C)"
+    },
+    {
+      "title": "寒風沢島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E9%A2%A8%E6%B2%A2%E5%B3%B6"
+    },
+    {
+      "title": "朴島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%B4%E5%B3%B6"
+    }
+  ],
   "bbox": [
     141.03031912993583,
     38.3198374860028,

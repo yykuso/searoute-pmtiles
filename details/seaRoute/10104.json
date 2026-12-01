@@ -9,6 +9,12 @@
   "info": "運航休止",
   "note": "suspend",
   "freq": 1,
+  "wikipedia": [
+    {
+      "title": "奥尻島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%B0%BB%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.51724555846243,
     42.175223361763656,

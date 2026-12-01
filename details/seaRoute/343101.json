@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "宮島松大汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B3%B6%E6%9D%BE%E5%A4%A7%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "厳島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.30637024462519,
     34.30299723424897,
