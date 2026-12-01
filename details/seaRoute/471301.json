@@ -13,6 +13,16 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "フェリーたらまⅢ",
+  "wikipedia": [
+    {
+      "title": "多良間海運",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%89%AF%E9%96%93%E6%B5%B7%E9%81%8B"
+    },
+    {
+      "title": "多良間島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%89%AF%E9%96%93%E5%B3%B6"
+    }
+  ],
   "bbox": [
     124.72138405567323,
     24.63729964050865,

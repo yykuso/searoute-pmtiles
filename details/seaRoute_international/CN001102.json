@@ -10,6 +10,12 @@
   "note": "suspend",
   "freq": 1,
   "shipName": "HAI XIA HAO（海峽號）",
+  "wikipedia": [
+    {
+      "title": "平潭島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%BD%AD%E5%B3%B6"
+    }
+  ],
   "bbox": [
     119.82661718770082,
     24.261224814391653,

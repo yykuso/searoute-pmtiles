@@ -9,6 +9,13 @@
   "info": "加唐島航路",
   "freq": 3,
   "shipName": "かから丸",
+  "durationInfo": "約17分",
+  "wikipedia": [
+    {
+      "title": "加唐島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%94%90%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.8593089363651,
     33.54137554993632,

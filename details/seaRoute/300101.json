@@ -11,6 +11,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "フェリーあい, フェリーかつらぎ",
+  "durationInfo": "約2時間5～15分",
+  "wikipedia": [
+    {
+      "title": "南海フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B5%B7%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     134.583449158,
     34.04890577244358,

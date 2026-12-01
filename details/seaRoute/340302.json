@@ -13,6 +13,13 @@
   "car": 0,
   "bike": 0,
   "bicycle": 0,
+  "durationInfo": "尾道～鞆の浦 約55～60分",
+  "wikipedia": [
+    {
+      "title": "瀬戸内クルージング",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0"
+    }
+  ],
   "bbox": [
     133.19331776917988,
     34.36103157751366,

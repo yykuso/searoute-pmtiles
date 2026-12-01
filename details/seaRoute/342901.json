@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約20分",
+  "wikipedia": [
+    {
+      "title": "似島汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%BC%E5%B3%B6%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "似島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%BC%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.42996644196052,
     34.31325786068155,

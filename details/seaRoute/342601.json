@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約12分",
+  "wikipedia": [
+    {
+      "title": "江田島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E7%94%B0%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.48306792139903,
     34.288358098981725,

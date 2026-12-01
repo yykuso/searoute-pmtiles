@@ -7,6 +7,17 @@
   ],
   "url": "https://aneikankou.co.jp/timetable",
   "freq": 2,
+  "durationInfo": "大型高速船 約80～90分、小型高速船 約60～70分",
+  "wikipedia": [
+    {
+      "title": "安栄観光",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%A0%84%E8%A6%B3%E5%85%89"
+    },
+    {
+      "title": "波照間島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B3%A2%E7%85%A7%E9%96%93%E5%B3%B6"
+    }
+  ],
   "bbox": [
     123.76549819281833,
     24.067071752470675,

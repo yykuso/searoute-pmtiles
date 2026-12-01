@@ -10,6 +10,13 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "約45分",
+  "wikipedia": [
+    {
+      "title": "苓北観光汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%93%E5%8C%97%E8%A6%B3%E5%85%89%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     129.9147076746117,
     32.522969683189004,

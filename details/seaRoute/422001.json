@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "福江～田の浦 約20分（フェリーの便は約35分）",
+  "wikipedia": [
+    {
+      "title": "木口汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%8F%A3%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "久賀島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E8%B3%80%E5%B3%B6"
+    }
+  ],
   "bbox": [
     128.82567291033752,
     32.6968584928169,

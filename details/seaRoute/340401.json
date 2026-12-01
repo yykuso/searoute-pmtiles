@@ -14,6 +14,16 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "wikipedia": [
+    {
+      "title": "百島 (広島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E5%B3%B6_(%E5%BA%83%E5%B3%B6%E7%9C%8C)"
+    },
+    {
+      "title": "向島 (広島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%91%E5%B3%B6_(%E5%BA%83%E5%B3%B6%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     133.19291620810304,
     34.38009340479016,

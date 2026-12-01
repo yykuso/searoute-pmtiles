@@ -10,6 +10,13 @@
   "freq": 2,
   "freqInfo": "1日1～2往復",
   "shipName": "つむぎ",
+  "durationInfo": "那覇～久米島 約1時間32分（12～3月は約1時間50分）、本部～那覇 約1時間5分",
+  "wikipedia": [
+    {
+      "title": "久米島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%B1%B3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     126.75216810448822,
     26.209779144449424,

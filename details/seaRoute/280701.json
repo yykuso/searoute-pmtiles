@@ -12,6 +12,13 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "はるか, ぼうぜ２, クイーンぼうぜ",
+  "durationInfo": "姫路～坊勢島（直行） 約32分、姫路～坊勢島（男鹿島経由） 約35分",
+  "wikipedia": [
+    {
+      "title": "坊勢島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E5%8B%A2%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.51046021355188,
     34.65328622559689,

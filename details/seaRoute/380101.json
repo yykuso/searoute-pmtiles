@@ -11,6 +11,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "おれんじ えひめ, おれんじ おおさか",
+  "durationInfo": "約8時間（夜行）",
+  "wikipedia": [
+    {
+      "title": "四国開発フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E9%96%8B%E7%99%BA%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     133.1174726604704,
     33.92933755951063,

@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約55分",
+  "wikipedia": [
+    {
+      "title": "熊本フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     130.37294521032024,
     32.755768844267436,

@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "はやぶさⅢ, はやぶさⅡ, はやぶさ, あさかぜ21",
+  "durationInfo": "約3時間50分～4時間",
+  "wikipedia": [
+    {
+      "title": "青函フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%87%BD%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     140.6498546124995,
     40.8444830278156,

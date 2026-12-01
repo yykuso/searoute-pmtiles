@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約55分",
+  "wikipedia": [
+    {
+      "title": "伊是名村",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%98%AF%E5%90%8D%E6%9D%91"
+    },
+    {
+      "title": "伊是名島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%98%AF%E5%90%8D%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.95249100016424,
     26.67615032195135,

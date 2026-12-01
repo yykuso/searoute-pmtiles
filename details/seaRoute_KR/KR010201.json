@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "ULLEUNG SUNFLOWER CRUISE",
+  "wikipedia": [
+    {
+      "title": "鬱陵島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AC%B1%E9%99%B5%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.45148354363243,
     36.66798991850742,

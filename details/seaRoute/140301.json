@@ -10,6 +10,13 @@
   "info": "城ヶ島渡船",
   "freq": 3,
   "shipName": "さんしろ",
+  "durationInfo": "約5分",
+  "wikipedia": [
+    {
+      "title": "城ヶ島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E3%83%B6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.61296173918316,
     35.13667783604763,

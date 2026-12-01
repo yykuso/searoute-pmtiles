@@ -7,7 +7,14 @@
   ],
   "url": "https://hoverdrive.jp/ja/",
   "freq": 3,
-  "freqInfo": "1日4往復",
+  "freqInfo": "1日5～6往復",
+  "durationInfo": "約40分",
+  "wikipedia": [
+    {
+      "title": "大分第一ホーバードライブ",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%AC%AC%E4%B8%80%E3%83%9B%E3%83%BC%E3%83%90%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96"
+    }
+  ],
   "bbox": [
     131.58685176530201,
     33.24898050602246,

@@ -13,6 +13,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "とりで号, とりで3号",
+  "durationInfo": "一周 約50分",
+  "wikipedia": [
+    {
+      "title": "小堀の渡し",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%A0%80%E3%81%AE%E6%B8%A1%E3%81%97"
+    }
+  ],
   "bbox": [
     140.06002302330754,
     35.882949787098525,

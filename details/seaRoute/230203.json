@@ -11,6 +11,17 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "しまゆり",
+  "durationInfo": "約20分",
+  "wikipedia": [
+    {
+      "title": "名鉄海上観光船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E6%B5%B7%E4%B8%8A%E8%A6%B3%E5%85%89%E8%88%B9"
+    },
+    {
+      "title": "日間賀島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%96%93%E8%B3%80%E5%B3%B6"
+    }
+  ],
   "bbox": [
     136.97200031285576,
     34.69799385426316,

@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "おれんじホープ",
+  "durationInfo": "新居浜発 約7時間20分、神戸発 約7時間（夜行）",
+  "wikipedia": [
+    {
+      "title": "四国開発フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E9%96%8B%E7%99%BA%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     133.3328877339876,
     33.98728978819274,

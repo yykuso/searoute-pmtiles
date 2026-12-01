@@ -10,6 +10,17 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "約35分",
+  "wikipedia": [
+    {
+      "title": "福岡市営渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%96%B6%E6%B8%A1%E8%88%B9"
+    },
+    {
+      "title": "玄界島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8E%84%E7%95%8C%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.23474182818003,
     33.60423849509982,

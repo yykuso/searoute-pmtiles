@@ -12,6 +12,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "泊～南大東島 約15時間、南大東島～北大東島 約1時間、北大東島～泊 約15時間30分（夜行）",
+  "wikipedia": [
+    {
+      "title": "大東海運",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%B1%E6%B5%B7%E9%81%8B"
+    },
+    {
+      "title": "南大東島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%A4%A7%E6%9D%B1%E5%B3%B6"
+    },
+    {
+      "title": "北大東島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%A4%A7%E6%9D%B1%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.5917220753994,
     25.842022343821373,

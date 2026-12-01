@@ -8,6 +8,13 @@
   "url": "https://www.city.kure.lg.jp/soshiki/28/kouro-nasake.html",
   "info": "平日・土曜運航",
   "freq": 2,
+  "durationInfo": "約25分",
+  "wikipedia": [
+    {
+      "title": "情島 (広島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%83%85%E5%B3%B6_%28%E5%BA%83%E5%B3%B6%E7%9C%8C%29"
+    }
+  ],
   "bbox": [
     132.56766865867897,
     34.15895909848429,

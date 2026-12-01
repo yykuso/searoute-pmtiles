@@ -10,6 +10,17 @@
   "freq": 2,
   "freqInfo": "1日2往復",
   "shipName": "산타모니카호（Santa Monica）",
+  "durationInfo": "珍島～楸子 約45分、楸子～済州 約50分、珍島～済州 約2時間",
+  "wikipedia": [
+    {
+      "title": "済州島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%88%E5%B7%9E%E5%B3%B6"
+    },
+    {
+      "title": "楸子群島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A5%B8%E5%AD%90%E7%BE%A4%E5%B3%B6"
+    }
+  ],
   "bbox": [
     126.11703675940888,
     33.51994758165646,

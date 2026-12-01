@@ -9,6 +9,13 @@
   "info": "浦賀の渡船",
   "freq": 3,
   "shipName": "愛宕丸",
+  "durationInfo": "約3分",
+  "wikipedia": [
+    {
+      "title": "浦賀の渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E8%B3%80%E3%81%AE%E6%B8%A1%E8%88%B9"
+    }
+  ],
   "bbox": [
     139.71938580926258,
     35.241444485363445,

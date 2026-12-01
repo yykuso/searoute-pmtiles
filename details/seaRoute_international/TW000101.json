@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "JI SHUN NO10（吉順10號）",
+  "wikipedia": [
+    {
+      "title": "南竿郷",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E7%AB%BF%E9%83%B7"
+    }
+  ],
   "bbox": [
     119.56870201065854,
     26.093794722775275,

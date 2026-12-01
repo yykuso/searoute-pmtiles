@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約3時間30分",
+  "wikipedia": [
+    {
+      "title": "コスモライン (鹿児島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%83%A2%E3%83%A9%E3%82%A4%E3%83%B3%20(%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C)"
+    },
+    {
+      "title": "種子島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%AD%90%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.56669827587297,
     30.728240253944293,

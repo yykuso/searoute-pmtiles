@@ -10,6 +10,12 @@
   "info": "運休中",
   "note": "suspend",
   "freq": 2,
+  "wikipedia": [
+    {
+      "title": "大久野島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B9%85%E9%87%8E%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.99555720413946,
     34.30385283603696,

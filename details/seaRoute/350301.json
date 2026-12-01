@@ -5,8 +5,15 @@
     "JP35021",
     "JP38055"
   ],
-  "url": "https://www.suonada.co.jp/c_timetable.html",
+  "url": "https://boyoferry.co.jp/c_timetable.html",
   "freq": 3,
+  "durationInfo": "約2時間30分",
+  "wikipedia": [
+    {
+      "title": "防予フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%B2%E4%BA%88%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     132.1324908820506,
     33.8657480764804,

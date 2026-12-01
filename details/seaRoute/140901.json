@@ -9,6 +9,13 @@
   "url": "https://www.hakonenavi.jp/hakone-kankosen/",
   "freq": 3,
   "shipName": "クイーン芦ノ湖, ロワイヤルⅡ, ビクトリー",
+  "durationInfo": "桃源台～箱根町・元箱根 約25～40分",
+  "wikipedia": [
+    {
+      "title": "箱根海賊船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E6%B5%B7%E8%B3%8A%E8%88%B9"
+    }
+  ],
   "car": 0,
   "bike": 0,
   "bicycle": 1,

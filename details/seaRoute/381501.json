@@ -11,6 +11,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "松山～呉 高速船 約1時間5分、フェリー 約2時間、松山～広島 高速船 約1時間20分、フェリー 約2時間30分",
+  "wikipedia": [
+    {
+      "title": "石崎汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B4%8E%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     132.45574765536557,
     33.88954323911278,

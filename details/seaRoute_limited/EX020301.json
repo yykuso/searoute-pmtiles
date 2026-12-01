@@ -9,6 +9,16 @@
   "url": "https://okcruise.co.jp/",
   "info": "土日祝 運航",
   "freq": 2,
+  "wikipedia": [
+    {
+      "title": "犬島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B3%B6"
+    },
+    {
+      "title": "豊島 (香川県)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B3%B6_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     133.93041991135252,
     34.489922911900024,

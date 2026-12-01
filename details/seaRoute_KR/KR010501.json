@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "엘도라도 익스프레스호",
+  "wikipedia": [
+    {
+      "title": "鬱陵島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AC%B1%E9%99%B5%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.378687769874,
     36.04484553918888,

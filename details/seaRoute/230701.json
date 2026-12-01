@@ -9,6 +9,13 @@
   "info": "季節運航",
   "note": "season",
   "freq": 2,
+  "durationInfo": "約5～10分",
+  "wikipedia": [
+    {
+      "title": "梶島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     137.090928541193,
     34.769545469981125,

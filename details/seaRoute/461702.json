@@ -12,6 +12,21 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "古仁屋～請島（請阿室）約45分、古仁屋～与路島 約1時間40分（直行の1便は約1時間）",
+  "wikipedia": [
+    {
+      "title": "瀬戸内町",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E7%94%BA"
+    },
+    {
+      "title": "請島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8B%E5%B3%B6"
+    },
+    {
+      "title": "与路島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E8%B7%AF%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.16649012018325,
     28.03167354535475,

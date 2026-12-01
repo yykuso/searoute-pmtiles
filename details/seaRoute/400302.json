@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約1時間40～45分",
+  "wikipedia": [
+    {
+      "title": "九州郵船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E9%83%B5%E8%88%B9"
+    },
+    {
+      "title": "壱岐島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.75226949216028,
     33.468776788688224,

@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "柳井～伊保田 約1時間10分、伊保田～三津浜 約1時間15分、柳井～三津浜 約2時間30分",
+  "wikipedia": [
+    {
+      "title": "周防大島 松山フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E9%98%B2%E5%A4%A7%E5%B3%B6_%E6%9D%BE%E5%B1%B1%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "屋代島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%BB%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.13239276719523,
     33.86474917052242,

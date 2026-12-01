@@ -9,6 +9,13 @@
   ],
   "url": "http://www.seiunkisen.co.jp/unkouannai.html",
   "freq": 3,
+  "durationInfo": "高速船 約45～65分（寄港地による）、普通船 約2時間10分",
+  "wikipedia": [
+    {
+      "title": "日振島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%8C%AF%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.26789770740368,
     33.1522797328,

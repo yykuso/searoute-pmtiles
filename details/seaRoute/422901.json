@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "島原鉄道",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%8E%9F%E9%89%84%E9%81%93"
+    }
+  ],
   "bbox": [
     130.1868725552363,
     32.54601379252366,

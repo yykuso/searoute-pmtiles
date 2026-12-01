@@ -10,6 +10,17 @@
   "car": 0,
   "bike": 0,
   "bicycle": 0,
+  "durationInfo": "約20分",
+  "wikipedia": [
+    {
+      "title": "四国汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "直島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.95508721678303,
     34.46196856841244,

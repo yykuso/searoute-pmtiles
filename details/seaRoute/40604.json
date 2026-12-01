@@ -12,6 +12,16 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "第一うしお丸",
+  "wikipedia": [
+    {
+      "title": "寒風沢島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E9%A2%A8%E6%B2%A2%E5%B3%B6"
+    },
+    {
+      "title": "朴島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%B4%E5%B3%B6"
+    }
+  ],
   "bbox": [
     141.11799839098452,
     38.338537586263136,

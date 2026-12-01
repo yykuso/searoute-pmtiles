@@ -2,7 +2,7 @@
   "businessName": "江崎海陸運送",
   "routeName": "瀬戸～松島（吉原）",
   "portIds": [
-    "JP42069",
+    "JP42142",
     "JP42070"
   ],
   "url": "https://www.ezakikaiun.com/",
@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約17分",
+  "wikipedia": [
+    {
+      "title": "江崎海陸運送",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B4%8E%E6%B5%B7%E9%99%B8%E9%81%8B%E9%80%81"
+    },
+    {
+      "title": "松島 (長崎県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     129.60374031028908,
     32.93944044082005,

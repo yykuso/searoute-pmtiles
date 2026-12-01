@@ -11,6 +11,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "かなや丸, しらはま丸",
+  "durationInfo": "約40分",
+  "wikipedia": [
+    {
+      "title": "東京湾フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B9%BE%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     139.71521843864357,
     35.16945020072195,

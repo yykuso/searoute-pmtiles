@@ -5,13 +5,14 @@
     "KR00001",
     "JP42001"
   ],
-  "url": "https://www.thenina.co.kr/html/?pcode=27",
+  "url": "https://www.thestarline.co.kr/html?pcode=27",
   "freq": 2,
   "car": 0,
   "bike": 0,
   "bicycle": 1,
   "freqInfo": "1日1～2往復",
   "shipName": "NOVA",
+  "durationInfo": "約1時間10分～1時間30分",
   "bbox": [
     129.04922943891984,
     34.649313329142856,

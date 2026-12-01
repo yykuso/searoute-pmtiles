@@ -9,6 +9,17 @@
   ],
   "url": "https://www.city.sukumo.kochi.jp/docs-05/p0325.html",
   "freq": 2,
+  "durationInfo": "片島～沖の島（母島） 約50分、片島～鵜来島 約1時間35分",
+  "wikipedia": [
+    {
+      "title": "鵜来島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B5%9C%E6%9D%A5%E5%B3%B6"
+    },
+    {
+      "title": "沖の島 (高知県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E3%81%AE%E5%B3%B6_(%E9%AB%98%E7%9F%A5%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     132.49462925989235,
     32.71460809907124,

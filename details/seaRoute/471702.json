@@ -7,6 +7,17 @@
   ],
   "url": "https://aneikankou.co.jp/timetable",
   "freq": 3,
+  "durationInfo": "約25～30分",
+  "wikipedia": [
+    {
+      "title": "安栄観光",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%A0%84%E8%A6%B3%E5%85%89"
+    },
+    {
+      "title": "黒島 (沖縄県竹富町)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%B3%B6_(%E6%B2%96%E7%B8%84%E7%9C%8C%E7%AB%B9%E5%AF%8C%E7%94%BA)"
+    }
+  ],
   "bbox": [
     124.0001587363344,
     24.25406303489939,

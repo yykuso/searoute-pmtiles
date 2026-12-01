@@ -980,7 +980,8 @@
     "placeId": "izumiotsu-osaka",
     "name": "泉大津",
     "kind": "town",
-    "region": "27"
+    "region": "27",
+    "page": true
   },
   {
     "placeId": "izumisano-osaka",
@@ -2567,8 +2568,8 @@
   },
   {
     "placeId": "sakishima-osaka",
-    "name": "咲洲",
-    "kind": "island",
+    "name": "大阪南港",
+    "kind": "town",
     "region": "27"
   },
   {
@@ -3016,7 +3017,7 @@
   },
   {
     "placeId": "tamano-okayama",
-    "name": "玉野",
+    "name": "宇野",
     "kind": "town",
     "region": "33",
     "page": true

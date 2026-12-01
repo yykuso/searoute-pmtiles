@@ -5,11 +5,22 @@
     "JP47001",
     "JP47004"
   ],
-  "url": "https://www.vill.iheya.okinawa.jp/",
+  "url": "https://www.vill.iheya.okinawa.jp/soshiki/9/1144.html",
   "freq": 2,
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約80分",
+  "wikipedia": [
+    {
+      "title": "伊平屋村",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%B9%B3%E5%B1%8B%E6%9D%91"
+    },
+    {
+      "title": "伊平屋島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%B9%B3%E5%B1%8B%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.96874003477592,
     26.67666488219312,

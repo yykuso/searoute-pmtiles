@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日1～2往復",
   "shipName": "JIN XING NO6（金星6號）",
+  "wikipedia": [
+    {
+      "title": "金門県",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E9%96%80%E7%9C%8C"
+    }
+  ],
   "bbox": [
     118.19029874068984,
     24.417007510403835,

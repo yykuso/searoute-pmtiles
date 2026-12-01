@@ -9,6 +9,17 @@
   "info": "季節運航",
   "note": "season",
   "freq": 2,
+  "durationInfo": "彦根発 約1時間15分、海津大崎発 約1時間",
+  "wikipedia": [
+    {
+      "title": "オーミマリン",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%9F%E3%83%9E%E3%83%AA%E3%83%B3"
+    },
+    {
+      "title": "海津大崎",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E6%B4%A5%E5%A4%A7%E5%B4%8E"
+    }
+  ],
   "bbox": [
     136.08534406242447,
     35.28305033397135,

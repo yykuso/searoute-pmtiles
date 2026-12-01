@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "竹原～垂水 約20～25分、竹原～白水 約25～30分",
+  "wikipedia": [
+    {
+      "title": "山陽商船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%BD%E5%95%86%E8%88%B9"
+    },
+    {
+      "title": "大崎上島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E4%B8%8A%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.91343787821432,
     34.26989665486508,

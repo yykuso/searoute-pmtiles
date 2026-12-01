@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約2時間50分",
+  "wikipedia": [
+    {
+      "title": "宇和島運輸",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E9%81%8B%E8%BC%B8"
+    }
+  ],
   "bbox": [
     131.50368056905637,
     33.29791918038001,

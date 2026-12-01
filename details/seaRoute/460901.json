@@ -11,6 +11,25 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "宮之浦～島間 約1時間5分、宮之浦～口永良部島 約1時間40分",
+  "wikipedia": [
+    {
+      "title": "屋久島町",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6%E7%94%BA"
+    },
+    {
+      "title": "口永良部島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E6%B0%B8%E8%89%AF%E9%83%A8%E5%B3%B6"
+    },
+    {
+      "title": "屋久島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6"
+    },
+    {
+      "title": "種子島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%AD%90%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.18629931379974,
     30.406535717728737,

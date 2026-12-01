@@ -8,7 +8,9 @@
   ],
   "url": "https://reservedcruise.com/yokohama-cruise/teikibin/",
   "freq": 1,
+  "freqInfo": "日曜のみ・月2回程度",
   "shipName": "Jet sailor",
+  "durationInfo": "約90分",
   "bbox": [
     139.63846181768582,
     35.45788329255554,

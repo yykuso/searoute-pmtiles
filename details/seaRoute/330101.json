@@ -10,6 +10,17 @@
   ],
   "url": "https://taiseikisen.com/service/",
   "freq": 3,
+  "durationInfo": "日生～鴻島 約15～25分、日生～大多府 約25～45分、大多府～頭島 約10分",
+  "wikipedia": [
+    {
+      "title": "大多府島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A4%9A%E5%BA%9C%E5%B3%B6"
+    },
+    {
+      "title": "鴻島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B4%BB%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.2645527027868,
     34.68439438734192,

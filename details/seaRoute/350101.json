@@ -7,6 +7,13 @@
   ],
   "url": "https://www.suonada.co.jp/c_timetable.html",
   "freq": 3,
+  "durationInfo": "約2時間",
+  "wikipedia": [
+    {
+      "title": "スオーナダフェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%80%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     131.56569592366853,
     33.67827430203604,

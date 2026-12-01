@@ -8,8 +8,19 @@
   "url": "https://www.vill.zamami.okinawa.jp/ship/",
   "info": "予約制",
   "freq": 2,
-  "freqInfo": "1日2往復",
+  "freqInfo": "不定期（予約制）",
   "shipName": "みつしま",
+  "durationInfo": "約35分（座間味港～阿波連港）",
+  "wikipedia": [
+    {
+      "title": "座間味島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E9%96%93%E5%91%B3%E5%B3%B6"
+    },
+    {
+      "title": "渡嘉敷島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E5%98%89%E6%95%B7%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.28538736124062,
     26.166035698847264,

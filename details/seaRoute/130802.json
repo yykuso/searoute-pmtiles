@@ -12,6 +12,12 @@
   "info": "休止中, 不定期運航",
   "note": "suspend",
   "freq": 1,
+  "wikipedia": [
+    {
+      "title": "東京水辺ライン",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B0%B4%E8%BE%BA%E3%83%A9%E3%82%A4%E3%83%B3"
+    }
+  ],
   "bbox": [
     139.69768819325185,
     35.61738403863141,

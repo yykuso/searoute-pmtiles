@@ -8,6 +8,13 @@
   "url": "https://sarushima.jp/information/#timetable",
   "freq": 3,
   "shipName": "NEW KUROFUNE, Sea Friend 8, Sea Friend ZERO",
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "猿島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.67457537275916,
     35.284485359659335,

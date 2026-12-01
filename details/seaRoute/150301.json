@@ -11,6 +11,16 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "フェリーニューあわしま, awaline きらら",
+  "wikipedia": [
+    {
+      "title": "粟島汽船 (新潟県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B2%9F%E5%B3%B6%E6%B1%BD%E8%88%B9_%28%E6%96%B0%E6%BD%9F%E7%9C%8C%29"
+    },
+    {
+      "title": "粟島 (新潟県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B2%9F%E5%B3%B6_%28%E6%96%B0%E6%BD%9F%E7%9C%8C%29"
+    }
+  ],
   "bbox": [
     139.25519945135176,
     38.18186001156648,

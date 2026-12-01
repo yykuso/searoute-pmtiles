@@ -8,6 +8,13 @@
   "url": "https://s-leading.co.jp/kanko_noshima",
   "info": "土休日運航",
   "freq": 2,
+  "durationInfo": "一周 約75分",
+  "wikipedia": [
+    {
+      "title": "能島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.07911078118366,
     34.17014720604531,

@@ -11,6 +11,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約35～45分（飯盛寄港の便は約45分）",
+  "wikipedia": [
+    {
+      "title": "度島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BA%A6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.51675205090797,
     33.37106910936456,

@@ -10,6 +10,17 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "durationInfo": "約65分",
+  "wikipedia": [
+    {
+      "title": "福岡市営渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%96%B6%E6%B8%A1%E8%88%B9"
+    },
+    {
+      "title": "小呂島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%91%82%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.03475996303118,
     33.5974102933,

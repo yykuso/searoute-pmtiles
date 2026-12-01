@@ -12,6 +12,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "宇野～小豆島（土庄） フェリー 約1時間29分、旅客船 約1時間（宇野～豊島 フェリー 約40分、旅客船 約25分）",
+  "wikipedia": [
+    {
+      "title": "小豆島豊島フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6%E8%B1%8A%E5%B3%B6%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "豊島 (香川県)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B3%B6_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+    },
+    {
+      "title": "小豆島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.95509265474183,
     34.47482942281852,

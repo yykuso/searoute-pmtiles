@@ -10,6 +10,12 @@
   "note": "season",
   "freq": 1,
   "shipName": "男体, けごん",
+  "wikipedia": [
+    {
+      "title": "東武興業",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%AD%A6%E8%88%88%E6%A5%AD"
+    }
+  ],
   "bbox": [
     139.42285624760495,
     36.747583202465705,

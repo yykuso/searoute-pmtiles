@@ -8,6 +8,17 @@
   ],
   "url": "https://www.city.sasebo.lg.jp/benrimap/shisetsu/sonota/270.html",
   "freq": 3,
+  "durationInfo": "神浦～寺島 約9分、神浦～柳 約17分（寺島経由は約35分）",
+  "wikipedia": [
+    {
+      "title": "宇久島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%B9%85%E5%B3%B6"
+    },
+    {
+      "title": "小値賀島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%A4%E8%B3%80%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.0567909232936,
     33.21069844329809,

@@ -13,6 +13,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "フェリーたいしゅう",
+  "durationInfo": "厳原→博多 約4時間、博多→厳原 約4時間20分",
+  "wikipedia": [
+    {
+      "title": "対馬",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E9%A6%AC"
+    }
+  ],
   "bbox": [
     129.29523308091683,
     33.60942162778913,

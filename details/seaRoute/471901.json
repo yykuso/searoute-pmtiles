@@ -9,6 +9,13 @@
   "info": "予約制",
   "freq": 2,
   "freqInfo": "1日1～3往復",
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "慶伊瀬島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E4%BC%8A%E7%80%AC%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.54373470240165,
     26.217647891311664,

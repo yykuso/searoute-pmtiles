@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "いしかり, きそ, きたかみ",
+  "durationInfo": "名古屋～仙台 約21時間40分、仙台～苫小牧 約15時間20分、名古屋～苫小牧 約40時間",
+  "wikipedia": [
+    {
+      "title": "太平洋フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E6%B4%8B%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     136.77789468662564,
     34.461838663457165,

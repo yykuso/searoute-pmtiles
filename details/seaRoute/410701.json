@@ -9,6 +9,13 @@
   "info": "向島航路",
   "freq": 3,
   "shipName": "むくしま",
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "向島 (佐賀県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%91%E5%B3%B6_(%E4%BD%90%E8%B3%80%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     129.7767733623939,
     33.446325270287275,

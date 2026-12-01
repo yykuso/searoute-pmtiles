@@ -12,6 +12,21 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "ははじま丸",
+  "durationInfo": "約2時間",
+  "wikipedia": [
+    {
+      "title": "伊豆諸島開発",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E8%AB%B8%E5%B3%B6%E9%96%8B%E7%99%BA"
+    },
+    {
+      "title": "父島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%88%B6%E5%B3%B6"
+    },
+    {
+      "title": "母島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E5%B3%B6"
+    }
+  ],
   "bbox": [
     142.083525628424,
     26.6290512420833,

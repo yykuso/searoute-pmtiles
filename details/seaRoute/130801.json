@@ -12,6 +12,12 @@
   ],
   "url": "https://www.tokyo-park.or.jp/water/waterbus/#a02",
   "freq": 1,
+  "wikipedia": [
+    {
+      "title": "東京水辺ライン",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B0%B4%E8%BE%BA%E3%83%A9%E3%82%A4%E3%83%B3"
+    }
+  ],
   "info": "水～日曜日",
   "bbox": [
     139.76286770935636,

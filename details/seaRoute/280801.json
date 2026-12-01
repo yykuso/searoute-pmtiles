@@ -9,6 +9,16 @@
   "info": "休止中, いえしま自然体験センター",
   "note": "suspend",
   "freq": 3,
+  "wikipedia": [
+    {
+      "title": "西島 (兵庫県)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B3%B6_(%E5%85%B5%E5%BA%AB%E7%9C%8C)"
+    },
+    {
+      "title": "坊勢島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E5%8B%A2%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.49425437112328,
     34.65303262753173,

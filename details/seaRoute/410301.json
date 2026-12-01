@@ -9,6 +9,13 @@
   "info": "小川島航路",
   "freq": 3,
   "shipName": "そよかぜ",
+  "durationInfo": "約20分",
+  "wikipedia": [
+    {
+      "title": "小川島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B7%9D%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.88899280958205,
     33.53928691919817,

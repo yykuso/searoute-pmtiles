@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約70分",
+  "wikipedia": [
+    {
+      "title": "四国フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "小豆島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.98611731123523,
     34.48996686102546,

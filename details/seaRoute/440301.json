@@ -8,6 +8,13 @@
   "url": "https://www.city.tsukumi.oita.jp/soshiki/10/21233.html",
   "freq": 3,
   "shipName": "マリンスター, ニューやま2号",
+  "durationInfo": "約25分",
+  "wikipedia": [
+    {
+      "title": "保戸島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E6%88%B8%E5%B3%B6"
+    }
+  ],
   "bbox": [
     131.86325766246654,
     33.077338009685235,

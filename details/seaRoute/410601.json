@@ -10,6 +10,12 @@
   "info": "馬渡島航路",
   "freq": 3,
   "shipName": "ゆうしょう",
+  "wikipedia": [
+    {
+      "title": "馬渡島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E6%B8%A1%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.76466553283396,
     33.532755804033165,

@@ -8,6 +8,16 @@
   "url": "https://fukuyamakaiun.ti-da.net/",
   "freq": 1,
   "shipName": "フェリーよなくに",
+  "wikipedia": [
+    {
+      "title": "福山海運",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E6%B5%B7%E9%81%8B"
+    },
+    {
+      "title": "与那国島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E9%82%A3%E5%9B%BD%E5%B3%B6"
+    }
+  ],
   "bbox": [
     122.93537502820153,
     24.333002825551233,

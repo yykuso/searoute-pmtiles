@@ -8,6 +8,13 @@
   "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000011253.html",
   "info": "千歳渡船場",
   "freq": 3,
+  "durationInfo": "約1～5分",
+  "wikipedia": [
+    {
+      "title": "大阪市の公営渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E3%81%AE%E5%85%AC%E5%96%B6%E6%B8%A1%E8%88%B9"
+    }
+  ],
   "bbox": [
     135.45804451259164,
     34.644950800661746,

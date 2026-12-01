@@ -9,6 +9,13 @@
   "freq": 3,
   "freqInfo": "1日4往復",
   "shipName": "블루레이 1호, 블루레이 2호, 블루레이 3호",
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "馬羅島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E7%BE%85%E5%B3%B6"
+    }
+  ],
   "bbox": [
     126.24734358955911,
     33.12036798310667,

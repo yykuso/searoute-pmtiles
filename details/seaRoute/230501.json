@@ -11,6 +11,13 @@
   "url": "https://cruise-nagoya.jp/ticket/",
   "freq": 1,
   "shipName": "スーパーコメット",
+  "durationInfo": "ささしまライブ～キャナルリゾート 約24分、ささしまライブ～みなとアクルス 約33分、ささしまライブ～ガーデンふ頭 約50～60分、ガーデンふ頭～金城ふ頭 約40分",
+  "wikipedia": [
+    {
+      "title": "中川運河",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E9%81%8B%E6%B2%B3"
+    }
+  ],
   "bbox": [
     136.84780335004746,
     35.04285540270955,

@@ -11,6 +11,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "せっつ, やまと",
+  "durationInfo": "約12時間30分（夜行）",
+  "wikipedia": [
+    {
+      "title": "阪九フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E4%B9%9D%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     130.99018050181525,
     33.68748058041767,

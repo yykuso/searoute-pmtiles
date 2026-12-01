@@ -10,6 +10,16 @@
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "JI SHUN NO9（吉順9號）",
+  "wikipedia": [
+    {
+      "title": "南竿郷",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E7%AB%BF%E9%83%B7"
+    },
+    {
+      "title": "北竿郷",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E7%AB%BF%E9%83%B7"
+    }
+  ],
   "bbox": [
     119.8730459633001,
     26.16002797144887,

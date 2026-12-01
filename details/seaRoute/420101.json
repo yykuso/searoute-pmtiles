@@ -14,6 +14,33 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "博多～福江 約8時間30分（夜行）、福江～博多 約7時間40分",
+  "wikipedia": [
+    {
+      "title": "野母商船",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%8D%E5%95%86%E8%88%B9"
+    },
+    {
+      "title": "宇久島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%B9%85%E5%B3%B6"
+    },
+    {
+      "title": "小値賀島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%A4%E8%B3%80%E5%B3%B6"
+    },
+    {
+      "title": "中通島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%80%9A%E5%B3%B6"
+    },
+    {
+      "title": "奈留島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E7%95%99%E5%B3%B6"
+    },
+    {
+      "title": "福江島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E6%B1%9F%E5%B3%B6"
+    }
+  ],
   "bbox": [
     128.8515399902846,
     32.694894402955256,

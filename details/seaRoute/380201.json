@@ -11,6 +11,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "おれんじ四国, おれんじ九州",
+  "durationInfo": "約2時間25分",
+  "wikipedia": [
+    {
+      "title": "九四オレンジフェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%9B%9B%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     131.81078180012486,
     33.12652389468021,

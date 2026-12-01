@@ -8,6 +8,20 @@
   ],
   "url": "https://kyodoferry.com/schedule.html",
   "freq": 3,
+  "wikipedia": [
+    {
+      "title": "御所浦島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%80%E6%B5%A6%E5%B3%B6"
+    },
+    {
+      "title": "横浦島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%A6%E5%B3%B6"
+    },
+    {
+      "title": "上島 (天草諸島)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B3%B6_(%E5%A4%A9%E8%8D%89%E8%AB%B8%E5%B3%B6)"
+    }
+  ],
   "bbox": [
     130.35091315863048,
     32.35212955549114,

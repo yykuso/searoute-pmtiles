@@ -11,6 +11,12 @@
   "freq": 1,
   "freqInfo": "隔週運航",
   "shipName": "JIAN ZHEN HAO（鑑真号）",
+  "wikipedia": [
+    {
+      "title": "中日国際輪渡",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E5%9B%BD%E9%9A%9B%E8%BC%AA%E6%B8%A1"
+    }
+  ],
   "bbox": [
     121.49363437994867,
     31.11429185787698,

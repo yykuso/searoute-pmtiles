@@ -8,6 +8,17 @@
   "url": "https://www.seacruise.jp/teiki/faretable",
   "info": "天草宝島ライン",
   "freq": 3,
+  "durationInfo": "約20分",
+  "wikipedia": [
+    {
+      "title": "シークルーズ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA"
+    },
+    {
+      "title": "前島 (熊本県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B3%B6_(%E7%86%8A%E6%9C%AC%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     130.425873702179,
     32.52804644275364,

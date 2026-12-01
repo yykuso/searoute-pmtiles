@@ -11,6 +11,17 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "ときわ丸, おけさ丸, ぎんが, つばさ, すいせい",
+  "durationInfo": "ジェットフォイル 約1時間7分、カーフェリー 約2時間30分",
+  "wikipedia": [
+    {
+      "title": "佐渡汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "佐渡島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E5%B3%B6"
+    }
+  ],
   "bbox": [
     138.43923039488752,
     37.9303968719462,

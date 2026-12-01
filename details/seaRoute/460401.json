@@ -18,6 +18,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "鹿児島～口之島 約6時間、鹿児島～宝島 約12時間30分、鹿児島～奄美大島 約16時間20分（夜行）",
+  "wikipedia": [
+    {
+      "title": "十島村",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%B3%B6%E6%9D%91"
+    },
+    {
+      "title": "トカラ列島",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%AB%E3%83%A9%E5%88%97%E5%B3%B6"
+    },
+    {
+      "title": "奄美大島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.1794147473148,
     28.386689311563,

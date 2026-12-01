@@ -12,6 +12,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "笠岡～白石島 約37分、笠岡～北木島 約43分（白石島経由の便は約57分）",
+  "wikipedia": [
+    {
+      "title": "白石島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B3%B6"
+    },
+    {
+      "title": "北木島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9C%A8%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.50752701569567,
     34.3889589425167,

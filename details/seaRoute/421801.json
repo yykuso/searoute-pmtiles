@@ -10,6 +10,17 @@
   "car": 0,
   "bike": 0,
   "bicycle": 0,
+  "durationInfo": "約1時間40分",
+  "wikipedia": [
+    {
+      "title": "五島産業汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%B3%B6%E7%94%A3%E6%A5%AD%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "中通島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%80%9A%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.1019905168791,
     32.71005994321085,

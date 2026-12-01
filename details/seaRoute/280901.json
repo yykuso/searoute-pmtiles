@@ -8,6 +8,16 @@
   "url": "https://www.heart-y.ne.jp/tosen/",
   "freq": 3,
   "shipName": "あーす",
+  "wikipedia": [
+    {
+      "title": "坊勢島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E5%8B%A2%E5%B3%B6"
+    },
+    {
+      "title": "家島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%B6%E5%B3%B6"
+    }
+  ],
   "bbox": [
     134.51030072801592,
     34.653219572875564,

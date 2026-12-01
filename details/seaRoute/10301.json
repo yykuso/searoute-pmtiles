@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "大函丸",
+  "durationInfo": "約1時間30分",
+  "wikipedia": [
+    {
+      "title": "津軽海峡フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%BB%BD%E6%B5%B7%E5%B3%A1%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     140.6767388602815,
     41.52647689751904,

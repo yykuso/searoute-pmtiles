@@ -16,6 +16,12 @@
   "freq": 3,
   "freqInfo": "1日2周",
   "shipName": "한산농협카페리2",
+  "wikipedia": [
+    {
+      "title": "閑山島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%96%91%E5%B1%B1%E5%B3%B6"
+    }
+  ],
   "bbox": [
     128.41978598609933,
     34.73490085044404,

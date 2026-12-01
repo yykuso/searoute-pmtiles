@@ -8,6 +8,12 @@
   "info": "休止中",
   "note": "suspend",
   "freq": 1,
+  "wikipedia": [
+    {
+      "title": "東京都観光汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%A6%B3%E5%85%89%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     139.76640508649265,
     35.62443606434598,

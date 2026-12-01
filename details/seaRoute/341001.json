@@ -12,6 +12,20 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
+  "wikipedia": [
+    {
+      "title": "小佐木島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E4%BD%90%E6%9C%A8%E5%B3%B6"
+    },
+    {
+      "title": "佐木島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%9C%A8%E5%B3%B6"
+    },
+    {
+      "title": "生口島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%8F%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.08132996950573,
     34.30536708999386,

@@ -10,6 +10,17 @@
   "url": "http://www.seiunkisen.co.jp/unkouannai.html",
   "info": "平日運航",
   "freq": 1,
+  "durationInfo": "高速船 宇和島～嘉島 約30分、宇和島～戸島 約50分、宇和島～日振島 約45～65分、普通船 宇和島～日振島 約2時間10分",
+  "wikipedia": [
+    {
+      "title": "嘉島 (宇和島市)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%98%89%E5%B3%B6_(%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82)"
+    },
+    {
+      "title": "日振島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%8C%AF%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.30703577646784,
     33.15239775585023,

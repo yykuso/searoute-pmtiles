@@ -13,6 +13,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "壱岐島～原島 約26分、壱岐島～長島 約37分、壱岐島～大島 約50分",
+  "wikipedia": [
+    {
+      "title": "壱岐島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.63532983766683,
     33.72829358135277,

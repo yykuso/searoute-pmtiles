@@ -12,6 +12,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "すずらん, すいせん, はまなす, あかしあ",
+  "durationInfo": "約20時間35分～21時間（夜行）",
+  "wikipedia": [
+    {
+      "title": "新日本海フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     135.89137969074784,
     35.673729091546534,

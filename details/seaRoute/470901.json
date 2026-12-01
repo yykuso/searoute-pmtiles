@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "高速船 約40分、フェリー 約70分",
+  "wikipedia": [
+    {
+      "title": "渡嘉敷島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E5%98%89%E6%95%B7%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.3681127068729,
     26.185265217268284,

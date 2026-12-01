@@ -10,6 +10,12 @@
   "note": "season",
   "freq": 2,
   "shipName": "썬라이즈호",
+  "wikipedia": [
+    {
+      "title": "鬱陵島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AC%B1%E9%99%B5%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.8779426993479,
     37.22753190009574,

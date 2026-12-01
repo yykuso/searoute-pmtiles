@@ -14,6 +14,13 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "かもしか",
+  "durationInfo": "約1時間",
+  "wikipedia": [
+    {
+      "title": "むつ湾フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%80%E3%81%A4%E6%B9%BE%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    }
+  ],
   "bbox": [
     140.64677384671955,
     41.0466445830645,

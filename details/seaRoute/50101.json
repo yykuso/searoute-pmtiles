@@ -11,6 +11,13 @@
   "freq": 2,
   "freqInfo": "1日4便",
   "shipName": "高速艇たざわ",
+  "durationInfo": "一周 約40分",
+  "wikipedia": [
+    {
+      "title": "羽後交通",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%BE%8C%E4%BA%A4%E9%80%9A"
+    }
+  ],
   "bbox": [
     140.63492845647173,
     39.7112392022666,

@@ -10,6 +10,12 @@
   "freq": 2,
   "freqInfo": "週6往復",
   "shipName": "OCEAN VISTA JEJU",
+  "wikipedia": [
+    {
+      "title": "済州島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%88%E5%B7%9E%E5%B3%B6"
+    }
+  ],
   "bbox": [
     126.54080418362163,
     33.52585279730895,

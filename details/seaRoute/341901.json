@@ -12,6 +12,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "契島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%91%E5%B3%B6"
+    }
+  ],
   "bbox": [
     132.90382959655057,
     34.298231246276856,

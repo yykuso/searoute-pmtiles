@@ -15,6 +15,17 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "れぴーど, Rapid Lily",
+  "durationInfo": "佐世保～池島 約1時間",
+  "wikipedia": [
+    {
+      "title": "西海沿岸商船",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B5%B7%E6%B2%BF%E5%B2%B8%E5%95%86%E8%88%B9"
+    },
+    {
+      "title": "池島 (長崎県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     129.60555269191698,
     32.88769180453536,

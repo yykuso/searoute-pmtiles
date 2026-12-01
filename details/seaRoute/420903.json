@@ -11,6 +11,16 @@
   "freq": 2,
   "freqInfo": "1日2～3往復",
   "shipName": "シープリンセス, シーエンジェル",
+  "wikipedia": [
+    {
+      "title": "九州商船",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E5%95%86%E8%88%B9"
+    },
+    {
+      "title": "中通島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%80%9A%E5%B3%B6"
+    }
+  ],
   "bbox": [
     129.10585694657854,
     32.71089183111144,

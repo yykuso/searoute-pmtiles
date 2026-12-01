@@ -11,6 +11,12 @@
   "bike": 1,
   "bicycle": 1,
   "shipName": "しまなぎ",
+  "wikipedia": [
+    {
+      "title": "江島 (宮城県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B3%B6_(%E5%AE%AE%E5%9F%8E%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     141.44794042243325,
     38.400281694918185,

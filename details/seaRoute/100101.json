@@ -12,6 +12,12 @@
   "bike": 0,
   "bicycle": 1,
   "shipName": "千代田丸, 新千代田丸",
+  "wikipedia": [
+    {
+      "title": "赤岩渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B2%A9%E6%B8%A1%E8%88%B9"
+    }
+  ],
   "bbox": [
     139.42922928559966,
     36.20499726262259,

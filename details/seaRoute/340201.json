@@ -10,6 +10,13 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約25分",
+  "wikipedia": [
+    {
+      "title": "走島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B5%B0%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.38109239259762,
     34.3490030742517,

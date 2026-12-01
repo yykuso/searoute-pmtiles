@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "福岡市営渡船",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%96%B6%E6%B8%A1%E8%88%B9"
+    },
+    {
+      "title": "能古島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%8F%A4%E5%B3%B6"
+    }
+  ],
   "bbox": [
     130.3106311599415,
     33.597593701819726,

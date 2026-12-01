@@ -11,6 +11,13 @@
   "car": 0,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "萩～本村 約1時間10分、萩～宇津 約1時間15分～1時間45分",
+  "wikipedia": [
+    {
+      "title": "見島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E5%B3%B6"
+    }
+  ],
   "bbox": [
     131.14637724198505,
     34.42344152082878,

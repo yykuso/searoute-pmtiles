@@ -11,6 +11,13 @@
   "bike": 0,
   "bicycle": 0,
   "shipName": "アルティア, ベガ",
+  "durationInfo": "約40分",
+  "wikipedia": [
+    {
+      "title": "金華山 (宮城県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E8%8F%AF%E5%B1%B1_(%E5%AE%AE%E5%9F%8E%E7%9C%8C)"
+    }
+  ],
   "bbox": [
     141.44804054441295,
     38.2947475436571,

@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "須波～佐木島（向田） 約17分、須波～生口島（沢） 約32分",
+  "wikipedia": [
+    {
+      "title": "佐木島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%9C%A8%E5%B3%B6"
+    },
+    {
+      "title": "生口島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%8F%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.08409992294276,
     34.31363088058174,

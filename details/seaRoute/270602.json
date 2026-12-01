@@ -13,6 +13,13 @@
   "bicycle": 0,
   "url": "https://suijo-bus.osaka/cruiselist/aqualiner/",
   "freqInfo": "1日7便",
+  "durationInfo": "一周 約55分",
+  "wikipedia": [
+    {
+      "title": "大阪水上バス",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%B0%B4%E4%B8%8A%E3%83%90%E3%82%B9"
+    }
+  ],
   "bbox": [
     135.50205344036075,
     34.68980200807246,

@@ -10,7 +10,14 @@
   "car": 0,
   "bike": 0,
   "bicycle": 1,
-  "shipName": "イルドバカンス3世号, イルドバカンスプレミア",
+  "shipName": "イルドバカンス3世号, イルドバカンスプレミア, 金波銀波",
+  "durationInfo": "約30分",
+  "wikipedia": [
+    {
+      "title": "初島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%9D%E5%B3%B6"
+    }
+  ],
   "bbox": [
     139.07648050802084,
     35.043082690598446,

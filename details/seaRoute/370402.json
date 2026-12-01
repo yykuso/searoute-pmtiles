@@ -10,6 +10,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約70分",
+  "wikipedia": [
+    {
+      "title": "国際両備フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E4%B8%A1%E5%82%99%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "小豆島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.9861960928943,
     34.48999234920929,

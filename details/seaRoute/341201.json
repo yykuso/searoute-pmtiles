@@ -11,6 +11,17 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "約4分",
+  "wikipedia": [
+    {
+      "title": "因島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%A0%E5%B3%B6"
+    },
+    {
+      "title": "生口島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%8F%A3%E5%B3%B6"
+    }
+  ],
   "bbox": [
     133.14984330114933,
     34.298864996902324,

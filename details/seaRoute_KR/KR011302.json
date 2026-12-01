@@ -9,6 +9,13 @@
   "freq": 3,
   "freqInfo": "1日7往復",
   "shipName": "블루레이 1호, 블루레이 2호, 블루레이 3호",
+  "durationInfo": "約10分",
+  "wikipedia": [
+    {
+      "title": "加波島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%B3%A2%E5%B3%B6"
+    }
+  ],
   "bbox": [
     126.25925701663229,
     33.175852108551666,

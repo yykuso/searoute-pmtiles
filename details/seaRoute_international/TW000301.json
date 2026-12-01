@@ -9,6 +9,12 @@
   "freq": 2,
   "freqInfo": "1日2～4往復",
   "shipName": "XIN KING XIANG LOONG（新金祥龍）, KING RUEI LOONG（金瑞龍）",
+  "wikipedia": [
+    {
+      "title": "金門県",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E9%96%80%E7%9C%8C"
+    }
+  ],
   "bbox": [
     118.18993326189627,
     24.417009577427013,

@@ -9,6 +9,13 @@
   "url": "https://www.suijobus.co.jp/price/",
   "freq": 1,
   "shipName": "ヒミコ",
+  "durationInfo": "約50～60分",
+  "wikipedia": [
+    {
+      "title": "東京都観光汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%A6%B3%E5%85%89%E6%B1%BD%E8%88%B9"
+    }
+  ],
   "bbox": [
     139.77056764774238,
     35.62956409147726,

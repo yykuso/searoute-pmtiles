@@ -18,6 +18,29 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "下り 約25時間、上り 約25時間30分（夜行）",
+  "wikipedia": [
+    {
+      "title": "マルエーフェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "奄美大島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6"
+    },
+    {
+      "title": "徳之島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E4%B9%8B%E5%B3%B6"
+    },
+    {
+      "title": "沖永良部島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E6%B0%B8%E8%89%AF%E9%83%A8%E5%B3%B6"
+    },
+    {
+      "title": "与論島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E8%AB%96%E5%B3%B6"
+    }
+  ],
   "bbox": [
     127.64355466995008,
     26.210219196899736,

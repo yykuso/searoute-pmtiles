@@ -14,6 +14,13 @@
   "bicycle": 1,
   "freqInfo": "1日1～2往復",
   "shipName": "SEA FLOWER",
+  "durationInfo": "約1時間20分",
+  "wikipedia": [
+    {
+      "title": "大亜高速海運",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%9C%E9%AB%98%E9%80%9F%E6%B5%B7%E9%81%8B"
+    }
+  ],
   "bbox": [
     129.04980616854834,
     34.18924216634546,

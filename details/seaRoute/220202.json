@@ -9,6 +9,13 @@
   "url": "https://www.shimizu-cruise.co.jp/fare/",
   "info": "清水港水上バス",
   "freq": 3,
+  "durationInfo": "日の出～江尻 約10分、江尻～三保 約15分、三保～日の出 約15分（一周 約55分）",
+  "wikipedia": [
+    {
+      "title": "富士山清水港クルーズ",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E6%B8%85%E6%B0%B4%E6%B8%AF%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA"
+    }
+  ],
   "bbox": [
     138.49098596671774,
     35.009466121518045,

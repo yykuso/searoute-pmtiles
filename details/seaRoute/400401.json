@@ -11,6 +11,21 @@
   "car": 1,
   "bike": 1,
   "bicycle": 1,
+  "durationInfo": "福岡～芦辺 約2時間20～30分、福岡～厳原 約4時間10～30分",
+  "wikipedia": [
+    {
+      "title": "壱岐・対馬フェリー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E3%83%BB%E5%AF%BE%E9%A6%AC%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC"
+    },
+    {
+      "title": "壱岐島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E5%B3%B6"
+    },
+    {
+      "title": "対馬",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E9%A6%AC"
+    }
+  ],
   "bbox": [
     129.2939541315995,
     33.602809601725184,
