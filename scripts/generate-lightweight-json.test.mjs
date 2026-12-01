@@ -57,6 +57,34 @@ test("buildRoutePageRecords: routeId 文字列化・layer・詳細 JSON を反�
   assert.equal(records[1].ports.length, 1);
 });
 
+test("buildRoutePageRecords: durationInfo と wikipedia を載せ、空の wikipedia は載せない", () => {
+  const f = (id) => ({ properties: { routeId: id, portName1: "A" }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } });
+  const wikipedia = [{ title: "利尻島", url: "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%B0%BB%E5%B3%B6" }];
+  const records = buildRoutePageRecords([
+    {
+      layer: "seaRoute",
+      features: [f(1), f(2)],
+      detailsMap: new Map([
+        ["1", { durationInfo: "約1時間40分", wikipedia }],
+        ["2", { durationInfo: "", wikipedia: [] }],
+      ]),
+    },
+  ]);
+  assert.equal(records[0].durationInfo, "約1時間40分");
+  assert.deepEqual(records[0].wikipedia, wikipedia);
+  assert.equal("durationInfo" in records[1], false);
+  assert.equal("wikipedia" in records[1], false);
+});
+
+test("buildRoutePageRecords: 線の色（color）を最初のフィーチャーから載せ、無ければ載せない", () => {
+  const f = (id, color) => ({ properties: { routeId: id, portName1: "A", ...(color ? { color } : {}) }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } });
+  const records = buildRoutePageRecords([
+    { layer: "seaRoute", features: [f(1, "#ff0000"), f(1, "#ff0000"), f(2)], detailsMap: new Map() },
+  ]);
+  assert.equal(records[0].color, "#ff0000");
+  assert.equal("color" in records[1], false);
+});
+
 test("buildRoutePageRecords: 異なるレイヤーで routeId 重複なら throw", () => {
   const f = [{ properties: { routeId: 555 }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } }];
   assert.throws(

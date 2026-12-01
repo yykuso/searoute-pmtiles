@@ -274,6 +274,8 @@ const DETAIL_KEYS = [
   "bike",
   "bicycle",
   "shipName",
+  "durationInfo",
+  "wikipedia",
   "note",
   "bbox",
   "lastChecked",
@@ -309,12 +311,14 @@ export function buildRoutePageRecords(datasets, portById = new Map()) {
       const picked = {};
       for (const key of DETAIL_KEYS) {
         const value = detail[key];
-        if (value !== undefined && value !== null && value !== "") {
+        const isEmptyArray = Array.isArray(value) && value.length === 0;
+        if (value !== undefined && value !== null && value !== "" && !isEmptyArray) {
           picked[key] = value;
         }
       }
       const ports = portsFromMaster(routeFeatures, detail.portIds, portById) ?? extractPorts(routeFeatures);
-      records.push({ routeId, layer, ...picked, ports });
+      const color = routeFeatures.find((feature) => feature.properties?.color)?.properties.color;
+      records.push({ routeId, layer, ...picked, ...(color ? { color } : {}), ports });
     }
   }
 
