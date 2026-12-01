@@ -177,10 +177,52 @@ test("buildPortData: portId・portName・座標だけを残し、不完全な乗
   assert.deepEqual(buildPortData(geojson), {
     type: "FeatureCollection",
     name: "portData",
+    places: {},
     features: [
-      { type: "Feature", properties: { portId: "JP01001", portName: "稚内" }, geometry: { type: "Point", coordinates: [141.682986, 45.415404] } },
+      { type: "Feature", properties: { portId: "JP01001", portName: "稚内", placeId: "wakkanai-hokkaido" }, geometry: { type: "Point", coordinates: [141.682986, 45.415404] } },
     ],
   });
+});
+
+test("buildPortData: placeId・guide・発着航路と行き先、places を載せる", () => {
+  const pt = (portId, name, placeId, extra = {}) => ({ type: "Feature", properties: { portId, name, ...(placeId ? { placeId } : {}), ...extra }, geometry: { type: "Point", coordinates: [1, 34] } });
+  const portsGeojson = { features: [
+    pt("JP01", "A港", "a", { guide: "待合所の横" }),
+    pt("JP02", "B港", "b"),
+    pt("JP04", "A東", "a"),
+    pt("JP05", "X港", null),
+  ] };
+  const places = [
+    { placeId: "a", name: "A", kind: "town", region: "01" },
+    { placeId: "b", name: "B", kind: "island", region: "01" },
+    { placeId: "z", name: "Z", kind: "island", region: "01" },
+  ];
+  const line = (routeId) => ({ properties: { routeId } });
+  const datasets = [
+    {
+      layer: "seaRoute",
+      features: [line(1), line(3), line(5)],
+      detailsMap: new Map([
+        ["1", { routeName: "A～B", portIds: ["JP01", "JP02"] }],
+        ["3", { routeName: "閉", portIds: ["JP01", "JP02"], status: "closed" }],
+        ["5", { routeName: "X～A", portIds: ["JP05", "JP01"] }],
+      ]),
+    },
+    { layer: "seaRoute_limited", features: [line(2)], detailsMap: new Map([["2", { portIds: ["JP04", "JP02"] }]]) },
+  ];
+  const result = buildPortData(portsGeojson, { datasets, places, pagePlaceIds: new Set(["a"]) });
+  const props = Object.fromEntries(result.features.map((f) => [f.properties.portId, f.properties]));
+  assert.deepEqual(props.JP01, {
+    portId: "JP01", portName: "A港", placeId: "a", guide: "待合所の横",
+    routes: [
+      { routeId: "1", layer: "seaRoute", routeName: "A～B", dests: ["b"] },
+      { routeId: "5", layer: "seaRoute", routeName: "X～A", dests: [] },
+    ],
+  });
+  assert.deepEqual(props.JP04.routes, [{ routeId: "2", layer: "seaRoute_limited", dests: ["b"] }]);
+  assert.deepEqual(props.JP02.routes.map((r) => [r.routeId, r.dests]), [["1", ["a"]], ["2", ["a"]]]);
+  assert.deepEqual(props.JP05, { portId: "JP05", portName: "X港", routes: [{ routeId: "5", layer: "seaRoute", routeName: "X～A", dests: ["a"] }] });
+  assert.deepEqual(result.places, { a: { name: "A", hasPage: true }, b: { name: "B" } });
 });
 
 test("buildPortPages: 航路 2 本以上か page: true の地名にページを作り、行き先の地名と乗り場をまとめる", () => {
