@@ -76,6 +76,15 @@ test("buildRoutePageRecords: durationInfo と wikipedia を載せ、空の wikip
   assert.equal("wikipedia" in records[1], false);
 });
 
+test("buildRoutePageRecords: 線の色（color）を最初のフィーチャーから載せ、無ければ載せない", () => {
+  const f = (id, color) => ({ properties: { routeId: id, portName1: "A", ...(color ? { color } : {}) }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } });
+  const records = buildRoutePageRecords([
+    { layer: "seaRoute", features: [f(1, "#ff0000"), f(1, "#ff0000"), f(2)], detailsMap: new Map() },
+  ]);
+  assert.equal(records[0].color, "#ff0000");
+  assert.equal("color" in records[1], false);
+});
+
 test("buildRoutePageRecords: 異なるレイヤーで routeId 重複なら throw", () => {
   const f = [{ properties: { routeId: 555 }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } }];
   assert.throws(

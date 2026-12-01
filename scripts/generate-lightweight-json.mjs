@@ -317,7 +317,8 @@ export function buildRoutePageRecords(datasets, portById = new Map()) {
         }
       }
       const ports = portsFromMaster(routeFeatures, detail.portIds, portById) ?? extractPorts(routeFeatures);
-      records.push({ routeId, layer, ...picked, ports });
+      const color = routeFeatures.find((feature) => feature.properties?.color)?.properties.color;
+      records.push({ routeId, layer, ...picked, ...(color ? { color } : {}), ports });
     }
   }
 
