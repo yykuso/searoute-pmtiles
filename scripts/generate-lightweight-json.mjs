@@ -189,20 +189,65 @@ export function parsePortMaster(geojson) {
   return map;
 }
 
-// サイトの港マーカー用。ports.geojson から portId・portName（乗り場名）・座標だけを残す
-export function buildPortData(geojson) {
+/**
+ * サイトの港マーカーと港ドロワー用。ports.geojson の乗り場ごとに
+ * portId・portName・座標・placeId・guide と、発着する航路（routeId・layer・routeName・行き先の placeId）を載せる
+ * - 航路は全レイヤー（期間限定を含む）で、details の portIds がある・closed でない航路
+ * - places：自分と行き先で参照される地名（placeId → name・港ページの有無）
+ */
+export function buildPortData(geojson, { datasets = [], places = [], pagePlaceIds = new Set() } = {}) {
+  const placeIdByPort = new Map();
+  for (const feature of geojson?.features ?? []) {
+    const { portId, placeId } = feature?.properties ?? {};
+    if (portId) placeIdByPort.set(portId, placeId);
+  }
+
+  const routesByPort = new Map();
+  for (const { layer, features, detailsMap } of datasets) {
+    const routeIds = new Set(features.map((f) => f?.properties?.routeId).filter((id) => id !== undefined && id !== null).map(String));
+    for (const routeId of [...routeIds].sort(compareRouteId)) {
+      const detail = detailsMap?.get(routeId) ?? {};
+      if (detail.status === "closed") continue;
+      const portIds = [...new Set(detail.portIds ?? [])];
+      for (const portId of portIds) {
+        const own = placeIdByPort.get(portId);
+        const dests = [...new Set(portIds.map((id) => placeIdByPort.get(id)).filter((id) => id && id !== own))];
+        if (!routesByPort.has(portId)) routesByPort.set(portId, []);
+        routesByPort.get(portId).push({ routeId, layer, ...(detail.routeName ? { routeName: detail.routeName } : {}), dests });
+      }
+    }
+  }
+
+  const placeById = new Map(places.map((place) => [place.placeId, place]));
+  const usedPlaceIds = new Set();
   const features = [];
   for (const feature of geojson?.features ?? []) {
-    const { portId, name } = feature?.properties ?? {};
+    const { portId, name, placeId, guide } = feature?.properties ?? {};
     const coord = feature?.geometry?.coordinates;
     if (!portId || !name || !Array.isArray(coord)) continue;
+    const routes = routesByPort.get(portId);
+    if (placeId) usedPlaceIds.add(placeId);
+    routes?.forEach((route) => route.dests.forEach((id) => usedPlaceIds.add(id)));
     features.push({
       type: "Feature",
-      properties: { portId, portName: name },
+      properties: {
+        portId,
+        portName: name,
+        ...(placeId ? { placeId } : {}),
+        ...(guide ? { guide } : {}),
+        ...(routes ? { routes } : {}),
+      },
       geometry: { type: "Point", coordinates: [round6(coord[0]), round6(coord[1])] },
     });
   }
-  return { type: "FeatureCollection", name: "portData", features };
+
+  const placeMap = {};
+  for (const placeId of usedPlaceIds) {
+    const place = placeById.get(placeId);
+    if (!place) continue;
+    placeMap[placeId] = { name: place.name, ...(pagePlaceIds.has(placeId) ? { hasPage: true } : {}) };
+  }
+  return { type: "FeatureCollection", name: "portData", places: placeMap, features };
 }
 
 function round6(value) {
@@ -429,8 +474,8 @@ async function generateDataset(dataset) {
   return loaded;
 }
 
-async function generatePortData(portsGeojson) {
-  const output = buildPortData(portsGeojson);
+async function generatePortData(loadedDatasets, portsGeojson, places, pagePlaceIds) {
+  const output = buildPortData(portsGeojson, { datasets: loadedDatasets, places, pagePlaceIds });
   const outputPath = path.join(repoRoot, PORT_DATA_OUTPUT);
   await mkdir(path.dirname(outputPath), { recursive: true });
   await writeFile(outputPath, `${JSON.stringify(output)}\n`, "utf8");
@@ -463,6 +508,7 @@ async function generatePortPages(loadedDatasets, portsGeojson) {
   await writeFile(outputPath, `${JSON.stringify(output)}
 `, "utf8");
   console.log(`[portPages] generated ${PORT_PAGES_OUTPUT} (places=${placeList.length}, pages=${pages.length})`);
+  return { places, pagePlaceIds: new Set(placeList.filter((place) => place.hasPage).map((place) => place.placeId)) };
 }
 
 async function main() {
@@ -472,8 +518,8 @@ async function main() {
   }
   const portsGeojson = await readJson(path.join(repoRoot, PORTS_GEOJSON));
   await generateRoutePages(loaded, portsGeojson);
-  await generatePortData(portsGeojson);
-  await generatePortPages(loaded, portsGeojson);
+  const { places, pagePlaceIds } = await generatePortPages(loaded, portsGeojson);
+  await generatePortData(loaded, portsGeojson, places, pagePlaceIds);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
