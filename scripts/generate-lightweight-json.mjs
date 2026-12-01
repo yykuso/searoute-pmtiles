@@ -274,6 +274,8 @@ const DETAIL_KEYS = [
   "bike",
   "bicycle",
   "shipName",
+  "durationInfo",
+  "wikipedia",
   "note",
   "bbox",
   "lastChecked",
@@ -309,7 +311,8 @@ export function buildRoutePageRecords(datasets, portById = new Map()) {
       const picked = {};
       for (const key of DETAIL_KEYS) {
         const value = detail[key];
-        if (value !== undefined && value !== null && value !== "") {
+        const isEmptyArray = Array.isArray(value) && value.length === 0;
+        if (value !== undefined && value !== null && value !== "" && !isEmptyArray) {
           picked[key] = value;
         }
       }
