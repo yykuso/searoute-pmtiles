@@ -150,7 +150,7 @@
 {"type":"Feature","properties":{"portId":"JP13044","name":"神津島（前浜）","placeId":"kozushima-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.13190019,34.20795625]}},
 {"type":"Feature","properties":{"portId":"JP13045","name":"三宅島（伊ヶ谷）","placeId":"miyakejima-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.48929787,34.10024242]}},
 {"type":"Feature","properties":{"portId":"JP13046","name":"三宅島（錆ヶ浜）","placeId":"miyakejima-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.48042169,34.06831489]}},
-{"type":"Feature","properties":{"portId":"JP13059","name":"豊洲市場前","placeId":"tokyo-tokyo","source":"draft"},"geometry":{"type":"Point","coordinates":[139.7848,35.64835]}},
+{"type":"Feature","properties":{"portId":"JP13059","name":"豊洲市場前","placeId":"tokyo-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.78321845,35.64757039]}},
 {"type":"Feature","properties":{"portId":"JP14001","name":"横浜","placeId":"yokohama-kanagawa","source":"own"},"geometry":{"type":"Point","coordinates":[139.64777925,35.45168379]}},
 {"type":"Feature","properties":{"portId":"JP14002","name":"久里浜","placeId":"yokosuka-kanagawa","source":"own"},"geometry":{"type":"Point","coordinates":[139.71533224,35.22007219]}},
 {"type":"Feature","properties":{"portId":"JP14003","name":"三笠桟橋","placeId":"yokosuka-kanagawa","source":"own"},"geometry":{"type":"Point","coordinates":[139.67426673,35.28426024]}},
