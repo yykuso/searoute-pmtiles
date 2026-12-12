@@ -244,3 +244,28 @@ test("createForeignOnly: 日本国外で完結する航路・乗り場・地名�
   assert.deepEqual(["JP40001", "KR00001", "KR00002"].map(f.port), [false, false, true]);
   assert.deepEqual(["busan-kr", "geoje-kr", "none-kr"].map(f.place), [false, true, false]);
 });
+
+test("readCoordTexts / writeCoordTexts: 座標を文字列のまま読み、書き戻すと元の行に戻る", () => {
+  const line = featureLine(1, 1, "A", "B", "[ [ [ 140.000000000000001, 35.1 ], [ 140.5, 35.2 ] ] ]");
+  const coords = C.readCoordTexts(line);
+  assert.deepEqual(coords, [[["140.000000000000001", "35.1"], ["140.5", "35.2"]]]);
+  assert.equal(C.writeCoordTexts(line, coords), line);
+});
+
+test("writeCoordTexts: 動かした点だけ新しい値になり、ほかの点の表記と行末のカンマは保つ", () => {
+  const line = featureLine(1, 1, "A", "B", "[ [ [ 140.000000000000001, 35.1 ], [ 140.5, 35.2 ] ] ]");
+  const coords = C.readCoordTexts(line);
+  coords[0].splice(1, 0, [140.25, 35.15]);
+  const next = C.writeCoordTexts(line, coords);
+  assert.ok(next.includes('"coordinates": [ [ [ 140.000000000000001, 35.1 ], [ 140.25, 35.15 ], [ 140.5, 35.2 ] ] ]'));
+  assert.ok(next.endsWith(","));
+  assert.deepEqual(JSON.parse(next.slice(0, -1)).geometry.coordinates[0][1], [140.25, 35.15]);
+});
+
+test("nearestPoint: 最大距離以内でいちばん近い点の番号。なければ -1", () => {
+  const pts = [[0, 0], [10, 0], [3, 4]];
+  assert.equal(C.nearestPoint(pts, [2, 3], 5), 2);
+  assert.equal(C.nearestPoint(pts, [9, 1], 5), 1);
+  assert.equal(C.nearestPoint(pts, [50, 50], 5), -1);
+  assert.equal(C.nearestPoint([], [0, 0], 5), -1);
+});
