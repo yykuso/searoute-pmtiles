@@ -1,0 +1,31 @@
+{
+  "businessName": "舟遊び みづは",
+  "cruiseName": "神田川江戸の水路舟遊び",
+  "portId": "JP13033",
+  "water": "river",
+  "url": "http://www.funaasobi-mizuha.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "神田川江戸の水路舟遊び",
+      "durationInfo": "約90分",
+      "fare": "大人 4,500円",
+      "spots": [
+        "江戸城石垣",
+        "聖橋",
+        "日本橋川",
+        "神田川",
+        "亀島川"
+      ]
+    }
+  ],
+  "shipName": "みづは",
+  "info": "乗合便は運航日が決まっている予約制（最大12名）。ほかは貸切",
+  "wikipedia": [
+    {
+      "title": "日本橋川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

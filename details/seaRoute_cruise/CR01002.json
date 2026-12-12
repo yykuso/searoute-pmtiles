@@ -1,0 +1,29 @@
+{
+  "businessName": "共同通船",
+  "cruiseName": "金森ベイクルーズ",
+  "portId": "JP01030",
+  "water": "sea",
+  "url": "https://kyodotsusen.jp/baycruise/",
+  "season": "4月～10月",
+  "courses": [
+    {
+      "name": "函館港一周コース",
+      "durationInfo": "一周 約15分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "七財橋",
+        "函館どつく",
+        "函館山",
+        "五稜郭タワー"
+      ]
+    }
+  ],
+  "info": "定員12名・4名から運航、現金のみ",
+  "wikipedia": [
+    {
+      "title": "函館港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

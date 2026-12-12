@@ -1,0 +1,32 @@
+{
+  "businessName": "東京水辺ライン",
+  "cruiseName": "ぐるっとお台場クルーズ",
+  "portId": "JP13024",
+  "water": "sea",
+  "url": "https://www.tokyo-park.or.jp/water/waterbus/event/waterbus_event_19.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ぐるっとお台場クルーズ",
+      "durationInfo": "約45分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "レインボーブリッジ",
+        "豊洲"
+      ]
+    }
+  ],
+  "shipName": "しらぬい",
+  "info": "周遊便「ぐるっとシリーズ」として月に数日（主に土曜）運航。予約制で各便20名",
+  "wikipedia": [
+    {
+      "title": "東京水辺ライン",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B0%B4%E8%BE%BA%E3%83%A9%E3%82%A4%E3%83%B3"
+    },
+    {
+      "title": "レインボーブリッジ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "businessName": "丸は宝来水産",
+  "cruiseName": "ゴジラ岩観光 知床半島ウトロクルーズ",
+  "portId": "JP01042",
+  "water": "sea",
+  "url": "https://kamuiwakka.jp/utoro/",
+  "season": "4月下旬～10月中旬",
+  "courses": [
+    {
+      "name": "知床岬コース",
+      "durationInfo": "約3時間15分",
+      "fare": "大人 13,000～15,000円",
+      "spots": [
+        "知床岬"
+      ],
+      "season": "7月～9月"
+    },
+    {
+      "name": "ルシャコース",
+      "durationInfo": "約2時間",
+      "fare": "大人 8,000～10,000円",
+      "spots": [
+        "ルシャ"
+      ]
+    },
+    {
+      "name": "硫黄山コース",
+      "durationInfo": "約1時間",
+      "fare": "大人 6,000円",
+      "spots": [
+        "硫黄山"
+      ],
+      "season": "4月下旬～6月、10月"
+    }
+  ],
+  "info": "小型船で岸近くを航行、予約制",
+  "wikipedia": [
+    {
+      "title": "知床半島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A%E5%8D%8A%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

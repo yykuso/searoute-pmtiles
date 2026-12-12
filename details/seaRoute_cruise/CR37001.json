@@ -1,0 +1,29 @@
+{
+  "businessName": "香川県",
+  "cruiseName": "栗林公園 南湖周遊和船",
+  "portId": "JP37060",
+  "water": "lake",
+  "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/wasen",
+  "courses": [
+    {
+      "name": "南湖周遊和船",
+      "durationInfo": "約30分",
+      "fare": "大人 850円",
+      "spots": [
+        "南湖",
+        "偃月橋",
+        "杜鵑嶼",
+        "掬月亭"
+      ]
+    }
+  ],
+  "shipName": "千秋丸, 迎春丸",
+  "info": "定員6名。前日までの予約か当日券。別途栗林公園の入園料が必要",
+  "wikipedia": [
+    {
+      "title": "栗林公園",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

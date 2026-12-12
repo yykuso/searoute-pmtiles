@@ -1,0 +1,30 @@
+{
+  "businessName": "うずしお汽船",
+  "cruiseName": "高速観潮船うずしお号",
+  "portId": "JP36016",
+  "water": "sea",
+  "url": "https://www.uzushio-kisen.com/",
+  "courses": [
+    {
+      "name": "高速観潮船うずしお号",
+      "durationInfo": "約20分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "鳴門の渦潮"
+      ]
+    }
+  ],
+  "shipName": "うずしお号",
+  "info": "予約不要で30分ごとに運航",
+  "wikipedia": [
+    {
+      "title": "鳴門の渦潮",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E3%81%AE%E6%B8%A6%E6%BD%AE"
+    },
+    {
+      "title": "鳴門海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E6%B5%B7%E5%B3%A1"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

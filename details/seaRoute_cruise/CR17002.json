@@ -1,0 +1,28 @@
+{
+  "businessName": "こっしゃえる",
+  "cruiseName": "九十九湾遊覧船 イカす丸",
+  "portId": "JP17004",
+  "water": "sea",
+  "url": "https://ikanoeki.com/marine-leisure/",
+  "season": "4月～11月",
+  "courses": [
+    {
+      "name": "九十九湾周遊",
+      "durationInfo": "約40分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "九十九湾",
+        "海中の景観"
+      ]
+    }
+  ],
+  "shipName": "イカす丸",
+  "info": "2階建ての海中展望船。公式トップに「運行再開は来春予定」とあり現在休止中",
+  "wikipedia": [
+    {
+      "title": "九十九湾",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%8D%81%E4%B9%9D%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

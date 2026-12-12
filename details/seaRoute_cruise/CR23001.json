@@ -1,0 +1,57 @@
+{
+  "businessName": "木曽川観光",
+  "cruiseName": "木曽川うかい・犬山遊覧船",
+  "portId": "JP23027",
+  "water": "river",
+  "url": "http://kisogawa-ukai.jp/",
+  "season": "3月中旬～5月上旬、6月～11月",
+  "courses": [
+    {
+      "name": "木曽川うかい お手軽観覧",
+      "durationInfo": "約1時間15分～1時間20分",
+      "fare": "大人 3,500～4,500円",
+      "spots": [
+        "木曽川うかい",
+        "犬山城"
+      ],
+      "season": "6月～10月中旬"
+    },
+    {
+      "name": "春の犬山城遊覧船",
+      "durationInfo": "約45分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "犬山城",
+        "桜並木"
+      ],
+      "season": "3月中旬～5月上旬"
+    },
+    {
+      "name": "秋の犬山周遊船",
+      "durationInfo": "一周 約50分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "犬山城",
+        "寂光院",
+        "桃太郎公園"
+      ],
+      "season": "11月"
+    }
+  ],
+  "info": "鵜飼観覧は事前予約制。遊覧船は当日先着順、雨天・増水時は運休",
+  "wikipedia": [
+    {
+      "title": "木曽川うかい",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%BD%E5%B7%9D%E3%81%86%E3%81%8B%E3%81%84"
+    },
+    {
+      "title": "犬山城",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B1%B1%E5%9F%8E"
+    },
+    {
+      "title": "木曽川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%BD%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

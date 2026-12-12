@@ -1,0 +1,27 @@
+{
+  "businessName": "若狭町観光船レイククルーズ",
+  "cruiseName": "若狭町観光船レイククルーズ",
+  "portId": "JP18007",
+  "water": "lake",
+  "url": "https://wakasa-lakecruise.com/",
+  "season": "3月～12月中旬",
+  "courses": [
+    {
+      "name": "水月湖・菅湖周遊コース",
+      "durationInfo": "約30～40分",
+      "fare": "大人 1,600～1,800円",
+      "spots": [
+        "水月湖",
+        "菅湖"
+      ]
+    }
+  ],
+  "info": "木曜定休。出航は2名以上。1便は30分で料金が安い",
+  "wikipedia": [
+    {
+      "title": "三方五湖",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%96%B9%E4%BA%94%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

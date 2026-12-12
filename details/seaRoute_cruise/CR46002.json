@@ -1,0 +1,42 @@
+{
+  "businessName": "錦江湾クルーズ",
+  "cruiseName": "錦江湾クルーズ 桜島西回りコース",
+  "portId": "JP46012",
+  "water": "sea",
+  "url": "https://kkcruise2015.com/",
+  "courses": [
+    {
+      "name": "Bコース B① 桜島上陸",
+      "durationInfo": "約1時間50分（桜島上陸 約50分を含む）",
+      "fare": "大人 11,000円",
+      "spots": [
+        "桜島溶岩なぎさ公園",
+        "仙巌園（海上から）",
+        "大正溶岩原"
+      ]
+    },
+    {
+      "name": "Bコース B② 新島上陸",
+      "durationInfo": "約2時間40分（新島上陸 約60分を含む）",
+      "fare": "大人 15,000円",
+      "spots": [
+        "新島",
+        "仙巌園（海上から）",
+        "猪ノ子島"
+      ]
+    }
+  ],
+  "shipName": "Sally-FiveⅢ",
+  "info": "全コース予約制（前日19時まで）。大人2名から運航、定員9名",
+  "wikipedia": [
+    {
+      "title": "鹿児島湾",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E6%B9%BE"
+    },
+    {
+      "title": "桜島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

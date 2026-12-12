@@ -1,0 +1,28 @@
+{
+  "businessName": "南西楽園",
+  "cruiseName": "半潜水式水中観光船シースカイ博愛",
+  "portId": "JP47073",
+  "water": "sea",
+  "url": "https://nanseirakuen-experience.book.ntmg.com/products/f78764f2-4129-5bc9-aa08-b24630c930c2",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "シースカイ博愛",
+      "durationInfo": "約45分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "サンゴ礁",
+        "熱帯魚"
+      ]
+    }
+  ],
+  "shipName": "シースカイ博愛",
+  "info": "1日7便。潮の高さで案内するコースが変わる",
+  "wikipedia": [
+    {
+      "title": "宮古島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,33 @@
+{
+  "businessName": "釣新",
+  "cruiseName": "屋形船 釣新 乗合プラン",
+  "portId": "JP13051",
+  "water": "river",
+  "url": "https://www.yakatabune-tsurishin.com/plan.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "周遊コース 2時間30分",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 13,000～19,000円",
+      "spots": [
+        "お台場",
+        "レインボーブリッジ",
+        "東京スカイツリー"
+      ]
+    },
+    {
+      "name": "周遊コース 1時間30分（業平）",
+      "durationInfo": "約1時間30分",
+      "fare": "大人 7,128円"
+    }
+  ],
+  "info": "屋形船の乗合便（食事込み）。夕方17～19時に出航、料金は料理で異なる",
+  "wikipedia": [
+    {
+      "title": "屋形船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E8%88%B9"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { validateCruise, cruiseFeature, toGeojsonText } from "./build-cruise-geojson.mjs";
+
+const port = { type: "Feature", properties: { portId: "JP04022" }, geometry: { type: "Point", coordinates: [141.06, 38.37] } };
+const portsById = new Map([["JP04022", port]]);
+const base = {
+  businessName: "丸文松島汽船",
+  cruiseName: "松島湾遊覧船",
+  portId: "JP04022",
+  water: "sea",
+  url: "https://example.jp/",
+  season: "通年",
+  courses: [{ name: "仁王丸コース", durationInfo: "一周 約50分" }],
+  lastChecked: "2026-12-11",
+};
+
+test("validateCruise: 正しいデータは問題なし", () => {
+  assert.deepEqual(validateCruise("CR04001", base, portsById), []);
+});
+
+test("validateCruise: 乗り場・コース・項目の不備を見つける", () => {
+  assert.ok(validateCruise("CR4001", base, portsById).includes("cruiseId は CR + 5 桁"));
+  assert.ok(validateCruise("CR04001", { ...base, portId: "JP99999" }, portsById).some((e) => e.includes("乗り場マスターにない")));
+  assert.ok(validateCruise("CR04001", { ...base, portId: undefined }, portsById).includes("portId も port もない"));
+  assert.ok(validateCruise("CR04001", { ...base, courses: [] }, portsById).includes("courses が空"));
+  assert.ok(validateCruise("CR04001", { ...base, water: "pond" }, portsById).includes("water が不正 pond"));
+  assert.ok(validateCruise("CR04001", { ...base, freq: 2 }, portsById).includes("未知の項目 freq"));
+});
+
+test("cruiseFeature: 乗り場の座標に点を置き、未登録・廃止は点にしない", () => {
+  const f = cruiseFeature("CR04001", base, portsById);
+  assert.deepEqual(f.geometry.coordinates, [141.06, 38.37]);
+  assert.deepEqual(f.properties, { cruiseId: "CR04001", businessName: "丸文松島汽船", cruiseName: "松島湾遊覧船", portId: "JP04022" });
+  const { portId, ...noPort } = base;
+  assert.equal(cruiseFeature("CR04002", { ...noPort, port: { name: "〇〇桟橋" } }, portsById), null);
+  assert.equal(cruiseFeature("CR04003", { ...base, status: "closed" }, portsById), null);
+});
+
+test("toGeojsonText: 1 地物 1 行の FeatureCollection", () => {
+  const text = toGeojsonText([cruiseFeature("CR04001", base, portsById)]);
+  const parsed = JSON.parse(text);
+  assert.equal(parsed.name, "seaRoute_cruise");
+  assert.equal(parsed.features.length, 1);
+});

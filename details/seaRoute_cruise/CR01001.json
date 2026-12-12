@@ -1,0 +1,33 @@
+{
+  "businessName": "マルカツ興産",
+  "cruiseName": "函館ベイクルーズ ブルームーン",
+  "portId": "JP01029",
+  "water": "sea",
+  "url": "https://www.hakodate-factory.com/bluemoon/",
+  "season": "4月下旬～11月下旬",
+  "courses": [
+    {
+      "name": "ベイクルーズ 函館港内一周コース",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 3,000円"
+    },
+    {
+      "name": "ベイクルーズ 函館－寒川周遊コース",
+      "durationInfo": "約60分",
+      "fare": "大人 4,000円"
+    },
+    {
+      "name": "ナイトクルーズ",
+      "season": "6月～10月"
+    }
+  ],
+  "shipName": "ブルームーン",
+  "info": "ナイトクルーズは6月・10月は金土日祝のみ、7月～9月は毎日",
+  "wikipedia": [
+    {
+      "title": "函館港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,33 @@
+{
+  "businessName": "甑幸洋海業",
+  "cruiseName": "観光遊覧船かのこ 甑島断崖クルーズ",
+  "portId": "JP46078",
+  "water": "sea",
+  "url": "https://www.kagoshima-kankou.com/guide/53398",
+  "courses": [
+    {
+      "name": "鹿島断崖コース",
+      "durationInfo": "約1時間",
+      "fare": "大人 2,500円"
+    },
+    {
+      "name": "西海岸コース",
+      "durationInfo": "約1時間40分",
+      "fare": "大人 3,500円",
+      "season": "臨時便（10名以上の予約制）"
+    }
+  ],
+  "shipName": "かのこ",
+  "info": "年末年始・定期整備・荒天時は運休",
+  "wikipedia": [
+    {
+      "title": "甑島列島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%91%E5%B3%B6%E5%88%97%E5%B3%B6"
+    },
+    {
+      "title": "上甑島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%91%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

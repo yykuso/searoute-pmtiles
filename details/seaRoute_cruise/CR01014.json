@@ -1,0 +1,32 @@
+{
+  "businessName": "オホーツク・ガリンコタワー",
+  "cruiseName": "流氷砕氷船ガリンコ号",
+  "portId": "JP01040",
+  "water": "sea",
+  "url": "https://o-tower.co.jp/garinkogo.html",
+  "season": "1月中旬～3月",
+  "courses": [
+    {
+      "name": "冬期クルーズ（流氷観光クルーズ）",
+      "durationInfo": "約60分",
+      "fare": "大人 5,000円",
+      "spots": [
+        "流氷",
+        "オホーツク海"
+      ]
+    }
+  ],
+  "shipName": "ガリンコ号Ⅲ IMERU",
+  "info": "夏～秋はホタテ漁見学・星空・ネイチャーウォッチングなどの特別クルーズを日を決めて運航",
+  "wikipedia": [
+    {
+      "title": "ガリンコ号",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%AA%E3%83%B3%E3%82%B3%E5%8F%B7"
+    },
+    {
+      "title": "流氷",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E6%B0%B7"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

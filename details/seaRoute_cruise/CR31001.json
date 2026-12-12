@@ -1,0 +1,36 @@
+{
+  "businessName": "山陰松島遊覧",
+  "cruiseName": "浦富海岸島めぐり遊覧船",
+  "portId": "JP31002",
+  "water": "sea",
+  "url": "https://yourun1000.com/yuransen_uradome/",
+  "season": "3月～11月",
+  "courses": [
+    {
+      "name": "島めぐり遊覧船",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 2,000円"
+    },
+    {
+      "name": "冒険クルージング うらどめ号",
+      "durationInfo": "約50分",
+      "fare": "大人 3,000円",
+      "season": "4月下旬～10月中旬"
+    },
+    {
+      "name": "スプラッシュアドベンチャーAQUA",
+      "durationInfo": "約35分",
+      "fare": "5,000円",
+      "season": "4月下旬～10月中旬"
+    }
+  ],
+  "shipName": "なたね, うらどめ, まつしま, さきゅう, 第1うらどめ, 第2うらどめ, 第3うらどめ, AQUA",
+  "info": "島めぐり遊覧船は予約不要。AQUA は中学生～60歳が対象で平日は予約制",
+  "wikipedia": [
+    {
+      "title": "浦富海岸",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AF%8C%E6%B5%B7%E5%B2%B8"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

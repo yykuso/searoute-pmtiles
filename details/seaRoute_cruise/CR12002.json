@@ -1,0 +1,26 @@
+{
+  "businessName": "ぶれきめら",
+  "cruiseName": "小江戸さわら舟めぐり",
+  "portId": "JP12009",
+  "water": "river",
+  "url": "http://www.kimera-sawara.co.jp/business/boat.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "町なみコース",
+      "durationInfo": "約30分",
+      "fare": "大人 1,300円",
+      "spots": [
+        "小野川沿岸の町並み"
+      ]
+    }
+  ],
+  "info": "増水・渇水などの気象状況で運休することがある",
+  "wikipedia": [
+    {
+      "title": "小野川 (千葉県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%B7%9D_(%E5%8D%83%E8%91%89%E7%9C%8C)"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

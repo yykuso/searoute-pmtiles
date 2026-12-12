@@ -1,0 +1,32 @@
+{
+  "businessName": "白鳥観光",
+  "cruiseName": "宍道湖観光遊覧船はくちょう",
+  "portId": "JP32016",
+  "water": "lake",
+  "url": "https://hakuchougo.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "宍道湖遊覧",
+      "durationInfo": "約1時間",
+      "fare": "大人 2,000円",
+      "spots": [
+        "嫁ヶ島",
+        "松江しんじ湖温泉"
+      ]
+    }
+  ],
+  "shipName": "はくちょうⅢ, はくちょう2号",
+  "info": "第2乗船場（JR松江駅近く）を経由。12月～2月は土日祝のみ時刻表どおり運航（平日は10名以上の予約制）。最終便はサンセットクルージング",
+  "wikipedia": [
+    {
+      "title": "宍道湖",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%8D%E9%81%93%E6%B9%96"
+    },
+    {
+      "title": "嫁ヶ島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AB%81%E3%83%B6%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

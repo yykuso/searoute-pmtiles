@@ -1,0 +1,26 @@
+{
+  "businessName": "小樽観光振興公社",
+  "cruiseName": "小樽観光船 祝津発オタモイ航路",
+  "portId": "JP01024",
+  "water": "sea",
+  "url": "https://otaru-kankousen.jp/aobato-course/",
+  "season": "4月中旬～10月中旬",
+  "courses": [
+    {
+      "name": "オタモイ航路 Dコース",
+      "durationInfo": "約40分",
+      "fare": "大人 2,400円",
+      "spots": [
+        "オタモイ海岸"
+      ]
+    }
+  ],
+  "shipName": "あおばと",
+  "wikipedia": [
+    {
+      "title": "小樽港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

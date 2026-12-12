@@ -1,0 +1,20 @@
+{
+  "businessName": "トップマリン残波店",
+  "cruiseName": "ジンベエザメグラスボート",
+  "portId": "JP47070",
+  "water": "sea",
+  "url": "https://www.top-mz.com/menu/jinbetour/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ジンベエザメグラスボート",
+      "durationInfo": "約40分",
+      "fare": "大人 2,550円",
+      "spots": [
+        "ジンベエザメ"
+      ]
+    }
+  ],
+  "info": "海中のイケスのジンベエザメを船底のガラスから観察し、餌付けショーあり。1日1便・最少催行2名",
+  "lastChecked": "2026-12-11"
+}

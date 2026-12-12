@@ -1,0 +1,30 @@
+{
+  "businessName": "岩国市観光協会",
+  "cruiseName": "錦帯橋さくら舟",
+  "portId": "JP35061",
+  "water": "river",
+  "url": "https://ukai.iwakuni-city.net/",
+  "season": "3月下旬～5月",
+  "courses": [
+    {
+      "name": "さくら舟 ミニ遊覧船",
+      "durationInfo": "約20分",
+      "fare": "大人 1,000円",
+      "spots": [
+        "錦帯橋"
+      ]
+    }
+  ],
+  "info": "土日祝と観桜期の平日に運航。予約不要",
+  "wikipedia": [
+    {
+      "title": "錦帯橋",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%AF%E6%A9%8B"
+    },
+    {
+      "title": "錦川",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

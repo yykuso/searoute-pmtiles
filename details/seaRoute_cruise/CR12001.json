@@ -1,0 +1,28 @@
+{
+  "businessName": "小湊妙の浦遊覧船協業組合",
+  "cruiseName": "鯛の浦遊覧船",
+  "portId": "JP12008",
+  "water": "sea",
+  "url": "https://tainoura.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "鯛の浦周遊",
+      "durationInfo": "約25分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "鯛の浦",
+        "大弁天",
+        "小弁天"
+      ]
+    }
+  ],
+  "info": "予約不要の不定期運航で、客が来た時点で出航。荒天時は欠航",
+  "wikipedia": [
+    {
+      "title": "鯛の浦",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AF%9B%E3%81%AE%E6%B5%A6"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

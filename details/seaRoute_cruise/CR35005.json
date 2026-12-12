@@ -1,0 +1,27 @@
+{
+  "businessName": "周南観光コンベンション協会",
+  "cruiseName": "周南工場夜景エキサイトクルージング",
+  "portId": "JP35007",
+  "water": "sea",
+  "url": "https://kanko-shunan.com/publics/index/248/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "周南工場夜景エキサイトクルージング",
+      "durationInfo": "約1時間",
+      "fare": "大人 9,900円",
+      "spots": [
+        "周南コンビナート"
+      ]
+    }
+  ],
+  "shipName": "第二直穂丸",
+  "info": "7日前までの予約制の旅行商品（大人2名から催行・定員11名、乗合あり）。年末年始は休み",
+  "wikipedia": [
+    {
+      "title": "徳山下松港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B1%B1%E4%B8%8B%E6%9D%BE%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

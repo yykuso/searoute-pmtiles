@@ -1,0 +1,35 @@
+{
+  "businessName": "道東観光開発",
+  "cruiseName": "網走流氷観光砕氷船おーろら",
+  "portId": "JP01041",
+  "water": "sea",
+  "url": "https://www.ms-aurora.com/abashiri/",
+  "season": "1月下旬～3月",
+  "courses": [
+    {
+      "name": "大型船おーろら",
+      "durationInfo": "約1時間",
+      "fare": "大人 7,000円",
+      "spots": [
+        "流氷",
+        "オホーツク海"
+      ]
+    },
+    {
+      "name": "小型船おーろら3 沖合流氷航路",
+      "durationInfo": "約2時間",
+      "fare": "大人 9,800円",
+      "spots": [
+        "流氷"
+      ]
+    }
+  ],
+  "shipName": "おーろら, おーろら3",
+  "wikipedia": [
+    {
+      "title": "流氷",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E6%B0%B7"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

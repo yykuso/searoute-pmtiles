@@ -1,0 +1,26 @@
+{
+  "businessName": "ドルフィンクルーズ",
+  "cruiseName": "天草観光イルカウォッチング",
+  "portId": "JP43033",
+  "water": "sea",
+  "url": "https://dolphincruise.jp/",
+  "courses": [
+    {
+      "name": "イルカウォッチング",
+      "durationInfo": "約50分",
+      "fare": "大人 3,000円"
+    }
+  ],
+  "info": "事前予約は10%引き。船のタイプは予約状況で変わる",
+  "wikipedia": [
+    {
+      "title": "通詞島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E8%A9%9E%E5%B3%B6"
+    },
+    {
+      "title": "天草諸島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%8D%89%E8%AB%B8%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

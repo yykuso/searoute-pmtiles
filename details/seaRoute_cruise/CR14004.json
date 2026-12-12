@@ -1,0 +1,35 @@
+{
+  "businessName": "Y Cruise",
+  "cruiseName": "シーバス みなとみらい夜景クルーズ",
+  "portId": "JP14009",
+  "water": "sea",
+  "url": "https://yokohama-cruising.jp/seabass/plan/000058.php",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "横浜みなとみらい夜景クルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 3,000円",
+      "spots": [
+        "みなとみらい",
+        "観覧車",
+        "赤レンガ倉庫",
+        "マリンタワー",
+        "汽車道"
+      ]
+    }
+  ],
+  "shipName": "シーバス",
+  "info": "金・土・日・祝の夜に運航するガイド付きクルーズ",
+  "wikipedia": [
+    {
+      "title": "ポートサービス",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9"
+    },
+    {
+      "title": "横浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,28 @@
+{
+  "businessName": "千鳥観光汽船",
+  "cruiseName": "沼津港遊覧クルーズ",
+  "portId": "JP22002",
+  "water": "sea",
+  "url": "https://chidorikanko.co.jp/pages/cruising",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "沼津港遊覧クルーズ",
+      "durationInfo": "約30分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "びゅうお",
+        "沼津御用邸記念公園"
+      ]
+    }
+  ],
+  "shipName": "第1伊豆丸",
+  "info": "12月の指定日には夕映えサンセットクルーズ（約30～40分）を運航",
+  "wikipedia": [
+    {
+      "title": "沼津港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

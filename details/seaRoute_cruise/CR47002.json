@@ -1,0 +1,28 @@
+{
+  "businessName": "川平マリンサービス",
+  "cruiseName": "川平湾グラスボート",
+  "portId": "JP47064",
+  "water": "sea",
+  "url": "http://www.kabiramarine.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "川平湾グラスボート",
+      "durationInfo": "約30分",
+      "fare": "大人 2,300円",
+      "spots": [
+        "サンゴ",
+        "熱帯魚",
+        "ウミガメ"
+      ]
+    }
+  ],
+  "info": "9時～17時に15分おきに出航",
+  "wikipedia": [
+    {
+      "title": "川平湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B9%B3%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

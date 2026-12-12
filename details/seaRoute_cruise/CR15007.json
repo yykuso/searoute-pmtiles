@@ -1,0 +1,27 @@
+{
+  "businessName": "佐渡尖閣湾リゾート",
+  "cruiseName": "尖閣湾 海中透視船",
+  "portId": "JP15023",
+  "water": "sea",
+  "url": "https://sado-ageshima.com/glass-boat/",
+  "season": "3月～11月",
+  "courses": [
+    {
+      "name": "海中透視船",
+      "durationInfo": "一周 約15分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "尖閣湾",
+        "揚島峡湾"
+      ]
+    }
+  ],
+  "info": "料金は尖閣湾揚島遊園の入園料込み。毎時00分・20分・40分発",
+  "wikipedia": [
+    {
+      "title": "外海府海岸",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%B7%E5%BA%9C%E6%B5%B7%E5%B2%B8"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

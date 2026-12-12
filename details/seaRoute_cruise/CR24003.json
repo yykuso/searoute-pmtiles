@@ -1,0 +1,31 @@
+{
+  "businessName": "第一観光",
+  "cruiseName": "四日市コンビナート夜景クルーズ",
+  "portId": "JP24031",
+  "water": "sea",
+  "url": "https://www.ykyc.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "60分クルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 5,500円",
+      "spots": [
+        "四日市コンビナート",
+        "工場夜景"
+      ]
+    }
+  ],
+  "info": "事前予約制で運航日限定（主に金・土曜）。6歳未満は乗船不可",
+  "wikipedia": [
+    {
+      "title": "四日市コンビナート",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E6%97%A5%E5%B8%82%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8A%E3%83%BC%E3%83%88"
+    },
+    {
+      "title": "四日市港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E6%97%A5%E5%B8%82%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

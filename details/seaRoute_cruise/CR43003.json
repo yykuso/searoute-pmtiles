@@ -1,0 +1,25 @@
+{
+  "businessName": "イルカウォッチング受付予約センター",
+  "cruiseName": "天草イルカウォッチング",
+  "portId": "JP43034",
+  "water": "sea",
+  "url": "https://www.iruka-watching.jp/",
+  "courses": [
+    {
+      "name": "イルカウォッチング",
+      "durationInfo": "約50分"
+    }
+  ],
+  "info": "年中無休。大人2名から出航。12月～2月の16時便は要問合せ",
+  "wikipedia": [
+    {
+      "title": "通詞島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E8%A9%9E%E5%B3%B6"
+    },
+    {
+      "title": "天草諸島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%8D%89%E8%AB%B8%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

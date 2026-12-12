@@ -1,0 +1,55 @@
+{
+  "businessName": "マリン観光開発",
+  "cruiseName": "ブルーカーボンクルーズ",
+  "portId": "JP47063",
+  "water": "sea",
+  "url": "https://www.marinenetwork.co.jp/tours.php",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ブルーカーボンクルーズ",
+      "durationInfo": "約1時間",
+      "fare": "大人 2,500～3,000円",
+      "spots": [
+        "ソフトコーラル",
+        "熱帯魚"
+      ]
+    },
+    {
+      "name": "ホエールウォッチング＆ブルーカーボンクルーズ",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 7,000円",
+      "spots": [
+        "ザトウクジラ",
+        "慶良間海域"
+      ],
+      "season": "1月～3月"
+    },
+    {
+      "name": "ナイトクルーズ",
+      "durationInfo": "約1時間",
+      "fare": "大人 3,000円",
+      "spots": [
+        "那覇港の夜景"
+      ]
+    },
+    {
+      "name": "ナイトブルーカーボンクルーズ",
+      "durationInfo": "約1時間",
+      "fare": "大人 3,000円",
+      "spots": [
+        "那覇港の夜景",
+        "夜光虫"
+      ]
+    }
+  ],
+  "shipName": "ハーモニー, マリンスター",
+  "info": "水中観光船。マリンスターは半潜水式",
+  "wikipedia": [
+    {
+      "title": "那覇港",
+      "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%A6%87%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

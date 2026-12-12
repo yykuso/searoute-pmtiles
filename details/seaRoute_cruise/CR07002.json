@@ -1,0 +1,32 @@
+{
+  "businessName": "猪苗代観光船",
+  "cruiseName": "猪苗代湖遊覧船",
+  "portId": "JP07003",
+  "water": "lake",
+  "url": "https://i-kankousen.co.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "翁島めぐり",
+      "durationInfo": "約30分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "翁島",
+        "猪苗代湖"
+      ]
+    }
+  ],
+  "shipName": "はくちょう丸",
+  "info": "定休日あり（4月～11月は木曜、12月～3月は火・水・木曜）。かめ丸は企画クルーズ・カフェ",
+  "wikipedia": [
+    {
+      "title": "猪苗代湖",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E8%8B%97%E4%BB%A3%E6%B9%96"
+    },
+    {
+      "title": "翁島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BF%81%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

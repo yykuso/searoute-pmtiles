@@ -1,0 +1,48 @@
+{
+  "businessName": "知床ネイチャークルーズ",
+  "cruiseName": "知床ネイチャークルーズ",
+  "portId": "JP01043",
+  "water": "sea",
+  "url": "https://www.e-shiretoko.com/",
+  "season": "1月下旬～3月中旬、4月下旬～10月中旬",
+  "courses": [
+    {
+      "name": "クジラ・イルカ・バードウォッチング",
+      "fare": "大人 9,000円",
+      "spots": [
+        "根室海峡"
+      ],
+      "season": "4月下旬～10月中旬"
+    },
+    {
+      "name": "流氷＆バードウォッチングA",
+      "durationInfo": "約1時間",
+      "fare": "大人 5,000円",
+      "spots": [
+        "流氷"
+      ],
+      "season": "1月下旬～3月中旬"
+    },
+    {
+      "name": "流氷＆バードウォッチングB（撮影向）",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 9,000～12,000円",
+      "spots": [
+        "流氷"
+      ],
+      "season": "1月下旬～3月中旬"
+    }
+  ],
+  "shipName": "エバーグリーン38, エバーグリーン",
+  "wikipedia": [
+    {
+      "title": "根室海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E6%B5%B7%E5%B3%A1"
+    },
+    {
+      "title": "知床半島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A%E5%8D%8A%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

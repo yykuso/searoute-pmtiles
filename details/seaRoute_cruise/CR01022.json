@@ -1,0 +1,18 @@
+{
+  "businessName": "落石ネイチャークルーズ協議会",
+  "cruiseName": "落石ネイチャークルーズ",
+  "portId": "JP01045",
+  "water": "sea",
+  "url": "https://ochiishi-cruising.com/",
+  "season": "1月～3月、6月～8月",
+  "courses": [
+    {
+      "name": "落石ネイチャークルーズ",
+      "spots": [
+        "エトピリカ"
+      ]
+    }
+  ],
+  "info": "海鳥観察の少人数制クルーズ、予約制・現金のみ",
+  "lastChecked": "2026-12-11"
+}

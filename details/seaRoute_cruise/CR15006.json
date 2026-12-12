@@ -1,0 +1,26 @@
+{
+  "businessName": "矢島体験交流館",
+  "cruiseName": "矢島・経島たらい舟",
+  "portId": "JP15022",
+  "water": "sea",
+  "url": "https://niigata-kankou.or.jp/spot/13686",
+  "season": "4月～10月",
+  "courses": [
+    {
+      "name": "たらい舟体験",
+      "durationInfo": "約7～8分",
+      "fare": "大人 1,000円"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "たらい舟",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%82%89%E3%81%84%E8%88%9F"
+    },
+    {
+      "title": "小木海岸",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9C%A8%E6%B5%B7%E5%B2%B8"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

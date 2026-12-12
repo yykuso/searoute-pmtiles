@@ -1,0 +1,33 @@
+{
+  "businessName": "早駒運輸",
+  "cruiseName": "神戸シーバス boh boh KOBE",
+  "portId": "JP28032",
+  "water": "sea",
+  "url": "https://www.kobe-seabus.com/allday-dining-cruise/",
+  "courses": [
+    {
+      "name": "オールデイダイニングクルーズ",
+      "durationInfo": "一周 約60分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "神戸ハーバーランド",
+        "明石海峡大橋",
+        "神戸空港",
+        "ポートアイランド"
+      ]
+    }
+  ],
+  "shipName": "boh boh KOBE",
+  "info": "火・水曜運休。かもめりあの5番のりばから乗船",
+  "wikipedia": [
+    {
+      "title": "早駒運輸",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E9%A7%92%E9%81%8B%E8%BC%B8"
+    },
+    {
+      "title": "神戸港",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

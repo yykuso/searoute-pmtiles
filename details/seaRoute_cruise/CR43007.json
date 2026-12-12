@@ -1,0 +1,35 @@
+{
+  "businessName": "ブルーマリンサービス",
+  "cruiseName": "牛深海中公園遊覧 サブマリン号",
+  "portId": "JP43036",
+  "water": "sea",
+  "url": "https://blue-marine-srv.co.jp/",
+  "courses": [
+    {
+      "name": "牛深海域公園遊覧",
+      "durationInfo": "約80分",
+      "fare": "大人 2,800円",
+      "spots": [
+        "牛深海域公園",
+        "サンゴ群"
+      ]
+    },
+    {
+      "name": "夕陽クルージング",
+      "durationInfo": "約60分"
+    },
+    {
+      "name": "カモメウォッチング",
+      "season": "冬季"
+    }
+  ],
+  "shipName": "サブマリン号",
+  "info": "半潜水型の船。火曜定休（祝日と7月下旬・8月を除く）。大人2名から運航",
+  "wikipedia": [
+    {
+      "title": "牛深町",
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E6%B7%B1%E7%94%BA"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

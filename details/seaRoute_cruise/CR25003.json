@@ -1,0 +1,27 @@
+{
+  "businessName": "びわ湖観光",
+  "cruiseName": "近江八幡水郷めぐり（びわ湖観光）",
+  "portId": "JP25017",
+  "water": "lake",
+  "url": "http://www.suigou.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "定期船",
+      "durationInfo": "約60分",
+      "fare": "大人 2,200円"
+    }
+  ],
+  "info": "エンジン船。不定休。15:30の便は冬期運休",
+  "wikipedia": [
+    {
+      "title": "近江八幡の水郷",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E3%81%AE%E6%B0%B4%E9%83%B7"
+    },
+    {
+      "title": "西の湖",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%81%AE%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

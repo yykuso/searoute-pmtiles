@@ -1,0 +1,23 @@
+{
+  "businessName": "沖縄観光コンベンションビューロー",
+  "cruiseName": "ブセナ海中公園グラスボート",
+  "portId": "JP47066",
+  "water": "sea",
+  "url": "https://www.busena-marinepark.com/glassboat.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "グラスボート",
+      "durationInfo": "約20分",
+      "fare": "大人 1,560円"
+    }
+  ],
+  "info": "毎時10分・30分・50分に出航。クジラ型のグラスボート",
+  "wikipedia": [
+    {
+      "title": "ブセナ海中公園",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%82%BB%E3%83%8A%E6%B5%B7%E4%B8%AD%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

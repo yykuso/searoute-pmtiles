@@ -1,0 +1,28 @@
+{
+  "businessName": "軍艦島コンシェルジュ",
+  "cruiseName": "軍艦島上陸ツアー",
+  "portId": "JP42144",
+  "water": "sea",
+  "url": "https://www.gunkanjima-concierge.com/",
+  "courses": [
+    {
+      "name": "スタンダードプラン",
+      "fare": "大人 5,500～6,000円",
+      "spots": [
+        "軍艦島"
+      ]
+    }
+  ],
+  "info": "上陸できない日は周遊に変更し差額を返金。午前便10:30・午後便13:40出港",
+  "wikipedia": [
+    {
+      "title": "端島 (長崎県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%AF%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C)"
+    },
+    {
+      "title": "長崎港",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

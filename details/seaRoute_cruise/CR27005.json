@@ -1,0 +1,25 @@
+{
+  "businessName": "トップリバークルーズ",
+  "cruiseName": "パイレーツ道頓堀クルーズ",
+  "portId": "JP27027",
+  "water": "river",
+  "url": "https://pirates-of-osaka.com/",
+  "courses": [
+    {
+      "name": "パイレーツ道頓堀クルーズ",
+      "durationInfo": "約20～25分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "道頓堀川"
+      ]
+    }
+  ],
+  "info": "海賊船風の船。11時台～21時台に毎時2便。雨天も運航",
+  "wikipedia": [
+    {
+      "title": "道頓堀",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E9%A0%93%E5%A0%80"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

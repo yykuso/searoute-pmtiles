@@ -1,0 +1,27 @@
+{
+  "businessName": "諏訪湖観光汽船",
+  "cruiseName": "諏訪湖遊覧船",
+  "portId": "JP20005",
+  "water": "lake",
+  "url": "http://suwako-kanko.com/cruise/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "諏訪湖周遊",
+      "durationInfo": "一周 約30分",
+      "fare": "大人 1,100円",
+      "spots": [
+        "初島"
+      ]
+    }
+  ],
+  "shipName": "スワコスターマイン号, すわん",
+  "info": "夏季（4月～10月）は1日6便、冬季（11月～3月）は5便。湖が結氷しているときは運休。アルピコグループ",
+  "wikipedia": [
+    {
+      "title": "諏訪湖",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

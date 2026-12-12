@@ -1,0 +1,31 @@
+{
+  "businessName": "東京都港湾局",
+  "cruiseName": "東京港視察船 東京みなと丸",
+  "portId": "JP13002",
+  "water": "sea",
+  "url": "https://www.kouwan.metro.tokyo.lg.jp/yakuwari/minatomaru/about",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "東京港視察コース",
+      "durationInfo": "約60～75分",
+      "fare": "無料",
+      "spots": [
+        "東京港"
+      ]
+    }
+  ],
+  "shipName": "東京みなと丸",
+  "info": "先着順の事前予約制（無料・ガイド付き）。平日と一部の土曜に運航",
+  "wikipedia": [
+    {
+      "title": "東京都港湾局",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E6%B9%BE%E5%B1%80"
+    },
+    {
+      "title": "東京港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

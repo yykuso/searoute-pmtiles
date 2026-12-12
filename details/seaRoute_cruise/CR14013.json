@@ -1,0 +1,46 @@
+{
+  "businessName": "箱根遊船",
+  "cruiseName": "箱根遊船 芦ノ湖周遊",
+  "portId": "JP14015",
+  "water": "lake",
+  "url": "https://www.hakone-yuransen.jp/route/index.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "周遊40分コース",
+      "durationInfo": "約40分",
+      "fare": "大人 2,400円",
+      "spots": [
+        "箱根関所",
+        "箱根神社の平和鳥居",
+        "箱根園",
+        "富士山"
+      ]
+    },
+    {
+      "name": "周遊70分コース",
+      "durationInfo": "一周 約70分",
+      "fare": "大人 2,900円",
+      "spots": [
+        "箱根関所",
+        "箱根神社の平和鳥居",
+        "箱根園",
+        "湖尻",
+        "富士山"
+      ]
+    }
+  ],
+  "shipName": "SORAKAZE, 大茶会",
+  "info": "周遊コースは途中の港での乗り降り不可",
+  "wikipedia": [
+    {
+      "title": "芦ノ湖遊覧船",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E3%83%8E%E6%B9%96%E9%81%8A%E8%A6%A7%E8%88%B9"
+    },
+    {
+      "title": "芦ノ湖",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E3%83%8E%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

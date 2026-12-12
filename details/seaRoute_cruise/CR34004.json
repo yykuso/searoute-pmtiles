@@ -1,0 +1,43 @@
+{
+  "businessName": "ひろしまリバークルーズ",
+  "cruiseName": "ひろしまリバークルーズ",
+  "portId": "JP34099",
+  "water": "river",
+  "url": "https://www.hiroshima-water-taxi.com/course-a/",
+  "courses": [
+    {
+      "name": "コースA 元安川～本川遊覧",
+      "durationInfo": "約25分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "原爆ドーム",
+        "相生橋"
+      ]
+    },
+    {
+      "name": "コースC 元安川・本川ぐるり一周",
+      "durationInfo": "一周 約60分",
+      "fare": "大人 3,000円",
+      "spots": [
+        "原爆ドーム"
+      ]
+    },
+    {
+      "name": "サンセットクルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 2,000円"
+    }
+  ],
+  "info": "元安橋桟橋発着。コースCは4名から（冬期と3月下旬～4月上旬は運休）、サンセットクルーズは3名から2日前までの予約制。12月～3月中旬は火・水曜運休",
+  "wikipedia": [
+    {
+      "title": "元安川",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E5%AE%89%E5%B7%9D"
+    },
+    {
+      "title": "原爆ドーム",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

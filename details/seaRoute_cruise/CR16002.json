@@ -1,0 +1,35 @@
+{
+  "businessName": "富岩船舶",
+  "cruiseName": "富岩水上ライン 運河クルーズ（周遊）",
+  "portId": "JP16005",
+  "water": "river",
+  "url": "https://fugan-suijo-line.jp/",
+  "season": "3月下旬～1月上旬",
+  "courses": [
+    {
+      "name": "環水公園周遊",
+      "fare": "大人 500～700円"
+    },
+    {
+      "name": "環水公園～中島閘門 往復（水のエレベーター体験）",
+      "fare": "大人 1,400～2,000円",
+      "spots": [
+        "中島閘門",
+        "富岩運河環水公園"
+      ]
+    }
+  ],
+  "shipName": "fugan, sora, kansui, もみじ",
+  "info": "環水公園～岩瀬カナル会館の片道便は既存航路 160301。冬期（11月24日以降）は料金が下がり、中島閘門往復は12月19日～1月3日は1,400円。火曜に運休日あり",
+  "wikipedia": [
+    {
+      "title": "富岩運河",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3"
+    },
+    {
+      "title": "中島閘門",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B3%B6%E9%96%98%E9%96%80"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

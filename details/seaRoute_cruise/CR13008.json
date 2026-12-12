@@ -1,0 +1,53 @@
+{
+  "businessName": "ガレオン",
+  "cruiseName": "下町探検クルーズがれおん",
+  "portId": "JP13033",
+  "water": "river",
+  "url": "https://galleon.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "神田川周遊クルーズ",
+      "durationInfo": "約85分",
+      "fare": "大人 2,700～2,900円",
+      "spots": [
+        "日本橋川",
+        "神田川",
+        "御茶ノ水",
+        "江戸城石垣",
+        "清洲橋"
+      ]
+    },
+    {
+      "name": "パナマ運河体験クルーズ",
+      "durationInfo": "約80分",
+      "fare": "大人 2,700円",
+      "spots": [
+        "日本橋川",
+        "隅田川",
+        "扇橋閘門"
+      ]
+    },
+    {
+      "name": "お花見クルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 4,000～4,500円",
+      "spots": [
+        "大横川"
+      ],
+      "season": "3月下旬～4月上旬"
+    }
+  ],
+  "info": "予約制で最少催行4名。運航日は運航カレンダーで告知",
+  "wikipedia": [
+    {
+      "title": "日本橋川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D"
+    },
+    {
+      "title": "扇橋閘門",
+      "url": "https://ja.wikipedia.org/wiki/%E6%89%87%E6%A9%8B%E9%96%98%E9%96%80"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

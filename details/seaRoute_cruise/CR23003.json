@@ -1,0 +1,31 @@
+{
+  "businessName": "東山ガーデン",
+  "cruiseName": "クルーズ名古屋 ささしま周遊便",
+  "portId": "JP23017",
+  "water": "river",
+  "url": "https://cruise-nagoya.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ささしま周遊便",
+      "durationInfo": "一周 約30分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "中川運河",
+        "松重閘門"
+      ]
+    }
+  ],
+  "info": "主に土日祝の運航。定員19名、予約優先",
+  "wikipedia": [
+    {
+      "title": "中川運河",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E9%81%8B%E6%B2%B3"
+    },
+    {
+      "title": "松重閘門",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%87%8D%E9%96%98%E9%96%80"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,33 @@
+{
+  "businessName": "一本松海運",
+  "cruiseName": "落語家と行くなにわ探検クルーズ",
+  "portId": "JP27037",
+  "water": "river",
+  "url": "https://www.ipponmatsu.co.jp/cruise/naniwa.html",
+  "season": "4月中旬～12月下旬",
+  "courses": [
+    {
+      "name": "川の環状線コース",
+      "durationInfo": "一周 約100分",
+      "fare": "大人 4,500円",
+      "spots": [
+        "京セラドーム大阪",
+        "中之島",
+        "大阪市中央公会堂",
+        "道頓堀川"
+      ]
+    }
+  ],
+  "info": "落語家の案内付き。予約は3か月前から",
+  "wikipedia": [
+    {
+      "title": "道頓堀",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E9%A0%93%E5%A0%80"
+    },
+    {
+      "title": "大阪市中央公会堂",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E4%BC%9A%E5%A0%82"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

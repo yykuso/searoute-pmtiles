@@ -1,0 +1,40 @@
+{
+  "businessName": "岩国市観光協会",
+  "cruiseName": "錦帯橋のう飼",
+  "portId": "JP35060",
+  "water": "river",
+  "url": "https://ukai.iwakuni-city.net/",
+  "season": "6月～11月",
+  "courses": [
+    {
+      "name": "鵜飼遊覧船",
+      "durationInfo": "約2時間",
+      "fare": "大人 3,500円",
+      "spots": [
+        "錦帯橋"
+      ],
+      "season": "6月～9月上旬"
+    },
+    {
+      "name": "もみじ舟 ミニ遊覧船",
+      "durationInfo": "約20分",
+      "fare": "大人 1,000円",
+      "spots": [
+        "錦帯橋"
+      ],
+      "season": "9月中旬～9月、11月"
+    }
+  ],
+  "info": "鵜飼遊覧は原則予約制（空きがあれば直前でも乗船可）。もみじ舟は土日祝のみ・10月は運休",
+  "wikipedia": [
+    {
+      "title": "錦帯橋",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%AF%E6%A9%8B"
+    },
+    {
+      "title": "錦川",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

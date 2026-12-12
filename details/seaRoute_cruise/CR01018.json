@@ -1,0 +1,48 @@
+{
+  "businessName": "丸は宝来水産",
+  "cruiseName": "ゴジラ岩観光 羅臼 根室海峡クルーズ",
+  "portId": "JP01043",
+  "water": "sea",
+  "url": "https://kamuiwakka.jp/rausu",
+  "season": "1月下旬～3月、4月下旬～10月中旬",
+  "courses": [
+    {
+      "name": "ホエール・バードウォッチングクルーズ",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 9,000円",
+      "spots": [
+        "根室海峡"
+      ],
+      "season": "4月下旬～10月中旬"
+    },
+    {
+      "name": "根室海峡クルーズ 観光コース",
+      "durationInfo": "約1時間",
+      "fare": "大人 5,000円",
+      "spots": [
+        "根室海峡"
+      ],
+      "season": "1月下旬～3月"
+    },
+    {
+      "name": "根室海峡クルーズ 撮影コース",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 9,000円",
+      "spots": [
+        "根室海峡"
+      ],
+      "season": "1月下旬～3月"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "根室海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E6%B5%B7%E5%B3%A1"
+    },
+    {
+      "title": "知床半島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A%E5%8D%8A%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

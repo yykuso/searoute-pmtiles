@@ -1,0 +1,32 @@
+{
+  "businessName": "小名浜デイクルーズ",
+  "cruiseName": "小名浜港クルージング",
+  "portId": "JP07004",
+  "water": "sea",
+  "url": "https://onahama-dc.com/",
+  "courses": [
+    {
+      "name": "小名浜港クルージング",
+      "durationInfo": "約40分",
+      "fare": "大人 1,650～1,800円",
+      "spots": [
+        "小名浜マリンブリッジ",
+        "アクアマリンふくしま",
+        "いわきマリンタワー"
+      ]
+    }
+  ],
+  "shipName": "サンシャインシーガル",
+  "info": "土日祝は料金が高い。定休日あり",
+  "wikipedia": [
+    {
+      "title": "いわき・ら・ら・ミュウ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%82%8F%E3%81%8D%E3%83%BB%E3%82%89%E3%83%BB%E3%82%89%E3%83%BB%E3%83%9F%E3%83%A5%E3%82%A6"
+    },
+    {
+      "title": "小名浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%90%8D%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

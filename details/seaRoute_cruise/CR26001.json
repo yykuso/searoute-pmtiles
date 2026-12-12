@@ -1,0 +1,34 @@
+{
+  "businessName": "丹後海陸交通",
+  "cruiseName": "伊根湾めぐり遊覧船",
+  "portId": "JP26009",
+  "water": "sea",
+  "url": "https://www.tankai.jp/trip/ineboat",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "伊根湾めぐり",
+      "durationInfo": "一周 約25分",
+      "fare": "大人 1,200円",
+      "spots": [
+        "伊根の舟屋"
+      ]
+    }
+  ],
+  "info": "毎時00分・30分出航",
+  "wikipedia": [
+    {
+      "title": "丹後海陸交通",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E5%BE%8C%E6%B5%B7%E9%99%B8%E4%BA%A4%E9%80%9A"
+    },
+    {
+      "title": "伊根の舟屋",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E3%81%AE%E8%88%9F%E5%B1%8B"
+    },
+    {
+      "title": "伊根湾",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

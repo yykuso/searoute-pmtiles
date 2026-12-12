@@ -1,0 +1,26 @@
+{
+  "businessName": "蘇洞門めぐり遊覧船",
+  "cruiseName": "蘇洞門めぐり遊覧船",
+  "portId": "JP18008",
+  "water": "sea",
+  "url": "https://wakasa-obama.jp/spot/sotomo-pleasure-boat/",
+  "season": "3月～11月",
+  "courses": [
+    {
+      "name": "蘇洞門めぐり",
+      "durationInfo": "約60分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "蘇洞門"
+      ]
+    }
+  ],
+  "info": "燃料サーチャージが別途かかる。公式サイトのトップは見つからず小浜市公式観光サイトで作成",
+  "wikipedia": [
+    {
+      "title": "蘇洞門",
+      "url": "https://ja.wikipedia.org/wiki/%E8%98%87%E6%B4%9E%E9%96%80"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

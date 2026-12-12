@@ -1,0 +1,44 @@
+{
+  "businessName": "民宿えびす屋グループ",
+  "cruiseName": "長島観光グラスボート",
+  "portId": "JP46080",
+  "water": "sea",
+  "url": "https://ebisuya-group.com/glass-boat/",
+  "courses": [
+    {
+      "name": "デイクルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 2,600円"
+    },
+    {
+      "name": "サンセットクルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 3,000円"
+    },
+    {
+      "name": "ナイトクルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 3,000円"
+    },
+    {
+      "name": "ライトアップ観覧",
+      "durationInfo": "約60分",
+      "fare": "大人 3,000円",
+      "spots": [
+        "牛深ハイヤ大橋"
+      ]
+    },
+    {
+      "name": "星空観察ツアー",
+      "durationInfo": "約60分"
+    }
+  ],
+  "info": "デイクルーズは予約不要、ほかは要予約",
+  "wikipedia": [
+    {
+      "title": "長島 (鹿児島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B3%B6_(%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C)"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

@@ -1,0 +1,27 @@
+{
+  "businessName": "三次市観光協会",
+  "cruiseName": "三次の鵜飼",
+  "portId": "JP34106",
+  "water": "river",
+  "url": "https://dive-hiroshima.com/events/events-98232/",
+  "season": "6月～9月上旬",
+  "courses": [
+    {
+      "name": "鵜飼乗合遊覧",
+      "durationInfo": "約1時間45分",
+      "fare": "大人 4,000円"
+    }
+  ],
+  "info": "夜19時からの鵜飼観覧（乗合）。5名以上の乗船予定で運航",
+  "wikipedia": [
+    {
+      "title": "三次鵜飼",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%AC%A1%E9%B5%9C%E9%A3%BC"
+    },
+    {
+      "title": "江の川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E3%81%AE%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

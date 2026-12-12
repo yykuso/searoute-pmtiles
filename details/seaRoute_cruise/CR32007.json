@@ -1,0 +1,26 @@
+{
+  "businessName": "隠岐の島町観光協会",
+  "cruiseName": "ローソク島遊覧船",
+  "portId": "JP32020",
+  "water": "sea",
+  "url": "https://www.e-oki.net/experience/6313/",
+  "season": "4月～10月",
+  "courses": [
+    {
+      "name": "ローソク島遊覧船",
+      "durationInfo": "約50分",
+      "fare": "大人 4,000円",
+      "spots": [
+        "ローソク島"
+      ]
+    }
+  ],
+  "info": "日没に合わせて1日1便（出航は16時～18時の間で当日決定）。予約制",
+  "wikipedia": [
+    {
+      "title": "ローソク島",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%BD%E3%82%AF%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

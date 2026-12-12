@@ -1,0 +1,39 @@
+{
+  "businessName": "マリンパル呼子",
+  "cruiseName": "呼子遊覧船（ジーラ・イカ丸）",
+  "portId": "JP41017",
+  "water": "sea",
+  "url": "https://www.marinepal-yobuko.co.jp/",
+  "courses": [
+    {
+      "name": "海中展望船ジーラ",
+      "durationInfo": "約40分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "呼子～鷹島"
+      ],
+      "season": "通年"
+    },
+    {
+      "name": "七ツ釜遊覧船イカ丸",
+      "durationInfo": "約40分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "七ツ釜"
+      ]
+    }
+  ],
+  "shipName": "ジーラ, イカ丸",
+  "info": "ジーラの11月～2月は16:00発まで",
+  "wikipedia": [
+    {
+      "title": "屋形石の七ツ釜",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E7%9F%B3%E3%81%AE%E4%B8%83%E3%83%84%E9%87%9C"
+    },
+    {
+      "title": "呼子町",
+      "url": "https://ja.wikipedia.org/wiki/%E5%91%BC%E5%AD%90%E7%94%BA"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

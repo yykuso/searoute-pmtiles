@@ -1,0 +1,30 @@
+{
+  "businessName": "高島海上交通",
+  "cruiseName": "軍艦島クルーズ",
+  "portId": "JP42094",
+  "water": "sea",
+  "url": "https://www.gunkanjima-cruise.jp/",
+  "courses": [
+    {
+      "name": "高島・軍艦島上陸クルーズ",
+      "fare": "大人 3,600～4,000円",
+      "spots": [
+        "高島",
+        "軍艦島"
+      ]
+    }
+  ],
+  "shipName": "ブラックダイヤモンド",
+  "info": "別途 端島見学施設使用料（大人650円）。受付事務所で手続き後に桟橋へ移動。2027年1月4日～31日は運休",
+  "wikipedia": [
+    {
+      "title": "端島 (長崎県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%AF%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C)"
+    },
+    {
+      "title": "長崎港",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

@@ -1,0 +1,35 @@
+{
+  "businessName": "瀬戸内クルージング",
+  "cruiseName": "尾道水道クルーズ",
+  "portId": "JP34006",
+  "water": "sea",
+  "url": "https://s-cruise.jp/cruise/onomichi",
+  "season": "7月～9月",
+  "courses": [
+    {
+      "name": "尾道水道クルーズ",
+      "durationInfo": "約30分",
+      "spots": [
+        "尾道大橋",
+        "新尾道大橋"
+      ]
+    }
+  ],
+  "shipName": "GOLD Ⅱ",
+  "info": "夏の夕方（18時発）の期間限定便",
+  "wikipedia": [
+    {
+      "title": "瀬戸内クルージング",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0"
+    },
+    {
+      "title": "尾道水道",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E6%B0%B4%E9%81%93"
+    },
+    {
+      "title": "尾道大橋",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%A4%A7%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

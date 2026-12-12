@@ -1,0 +1,26 @@
+{
+  "businessName": "支笏湖観光運輸",
+  "cruiseName": "支笏湖観光船",
+  "portId": "JP01039",
+  "water": "lake",
+  "url": "https://shikotsu-ship.co.jp/",
+  "season": "4月下旬～11月上旬",
+  "courses": [
+    {
+      "name": "水中観光船",
+      "durationInfo": "約30分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "支笏湖",
+        "柱状節理"
+      ]
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "支笏湖",
+      "url": "https://ja.wikipedia.org/wiki/%E6%94%AF%E7%AC%8F%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

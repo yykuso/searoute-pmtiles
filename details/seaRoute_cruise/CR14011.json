@@ -1,0 +1,27 @@
+{
+  "businessName": "葉山マリーナー",
+  "cruiseName": "江ノ島・裕次郎灯台周遊クルージング",
+  "portId": "JP14022",
+  "water": "sea",
+  "url": "https://hayamamarina.com/cruising/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "江ノ島・裕次郎灯台周遊クルージング",
+      "durationInfo": "約45分",
+      "fare": "大人 3,800円",
+      "spots": [
+        "裕次郎灯台",
+        "江の島"
+      ]
+    }
+  ],
+  "info": "最少運航人数は大人6名。11月中旬～3月中旬の平日は1日2便",
+  "wikipedia": [
+    {
+      "title": "江の島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E3%81%AE%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

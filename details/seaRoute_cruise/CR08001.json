@@ -1,0 +1,26 @@
+{
+  "businessName": "ラクスマリーナ",
+  "cruiseName": "霞ヶ浦遊覧船",
+  "portId": "JP08005",
+  "water": "lake",
+  "url": "https://www.lacusmarina.com/iris/irisindex.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ホワイトアイリス号 遊覧",
+      "fare": "大人 1,570円",
+      "spots": [
+        "筑波山"
+      ]
+    }
+  ],
+  "shipName": "ホワイトアイリス",
+  "info": "11月～3月はこたつクルーズ。12月～3月の水曜は全便休航",
+  "wikipedia": [
+    {
+      "title": "霞ヶ浦",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E3%83%B6%E6%B5%A6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

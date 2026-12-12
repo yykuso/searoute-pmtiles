@@ -1,0 +1,32 @@
+{
+  "businessName": "岡崎城下舟あそび事務局",
+  "cruiseName": "岡崎城下舟あそび",
+  "portId": "JP23029",
+  "water": "river",
+  "url": "https://www.funaasobi.jp/",
+  "season": "3月下旬～4月上旬",
+  "courses": [
+    {
+      "name": "お花見乗合舟",
+      "durationInfo": "約30分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "岡崎城",
+        "乙川",
+        "伊賀川"
+      ]
+    }
+  ],
+  "info": "桜の時期のみ。乗船券は当日先着順、雨天・強風時は欠航",
+  "wikipedia": [
+    {
+      "title": "岡崎城",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%9F%8E"
+    },
+    {
+      "title": "乙川",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%99%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

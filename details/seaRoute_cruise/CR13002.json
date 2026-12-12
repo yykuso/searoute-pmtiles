@@ -1,0 +1,50 @@
+{
+  "businessName": "東京都観光汽船",
+  "cruiseName": "アーバンランチ 浅草周遊コース",
+  "portId": "JP13023",
+  "water": "river",
+  "url": "https://www.urbanlaunch.net/boarding/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "橋めぐりクルーズ",
+      "durationInfo": "約50分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "隅田川の橋"
+      ]
+    },
+    {
+      "name": "スカイツリークルーズ",
+      "durationInfo": "約30分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "東京スカイツリー"
+      ]
+    },
+    {
+      "name": "お花見周遊便",
+      "durationInfo": "約45分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "隅田公園",
+        "墨堤千本桜",
+        "桜橋"
+      ],
+      "season": "3月下旬～4月上旬"
+    }
+  ],
+  "shipName": "アーバンランチ, 竜馬, 道灌",
+  "info": "毎月第2水曜は定休。お花見周遊便は桜の時期だけの完全予約制で大型船で運航",
+  "wikipedia": [
+    {
+      "title": "東京都観光汽船",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%A6%B3%E5%85%89%E6%B1%BD%E8%88%B9"
+    },
+    {
+      "title": "隅田川",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

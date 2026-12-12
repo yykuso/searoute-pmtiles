@@ -1,0 +1,26 @@
+{
+  "businessName": "東尋坊観光遊覧船",
+  "cruiseName": "東尋坊観光遊覧船",
+  "portId": "JP18005",
+  "water": "sea",
+  "url": "http://www.toujinbou-yuransen.jp/",
+  "season": "2月～12月下旬",
+  "courses": [
+    {
+      "name": "東尋坊遊覧コース",
+      "durationInfo": "一周 約30分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "東尋坊"
+      ]
+    }
+  ],
+  "info": "水曜定休、12月29日～1月31日は全便運休。海上状況で乗り場が変わることがある",
+  "wikipedia": [
+    {
+      "title": "東尋坊",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B0%8B%E5%9D%8A"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

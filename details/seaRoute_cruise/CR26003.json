@@ -1,0 +1,31 @@
+{
+  "businessName": "伏見観光協会",
+  "cruiseName": "伏見十石舟",
+  "portId": "JP26011",
+  "water": "river",
+  "url": "https://kyoto-fushimi.or.jp/fune",
+  "season": "3月下旬～12月上旬",
+  "courses": [
+    {
+      "name": "十石舟",
+      "durationInfo": "約50分（三栖閘門資料館見学 約15分を含む）",
+      "fare": "大人 1,900円",
+      "spots": [
+        "三栖閘門",
+        "伏見みなと広場"
+      ]
+    }
+  ],
+  "info": "月曜運休（祝日・4・5・10・11月を除く）、8月中旬～下旬は運休。空席があれば予約なしで乗船可",
+  "wikipedia": [
+    {
+      "title": "三栖閘門",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%A0%96%E9%96%98%E9%96%80"
+    },
+    {
+      "title": "伏見港",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

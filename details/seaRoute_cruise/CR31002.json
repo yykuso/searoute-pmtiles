@@ -1,0 +1,23 @@
+{
+  "businessName": "山陰松島遊覧",
+  "cruiseName": "湖山池遊覧船",
+  "portId": "JP31003",
+  "water": "lake",
+  "url": "https://www.koyamaike-yuran.com/",
+  "season": "4月、10月～11月",
+  "courses": [
+    {
+      "name": "湖山池遊覧船",
+      "fare": "大人 1,500円"
+    }
+  ],
+  "shipName": "長者丸",
+  "info": "土日のみ運航・3日前までの予約制、最少催行 6名",
+  "wikipedia": [
+    {
+      "title": "湖山池",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B9%96%E5%B1%B1%E6%B1%A0"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "businessName": "Y Cruise",
+  "cruiseName": "シーバス 工場夜景クルーズ",
+  "portId": "JP14029",
+  "water": "sea",
+  "url": "https://yokohama-cruising.jp/seabass/plan/000057.php",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "SEABASS NIGHT SAFARI 工場夜景クルーズ（横浜・川崎）",
+      "durationInfo": "約90分",
+      "fare": "大人 4,500円",
+      "spots": [
+        "川崎の工場夜景"
+      ]
+    }
+  ],
+  "shipName": "シーバス",
+  "info": "火曜～日曜・祝日運航のガイド付きクルーズ",
+  "wikipedia": [
+    {
+      "title": "ポートサービス",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9"
+    },
+    {
+      "title": "横浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

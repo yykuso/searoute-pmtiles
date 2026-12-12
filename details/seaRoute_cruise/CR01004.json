@@ -1,0 +1,49 @@
+{
+  "businessName": "小樽観光振興公社",
+  "cruiseName": "小樽観光船",
+  "portId": "JP01023",
+  "water": "sea",
+  "url": "https://otaru-kankousen.jp/",
+  "season": "4月中旬～10月中旬",
+  "courses": [
+    {
+      "name": "オタモイ航路 Aコース",
+      "durationInfo": "約90分（祝津経由）",
+      "fare": "大人 3,600円",
+      "spots": [
+        "オタモイ海岸",
+        "祝津"
+      ]
+    },
+    {
+      "name": "赤岩航路",
+      "durationInfo": "約45分",
+      "fare": "大人 2,400円",
+      "spots": [
+        "赤岩"
+      ]
+    },
+    {
+      "name": "夕焼けクルーズ",
+      "durationInfo": "約50分",
+      "fare": "大人 2,800円"
+    },
+    {
+      "name": "港内めぐり（屋形船かいよう）",
+      "durationInfo": "約40分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "小樽港"
+      ]
+    }
+  ],
+  "shipName": "あおばと, かいよう",
+  "info": "赤岩航路は平日のみ、夕焼けクルーズはGWと6月～8月の土日祝、港内めぐりは土日祝",
+  "wikipedia": [
+    {
+      "title": "小樽港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

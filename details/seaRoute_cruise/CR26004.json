@@ -1,0 +1,28 @@
+{
+  "businessName": "岡崎桜回廊十石舟めぐり実行委員会",
+  "cruiseName": "岡崎さくら回廊十石舟めぐり",
+  "portId": "JP26012",
+  "water": "river",
+  "url": "https://kyoto-tabi.or.jp/",
+  "season": "3月下旬～4月中旬",
+  "courses": [
+    {
+      "name": "十石舟めぐり",
+      "durationInfo": "約25分（夷川ダムまで往復）",
+      "fare": "大人 2,000円",
+      "spots": [
+        "琵琶湖疏水",
+        "夷川ダム",
+        "岡崎公園"
+      ]
+    }
+  ],
+  "info": "桜の時期のみ。15分間隔で運航。運航担当は京都府旅行業協同組合",
+  "wikipedia": [
+    {
+      "title": "琵琶湖疏水",
+      "url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96%E7%96%8F%E6%B0%B4"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

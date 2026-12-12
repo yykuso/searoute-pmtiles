@@ -1,0 +1,49 @@
+{
+  "businessName": "ケーエムシーコーポレーション",
+  "cruiseName": "リザーブドクルーズ 横浜クルーズ",
+  "portId": "JP14030",
+  "water": "sea",
+  "url": "https://reservedcruise.com/yokohama-cruise/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "赤レンガCaféクルーズ",
+      "durationInfo": "約45分",
+      "fare": "大人 2,500～3,000円",
+      "spots": [
+        "横浜ベイブリッジ",
+        "みなとみらい"
+      ]
+    },
+    {
+      "name": "工場夜景ジャングルクルーズ",
+      "durationInfo": "約90分",
+      "fare": "大人 6,000円",
+      "spots": [
+        "塩浜運河",
+        "田辺運河",
+        "南渡田運河"
+      ]
+    },
+    {
+      "name": "横浜夜景ファンタスティックカフェシップ",
+      "durationInfo": "約60分",
+      "fare": "大人 4,000～5,000円",
+      "spots": [
+        "横浜三塔",
+        "氷川丸",
+        "横浜マリンタワー",
+        "横浜ベイブリッジ",
+        "赤灯台"
+      ]
+    }
+  ],
+  "info": "主に土日祝に運航。2月・3月は運航日を減らす",
+  "wikipedia": [
+    {
+      "title": "横浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,30 @@
+{
+  "businessName": "海陽町海洋自然博物館マリンジャム",
+  "cruiseName": "海中観光船ブルーマリン",
+  "portId": "JP36020",
+  "water": "sea",
+  "url": "https://www.marinejam.com/blue-marine/time-table/",
+  "courses": [
+    {
+      "name": "竹ヶ島湾一周",
+      "durationInfo": "約40分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "竹ヶ島"
+      ]
+    }
+  ],
+  "shipName": "ブルーマリン号",
+  "info": "船底展望室から竹ヶ島海中公園のサンゴを見る。料金は水族館入館券込み。火曜休航",
+  "wikipedia": [
+    {
+      "title": "竹ヶ島 (徳島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E3%83%B6%E5%B3%B6_(%E5%BE%B3%E5%B3%B6%E7%9C%8C)"
+    },
+    {
+      "title": "室戸阿南海岸国定公園",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E6%88%B8%E9%98%BF%E5%8D%97%E6%B5%B7%E5%B2%B8%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

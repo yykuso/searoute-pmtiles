@@ -1,0 +1,37 @@
+{
+  "businessName": "晴海屋",
+  "cruiseName": "屋形船 晴海屋 乗合屋形船",
+  "portId": "JP13054",
+  "water": "sea",
+  "url": "https://www.harumiya.co.jp/yakatafune/passenger/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "お台場・スカイツリー周遊コース",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 13,200～27,500円",
+      "spots": [
+        "お台場",
+        "レインボーブリッジ",
+        "東京スカイツリー"
+      ]
+    },
+    {
+      "name": "スカイツリー/橋めぐり周遊コース（お花見）",
+      "durationInfo": "約2時間30分",
+      "spots": [
+        "隅田川",
+        "東京スカイツリー"
+      ],
+      "season": "3月下旬～4月上旬"
+    }
+  ],
+  "info": "屋形船の乗合便（食事込み）。日によって両国などほかの乗船場から出船することがある",
+  "wikipedia": [
+    {
+      "title": "屋形船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E8%88%B9"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,27 @@
+{
+  "businessName": "陸中たのはた",
+  "cruiseName": "北山崎断崖クルーズ",
+  "portId": "JP03006",
+  "water": "sea",
+  "url": "https://hpdsp.jp/hotel_ragaso/",
+  "courses": [
+    {
+      "name": "北山崎断崖クルーズ",
+      "durationInfo": "一周 約50分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "弁天崎",
+        "矢越崎",
+        "北山崎"
+      ]
+    }
+  ],
+  "info": "11月は週末のみ臨時便。正月にも臨時便あり",
+  "wikipedia": [
+    {
+      "title": "北山崎",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B1%B1%E5%B4%8E"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

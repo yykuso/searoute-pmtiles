@@ -1,0 +1,32 @@
+{
+  "businessName": "グランベルホテル",
+  "cruiseName": "桧原湖観光船",
+  "portId": "JP07002",
+  "water": "lake",
+  "url": "https://lakeresort.jp/cruise/",
+  "season": "4月下旬～11月上旬",
+  "courses": [
+    {
+      "name": "桧原湖観光船",
+      "durationInfo": "約35分",
+      "fare": "大人 1,400円",
+      "spots": [
+        "磐梯山",
+        "桧原湖の島々"
+      ]
+    }
+  ],
+  "shipName": "あづま丸, ばんだい丸",
+  "info": "運航はホテル 裏磐梯レイクリゾート",
+  "wikipedia": [
+    {
+      "title": "桧原湖",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%A7%E5%8E%9F%E6%B9%96"
+    },
+    {
+      "title": "磐梯高原",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E9%AB%98%E5%8E%9F"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

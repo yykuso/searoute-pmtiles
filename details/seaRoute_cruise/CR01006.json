@@ -1,0 +1,37 @@
+{
+  "businessName": "小樽カナルボート",
+  "cruiseName": "小樽運河クルーズ",
+  "portId": "JP01032",
+  "water": "river",
+  "url": "https://otaru.cc/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "デイクルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "小樽運河",
+        "北運河",
+        "小樽港"
+      ]
+    },
+    {
+      "name": "ナイトクルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "小樽運河",
+        "北運河"
+      ]
+    }
+  ],
+  "info": "冬季は屋根付きで運航",
+  "wikipedia": [
+    {
+      "title": "小樽運河",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

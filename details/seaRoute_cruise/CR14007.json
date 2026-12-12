@@ -1,0 +1,30 @@
+{
+  "businessName": "京浜フェリーボート",
+  "cruiseName": "横浜ナイトビュークルージング",
+  "portId": "JP14027",
+  "water": "sea",
+  "url": "https://www.keihinferry.co.jp/event/nightview/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "横浜ナイトビュークルージング",
+      "durationInfo": "約30分",
+      "spots": [
+        "ランドマークタワー",
+        "観覧車",
+        "赤レンガ倉庫",
+        "横浜マリンタワー",
+        "横浜ベイブリッジ"
+      ]
+    }
+  ],
+  "shipName": "シャイニービュー",
+  "info": "夜18時台から21時台まで約40分おきに出航",
+  "wikipedia": [
+    {
+      "title": "横浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

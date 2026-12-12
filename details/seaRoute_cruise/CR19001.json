@@ -1,0 +1,26 @@
+{
+  "businessName": "富士五湖汽船",
+  "cruiseName": "河口湖遊覧船 天晴",
+  "portId": "JP19002",
+  "water": "lake",
+  "url": "https://www.fujigokokisen.jp/contents/appare/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "河口湖遊覧",
+      "fare": "大人 1,000円",
+      "spots": [
+        "うの島"
+      ]
+    }
+  ],
+  "shipName": "天晴",
+  "info": "予約不要。強風などで運休することがある",
+  "wikipedia": [
+    {
+      "title": "河口湖",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

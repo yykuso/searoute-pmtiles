@@ -1,0 +1,35 @@
+{
+  "businessName": "秩父鉄道",
+  "cruiseName": "長瀞ぽかぽかこたつ舟",
+  "portId": "JP11002",
+  "water": "river",
+  "url": "https://www.chichibu-railway.co.jp/nagatoro/pokapoka.html",
+  "season": "1月～2月",
+  "courses": [
+    {
+      "name": "ぽかぽかこたつ舟",
+      "durationInfo": "約20分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "長瀞岩畳"
+      ]
+    },
+    {
+      "name": "長瀞渓谷岩畳周遊船",
+      "durationInfo": "約20分",
+      "fare": "大人 1,300円",
+      "spots": [
+        "長瀞岩畳"
+      ],
+      "season": "3月～12月（荒川の渇水時のみ）"
+    }
+  ],
+  "info": "随時運航で出航まで10～30分待つことがある。通常の長瀞ラインくだりは片道のため対象外",
+  "wikipedia": [
+    {
+      "title": "長瀞町",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%80%9E%E7%94%BA"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

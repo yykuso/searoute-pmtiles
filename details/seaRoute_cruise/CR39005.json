@@ -1,0 +1,30 @@
+{
+  "businessName": "大方ホエールウォッチング",
+  "cruiseName": "大方ホエールウォッチング",
+  "portId": "JP39024",
+  "water": "sea",
+  "url": "https://nitarikujira.com/tour/",
+  "season": "5月～10月",
+  "courses": [
+    {
+      "name": "定期便ツアー（乗り合い）",
+      "durationInfo": "約4時間",
+      "fare": "大人 8,000円",
+      "spots": [
+        "土佐湾"
+      ]
+    }
+  ],
+  "info": "要予約。大人4名分の料金で出航。カツオクジラ（ニタリクジラ）・イルカを観察",
+  "wikipedia": [
+    {
+      "title": "カツオクジラ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%84%E3%82%AA%E3%82%AF%E3%82%B8%E3%83%A9"
+    },
+    {
+      "title": "土佐湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E4%BD%90%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

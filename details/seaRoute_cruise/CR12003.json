@@ -1,0 +1,36 @@
+{
+  "businessName": "千葉ポートサービス",
+  "cruiseName": "千葉港めぐり遊覧船",
+  "portId": "JP12010",
+  "water": "sea",
+  "url": "https://www.chiba-port.com/",
+  "courses": [
+    {
+      "name": "千葉港めぐりコース",
+      "durationInfo": "約40分",
+      "fare": "大人 1,400円",
+      "spots": [
+        "千葉ポートタワー",
+        "千葉中央ふ頭",
+        "コンテナターミナル"
+      ]
+    },
+    {
+      "name": "幕張メッセ沖合遊覧コース（土日祝）",
+      "fare": "大人 1,600円",
+      "spots": [
+        "幕張メッセ",
+        "ZOZOマリンスタジアム"
+      ]
+    }
+  ],
+  "shipName": "あるめりあ",
+  "info": "減便・運休が多く当日の運航状況の確認が必要。12月26日～1月8日は運休",
+  "wikipedia": [
+    {
+      "title": "千葉港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

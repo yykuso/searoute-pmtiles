@@ -1,0 +1,34 @@
+{
+  "businessName": "AQUA CRUISE",
+  "cruiseName": "ベイクルーズ宮古島 モンブラン",
+  "portId": "JP47035",
+  "water": "sea",
+  "url": "https://www.hayate-montblanc.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ランチブッフェ＆クルーズ",
+      "durationInfo": "約1時間30分",
+      "fare": "大人 9,000円"
+    },
+    {
+      "name": "サンセットディナークルーズ",
+      "durationInfo": "約2時間",
+      "fare": "大人 12,000円"
+    },
+    {
+      "name": "オープンデッキプラン",
+      "durationInfo": "約1時間30分～2時間",
+      "fare": "大人 5,000円"
+    }
+  ],
+  "shipName": "モンブラン",
+  "info": "予約制。最小催行人数30名で、運航日はカレンダーで確認",
+  "wikipedia": [
+    {
+      "title": "平良港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E8%89%AF%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

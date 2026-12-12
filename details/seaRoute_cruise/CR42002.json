@@ -1,0 +1,30 @@
+{
+  "businessName": "シーマン商会",
+  "cruiseName": "軍艦島上陸＋周遊クルーズ",
+  "portId": "JP42143",
+  "water": "sea",
+  "url": "https://www.gunkanjima-tour.jp/",
+  "courses": [
+    {
+      "name": "軍艦島上陸＋周遊コース",
+      "durationInfo": "約150分（軍艦島上陸を含む）",
+      "fare": "大人 3,900～4,200円",
+      "spots": [
+        "軍艦島"
+      ]
+    }
+  ],
+  "shipName": "さるくII号",
+  "info": "別途 施設入島料（18歳以上650円）。天候により欠航・上陸不可あり",
+  "wikipedia": [
+    {
+      "title": "端島 (長崎県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%AF%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C)"
+    },
+    {
+      "title": "長崎港",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

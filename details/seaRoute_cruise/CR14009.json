@@ -1,0 +1,33 @@
+{
+  "businessName": "三浦海業公社",
+  "cruiseName": "水中観光船 にじいろさかな号",
+  "portId": "JP14006",
+  "water": "sea",
+  "url": "http://www.umigyo.co.jp/nijiiro.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "にじいろさかな号",
+      "durationInfo": "約40分",
+      "fare": "大人 1,700円",
+      "spots": [
+        "花暮岸壁",
+        "城ヶ島大橋",
+        "海中の魚"
+      ]
+    }
+  ],
+  "shipName": "にじいろさかな号",
+  "info": "半潜水式の水中観光船。毎週火曜（祝日を除く）は定休",
+  "wikipedia": [
+    {
+      "title": "三崎漁港",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B4%8E%E6%BC%81%E6%B8%AF"
+    },
+    {
+      "title": "城ヶ島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E3%83%B6%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,43 @@
+{
+  "businessName": "隠岐観光",
+  "cruiseName": "国賀めぐり定期観光船",
+  "portId": "JP32018",
+  "water": "sea",
+  "url": "https://www.okikankou.com/sightseeing-boat/",
+  "season": "3月下旬～10月",
+  "courses": [
+    {
+      "name": "Aコース",
+      "durationInfo": "約1時間30分",
+      "fare": "大人 4,000円",
+      "spots": [
+        "摩天崖",
+        "通天橋",
+        "明暗の岩屋",
+        "鬼ヶ島",
+        "国賀の赤壁"
+      ]
+    },
+    {
+      "name": "船長おまかせコース",
+      "durationInfo": "約1時間",
+      "fare": "大人 3,000円"
+    }
+  ],
+  "info": "船長おまかせコースは通常コースが荒天で欠航したときの代替コース。別府港発のBコースは2026年度運休",
+  "wikipedia": [
+    {
+      "title": "隠岐観光",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9A%A0%E5%B2%90%E8%A6%B3%E5%85%89"
+    },
+    {
+      "title": "国賀海岸",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%B3%80%E6%B5%B7%E5%B2%B8"
+    },
+    {
+      "title": "摩天崖",
+      "url": "https://ja.wikipedia.org/wiki/%E6%91%A9%E5%A4%A9%E5%B4%96"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

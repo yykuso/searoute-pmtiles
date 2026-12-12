@@ -1,0 +1,31 @@
+{
+  "businessName": "志摩マリンレジャー",
+  "cruiseName": "賢島エスパーニャクルーズ",
+  "portId": "JP24019",
+  "water": "sea",
+  "url": "https://shima-marineleisure.com/espana",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "あご湾遊覧",
+      "durationInfo": "一周 約50分",
+      "fare": "大人 1,900円",
+      "spots": [
+        "英虞湾"
+      ]
+    }
+  ],
+  "shipName": "エスペランサ",
+  "info": "特別室は別料金。2月頃の定期検査中は小型船で代替運航。季節便のサンセットクルーズあり",
+  "wikipedia": [
+    {
+      "title": "志摩マリンレジャー",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%91%A9%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC"
+    },
+    {
+      "title": "英虞湾",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%99%9E%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

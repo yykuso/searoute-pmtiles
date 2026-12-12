@@ -1,0 +1,21 @@
+{
+  "businessName": "Bマリン・サービス",
+  "cruiseName": "れいめい羽島観光船",
+  "portId": "JP46079",
+  "water": "sea",
+  "url": "https://ichiki-kushikino.com/experience/ta-p/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "観光クルージング（沖の島回遊・岩礁・ミステリー）",
+      "durationInfo": "約50分",
+      "fare": "大人 1,700円",
+      "spots": [
+        "沖の島（猿ケ島）"
+      ]
+    }
+  ],
+  "shipName": "オースタライエン号",
+  "info": "要予約（前日15時まで）。3名以上で受付、定員12名",
+  "lastChecked": "2026-12-12"
+}

@@ -1,0 +1,30 @@
+{
+  "businessName": "瀬戸内しまなみリーディング",
+  "cruiseName": "宮窪瀬戸 潮流体験",
+  "portId": "JP38091",
+  "water": "sea",
+  "url": "https://s-leading.co.jp/kanko_noshima",
+  "courses": [
+    {
+      "name": "宮窪瀬戸 潮流体験（クルーズのみ）",
+      "durationInfo": "約40分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "宮窪瀬戸",
+        "能島"
+      ]
+    }
+  ],
+  "info": "当日受付で毎時00分発。月曜運休",
+  "wikipedia": [
+    {
+      "title": "能島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%B3%B6"
+    },
+    {
+      "title": "宮窪町",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E7%AA%AA%E7%94%BA"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

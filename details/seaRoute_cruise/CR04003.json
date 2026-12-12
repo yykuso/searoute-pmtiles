@@ -1,0 +1,27 @@
+{
+  "businessName": "大島汽船",
+  "cruiseName": "気仙沼ベイクルーズ",
+  "portId": "JP04026",
+  "water": "sea",
+  "url": "http://oshimakisen.com/",
+  "season": "4月下旬～11月",
+  "courses": [
+    {
+      "name": "気仙沼発着コース",
+      "fare": "大人 1,800円",
+      "spots": [
+        "気仙沼湾横断橋",
+        "気仙沼大島大橋",
+        "気仙沼魚市場"
+      ]
+    }
+  ],
+  "info": "2026年の運航は11月30日で終了。次シーズンはゴールデンウィークから",
+  "wikipedia": [
+    {
+      "title": "気仙沼湾",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E4%BB%99%E6%B2%BC%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

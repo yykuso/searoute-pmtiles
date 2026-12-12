@@ -1,0 +1,30 @@
+{
+  "businessName": "伊豆クルーズ",
+  "cruiseName": "石廊崎岬めぐり",
+  "portId": "JP22033",
+  "water": "sea",
+  "url": "https://izu-cruise.com/cape-irozaki-cruise/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "奥石廊埼（ヒリゾ海岸）コース",
+      "durationInfo": "一周 約25分",
+      "fare": "大人 1,600円",
+      "spots": [
+        "奥石廊",
+        "みのかけ岩",
+        "ヒリゾ海岸",
+        "石廊埼灯台"
+      ]
+    }
+  ],
+  "shipName": "マリンバード",
+  "info": "天候によりみのかけ岩コースに変更。乗船が1名のみの場合は出航しない",
+  "wikipedia": [
+    {
+      "title": "石廊崎",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%BB%8A%E5%B4%8E"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

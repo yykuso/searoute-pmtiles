@@ -1,0 +1,27 @@
+{
+  "businessName": "大阪シティクルーズ推進協議会",
+  "cruiseName": "大川さくらクルーズ",
+  "portId": "JP27030",
+  "water": "river",
+  "url": "http://osakacitycruise.info/info/5036104",
+  "season": "3月下旬～4月上旬",
+  "courses": [
+    {
+      "name": "大川さくらクルーズ",
+      "durationInfo": "約25分",
+      "spots": [
+        "造幣局",
+        "南天満公園",
+        "大阪城"
+      ]
+    }
+  ],
+  "info": "桜の時期のみ。10～30分間隔で随時出航、予約不要",
+  "wikipedia": [
+    {
+      "title": "造幣局 (日本)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%80%A0%E5%B9%A3%E5%B1%80_(%E6%97%A5%E6%9C%AC)"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,48 @@
+{
+  "businessName": "宿根木・はんぎり",
+  "cruiseName": "宿根木はんぎり（たらい舟）",
+  "portId": "JP15021",
+  "water": "sea",
+  "url": "https://niigata-kankou.or.jp/spot/detail_42611.html",
+  "season": "3月中旬～11月下旬",
+  "courses": [
+    {
+      "name": "レギュラーAコース",
+      "fare": "大人 1,000円"
+    },
+    {
+      "name": "レギュラーBコース",
+      "durationInfo": "約25分",
+      "fare": "大人 2,000円"
+    },
+    {
+      "name": "レギュラーCコース",
+      "durationInfo": "約35分",
+      "fare": "大人 2,500円"
+    },
+    {
+      "name": "夕日夕凪クルーズ",
+      "fare": "大人 2,000円"
+    },
+    {
+      "name": "かがり火ナイトクルーズ",
+      "fare": "大人 3,700円"
+    }
+  ],
+  "info": "夕日夕凪クルーズ・ナイトクルーズは要予約",
+  "wikipedia": [
+    {
+      "title": "たらい舟",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%82%89%E3%81%84%E8%88%9F"
+    },
+    {
+      "title": "宿根木",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%BF%E6%A0%B9%E6%9C%A8"
+    },
+    {
+      "title": "小木海岸",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9C%A8%E6%B5%B7%E5%B2%B8"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

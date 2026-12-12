@@ -1,0 +1,22 @@
+{
+  "businessName": "新原海底観光センター",
+  "cruiseName": "新原ビーチ グラスボート",
+  "portId": "JP47068",
+  "water": "sea",
+  "url": "https://www.mibarubeach.com/glass-boat/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "グラスボート周遊ツアー",
+      "durationInfo": "約20分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "サンゴの群生",
+        "ウミガメ",
+        "カクレクマノミ"
+      ]
+    }
+  ],
+  "info": "干潮時は運航できないため、出航時刻は日によって異なる",
+  "lastChecked": "2026-12-11"
+}

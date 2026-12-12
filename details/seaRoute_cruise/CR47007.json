@@ -1,0 +1,22 @@
+{
+  "businessName": "ANAインターコンチネンタル万座ビーチリゾート",
+  "cruiseName": "海中展望船サブマリンJr.Ⅱ",
+  "portId": "JP47067",
+  "water": "sea",
+  "url": "https://www.anaintercontinental-manza.jp/experiences/submarine-jr-ii",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "サブマリンJr.Ⅱ",
+      "durationInfo": "約30分",
+      "fare": "大人 4,000～4,500円",
+      "spots": [
+        "サンゴ礁",
+        "熱帯魚"
+      ]
+    }
+  ],
+  "shipName": "サブマリンJr.Ⅱ",
+  "info": "半潜水型の海中展望船。点検整備で運休する期間がある",
+  "lastChecked": "2026-12-11"
+}

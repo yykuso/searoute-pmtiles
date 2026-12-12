@@ -1,0 +1,20 @@
+{
+  "businessName": "沖縄ダイビングショップ和",
+  "cruiseName": "恩納村グラスボート",
+  "portId": "JP47071",
+  "water": "sea",
+  "url": "https://www.nagomi.okinawa/glassboat",
+  "courses": [
+    {
+      "name": "グラスボート",
+      "durationInfo": "約20分",
+      "fare": "大人 3,500円～",
+      "spots": [
+        "熱帯魚",
+        "サンゴ"
+      ]
+    }
+  ],
+  "info": "冬季は休業（11月末まで営業）",
+  "lastChecked": "2026-12-11"
+}

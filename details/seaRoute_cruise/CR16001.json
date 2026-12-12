@@ -1,0 +1,27 @@
+{
+  "businessName": "富山観光遊覧船",
+  "cruiseName": "松川遊覧船",
+  "portId": "JP16011",
+  "water": "river",
+  "url": "https://matsukawa-cruise.jp/",
+  "season": "3月下旬～11月下旬",
+  "courses": [
+    {
+      "name": "松川・歴史クルーズ",
+      "durationInfo": "往復 約30分",
+      "fare": "大人 2,000～3,000円",
+      "spots": [
+        "桜橋",
+        "松川の桜並木"
+      ]
+    }
+  ],
+  "info": "桜の開花期間（3/20～4/25）の開花中は大人3,000円。月曜・冬季（12月～3月）休み。2026年は復旧工事のため9月27日で運航終了、2027年は3月20日再開予定",
+  "wikipedia": [
+    {
+      "title": "松川 (富山市)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B7%9D_(%E5%AF%8C%E5%B1%B1%E5%B8%82)"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

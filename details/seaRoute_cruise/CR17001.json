@@ -1,0 +1,29 @@
+{
+  "businessName": "能登金剛遊覧船",
+  "cruiseName": "能登金剛遊覧船",
+  "portId": "JP17003",
+  "water": "sea",
+  "url": "https://ganmon.jp/",
+  "season": "3月中旬～11月中旬",
+  "courses": [
+    {
+      "name": "巌門周遊コース",
+      "durationInfo": "約20分",
+      "fare": "大人 1,600円",
+      "spots": [
+        "巌門洞窟",
+        "鷹ノ巣岩",
+        "碁盤島",
+        "木造洋式灯台"
+      ]
+    }
+  ],
+  "info": "荒天時は欠航。乗り場は能登金剛センター下乗り場もある（発着場所が違うだけで同じコース）。料金は3月1日から改定予定の表示あり",
+  "wikipedia": [
+    {
+      "title": "能登金剛",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E7%99%BB%E9%87%91%E5%89%9B"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

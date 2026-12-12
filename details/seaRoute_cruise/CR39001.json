@@ -1,0 +1,40 @@
+{
+  "businessName": "四万十の碧",
+  "cruiseName": "屋形船 四万十の碧",
+  "portId": "JP39020",
+  "water": "river",
+  "url": "https://www.shimanto-ao.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ふらっと堪能コース（定期便）",
+      "durationInfo": "約60分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "三里沈下橋",
+        "佐田沈下橋",
+        "四万十川"
+      ]
+    },
+    {
+      "name": "ほたる観賞コース",
+      "durationInfo": "約60分",
+      "season": "5月下旬～6月中旬",
+      "spots": [
+        "四万十川"
+      ]
+    }
+  ],
+  "info": "定期便は1時間ごとに出航し予約なしでも乗船可。季節限定コースは要予約",
+  "wikipedia": [
+    {
+      "title": "四万十川",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D"
+    },
+    {
+      "title": "沈下橋",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%88%E4%B8%8B%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

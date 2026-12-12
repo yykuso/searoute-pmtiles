@@ -1,0 +1,32 @@
+{
+  "businessName": "舞鶴観光協会",
+  "cruiseName": "海軍ゆかりの港めぐり遊覧船",
+  "portId": "JP26010",
+  "water": "sea",
+  "url": "https://maizuru-kanko.net/recommend/cruise/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "海軍ゆかりの港めぐり",
+      "durationInfo": "一周 約30分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "海上自衛隊北吸係留所",
+        "ジャパンマリンユナイテッド舞鶴事業所",
+        "クレインブリッジ"
+      ]
+    }
+  ],
+  "info": "乗船券は赤れんが博物館内で販売。冬季（1月～3月）は火・水運休",
+  "wikipedia": [
+    {
+      "title": "舞鶴湾",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E6%B9%BE"
+    },
+    {
+      "title": "舞鶴赤レンガ倉庫群",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%80%89%E5%BA%AB%E7%BE%A4"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

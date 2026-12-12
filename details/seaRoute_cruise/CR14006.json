@@ -1,0 +1,21 @@
+{
+  "businessName": "京浜フェリーボート",
+  "cruiseName": "横浜港内遊覧クルーズ",
+  "portId": "JP14026",
+  "water": "sea",
+  "url": "https://www.keihinferry.co.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "横浜港内遊覧クルーズ"
+    }
+  ],
+  "info": "月・火は定期運休。当日券はピア象の鼻の乗り場前で販売",
+  "wikipedia": [
+    {
+      "title": "横浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

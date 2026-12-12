@@ -1,0 +1,28 @@
+{
+  "businessName": "蔵の街遊覧船",
+  "cruiseName": "蔵の街遊覧船",
+  "portId": "JP09006",
+  "water": "river",
+  "url": "https://www.k-yuransen.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "蔵の街遊覧船",
+      "durationInfo": "約30分",
+      "fare": "大人 1,000円",
+      "spots": [
+        "巴波川",
+        "幸来橋",
+        "蔵の街並み"
+      ]
+    }
+  ],
+  "info": "船頭の案内と栃木河岸船頭唄付き。3～5月は鯉のぼりの下を運航",
+  "wikipedia": [
+    {
+      "title": "巴波川",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%B4%E6%B3%A2%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

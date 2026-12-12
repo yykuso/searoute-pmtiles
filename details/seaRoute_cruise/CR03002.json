@@ -1,0 +1,29 @@
+{
+  "businessName": "碁石海岸観光遊覧船組合",
+  "cruiseName": "碁石海岸穴通船",
+  "portId": "JP03007",
+  "water": "sea",
+  "url": "https://goishi.info/anatoshisen/",
+  "season": "6月～11月",
+  "courses": [
+    {
+      "name": "碁石海岸穴通船",
+      "durationInfo": "約40分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "碁石岬",
+        "乱曝谷",
+        "巾着岩",
+        "穴通磯"
+      ]
+    }
+  ],
+  "info": "前日までに予約。2名以上で運航",
+  "wikipedia": [
+    {
+      "title": "碁石海岸",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A2%81%E7%9F%B3%E6%B5%B7%E5%B2%B8"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

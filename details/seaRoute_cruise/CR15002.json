@@ -1,0 +1,28 @@
+{
+  "businessName": "阿賀の里",
+  "cruiseName": "阿賀野川ライン遊覧船",
+  "portId": "JP15018",
+  "water": "river",
+  "url": "https://aganosato.com/course/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "阿賀の里発着周遊コース",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 2,000円"
+    }
+  ],
+  "shipName": "イザベラバード号",
+  "info": "12月～3月は9時便を運休",
+  "wikipedia": [
+    {
+      "title": "道の駅阿賀の里",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%98%BF%E8%B3%80%E3%81%AE%E9%87%8C"
+    },
+    {
+      "title": "阿賀野川",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E9%87%8E%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

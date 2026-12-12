@@ -1,0 +1,30 @@
+{
+  "businessName": "最上峡観光開発",
+  "cruiseName": "最上川舟下り 義経ロマン観光",
+  "portId": "JP06005",
+  "water": "river",
+  "url": "https://mogamigawa.jp/",
+  "courses": [
+    {
+      "name": "トークライブクルーズ（往復周遊）",
+      "durationInfo": "約60～70分（仙人堂 立ち寄りを含む）",
+      "fare": "大人 2,700円",
+      "spots": [
+        "最上峡",
+        "仙人堂"
+      ]
+    }
+  ],
+  "info": "受付は JR高屋駅。船中食付きは要予約",
+  "wikipedia": [
+    {
+      "title": "最上峡",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E4%B8%8A%E5%B3%A1"
+    },
+    {
+      "title": "最上川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E4%B8%8A%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

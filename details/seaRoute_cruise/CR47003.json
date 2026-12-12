@@ -1,0 +1,38 @@
+{
+  "businessName": "まりんはうすぐるくん",
+  "cruiseName": "川平湾グラスボート",
+  "portId": "JP47064",
+  "water": "sea",
+  "url": "https://gurukun-kabira.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "川平湾グラスボート遊覧",
+      "durationInfo": "約30分",
+      "fare": "大人 2,300円",
+      "spots": [
+        "サンゴ",
+        "熱帯魚"
+      ]
+    },
+    {
+      "name": "川平湾プレミアムグラスボートクルーズ",
+      "durationInfo": "約60～90分",
+      "fare": "大人 8,500円",
+      "spots": [
+        "川平石崎",
+        "ウミガメ",
+        "マンタ"
+      ],
+      "season": "7月～9月中旬"
+    }
+  ],
+  "info": "グラスボートは9時～17時に15～20分間隔で運航。プレミアムクルーズは要予約",
+  "wikipedia": [
+    {
+      "title": "川平湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B9%B3%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

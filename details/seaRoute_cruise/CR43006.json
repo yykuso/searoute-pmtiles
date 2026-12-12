@@ -1,0 +1,27 @@
+{
+  "businessName": "シークルーズ",
+  "cruiseName": "天草イルカウォッチング",
+  "portId": "JP43035",
+  "water": "sea",
+  "url": "https://www.seacruise.jp/cruise",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "イルカウォッチング",
+      "durationInfo": "約2時間",
+      "fare": "大人 6,000円"
+    }
+  ],
+  "info": "専門ガイド付き。ネット予約は大人 5,400円。イルカが見られなければ無料乗船券をもらえる",
+  "wikipedia": [
+    {
+      "title": "シークルーズ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA"
+    },
+    {
+      "title": "天草諸島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%8D%89%E8%AB%B8%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}
