@@ -120,6 +120,7 @@
 {"type":"Feature","properties":{"cruiseId":"CR24001","businessName":"志摩マリンレジャー","cruiseName":"賢島エスパーニャクルーズ","portId":"JP24019"},"geometry":{"type":"Point","coordinates":[136.81893321,34.30742588]}},
 {"type":"Feature","properties":{"cruiseId":"CR24002","businessName":"熊野市観光公社","cruiseName":"楯ヶ崎観光遊覧船","portId":"JP24030"},"geometry":{"type":"Point","coordinates":[136.111832,33.912865]}},
 {"type":"Feature","properties":{"cruiseId":"CR24003","businessName":"第一観光","cruiseName":"四日市コンビナート夜景クルーズ","portId":"JP24031"},"geometry":{"type":"Point","coordinates":[136.63652,34.952755]}},
+{"type":"Feature","properties":{"cruiseId":"CR24004","businessName":"賢島遊覧船組合","cruiseName":"英虞湾・島めぐり","portId":"JP24019"},"geometry":{"type":"Point","coordinates":[136.81893321,34.30742588]}},
 {"type":"Feature","properties":{"cruiseId":"CR25001","businessName":"水郷のさと まるやま","cruiseName":"近江八幡水郷めぐり（まるやま）","portId":"JP25015"},"geometry":{"type":"Point","coordinates":[136.097198,35.160423]}},
 {"type":"Feature","properties":{"cruiseId":"CR25002","businessName":"島真珠水郷観光船部","cruiseName":"近江八幡水郷めぐり（島真珠）","portId":"JP25016"},"geometry":{"type":"Point","coordinates":[136.092468,35.161701]}},
 {"type":"Feature","properties":{"cruiseId":"CR25003","businessName":"びわ湖観光","cruiseName":"近江八幡水郷めぐり（びわ湖観光）","portId":"JP25017"},"geometry":{"type":"Point","coordinates":[136.072342,35.164444]}},
