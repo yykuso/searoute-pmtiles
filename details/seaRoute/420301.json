@@ -12,7 +12,7 @@
     "JP42136"
   ],
   "url": "https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/nakatsushima/chiikisinkou/tokaisen/851.html",
-  "info": "平日運航",
+  "info": "平日運航, 嵯峨港は浮桟橋の損傷のため寄港中止中（2022年12月から）",
   "freq": 2,
   "durationInfo": "仁位～長坂浦 約50～90分（停泊地を通る数で変わる）",
   "wikipedia": [
@@ -27,5 +27,5 @@
     129.31514356155483,
     34.3846116721708
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-12"
 }
