@@ -65,7 +65,7 @@
 {"type":"Feature","properties":{"portId":"JP01043","name":"羅臼漁港 観光船乗り場","placeId":"rausu-hokkaido","source":"own"},"geometry":{"type":"Point","coordinates":[145.195456,44.018606]}},
 {"type":"Feature","properties":{"portId":"JP01044","name":"釧路フィッシャーマンズワーフMOO","placeId":"kushiro-hokkaido","source":"own"},"geometry":{"type":"Point","coordinates":[144.38355,42.981806]}},
 {"type":"Feature","properties":{"portId":"JP01045","name":"エトピリ館（落石漁港）","placeId":"nemuro-hokkaido","source":"own"},"geometry":{"type":"Point","coordinates":[145.508789,43.179363]}},
-{"type":"Feature","properties":{"portId":"JP01046","name":"ゴジラ岩観光 ウトロ営業所","placeId":"utoro-hokkaido","source":"draft"},"geometry":{"type":"Point","coordinates":[145.013687,44.076618]}},
+{"type":"Feature","properties":{"portId":"JP01046","name":"ゴジラ岩観光 ウトロ営業所","placeId":"utoro-hokkaido","source":"own"},"geometry":{"type":"Point","coordinates":[144.99355,44.071351]}},
 {"type":"Feature","properties":{"portId":"JP02001","name":"大間","placeId":"oma-aomori","source":"own"},"geometry":{"type":"Point","coordinates":[140.8988527190462,41.52615773804685]}},
 {"type":"Feature","properties":{"portId":"JP02002","name":"青森","placeId":"aomori-aomori","source":"own"},"geometry":{"type":"Point","coordinates":[140.71586267867974,40.84393578002662]}},
 {"type":"Feature","properties":{"portId":"JP02003","name":"八戸","placeId":"hachinohe-aomori","source":"own"},"geometry":{"type":"Point","coordinates":[141.50546299540522,40.547756316655565]}},

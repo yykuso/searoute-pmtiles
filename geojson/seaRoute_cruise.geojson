@@ -19,7 +19,7 @@
 {"type":"Feature","properties":{"cruiseId":"CR01014","businessName":"オホーツク・ガリンコタワー","cruiseName":"流氷砕氷船ガリンコ号","portId":"JP01040"},"geometry":{"type":"Point","coordinates":[143.374806,44.33433]}},
 {"type":"Feature","properties":{"cruiseId":"CR01015","businessName":"道東観光開発","cruiseName":"網走流氷観光砕氷船おーろら","portId":"JP01041"},"geometry":{"type":"Point","coordinates":[144.273999,44.022026]}},
 {"type":"Feature","properties":{"cruiseId":"CR01016","businessName":"道東観光開発","cruiseName":"知床観光船おーろら","portId":"JP01042"},"geometry":{"type":"Point","coordinates":[144.992404,44.075552]}},
-{"type":"Feature","properties":{"cruiseId":"CR01017","businessName":"丸は宝来水産","cruiseName":"ゴジラ岩観光 知床半島ウトロクルーズ","portId":"JP01046"},"geometry":{"type":"Point","coordinates":[145.013687,44.076618]}},
+{"type":"Feature","properties":{"cruiseId":"CR01017","businessName":"丸は宝来水産","cruiseName":"ゴジラ岩観光 知床半島ウトロクルーズ","portId":"JP01046"},"geometry":{"type":"Point","coordinates":[144.99355,44.071351]}},
 {"type":"Feature","properties":{"cruiseId":"CR01018","businessName":"丸は宝来水産","cruiseName":"ゴジラ岩観光 羅臼 根室海峡クルーズ","portId":"JP01043"},"geometry":{"type":"Point","coordinates":[145.195456,44.018606]}},
 {"type":"Feature","properties":{"cruiseId":"CR01019","businessName":"知床ネイチャークルーズ","cruiseName":"知床ネイチャークルーズ","portId":"JP01043"},"geometry":{"type":"Point","coordinates":[145.195456,44.018606]}},
 {"type":"Feature","properties":{"cruiseId":"CR01020","businessName":"北の海の動物センター","cruiseName":"あばしりネイチャークルーズ","portId":"JP01041"},"geometry":{"type":"Point","coordinates":[144.273999,44.022026]}},
