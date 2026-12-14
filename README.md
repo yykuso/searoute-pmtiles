@@ -46,7 +46,7 @@ tippecanoe -Z0 -z12 -o searoute.pmtiles --force \
 
 同じ港に戻ってくる遊覧船・観光クルーズを、発着の乗り場 1 点で持ちます（線は引かない）。
 
-- `details/seaRoute_cruise/<cruiseId>.json`: 1 事業者 × 1 発着乗り場ごとに 1 件。`cruiseId` は `CR` + 都道府県コード 2 桁 + 連番 3 桁（例 `CR04001`）
+- `details/seaRoute_cruise/<cruiseId>.json`: 1 事業者 × 1 発着乗り場ごとに 1 件。`cruiseId` は `CR` + 乗り場 ID と同じ地域コード（国内は `JP` + 都道府県コード 2 桁、海外は国コード + `00`）+ 連番 3 桁（例 `CRJP04001`、`CRKR00001`）。一度付けた ID は変えず、再利用しない
   - `businessName`・`cruiseName`（地図のラベル）・`portId`（`ports/ports.geojson`）・`water`（`sea` / `lake` / `river`）・`url`・`lastChecked` は必須
   - `season`（運航期間・月単位）・`courses`（`name`・`durationInfo`・`fare`・`spots`・`season` の配列。1 コースでも配列）・`shipName`・`info`・`wikipedia`・`color` は任意
   - 車・バイク・自転車・`freq` は持たない。廃止したら `status: "closed"` と `closedDate` を付ける（点から外れる）

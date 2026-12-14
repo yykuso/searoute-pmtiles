@@ -15,11 +15,13 @@ const KEY_ORDER = [
 ];
 const COURSE_KEYS = ["name", "durationInfo", "fare", "spots", "season"];
 const WATER = new Set(["sea", "lake", "river"]);
+// CR + 乗り場 ID と同じ地域コード（国内 JP + 都道府県 2 桁、海外 国コード + 00）+ 連番 3 桁。例 CRJP04001、CRKR00001
+const CRUISE_ID = /^CR(JP(0[1-9]|[1-3]\d|4[0-7])|(?!JP)[A-Z]{2}00)\d{3}$/;
 
 /** details 1 件の問題点を文字列の配列で返す */
 export function validateCruise(cruiseId, d, portIds) {
   const errors = [];
-  if (!/^CR\d{5}$/.test(cruiseId)) errors.push("cruiseId は CR + 5 桁");
+  if (!CRUISE_ID.test(cruiseId)) errors.push("cruiseId の形式（CR + 地域コード + 連番 3 桁）");
   for (const key of Object.keys(d)) if (!KEY_ORDER.includes(key)) errors.push(`未知の項目 ${key}`);
   for (const key of ["businessName", "cruiseName", "water", "url", "lastChecked"]) {
     if (typeof d[key] !== "string" || d[key] === "") errors.push(`${key} が空`);
