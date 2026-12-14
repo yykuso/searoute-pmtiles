@@ -37,10 +37,24 @@ test("validateCruise: 乗り場・コース・項目の不備を見つける", (
 test("cruiseFeature: 乗り場の座標に点を置き、未登録・廃止は点にしない", () => {
   const f = cruiseFeature("CRJP04001", base, portsById);
   assert.deepEqual(f.geometry.coordinates, [141.06, 38.37]);
-  assert.deepEqual(f.properties, { cruiseId: "CRJP04001", businessName: "丸文松島汽船", cruiseName: "松島湾遊覧船", portId: "JP04022" });
+  assert.deepEqual(f.properties, {
+    cruiseId: "CRJP04001", businessName: "丸文松島汽船", cruiseName: "松島湾遊覧船", portId: "JP04022",
+    water: "sea", url: "https://example.jp/", season: "通年",
+    courses: JSON.stringify([{ name: "仁王丸コース", durationInfo: "一周 約50分" }]),
+  });
   const { portId, ...noPort } = base;
   assert.equal(cruiseFeature("CRJP04002", { ...noPort, port: { name: "〇〇桟橋" } }, portsById), null);
   assert.equal(cruiseFeature("CRJP04003", { ...base, status: "closed" }, portsById), null);
+});
+
+test("cruiseFeature: ドロワー用に詳細を点に持たせる（入れ子はベクタータイルに入らないので JSON 文字列）。確認日は入れない", () => {
+  const wikipedia = [{ title: "松島", url: "https://ja.wikipedia.org/wiki/松島" }];
+  const f = cruiseFeature("CRJP04001", { ...base, shipName: "仁王丸", info: "予約不要", wikipedia, color: "#123456" }, portsById);
+  assert.equal(f.properties.shipName, "仁王丸");
+  assert.equal(f.properties.info, "予約不要");
+  assert.equal(f.properties.color, "#123456");
+  assert.deepEqual(JSON.parse(f.properties.wikipedia), wikipedia);
+  assert.equal(f.properties.lastChecked, undefined);
 });
 
 test("toGeojsonText: 1 地物 1 行の FeatureCollection", () => {

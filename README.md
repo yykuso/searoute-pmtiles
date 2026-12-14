@@ -50,7 +50,7 @@ tippecanoe -Z0 -z12 -o searoute.pmtiles --force \
   - `businessName`・`cruiseName`（地図のラベル）・`portId`（`ports/ports.geojson`）・`water`（`sea` / `lake` / `river`）・`url`・`lastChecked` は必須
   - `season`（運航期間・月単位）・`courses`（`name`・`durationInfo`・`fare`・`spots`・`season` の配列。1 コースでも配列）・`shipName`・`info`・`wikipedia`・`color` は任意
   - 車・バイク・自転車・`freq` は持たない。廃止したら `status: "closed"` と `closedDate` を付ける（点から外れる）
-- `geojson/seaRoute_cruise.geojson`: details と乗り場マスターから作る点（`cruiseId`・`businessName`・`cruiseName`・`portId`・`color`）。手で編集せず、details を直したら作り直す
+- `geojson/seaRoute_cruise.geojson`: details と乗り場マスターから作る点（`cruiseId`・`businessName`・`cruiseName`・`portId`・`color` と、ドロワー用の `water`・`url`・`season`・`shipName`・`info`・`courses`・`wikipedia`。`courses`・`wikipedia` は JSON 文字列）。手で編集せず、details を直したら作り直す
 
 ```
 node scripts/build-cruise-geojson.mjs          # 点を作る（--check で検証だけ、--list で乗り場未登録を表示）

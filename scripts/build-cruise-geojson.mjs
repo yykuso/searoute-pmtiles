@@ -41,12 +41,18 @@ export function validateCruise(cruiseId, d, portIds) {
   return errors;
 }
 
+// 点に持たせる詳細（ピンを押したときに details を読みに行かずにドロワーを出すため）。入れ子はベクタータイルに入らないので JSON 文字列にする
+const FEATURE_TEXT_KEYS = ["water", "url", "season", "shipName", "info"];
+const FEATURE_JSON_KEYS = ["courses", "wikipedia"];
+
 /** 点の地物を作る。乗り場が未登録・廃止なら null */
 export function cruiseFeature(cruiseId, d, portsById) {
   if (d.status === "closed" || !d.portId) return null;
   const port = portsById.get(d.portId);
   if (!port) return null;
   const properties = { cruiseId, businessName: d.businessName, cruiseName: d.cruiseName, portId: d.portId };
+  for (const key of FEATURE_TEXT_KEYS) if (d[key]) properties[key] = d[key];
+  for (const key of FEATURE_JSON_KEYS) if (d[key]?.length) properties[key] = JSON.stringify(d[key]);
   if (d.color) properties.color = d.color;
   return { type: "Feature", properties, geometry: { type: "Point", coordinates: port.geometry.coordinates } };
 }
