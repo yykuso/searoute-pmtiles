@@ -1,7 +1,7 @@
 {
   "businessName": "晴海屋",
   "cruiseName": "屋形船 晴海屋 乗合屋形船",
-  "portId": "JP13054",
+  "portId": "JP13059",
   "water": "sea",
   "url": "https://www.harumiya.co.jp/yakatafune/passenger/",
   "season": "通年",
@@ -26,12 +26,12 @@
       "season": "3月下旬～4月上旬"
     }
   ],
-  "info": "屋形船の乗合便（食事込み）。日によって両国などほかの乗船場から出船することがある",
+  "info": "屋形船の乗合便（食事込み）。乗り場は両国が基本で、日によってほかの乗船場から出船することがある",
   "wikipedia": [
     {
       "title": "屋形船",
       "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E8%88%B9"
     }
   ],
-  "lastChecked": "2026-12-11"
+  "lastChecked": "2026-12-15"
 }

@@ -4,7 +4,6 @@
   "portId": "JP13048",
   "water": "sea",
   "url": "https://www.ishikawamaru.com/noriai.html",
-  "season": "通年",
   "courses": [
     {
       "name": "周遊コース",
@@ -19,5 +18,5 @@
       "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E8%88%B9"
     }
   ],
-  "lastChecked": "2026-12-11"
+  "lastChecked": "2026-12-15"
 }
