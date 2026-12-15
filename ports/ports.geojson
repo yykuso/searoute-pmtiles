@@ -195,7 +195,6 @@
 {"type":"Feature","properties":{"portId":"JP13052","name":"東品川","placeId":"tokyo-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.741609,35.622187]}},
 {"type":"Feature","properties":{"portId":"JP13053","name":"金杉橋乗船場","placeId":"tokyo-tokyo","source":"draft"},"geometry":{"type":"Point","coordinates":[139.754883,35.652569]}},
 {"type":"Feature","properties":{"portId":"JP13055","name":"浅草橋乗船場","placeId":"tokyo-tokyo","source":"draft"},"geometry":{"type":"Point","coordinates":[139.784912,35.69648]}},
-{"type":"Feature","properties":{"portId":"JP13056","name":"三河屋 乗船場（東品川）","placeId":"tokyo-tokyo","source":"draft"},"geometry":{"type":"Point","coordinates":[139.742065,35.622387]}},
 {"type":"Feature","properties":{"portId":"JP13057","name":"縄定乗船場","placeId":"tokyo-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.755987,35.652971]}},
 {"type":"Feature","properties":{"portId":"JP13059","name":"両国乗船場","placeId":"tokyo-tokyo","source":"draft"},"geometry":{"type":"Point","coordinates":[139.792052,35.69779633]}},
 {"type":"Feature","properties":{"portId":"JP13060","name":"吾妻橋乗船場","placeId":"tokyo-tokyo","source":"draft"},"geometry":{"type":"Point","coordinates":[139.7984886,35.71077405]}},
