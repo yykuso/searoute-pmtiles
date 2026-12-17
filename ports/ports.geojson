@@ -995,6 +995,8 @@
 {"type":"Feature","properties":{"portId":"JP42144","name":"常盤桟橋","placeId":"nagasaki-nagasaki","source":"draft"},"geometry":{"type":"Point","coordinates":[129.870544,32.739693]}},
 {"type":"Feature","properties":{"portId":"JP42145","name":"九十九島パールシーリゾート遊覧船ターミナル","placeId":"sasebo-nagasaki","source":"draft"},"geometry":{"type":"Point","coordinates":[129.678711,33.161079]}},
 {"type":"Feature","properties":{"portId":"JP42146","name":"口之津港ターミナル","placeId":"minamishimabara-nagasaki","source":"draft"},"geometry":{"type":"Point","coordinates":[130.189316,32.622196]}},
+{"type":"Feature","properties":{"portId":"JP42147","name":"軍艦島クルーズ乗り場（やまさ海運）","placeId":"nagasaki-nagasaki","source":"draft"},"geometry":{"type":"Point","coordinates":[129.86849232,32.74569095]}},
+{"type":"Feature","properties":{"portId":"JP42148","name":"元船桟橋（高島海上交通）","placeId":"nagasaki-nagasaki","source":"draft"},"geometry":{"type":"Point","coordinates":[129.86849232,32.74569095]}},
 {"type":"Feature","properties":{"portId":"JP43001","name":"長洲","placeId":"nagasu-kumamoto","source":"own"},"geometry":{"type":"Point","coordinates":[130.4431137,32.92678669]}},
 {"type":"Feature","properties":{"portId":"JP43002","name":"熊本","placeId":"kumamoto-kumamoto","source":"own"},"geometry":{"type":"Point","coordinates":[130.59009153,32.7635079]}},
 {"type":"Feature","properties":{"portId":"JP43004","name":"三角","placeId":"uki-kumamoto","source":"own"},"geometry":{"type":"Point","coordinates":[130.47117004,32.60697838]}},
