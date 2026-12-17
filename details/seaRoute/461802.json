@@ -1,0 +1,34 @@
+{
+  "businessName": "錦江湾クルーズ",
+  "routeName": "錦江湾クルーズ（鹿児島本港～桜島）",
+  "portIds": [
+    "JP46012",
+    "JP46016"
+  ],
+  "note": "",
+  "freq": 1,
+  "car": 0,
+  "bike": 0,
+  "bicycle": 0,
+  "shipName": "Sally-FiveⅢ",
+  "durationInfo": "約1時間50分（桜島上陸 約50分を含む）",
+  "wikipedia": [
+    {
+      "title": "鹿児島湾",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E6%B9%BE"
+    },
+    {
+      "title": "桜島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E5%B3%B6"
+    }
+  ],
+  "url": "https://kkcruise2015.com/",
+  "info": "桜島に上陸して同じ船で戻る。全コース予約制（前日19時まで）。大人2名から運航、定員9名",
+  "lastChecked": "2026-12-17",
+  "bbox": [
+    130.56281308,
+    31.59219088,
+    130.59985284,
+    31.5965552
+  ]
+}

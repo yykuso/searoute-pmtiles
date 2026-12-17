@@ -1,0 +1,33 @@
+{
+  "businessName": "竜串観光汽船",
+  "routeName": "竜串グラスボート（竜串～見残し）",
+  "portIds": [
+    "JP39023",
+    "JP39028"
+  ],
+  "note": "",
+  "freq": 1,
+  "car": 0,
+  "bike": 0,
+  "bicycle": 0,
+  "durationInfo": "往復 約35分",
+  "wikipedia": [
+    {
+      "title": "竜串",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E4%B8%B2"
+    },
+    {
+      "title": "足摺宇和海国立公園",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E6%91%BA%E5%AE%87%E5%92%8C%E6%B5%B7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "url": "https://kankosen.official.jp/price",
+  "info": "毎時00分発。見残し海岸に上陸して散策し、後の便で戻る。団体専用のBコース（弁天島周遊）もある",
+  "lastChecked": "2026-12-17",
+  "bbox": [
+    132.866113879263,
+    32.7713672627658,
+    132.867427,
+    32.788839
+  ]
+}

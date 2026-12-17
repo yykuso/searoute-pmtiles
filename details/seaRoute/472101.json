@@ -1,0 +1,33 @@
+{
+  "businessName": "浦内川観光",
+  "routeName": "浦内川ジャングルクルーズ",
+  "portIds": [
+    "JP47065",
+    "JP47074"
+  ],
+  "note": "",
+  "freq": 1,
+  "car": 0,
+  "bike": 0,
+  "bicycle": 0,
+  "durationInfo": "片道 約30分",
+  "wikipedia": [
+    {
+      "title": "浦内川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%86%85%E5%B7%9D"
+    },
+    {
+      "title": "西表島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6"
+    }
+  ],
+  "url": "https://urauchigawa.com/",
+  "info": "上流船着場で降りて滝まで歩き、後の便で戻る。遊覧のみでは滝は見られない。4名以下は1人あたりの料金が上がる",
+  "lastChecked": "2026-12-17",
+  "bbox": [
+    123.825218,
+    24.375078,
+    123.825218,
+    24.375078
+  ]
+}

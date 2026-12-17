@@ -1,0 +1,32 @@
+{
+  "businessName": "軍艦島コンシェルジュ",
+  "routeName": "軍艦島上陸ツアー",
+  "portIds": [
+    "JP42144",
+    "JP42149"
+  ],
+  "note": "",
+  "freq": 1,
+  "car": 0,
+  "bike": 0,
+  "bicycle": 0,
+  "wikipedia": [
+    {
+      "title": "端島 (長崎県)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%AF%E5%B3%B6_(%E9%95%B7%E5%B4%8E%E7%9C%8C)"
+    },
+    {
+      "title": "長崎港",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E6%B8%AF"
+    }
+  ],
+  "url": "https://www.gunkanjima-concierge.com/",
+  "info": "同じ船で戻る。午前便10:30・午後便13:40出港。上陸できない日は周遊に変更し差額を返金",
+  "lastChecked": "2026-12-17",
+  "bbox": [
+    129.738364,
+    32.627958,
+    129.870544,
+    32.739693
+  ]
+}
