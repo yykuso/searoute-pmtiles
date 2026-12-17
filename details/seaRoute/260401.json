@@ -1,0 +1,27 @@
+{
+  "businessName": "伏見観光協会",
+  "routeName": "伏見十石舟",
+  "portIds": [
+    "JP26011",
+    "JP26015"
+  ],
+  "note": "season",
+  "freq": 1,
+  "car": 0,
+  "bike": 0,
+  "bicycle": 0,
+  "durationInfo": "約50分（往路 約15分・三栖閘門資料館見学 約15分・復路 約15分）",
+  "wikipedia": [
+    {
+      "title": "三栖閘門",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%A0%96%E9%96%98%E9%96%80"
+    },
+    {
+      "title": "伏見港",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E6%B8%AF"
+    }
+  ],
+  "url": "https://kyoto-fushimi.or.jp/fune",
+  "info": "往復で乗船（三栖閘門で降りて資料館を見学して戻る）。12月中旬～3月中旬は運休。空席があれば予約なしで乗船可",
+  "lastChecked": "2026-12-17"
+}
