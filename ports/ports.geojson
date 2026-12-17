@@ -409,7 +409,7 @@
 {"type":"Feature","properties":{"portId":"JP26012","name":"南禅寺","placeId":"kyoto-kyoto","source":"own"},"geometry":{"type":"Point","coordinates":[135.787633,35.011889]}},
 {"type":"Feature","properties":{"portId":"JP26013","name":"嵐山通船北乗り場","placeId":"kyoto-kyoto","source":"own"},"geometry":{"type":"Point","coordinates":[135.674475,35.013196]}},
 {"type":"Feature","properties":{"portId":"JP26014","name":"喜撰橋","placeId":"uji-kyoto","source":"own"},"geometry":{"type":"Point","coordinates":[135.809516,34.888377]}},
-{"type":"Feature","properties":{"portId":"JP26015","name":"三栖閘門（伏見みなと広場）","placeId":"kyoto-kyoto","source":"draft"},"geometry":{"type":"Point","coordinates":[135.761429,34.925625]}},
+{"type":"Feature","properties":{"portId":"JP26015","name":"三栖閘門","placeId":"kyoto-kyoto","source":"own"},"geometry":{"type":"Point","coordinates":[135.75619131,34.923491]}},
 {"type":"Feature","properties":{"portId":"JP27001","name":"ユニバーサルシティポート","placeId":"osaka-osaka","source":"own"},"geometry":{"type":"Point","coordinates":[135.43840435,34.66512183]}},
 {"type":"Feature","properties":{"portId":"JP27002","name":"桜島","placeId":"osaka-osaka","source":"own"},"geometry":{"type":"Point","coordinates":[135.42909271,34.65956967]}},
 {"type":"Feature","properties":{"portId":"JP27003","name":"築港","placeId":"osaka-osaka","source":"own"},"geometry":{"type":"Point","coordinates":[135.43316219,34.65832787]}},
