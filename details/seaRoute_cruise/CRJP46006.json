@@ -1,7 +1,7 @@
 {
   "businessName": "カケロマリゾート",
   "cruiseName": "水中観光船せと",
-  "portId": "JP46081",
+  "portId": "JP46050",
   "water": "sea",
   "url": "https://amamiseto.jp/aboard/",
   "season": "通年",
@@ -20,5 +20,5 @@
       "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E6%B5%B7%E5%B3%A1"
     }
   ],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-18"
 }
