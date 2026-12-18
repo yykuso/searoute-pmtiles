@@ -57,6 +57,15 @@ test("buildRoutePageRecords: routeId 文字列化・layer・詳細 JSON を反�
   assert.equal(records[1].ports.length, 1);
 });
 
+test("buildRoutePageRecords: description（紹介文）を改行のまま載せ、空なら載せない", () => {
+  const f = (id) => ({ properties: { routeId: id, portName1: "A" }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } });
+  const records = buildRoutePageRecords([
+    { layer: "seaRoute", features: [f(1), f(2)], detailsMap: new Map([["1", { description: "一段落目。\n\n二段落目。" }], ["2", { description: "" }]]) },
+  ]);
+  assert.equal(records[0].description, "一段落目。\n\n二段落目。");
+  assert.equal("description" in records[1], false);
+});
+
 test("buildRoutePageRecords: durationInfo と wikipedia を載せ、空の wikipedia は載せない", () => {
   const f = (id) => ({ properties: { routeId: id, portName1: "A" }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } });
   const wikipedia = [{ title: "利尻島", url: "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%B0%BB%E5%B3%B6" }];
