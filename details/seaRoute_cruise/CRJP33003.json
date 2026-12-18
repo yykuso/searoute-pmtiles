@@ -1,0 +1,41 @@
+{
+  "businessName": "六口丸海運",
+  "cruiseName": "瀬戸大橋周遊観光船",
+  "portId": "JP33021",
+  "water": "sea",
+  "url": "https://mukujimaru.co.jp/service02",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "瀬戸大橋周遊",
+      "durationInfo": "約45分",
+      "fare": "大人 1,600円",
+      "spots": [
+        "瀬戸大橋",
+        "櫃石島",
+        "岩黒島",
+        "与島"
+      ]
+    },
+    {
+      "name": "瀬戸大橋の夕景とライトアップ・工場夜景クルージング",
+      "durationInfo": "約90分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "瀬戸大橋",
+        "象岩",
+        "水島コンビナート"
+      ],
+      "season": "4月～11月"
+    }
+  ],
+  "shipName": "第三むくじ丸",
+  "info": "12月～3月中旬は土日祝と1月1日～3日のみ運航。3名以上で出航。夜景クルージングは土曜のみ・3日前までの予約制",
+  "wikipedia": [
+    {
+      "title": "瀬戸大橋",
+      "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

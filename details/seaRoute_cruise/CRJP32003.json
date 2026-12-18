@@ -1,0 +1,27 @@
+{
+  "businessName": "加賀潜戸遊覧船",
+  "cruiseName": "潜戸観光遊覧船",
+  "portId": "JP32017",
+  "water": "sea",
+  "url": "https://kukedo.com/boat/course-01/",
+  "season": "3月～11月",
+  "courses": [
+    {
+      "name": "加賀の潜戸遊覧",
+      "durationInfo": "約50分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "旧潜戸",
+        "新潜戸"
+      ]
+    }
+  ],
+  "shipName": "なぎさ6号, なぎさ5号",
+  "wikipedia": [
+    {
+      "title": "加賀の潜戸",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%B3%80%E3%81%AE%E6%BD%9C%E6%88%B8"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

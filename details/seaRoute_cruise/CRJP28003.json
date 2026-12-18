@@ -1,0 +1,38 @@
+{
+  "businessName": "神戸クルーザー",
+  "cruiseName": "THE KOBE CRUISE コンチェルト",
+  "portId": "JP28033",
+  "water": "sea",
+  "url": "https://thekobecruise.com/concerto/",
+  "courses": [
+    {
+      "name": "ランチクルーズ",
+      "fare": "大人 8,700円～"
+    },
+    {
+      "name": "ティークルーズ",
+      "fare": "大人 4,200円～"
+    },
+    {
+      "name": "トワイライト・ナイトクルーズ",
+      "fare": "大人 8,700円～"
+    },
+    {
+      "name": "ワンドリンククルーズ（乗船のみ）",
+      "fare": "大人 2,800円～"
+    }
+  ],
+  "shipName": "コンチェルト",
+  "info": "レストラン船。料金は食事・乗船料込み。2027年2月以降は umieモザイク改装に伴い乗り場変更の可能性あり",
+  "wikipedia": [
+    {
+      "title": "神戸ハーバーランド",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89"
+    },
+    {
+      "title": "神戸港",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

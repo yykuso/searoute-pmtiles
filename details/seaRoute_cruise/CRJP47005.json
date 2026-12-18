@@ -1,0 +1,46 @@
+{
+  "businessName": "西表島交通",
+  "cruiseName": "仲間川マングローブクルーズ",
+  "portId": "JP47043",
+  "water": "river",
+  "url": "https://iriomote.com/top/onlycruize/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "マングローブコース",
+      "durationInfo": "約50～60分",
+      "fare": "大人 3,500円",
+      "spots": [
+        "マングローブ林",
+        "マヤプシキ",
+        "オヒルギ",
+        "ヤエヤマヒルギ"
+      ]
+    },
+    {
+      "name": "サキシマスオウノキコース",
+      "durationInfo": "約80～90分",
+      "fare": "大人 4,500円",
+      "spots": [
+        "サキシマスオウノキ",
+        "マングローブ林"
+      ]
+    }
+  ],
+  "info": "大原港 ショップじゅごん前から出航。サキシマスオウノキコースは木道の安全確認のため催行中止中",
+  "wikipedia": [
+    {
+      "title": "西表島交通",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6%E4%BA%A4%E9%80%9A"
+    },
+    {
+      "title": "仲間川",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E9%96%93%E5%B7%9D"
+    },
+    {
+      "title": "西表島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

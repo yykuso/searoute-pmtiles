@@ -1,0 +1,35 @@
+{
+  "businessName": "神戸ベイクルーズ",
+  "cruiseName": "神戸ベイクルーズ",
+  "portId": "JP28032",
+  "water": "sea",
+  "url": "https://kobebayc.co.jp/time_fee/",
+  "courses": [
+    {
+      "name": "ロイヤルプリンセス",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "神戸大橋"
+      ]
+    },
+    {
+      "name": "御座船 安宅丸",
+      "durationInfo": "一周 約45分",
+      "fare": "大人 1,800円"
+    }
+  ],
+  "shipName": "ロイヤルプリンセス, 御座船 安宅丸",
+  "info": "ロイヤルプリンセスは毎時45分発、安宅丸は毎時15分発。平日は運航しない日あり",
+  "wikipedia": [
+    {
+      "title": "神戸港",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E6%B8%AF"
+    },
+    {
+      "title": "神戸大橋",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%A4%A7%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

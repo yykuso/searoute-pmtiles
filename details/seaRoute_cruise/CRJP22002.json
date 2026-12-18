@@ -1,0 +1,28 @@
+{
+  "businessName": "伊豆クルーズ",
+  "cruiseName": "下田港内めぐり",
+  "portId": "JP22032",
+  "water": "sea",
+  "url": "https://izu-cruise.com/shimoda-port-cruise/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "黒船サスケハナ 港内めぐり",
+      "durationInfo": "一周 約20分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "弁天島",
+        "まどか海遊公園"
+      ]
+    }
+  ],
+  "shipName": "サスケハナ",
+  "info": "2階特別展望室は大人500円の追加料金",
+  "wikipedia": [
+    {
+      "title": "下田港",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%B0%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

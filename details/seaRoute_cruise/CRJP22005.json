@@ -1,0 +1,21 @@
+{
+  "businessName": "日本海洋観光",
+  "cruiseName": "ゆーみんフック",
+  "portId": "JP22034",
+  "water": "sea",
+  "url": "https://ito.bellcruise.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ゆーみんフック",
+      "fare": "大人 2,400円",
+      "spots": [
+        "伊東八景",
+        "初島"
+      ]
+    }
+  ],
+  "shipName": "ゆーみんフック",
+  "info": "グラスボートで海底室から魚を観察できる。ペット同乗可",
+  "lastChecked": "2026-12-11"
+}

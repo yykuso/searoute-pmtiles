@@ -1,0 +1,33 @@
+{
+  "businessName": "渡船えぼし丸",
+  "cruiseName": "えぼし岩周遊船",
+  "portId": "JP14035",
+  "water": "sea",
+  "url": "https://kanagawa-kankou.or.jp/spot/61",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "えぼし岩周遊船",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "えぼし岩",
+        "江の島",
+        "富士山"
+      ]
+    }
+  ],
+  "shipName": "えぼし丸",
+  "info": "1日2便（10時・12時）。事前予約のうえ当日朝に出航を電話で確認",
+  "wikipedia": [
+    {
+      "title": "姥島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A7%A5%E5%B3%B6"
+    },
+    {
+      "title": "茅ヶ崎漁港",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%85%E3%83%B6%E5%B4%8E%E6%BC%81%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

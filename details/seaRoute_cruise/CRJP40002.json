@@ -1,0 +1,26 @@
+{
+  "businessName": "関門汽船",
+  "cruiseName": "門司港レトロクルーズ",
+  "portId": "JP40003",
+  "water": "sea",
+  "url": "https://www.kanmon-kisen.co.jp/route/mojikou.html",
+  "courses": [
+    {
+      "name": "門司港レトロクルーズ",
+      "durationInfo": "約20分",
+      "fare": "大人 1,000円"
+    }
+  ],
+  "info": "旅客不定期航路のため乗船前に運航日時を確認。デイクルーズは11時から（土日は10時から）、ナイトクルーズは日没後",
+  "wikipedia": [
+    {
+      "title": "門司港レトロ",
+      "url": "https://ja.wikipedia.org/wiki/%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD"
+    },
+    {
+      "title": "関門海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%96%80%E6%B5%B7%E5%B3%A1"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

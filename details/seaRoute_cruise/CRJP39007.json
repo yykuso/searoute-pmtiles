@@ -1,0 +1,25 @@
+{
+  "businessName": "屋形船仁淀川",
+  "cruiseName": "屋形船仁淀川",
+  "portId": "JP39026",
+  "water": "river",
+  "url": "https://www.yakata-niyodo.com/",
+  "courses": [
+    {
+      "name": "屋形船遊覧",
+      "durationInfo": "往復 約50分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "仁淀川"
+      ]
+    }
+  ],
+  "info": "1日6便。電話予約がおすすめ（12月～2月は前日までの完全予約制）",
+  "wikipedia": [
+    {
+      "title": "仁淀川",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BB%81%E6%B7%80%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

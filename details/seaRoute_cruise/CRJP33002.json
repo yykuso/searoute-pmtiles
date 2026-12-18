@@ -1,0 +1,34 @@
+{
+  "businessName": "おかやま旭川遊覧クルーズ",
+  "cruiseName": "烏城水遊船",
+  "portId": "JP33051",
+  "water": "river",
+  "url": "https://asahigawa-c.jp/index.html",
+  "courses": [
+    {
+      "name": "おかやま旭川遊覧クルーズ",
+      "durationInfo": "約30分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "岡山後楽園",
+        "岡山城"
+      ]
+    }
+  ],
+  "info": "ガイド付き・定員12名（予約優先）。潮位により運航できない場合あり",
+  "wikipedia": [
+    {
+      "title": "旭川 (岡山県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D_(%E5%B2%A1%E5%B1%B1%E7%9C%8C)"
+    },
+    {
+      "title": "後楽園",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%A5%BD%E5%9C%92"
+    },
+    {
+      "title": "岡山城",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E5%9F%8E"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,35 @@
+{
+  "businessName": "一本松海運",
+  "cruiseName": "とんぼりリバージャズボート",
+  "portId": "JP27028",
+  "water": "river",
+  "url": "https://www.ipponmatsu.co.jp/cruise/tombori-jazz.html",
+  "season": "4月下旬～11月",
+  "courses": [
+    {
+      "name": "とんぼりリバージャズボート",
+      "durationInfo": "約40分",
+      "fare": "大人 3,500円",
+      "spots": [
+        "道頓堀川"
+      ]
+    },
+    {
+      "name": "とんぼり島唄沖縄三線クルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 3,500円",
+      "spots": [
+        "道頓堀川"
+      ],
+      "season": "5月～11月（第1・第3木曜）"
+    }
+  ],
+  "info": "ジャズボートは金・土・日・祝に運航。生演奏付き",
+  "wikipedia": [
+    {
+      "title": "道頓堀",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E9%A0%93%E5%A0%80"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

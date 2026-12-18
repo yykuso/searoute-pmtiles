@@ -1,0 +1,65 @@
+{
+  "businessName": "シーライン東京",
+  "cruiseName": "シンフォニークルーズ",
+  "portId": "JP13038",
+  "water": "sea",
+  "url": "https://www.symphony-cruise.co.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ランチクルーズ",
+      "durationInfo": "約2時間10分",
+      "fare": "大人 3,600円（乗船のみ）",
+      "spots": [
+        "レインボーブリッジ",
+        "お台場",
+        "品川ふ頭"
+      ]
+    },
+    {
+      "name": "アフタヌーンクルーズ",
+      "durationInfo": "約50分",
+      "fare": "大人 1,800円（乗船のみ）",
+      "spots": [
+        "レインボーブリッジ",
+        "お台場",
+        "品川ふ頭"
+      ]
+    },
+    {
+      "name": "サンセットクルーズ",
+      "durationInfo": "約2時間",
+      "fare": "大人 3,600円（乗船のみ）",
+      "spots": [
+        "レインボーブリッジ",
+        "お台場",
+        "品川ふ頭"
+      ]
+    },
+    {
+      "name": "ディナークルーズ",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 4,400円（乗船のみ）",
+      "spots": [
+        "レインボーブリッジ",
+        "東京ゲートブリッジ",
+        "羽田空港",
+        "東京タワー",
+        "東京スカイツリー"
+      ]
+    }
+  ],
+  "shipName": "モデルナ, クラシカ",
+  "info": "レストラン船。食事付きプランのほか乗船のみの料金あり",
+  "wikipedia": [
+    {
+      "title": "シーライン東京",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%B3%E6%9D%B1%E4%BA%AC"
+    },
+    {
+      "title": "東京湾",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

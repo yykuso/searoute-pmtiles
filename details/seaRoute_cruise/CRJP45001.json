@@ -1,0 +1,27 @@
+{
+  "businessName": "外浦漁業協同組合",
+  "cruiseName": "マリンビューワーにちなん",
+  "portId": "JP45010",
+  "water": "sea",
+  "url": "https://www.kankou-nichinan.jp/tourisms/380/",
+  "courses": [
+    {
+      "name": "水中観光・島めぐり",
+      "durationInfo": "約45分",
+      "fare": "大人 2,400円",
+      "spots": [
+        "腕島",
+        "黒島",
+        "ミサゴバエ"
+      ]
+    }
+  ],
+  "info": "旧マリンビューワーなんごう。水曜定休・週1日不定休あり。各便2名以上で運航",
+  "wikipedia": [
+    {
+      "title": "日南海岸国定公園",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%8D%97%E6%B5%B7%E5%B2%B8%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

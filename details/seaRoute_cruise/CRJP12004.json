@@ -1,0 +1,44 @@
+{
+  "businessName": "銚子海洋研究所",
+  "cruiseName": "銚子イルカ・クジラウォッチング",
+  "portId": "JP12011",
+  "water": "sea",
+  "url": "https://choshi-iruka-watching.co.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "沿岸イルカウォッチング",
+      "durationInfo": "約60～90分",
+      "fare": "大人 4,500円",
+      "spots": [
+        "スナメリ"
+      ]
+    },
+    {
+      "name": "沖合イルカ・クジラウォッチング",
+      "durationInfo": "約4時間",
+      "fare": "大人 8,500～9,000円",
+      "spots": [
+        "マッコウクジラ",
+        "ザトウクジラ"
+      ],
+      "season": "11月～5月"
+    },
+    {
+      "name": "屏風ヶ浦サンセットクルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 3,000円",
+      "spots": [
+        "屏風ヶ浦"
+      ]
+    }
+  ],
+  "info": "屏風ヶ浦サンセットクルーズは土日祝のみ。出航時刻は時期や日没時刻で変わる",
+  "wikipedia": [
+    {
+      "title": "銚子市",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%B8%82"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

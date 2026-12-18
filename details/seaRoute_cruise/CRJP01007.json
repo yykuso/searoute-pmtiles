@@ -1,0 +1,32 @@
+{
+  "businessName": "ツウセン",
+  "cruiseName": "小樽青の秘境クルーズ",
+  "portId": "JP01033",
+  "water": "sea",
+  "url": "https://tuusen.com/",
+  "season": "4月中旬～10月中旬",
+  "courses": [
+    {
+      "name": "小樽国定公園クルーズ",
+      "durationInfo": "約70分",
+      "fare": "大人 5,500円",
+      "spots": [
+        "青の洞窟",
+        "ニセコ積丹小樽海岸国定公園"
+      ]
+    },
+    {
+      "name": "サンセットクルーズ",
+      "durationInfo": "約70分",
+      "season": "6月～8月上旬"
+    }
+  ],
+  "info": "2025年7月の落石以降、青の洞窟内には入らず洞窟前まで",
+  "wikipedia": [
+    {
+      "title": "ニセコ積丹小樽海岸国定公園",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%B3%E7%A9%8D%E4%B8%B9%E5%B0%8F%E6%A8%BD%E6%B5%B7%E5%B2%B8%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

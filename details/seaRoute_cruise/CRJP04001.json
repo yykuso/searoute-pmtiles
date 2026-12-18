@@ -1,0 +1,29 @@
+{
+  "businessName": "丸文松島汽船",
+  "cruiseName": "松島湾周遊 政宗コース",
+  "portId": "JP04022",
+  "water": "sea",
+  "url": "https://www.marubun-kisen.com/yuran/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "政宗コース",
+      "durationInfo": "約50分（中型船の便は約40分）",
+      "fare": "大人 1,500～2,900円",
+      "spots": [
+        "仁王島",
+        "双子島",
+        "兜島",
+        "鎧島"
+      ]
+    }
+  ],
+  "info": "運賃は客室により異なる（2等1,500円・グリーン2,100円・1等2,900円）",
+  "wikipedia": [
+    {
+      "title": "松島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

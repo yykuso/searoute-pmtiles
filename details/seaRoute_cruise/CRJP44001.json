@@ -1,0 +1,25 @@
+{
+  "businessName": "大分第一ホーバードライブ",
+  "cruiseName": "別府湾周遊",
+  "portId": "JP44034",
+  "water": "sea",
+  "url": "https://hoverdrive.jp/ja/",
+  "courses": [
+    {
+      "name": "別府湾周遊",
+      "durationInfo": "約30分"
+    }
+  ],
+  "info": "土日祝のみ運航のホバークラフトによる周遊（2026年11月1日改正ダイヤ）。13:20発の1便",
+  "wikipedia": [
+    {
+      "title": "別府湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E6%B9%BE"
+    },
+    {
+      "title": "大分第一ホーバードライブ",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%AC%AC%E4%B8%80%E3%83%9B%E3%83%BC%E3%83%90%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

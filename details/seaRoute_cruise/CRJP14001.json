@@ -1,0 +1,58 @@
+{
+  "businessName": "Y Cruise",
+  "cruiseName": "マリーンルージュ",
+  "portId": "JP14030",
+  "water": "sea",
+  "url": "https://yokohama-cruising.jp/rouge/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ランチクルーズ",
+      "durationInfo": "約90分",
+      "spots": [
+        "横浜ベイブリッジ",
+        "大黒ふ頭",
+        "鶴見つばさ橋"
+      ]
+    },
+    {
+      "name": "ティークルーズ",
+      "durationInfo": "約60分"
+    },
+    {
+      "name": "トワイライトクルーズ",
+      "durationInfo": "約90分",
+      "spots": [
+        "横浜ベイブリッジ",
+        "大黒ふ頭",
+        "鶴見つばさ橋"
+      ]
+    },
+    {
+      "name": "ディナークルーズ",
+      "durationInfo": "約120分",
+      "spots": [
+        "横浜ベイブリッジ",
+        "大黒ふ頭",
+        "鶴見つばさ橋"
+      ]
+    }
+  ],
+  "shipName": "マリーンルージュ",
+  "info": "レストラン船。乗船のみの利用も可。毎年1月はドックで長期運休",
+  "wikipedia": [
+    {
+      "title": "ポートサービス",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9"
+    },
+    {
+      "title": "マリーンルージュ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5"
+    },
+    {
+      "title": "横浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

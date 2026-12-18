@@ -1,0 +1,35 @@
+{
+  "businessName": "日和佐漁業者会",
+  "cruiseName": "うみがめマリンクルーズ",
+  "portId": "JP36019",
+  "water": "sea",
+  "url": "https://www.awanavi.jp/archives/spot/2306",
+  "courses": [
+    {
+      "name": "うみがめマリンクルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 3,000円",
+      "spots": [
+        "大浜海岸",
+        "千羽海崖",
+        "恵比須洞"
+      ]
+    }
+  ],
+  "info": "漁船による遊覧。2027年3月31日で営業終了予定",
+  "wikipedia": [
+    {
+      "title": "千羽海崖",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%BE%BD%E6%B5%B7%E5%B4%96"
+    },
+    {
+      "title": "恵比須洞",
+      "url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E6%AF%94%E9%A0%88%E6%B4%9E"
+    },
+    {
+      "title": "室戸阿南海岸国定公園",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E6%88%B8%E9%98%BF%E5%8D%97%E6%B5%B7%E5%B2%B8%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

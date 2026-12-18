@@ -1,0 +1,25 @@
+{
+  "businessName": "賢島遊覧船組合",
+  "cruiseName": "英虞湾・島めぐり",
+  "portId": "JP24019",
+  "water": "sea",
+  "url": "http://kashikojima-boat.jp/index.html",
+  "courses": [
+    {
+      "name": "英虞湾・島めぐり",
+      "durationInfo": "約50分",
+      "fare": "大人 1,400円",
+      "spots": [
+        "英虞湾"
+      ]
+    }
+  ],
+  "info": "不定期運航・不定休（天候による）。貸切運航もあり",
+  "wikipedia": [
+    {
+      "title": "英虞湾",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%99%9E%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

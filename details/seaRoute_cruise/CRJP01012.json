@@ -1,0 +1,74 @@
+{
+  "businessName": "スターマリン",
+  "cruiseName": "室蘭港クルーズ スターマリン",
+  "portId": "JP01038",
+  "water": "sea",
+  "url": "https://star-marine.co.jp/",
+  "season": "4月～11月",
+  "courses": [
+    {
+      "name": "ナイトクルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 4,000円",
+      "spots": [
+        "白鳥大橋",
+        "工場夜景"
+      ]
+    },
+    {
+      "name": "港内クルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 4,000円",
+      "spots": [
+        "白鳥大橋",
+        "大黒島",
+        "室蘭港"
+      ]
+    },
+    {
+      "name": "地球岬遊覧",
+      "durationInfo": "約90分",
+      "fare": "大人 5,000円",
+      "spots": [
+        "地球岬",
+        "大黒島",
+        "金屏風",
+        "銀屏風",
+        "トッカリショ"
+      ]
+    },
+    {
+      "name": "イルカウォッチング",
+      "durationInfo": "約150分",
+      "fare": "大人 7,500円",
+      "spots": [
+        "噴火湾"
+      ],
+      "season": "6月～8月上旬"
+    },
+    {
+      "name": "大黒島クルーズ",
+      "durationInfo": "大黒島上陸を含む（滞在時間は予約時に相談）",
+      "fare": "大人 3,500円",
+      "spots": [
+        "大黒島"
+      ]
+    }
+  ],
+  "info": "各コース5名から催行、予約制",
+  "wikipedia": [
+    {
+      "title": "室蘭港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E8%98%AD%E6%B8%AF"
+    },
+    {
+      "title": "白鳥大橋",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%B3%A5%E5%A4%A7%E6%A9%8B"
+    },
+    {
+      "title": "チキウ岬",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%AD%E3%82%A6%E5%B2%AC"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

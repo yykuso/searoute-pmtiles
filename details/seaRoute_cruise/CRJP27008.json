@@ -1,0 +1,45 @@
+{
+  "businessName": "御舟かもめ",
+  "cruiseName": "御舟かもめ 乗り合いクルーズ",
+  "portId": "JP27030",
+  "water": "river",
+  "url": "https://www.ofune-camome.net/cruises",
+  "courses": [
+    {
+      "name": "朝ごはんクルーズ",
+      "durationInfo": "約80分",
+      "fare": "大人 5,900円"
+    },
+    {
+      "name": "ひるね",
+      "durationInfo": "約50分",
+      "fare": "大人 4,000円"
+    },
+    {
+      "name": "ゆうひ",
+      "durationInfo": "約50分",
+      "fare": "大人 4,000円"
+    },
+    {
+      "name": "よぞら",
+      "durationInfo": "約80分",
+      "fare": "大人 4,700円～",
+      "spots": [
+        "道頓堀"
+      ]
+    },
+    {
+      "name": "きき酒クルーズ",
+      "durationInfo": "約80分",
+      "fare": "大人 6,700円"
+    }
+  ],
+  "info": "定員10名の小型船。予約制。朝ごはん・ひるねは土日祝、きき酒は金曜のみ",
+  "wikipedia": [
+    {
+      "title": "八軒家船着場",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E8%BB%92%E5%AE%B6%E8%88%B9%E7%9D%80%E5%A0%B4"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

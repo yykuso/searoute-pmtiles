@@ -1,0 +1,30 @@
+{
+  "businessName": "行方市まちづくり推進機構",
+  "cruiseName": "観光帆引き船 麻生",
+  "portId": "JP08011",
+  "water": "lake",
+  "url": "https://namegata-machi.jp/page/page000042.html",
+  "season": "9月下旬～12月中旬",
+  "courses": [
+    {
+      "name": "通常操業",
+      "durationInfo": "約50分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "帆引き船"
+      ]
+    }
+  ],
+  "info": "日曜のみ操業・事前予約制。随伴船から帆引き船を見学する。特別操業・ライトアップ操業は大人 3,000円",
+  "wikipedia": [
+    {
+      "title": "帆曳船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%86%E6%9B%B3%E8%88%B9"
+    },
+    {
+      "title": "霞ヶ浦",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E3%83%B6%E6%B5%A6"
+    }
+  ],
+  "lastChecked": "2026-12-15"
+}

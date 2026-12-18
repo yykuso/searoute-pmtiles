@@ -1,0 +1,28 @@
+{
+  "businessName": "BLUE CORAL",
+  "cruiseName": "川平湾グラスボート",
+  "portId": "JP47064",
+  "water": "sea",
+  "url": "https://bluecoral-ishigaki.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "通常プラン",
+      "durationInfo": "約25～30分",
+      "fare": "大人 2,300円～",
+      "spots": [
+        "サンゴ礁",
+        "熱帯魚",
+        "ウミガメ"
+      ]
+    }
+  ],
+  "info": "冷房付きの船あり",
+  "wikipedia": [
+    {
+      "title": "川平湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B9%B3%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

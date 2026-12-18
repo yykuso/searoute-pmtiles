@@ -1,0 +1,35 @@
+{
+  "businessName": "ガレオン",
+  "cruiseName": "がれおん 大横川お花見クルーズ",
+  "portId": "JP13047",
+  "water": "river",
+  "url": "https://galleon.jp/course/ohanami/",
+  "season": "3月下旬～4月上旬",
+  "courses": [
+    {
+      "name": "お花見クルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 3,300～3,900円",
+      "spots": [
+        "大横川",
+        "隅田川"
+      ]
+    },
+    {
+      "name": "夜桜クルーズ",
+      "durationInfo": "約45分",
+      "fare": "大人 3,900～4,200円",
+      "spots": [
+        "大横川"
+      ]
+    }
+  ],
+  "info": "桜の時期だけ運航する予約制のクルーズ",
+  "wikipedia": [
+    {
+      "title": "大横川",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%AA%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

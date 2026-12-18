@@ -1,0 +1,24 @@
+{
+  "businessName": "カケロマリゾート",
+  "cruiseName": "水中観光船せと",
+  "portId": "JP46050",
+  "water": "sea",
+  "url": "https://amamiseto.jp/aboard/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "瀬戸埼コース",
+      "durationInfo": "約35分",
+      "fare": "大人 3,000円"
+    }
+  ],
+  "shipName": "せと",
+  "info": "半潜水式。年中無休、気象・海象により欠航や時間変更あり",
+  "wikipedia": [
+    {
+      "title": "大島海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E6%B5%B7%E5%B3%A1"
+    }
+  ],
+  "lastChecked": "2026-12-18"
+}

@@ -1,0 +1,28 @@
+{
+  "businessName": "富士山清水港クルーズ",
+  "cruiseName": "富士山清水みなとクルーズ",
+  "portId": "JP22007",
+  "water": "sea",
+  "url": "https://www.shimizu-cruise.co.jp/baycruise/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "1周コース",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "三保松原",
+        "富士山"
+      ]
+    }
+  ],
+  "shipName": "ベイプロムナード号",
+  "info": "三保のりばで乗降できるミニクルーズは2026年4月から休止中",
+  "wikipedia": [
+    {
+      "title": "富士山清水港クルーズ",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E6%B8%85%E6%B0%B4%E6%B8%AF%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

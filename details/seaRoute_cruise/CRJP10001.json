@@ -1,0 +1,20 @@
+{
+  "businessName": "榛名湖遊覧",
+  "cruiseName": "榛名湖遊覧船",
+  "portId": "JP10002",
+  "water": "lake",
+  "url": "https://www.city.takasaki.gunma.jp/site/sightseeing/6511.html",
+  "courses": [
+    {
+      "name": "榛名湖一周"
+    }
+  ],
+  "shipName": "はくちょう丸Ⅱ世号",
+  "wikipedia": [
+    {
+      "title": "榛名湖",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A6%9B%E5%90%8D%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-15"
+}

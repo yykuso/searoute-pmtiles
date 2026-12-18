@@ -1,0 +1,20 @@
+{
+  "businessName": "北谷海人の会",
+  "cruiseName": "アラハビーチ グラスボート",
+  "portId": "JP47069",
+  "water": "sea",
+  "url": "https://uminchunokai.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "グラスボート",
+      "durationInfo": "約20分",
+      "fare": "大人 1,700円",
+      "spots": [
+        "珊瑚の森"
+      ]
+    }
+  ],
+  "info": "1日3便（10:30・12:30・14:30）",
+  "lastChecked": "2026-12-11"
+}

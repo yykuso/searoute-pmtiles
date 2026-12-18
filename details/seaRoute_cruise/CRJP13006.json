@@ -1,0 +1,102 @@
+{
+  "businessName": "東京湾クルージング",
+  "cruiseName": "日本橋クルーズ",
+  "portId": "JP13033",
+  "water": "river",
+  "url": "https://nihonbashi-cruise.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "神田川クルーズ",
+      "durationInfo": "約90分",
+      "fare": "大人 2,500円～",
+      "spots": [
+        "日本橋川",
+        "神田川",
+        "隅田川"
+      ]
+    },
+    {
+      "name": "お江戸TOKYO45分クルーズ",
+      "durationInfo": "約45分",
+      "fare": "大人 1,500円～",
+      "spots": [
+        "日本橋",
+        "隅田川",
+        "東京スカイツリー"
+      ]
+    },
+    {
+      "name": "お江戸TOKYO60分クルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 2,000円～",
+      "spots": [
+        "日本橋川",
+        "隅田川"
+      ]
+    },
+    {
+      "name": "東京港クルーズ70分",
+      "durationInfo": "約70分",
+      "fare": "大人 2,200円～",
+      "spots": [
+        "東京港"
+      ]
+    },
+    {
+      "name": "水上エレベーター体験クルーズ",
+      "fare": "大人 2,500円～",
+      "spots": [
+        "扇橋閘門"
+      ]
+    },
+    {
+      "name": "サンセットクルーズ70分",
+      "durationInfo": "約70分",
+      "fare": "大人 3,500円～",
+      "spots": [
+        "東京港"
+      ]
+    },
+    {
+      "name": "日本橋ナイトクルーズ80分",
+      "durationInfo": "約80分",
+      "fare": "大人 3,500円～",
+      "spots": [
+        "浜離宮恩賜庭園",
+        "東京港"
+      ]
+    },
+    {
+      "name": "日本橋ナイトクルーズ45分",
+      "durationInfo": "約45分",
+      "fare": "大人 3,000円～",
+      "spots": [
+        "永代橋",
+        "清洲橋",
+        "東京スカイツリー"
+      ]
+    },
+    {
+      "name": "大横川さくらクルーズ60分",
+      "durationInfo": "約60分",
+      "fare": "大人 3,800円～",
+      "spots": [
+        "大横川"
+      ],
+      "season": "3月下旬～4月上旬"
+    }
+  ],
+  "info": "予約制。屋根のない船のため雨天は欠航。東京港・水上エレベーター・サンセットは冬季とお花見期間を除く季節限定",
+  "wikipedia": [
+    {
+      "title": "日本橋川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D"
+    },
+    {
+      "title": "隅田川",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

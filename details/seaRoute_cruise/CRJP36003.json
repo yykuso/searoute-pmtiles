@@ -1,0 +1,31 @@
+{
+  "businessName": "大歩危峡まんなか",
+  "cruiseName": "大歩危峡観光遊覧船",
+  "portId": "JP36017",
+  "water": "river",
+  "url": "https://mannaka.co.jp/sightseeingboat",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "大歩危峡観光遊覧船",
+      "durationInfo": "往復 約30分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "大歩危",
+        "吉野川"
+      ]
+    }
+  ],
+  "info": "予約不要で随時運航。増水・強風時は欠航、水量が少ないと短縮運航",
+  "wikipedia": [
+    {
+      "title": "大歩危",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A9%E5%8D%B1"
+    },
+    {
+      "title": "吉野川",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

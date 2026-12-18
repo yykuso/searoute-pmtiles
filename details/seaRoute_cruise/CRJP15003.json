@@ -1,0 +1,33 @@
+{
+  "businessName": "笹川流れ観光汽船",
+  "cruiseName": "笹川流れ遊覧船",
+  "portId": "JP15019",
+  "water": "sea",
+  "url": "https://niigata-kankou.or.jp/experience/7167",
+  "season": "3月下旬～11月中旬",
+  "courses": [
+    {
+      "name": "笹川流れ遊覧船",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "ニタリ岩",
+        "メガネ岩",
+        "雄獅子岩",
+        "恐竜岩"
+      ]
+    },
+    {
+      "name": "特別便 夕暮れクルーズ",
+      "fare": "大人 2,500円"
+    }
+  ],
+  "info": "9時～16時に30～40分間隔で不定期に運航。夕暮れクルーズは催行日限定",
+  "wikipedia": [
+    {
+      "title": "笹川流れ",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B7%9D%E6%B5%81%E3%82%8C"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

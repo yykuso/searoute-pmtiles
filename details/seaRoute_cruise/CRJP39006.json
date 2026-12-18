@@ -1,0 +1,29 @@
+{
+  "businessName": "土佐レジン",
+  "cruiseName": "新高知市観光遊覧船",
+  "portId": "JP39025",
+  "water": "sea",
+  "url": "https://kochi-kankousen.com/",
+  "season": "3月下旬～11月中旬",
+  "courses": [
+    {
+      "name": "基本コース（浦戸湾のんびりクルーズ）",
+      "durationInfo": "約80分",
+      "fare": "大人 3,500円",
+      "spots": [
+        "浦戸湾",
+        "月見台",
+        "浦戸大橋",
+        "桂浜"
+      ]
+    }
+  ],
+  "info": "土日祝のみ運航。前日までの電話予約（土日祝は空きがあれば当日も可）。春は堀川のお花見遊覧もある",
+  "wikipedia": [
+    {
+      "title": "浦戸湾",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E6%88%B8%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

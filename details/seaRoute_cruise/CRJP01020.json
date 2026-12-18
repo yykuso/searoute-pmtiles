@@ -1,0 +1,20 @@
+{
+  "businessName": "北の海の動物センター",
+  "cruiseName": "あばしりネイチャークルーズ",
+  "portId": "JP01041",
+  "water": "sea",
+  "url": "https://visit-abashiri.jp/play/f3035f925078f2c4c8124a3d7084202491ce9961.html",
+  "season": "5月～10月",
+  "courses": [
+    {
+      "name": "あばしりネイチャークルーズ ～クジラ・イルカ・ウミドリ～",
+      "durationInfo": "約2時間30分～3時間",
+      "fare": "大人 8,800円",
+      "spots": [
+        "オホーツク海"
+      ]
+    }
+  ],
+  "info": "金土日と連休の祝日の朝1便のみ、6名から催行、前日までのWeb予約制",
+  "lastChecked": "2026-12-11"
+}

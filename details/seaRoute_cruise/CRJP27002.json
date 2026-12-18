@@ -1,0 +1,28 @@
+{
+  "businessName": "一本松海運",
+  "cruiseName": "とんぼりリバークルーズ",
+  "portId": "JP27027",
+  "water": "river",
+  "url": "https://www.ipponmatsu.co.jp/cruise/tombori.html",
+  "courses": [
+    {
+      "name": "とんぼりリバークルーズ",
+      "durationInfo": "約20分（日本橋・湊町リバープレイス前で折り返し）",
+      "fare": "大人 2,000円",
+      "spots": [
+        "道頓堀川",
+        "日本橋",
+        "湊町リバープレイス"
+      ]
+    }
+  ],
+  "shipName": "DOTON号",
+  "info": "11:00～21:00 毎時00分・30分に出航",
+  "wikipedia": [
+    {
+      "title": "道頓堀",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E9%A0%93%E5%A0%80"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,28 @@
+{
+  "businessName": "かすみがうら市観光協会",
+  "cruiseName": "観光帆引き船 随伴船",
+  "portId": "JP08010",
+  "water": "lake",
+  "url": "https://kasumigaura-kankou.jp/page/page000007.html",
+  "season": "7月下旬～11月下旬",
+  "courses": [
+    {
+      "name": "観光帆引き船 随伴船",
+      "spots": [
+        "帆引き船"
+      ]
+    }
+  ],
+  "info": "日曜のみ操業（一部休航あり）。随伴船から帆引き船を見学する。帆引き船には乗れない",
+  "wikipedia": [
+    {
+      "title": "帆曳船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%86%E6%9B%B3%E8%88%B9"
+    },
+    {
+      "title": "霞ヶ浦",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E3%83%B6%E6%B5%A6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

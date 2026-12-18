@@ -1,0 +1,46 @@
+{
+  "businessName": "萩八景遊覧船",
+  "cruiseName": "萩八景遊覧船",
+  "portId": "JP35059",
+  "water": "river",
+  "url": "https://hagihakkei7708.wixsite.com/hagi8kei",
+  "season": "3月～11月",
+  "courses": [
+    {
+      "name": "萩八景遊覧船",
+      "durationInfo": "約40分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "萩城下町",
+        "常盤島",
+        "旧田中別邸",
+        "玉江",
+        "萩六島"
+      ]
+    },
+    {
+      "name": "桜観賞コース",
+      "durationInfo": "約50分",
+      "fare": "大人 1,500円",
+      "season": "3月下旬～4月上旬"
+    },
+    {
+      "name": "日本海観賞コース",
+      "durationInfo": "約50分",
+      "fare": "大人 1,500円",
+      "season": "7月中旬～8月"
+    }
+  ],
+  "info": "定時出発ではなく随時運航。天候の良い日は海へ出る",
+  "wikipedia": [
+    {
+      "title": "萩城下町",
+      "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E%E4%B8%8B%E7%94%BA"
+    },
+    {
+      "title": "萩城",
+      "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

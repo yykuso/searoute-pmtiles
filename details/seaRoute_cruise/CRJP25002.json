@@ -1,0 +1,27 @@
+{
+  "businessName": "島真珠水郷観光船部",
+  "cruiseName": "近江八幡水郷めぐり（島真珠）",
+  "portId": "JP25016",
+  "water": "lake",
+  "url": "https://www.omi8.com/spot/detail_1139.html",
+  "season": "3月中旬～11月",
+  "courses": [
+    {
+      "name": "定期船",
+      "durationInfo": "約60分",
+      "fare": "大人 2,200円"
+    }
+  ],
+  "info": "エンジン船。不定休",
+  "wikipedia": [
+    {
+      "title": "近江八幡の水郷",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E3%81%AE%E6%B0%B4%E9%83%B7"
+    },
+    {
+      "title": "西の湖",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%81%AE%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

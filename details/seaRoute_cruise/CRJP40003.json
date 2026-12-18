@@ -1,0 +1,26 @@
+{
+  "businessName": "芥屋大門観光社",
+  "cruiseName": "芥屋の大門遊覧船",
+  "portId": "JP40038",
+  "water": "sea",
+  "url": "https://www.crossroadfukuoka.jp/transport/12362",
+  "season": "3月中旬～11月",
+  "courses": [
+    {
+      "name": "芥屋の大門遊覧",
+      "durationInfo": "約30分",
+      "fare": "大人 1,000円",
+      "spots": [
+        "芥屋の大門"
+      ]
+    }
+  ],
+  "info": "平日は45分毎、土日祝は30分毎に出航（目安）",
+  "wikipedia": [
+    {
+      "title": "芥屋の大門",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%A5%E5%B1%8B%E3%81%AE%E5%A4%A7%E9%96%80"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "businessName": "鳴門観光汽船",
+  "cruiseName": "うずしお観潮船",
+  "portId": "JP36015",
+  "water": "sea",
+  "url": "https://www.uzusio.com/",
+  "courses": [
+    {
+      "name": "大型観潮船 わんだーなると",
+      "durationInfo": "約30分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "鳴門の渦潮",
+        "大鳴門橋"
+      ]
+    },
+    {
+      "name": "小型水中観潮船 アクアエディ",
+      "durationInfo": "約25分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "鳴門の渦潮",
+        "大鳴門橋"
+      ]
+    }
+  ],
+  "shipName": "わんだーなると, アクアエディ",
+  "info": "アクアエディは要予約（水中展望室あり）。わんだーなるとの一等席は+1,000円",
+  "wikipedia": [
+    {
+      "title": "鳴門の渦潮",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E3%81%AE%E6%B8%A6%E6%BD%AE"
+    },
+    {
+      "title": "鳴門海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E6%B5%B7%E5%B3%A1"
+    },
+    {
+      "title": "大鳴門橋",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%B4%E9%96%80%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

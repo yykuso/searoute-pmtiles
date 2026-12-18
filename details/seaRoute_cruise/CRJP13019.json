@@ -1,0 +1,22 @@
+{
+  "businessName": "縄定",
+  "cruiseName": "屋形船 縄定 乗合屋形船",
+  "portId": "JP13053",
+  "water": "river",
+  "url": "https://www.nawasada.com/noriai/noriai.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "乗合屋形船",
+      "fare": "大人 12,100円"
+    }
+  ],
+  "info": "屋形船の乗合便（食事込み）。毎月第4土曜に運航し、1席4名48,400円から",
+  "wikipedia": [
+    {
+      "title": "屋形船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E8%88%B9"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

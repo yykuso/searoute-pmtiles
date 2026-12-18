@@ -1,0 +1,32 @@
+{
+  "businessName": "帝釈峡遊覧船",
+  "cruiseName": "帝釈峡遊覧船",
+  "portId": "JP34105",
+  "water": "lake",
+  "url": "https://taisyakukyou.com/pleasure-boat",
+  "season": "3月下旬～1月上旬",
+  "courses": [
+    {
+      "name": "神龍湖遊覧船",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 1,800～2,000円"
+    },
+    {
+      "name": "オープンボート",
+      "durationInfo": "約30分",
+      "fare": "大人 2,000円"
+    }
+  ],
+  "info": "12月～1月上旬はこたつ船（大人2,000円）。水曜定休。オープンボートは2名以上",
+  "wikipedia": [
+    {
+      "title": "帝釈峡",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%9D%E9%87%88%E5%B3%A1"
+    },
+    {
+      "title": "帝釈川ダム",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%9D%E9%87%88%E5%B7%9D%E3%83%80%E3%83%A0"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

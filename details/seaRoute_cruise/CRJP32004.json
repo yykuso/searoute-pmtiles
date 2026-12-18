@@ -1,0 +1,20 @@
+{
+  "businessName": "海士町観光協会",
+  "cruiseName": "海中展望船あまんぼう",
+  "portId": "JP32004",
+  "water": "sea",
+  "url": "https://www.e-oki.net/experience/6320/",
+  "courses": [
+    {
+      "name": "海中展望船あまんぼう",
+      "durationInfo": "約50分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "三郎岩"
+      ]
+    }
+  ],
+  "shipName": "あまんぼう",
+  "info": "半潜水型の海中展望船。2名以上で催行",
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,33 @@
+{
+  "businessName": "十和田観光電鉄",
+  "cruiseName": "十和田湖遊覧船",
+  "portId": "JP02010",
+  "water": "lake",
+  "url": "https://www.toutetsu.co.jp/ship.html",
+  "season": "4月下旬～11月中旬",
+  "courses": [
+    {
+      "name": "Bコース おぐら・中山半島めぐり",
+      "durationInfo": "約50分",
+      "fare": "大人 1,760円",
+      "spots": [
+        "御倉半島",
+        "中山半島",
+        "中湖"
+      ]
+    }
+  ],
+  "shipName": "第一八甲田, 第二八甲田",
+  "info": "グリーン室は550円増",
+  "wikipedia": [
+    {
+      "title": "十和田観光電鉄",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E8%A6%B3%E5%85%89%E9%9B%BB%E9%89%84"
+    },
+    {
+      "title": "十和田湖",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

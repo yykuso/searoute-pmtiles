@@ -1,0 +1,34 @@
+{
+  "businessName": "熊野市観光公社",
+  "cruiseName": "楯ヶ崎観光遊覧船",
+  "portId": "JP24030",
+  "water": "sea",
+  "url": "http://kumano-kankou.com/?page_id=465",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "楯ヶ崎遊覧",
+      "durationInfo": "一周 約1時間10分",
+      "fare": "大人 3,000～5,000円",
+      "spots": [
+        "鬼ヶ城",
+        "ガマの口",
+        "楯ヶ崎",
+        "海金剛"
+      ]
+    }
+  ],
+  "shipName": "まるせい丸",
+  "info": "事前予約制・2名以上。料金は乗船人数により異なる。年末年始は休み",
+  "wikipedia": [
+    {
+      "title": "楯ヶ崎",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A5%AF%E3%83%B6%E5%B4%8E"
+    },
+    {
+      "title": "鬼ヶ城",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E3%83%B6%E5%9F%8E"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

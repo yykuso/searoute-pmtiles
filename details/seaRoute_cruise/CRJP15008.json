@@ -1,0 +1,24 @@
+{
+  "businessName": "奥只見観光",
+  "cruiseName": "奥只見湖遊覧船 周遊コース",
+  "portId": "JP15015",
+  "water": "lake",
+  "url": "https://www.okutadami.co.jp/boat/route_okutadami.html",
+  "season": "5月下旬～11月上旬",
+  "courses": [
+    {
+      "name": "奥只見周遊コース",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 1,300～1,500円"
+    }
+  ],
+  "shipName": "ファンタジア号, おぜ号, 新はっさき丸, しおり丸",
+  "info": "10月以降は料金が上がり、10月中旬以降は約30分・混雑に応じて運航",
+  "wikipedia": [
+    {
+      "title": "奥只見ダム",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%8F%AA%E8%A6%8B%E3%83%80%E3%83%A0"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

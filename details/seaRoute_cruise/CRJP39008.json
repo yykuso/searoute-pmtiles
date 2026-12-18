@@ -1,0 +1,30 @@
+{
+  "businessName": "マリンドリーム柏島",
+  "cruiseName": "海の秘境 柏島クルーズ",
+  "portId": "JP39027",
+  "water": "sea",
+  "url": "https://hata-kochi.jp/experience.cgi?id=1482885931",
+  "season": "4月下旬～10月下旬",
+  "courses": [
+    {
+      "name": "柏島クルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "柏島"
+      ]
+    }
+  ],
+  "info": "2名から運航。予約がない日は休み（当日はマリンドリーム柏島へ電話）",
+  "wikipedia": [
+    {
+      "title": "柏島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B3%B6"
+    },
+    {
+      "title": "足摺宇和海国立公園",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E6%91%BA%E5%AE%87%E5%92%8C%E6%B5%B7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

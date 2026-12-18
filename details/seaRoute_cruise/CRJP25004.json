@@ -1,0 +1,23 @@
+{
+  "businessName": "和でん",
+  "cruiseName": "八幡堀めぐり（和でん）",
+  "portId": "JP25018",
+  "water": "river",
+  "url": "https://www.oumi-waden.com/ship",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "八幡堀めぐり",
+      "durationInfo": "約30分",
+      "fare": "大人 1,500円"
+    }
+  ],
+  "info": "エンジン船。予約なしで乗船可",
+  "wikipedia": [
+    {
+      "title": "八幡堀",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%A0%80"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,28 @@
+{
+  "businessName": "じゅごんの里",
+  "cruiseName": "大浦湾グラスボート",
+  "portId": "JP47072",
+  "water": "sea",
+  "url": "https://www.dugongnosato.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "大浦湾アオサンゴ グラスボートツアー",
+      "durationInfo": "約30～40分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "アオサンゴ群集",
+        "コブハマサンゴ",
+        "ミドリイシ"
+      ]
+    }
+  ],
+  "info": "予約制。12人までの乗り合い",
+  "wikipedia": [
+    {
+      "title": "大浦湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B5%A6%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

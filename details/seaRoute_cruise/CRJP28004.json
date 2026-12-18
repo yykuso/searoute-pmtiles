@@ -1,0 +1,32 @@
+{
+  "businessName": "ジョイポート淡路島",
+  "cruiseName": "うずしおクルーズ",
+  "portId": "JP28034",
+  "water": "sea",
+  "url": "https://www.uzu-shio.com/",
+  "courses": [
+    {
+      "name": "うずしおクルーズ",
+      "durationInfo": "一周 約60分",
+      "fare": "大人 3,000円",
+      "spots": [
+        "鳴門の渦潮",
+        "大鳴門橋",
+        "福良湾"
+      ]
+    }
+  ],
+  "shipName": "日本丸, 咸臨丸",
+  "info": "帆船型の大型遊覧船",
+  "wikipedia": [
+    {
+      "title": "鳴門海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E6%B5%B7%E5%B3%A1"
+    },
+    {
+      "title": "大鳴門橋",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%B4%E9%96%80%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

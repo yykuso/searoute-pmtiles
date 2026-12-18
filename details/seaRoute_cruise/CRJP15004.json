@@ -1,0 +1,27 @@
+{
+  "businessName": "力屋観光汽船",
+  "cruiseName": "小木たらい舟（力屋観光汽船）",
+  "portId": "JP15020",
+  "water": "sea",
+  "url": "http://park19.wakwak.com/~rikiyakankou/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "たらい舟",
+      "durationInfo": "約7～8分",
+      "fare": "大人 800円"
+    }
+  ],
+  "info": "女船頭が漕ぐたらい舟。雨や雪の日も乗船できる",
+  "wikipedia": [
+    {
+      "title": "たらい舟",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%82%89%E3%81%84%E8%88%9F"
+    },
+    {
+      "title": "小木港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9C%A8%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,37 @@
+{
+  "businessName": "リバークルーズ",
+  "cruiseName": "那珂川水上バス リバークルーズ",
+  "portId": "JP40037",
+  "water": "river",
+  "url": "https://river-cruise.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "中洲クルーズ",
+      "durationInfo": "約30分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "中洲",
+        "キャナルシティ博多"
+      ]
+    },
+    {
+      "name": "博多湾クルーズ",
+      "durationInfo": "約45分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "キャナルシティ博多",
+        "博多ベイサイド",
+        "福岡タワー"
+      ]
+    }
+  ],
+  "info": "天候・潮位により運休やコース変更あり。博多湾クルーズの14時便は6～9月、19時便は11～2月は運航しない",
+  "wikipedia": [
+    {
+      "title": "博多湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A4%9A%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

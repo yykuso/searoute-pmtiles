@@ -1,0 +1,25 @@
+{
+  "businessName": "宇治川観光通船",
+  "cruiseName": "宇治川の鵜飼",
+  "portId": "JP26014",
+  "water": "river",
+  "url": "https://www.kyoto-uji-kankou.or.jp/ukai.html",
+  "season": "7月～9月",
+  "courses": [
+    {
+      "name": "乗合船（鵜飼観覧）",
+      "fare": "大人 2,700円",
+      "spots": [
+        "宇治川中の島"
+      ]
+    }
+  ],
+  "info": "宇治市観光協会の主催。乗合船は当日受付のみで予約不可。水曜定休",
+  "wikipedia": [
+    {
+      "title": "鵜飼い",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B5%9C%E9%A3%BC%E3%81%84"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,28 @@
+{
+  "businessName": "伴ピーアール",
+  "cruiseName": "大阪城御座船",
+  "portId": "JP27039",
+  "water": "river",
+  "url": "https://www.banpr.co.jp/%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%BE%A1%E5%BA%A7%E8%88%B9/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "大阪城内濠周回",
+      "durationInfo": "一周 約20分",
+      "fare": "大人 1,800円",
+      "spots": [
+        "大阪城天守閣",
+        "大阪城内濠",
+        "極楽橋"
+      ]
+    }
+  ],
+  "info": "10分間隔で運航。年末年始は運休",
+  "wikipedia": [
+    {
+      "title": "大坂城",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E5%9F%8E"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

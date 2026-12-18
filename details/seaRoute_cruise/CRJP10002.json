@@ -1,0 +1,30 @@
+{
+  "businessName": "板倉町",
+  "cruiseName": "揚舟 谷田川めぐり",
+  "portId": "JP10003",
+  "water": "river",
+  "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/agebune.htm",
+  "season": "10月",
+  "courses": [
+    {
+      "name": "揚舟 谷田川めぐり",
+      "durationInfo": "約20分",
+      "fare": "大人 1,000円",
+      "spots": [
+        "谷田川"
+      ]
+    }
+  ],
+  "info": "運航日は年に数日のみ（2026年秋は10月の5日間）。船頭が竹ざお1本で揚舟を操る",
+  "wikipedia": [
+    {
+      "title": "板倉町",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E5%80%89%E7%94%BA"
+    },
+    {
+      "title": "谷田川 (群馬県)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E7%94%B0%E5%B7%9D_(%E7%BE%A4%E9%A6%AC%E7%9C%8C)"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

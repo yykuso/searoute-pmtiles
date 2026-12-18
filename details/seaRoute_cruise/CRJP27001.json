@@ -1,0 +1,39 @@
+{
+  "businessName": "大阪水上バス",
+  "cruiseName": "サンタマリア",
+  "portId": "JP27006",
+  "water": "sea",
+  "url": "https://suijo-bus.osaka/cruiselist/santamaria/",
+  "courses": [
+    {
+      "name": "デイクルーズ",
+      "durationInfo": "一周 約45分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "天保山大橋",
+        "港大橋",
+        "海遊館",
+        "天保山大観覧車"
+      ]
+    },
+    {
+      "name": "トワイライトクルーズ",
+      "durationInfo": "一周 約60分",
+      "fare": "大人 2,300円",
+      "season": "4月中旬～10月（土日祝）"
+    }
+  ],
+  "shipName": "サンタマリア",
+  "info": "コロンブスの旗艦を約2倍の規模で再現した帆船型観光船",
+  "wikipedia": [
+    {
+      "title": "大阪水上バス",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%B0%B4%E4%B8%8A%E3%83%90%E3%82%B9"
+    },
+    {
+      "title": "大阪港",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

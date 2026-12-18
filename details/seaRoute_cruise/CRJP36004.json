@@ -1,0 +1,37 @@
+{
+  "businessName": "新町川を守る会",
+  "cruiseName": "ひょうたん島クルーズ",
+  "portId": "JP36018",
+  "water": "river",
+  "url": "https://npo-shinmachiriver.jp/cruise/",
+  "courses": [
+    {
+      "name": "1周コース",
+      "fare": "大人 800円",
+      "spots": [
+        "新町川",
+        "助任川"
+      ]
+    },
+    {
+      "name": "ナイトリバークルーズ",
+      "fare": "大人 1,000円",
+      "spots": [
+        "新町川",
+        "助任川"
+      ]
+    }
+  ],
+  "info": "NPO法人の運航。ひょうたん島（新町川・助任川に囲まれた中洲）を一周する",
+  "wikipedia": [
+    {
+      "title": "ひょうたん島 (徳島県)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%87%E3%81%86%E3%81%9F%E3%82%93%E5%B3%B6_(%E5%BE%B3%E5%B3%B6%E7%9C%8C)"
+    },
+    {
+      "title": "新町川",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%94%BA%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

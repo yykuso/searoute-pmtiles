@@ -1,0 +1,33 @@
+{
+  "businessName": "美浜町レイクセンター",
+  "cruiseName": "三方五湖ネイチャークルーズ",
+  "portId": "JP18006",
+  "water": "lake",
+  "url": "https://mihama-lakecenter.com/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "三方五湖周遊コース",
+      "durationInfo": "約50分",
+      "fare": "大人 1,980円",
+      "spots": [
+        "久々子湖",
+        "浦見川",
+        "水月湖"
+      ]
+    },
+    {
+      "name": "久々子湖周遊コース",
+      "durationInfo": "約30分",
+      "fare": "大人 990円"
+    }
+  ],
+  "info": "電池推進の遊覧船。久々子湖周遊コースは浦見川が通れないときの代替（料金は半額）。水曜・年末年始休み。2027年1～2月は運航時刻が変わる",
+  "wikipedia": [
+    {
+      "title": "三方五湖",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%96%B9%E4%BA%94%E6%B9%96"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

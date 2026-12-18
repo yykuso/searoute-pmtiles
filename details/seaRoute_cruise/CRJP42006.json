@@ -1,0 +1,17 @@
+{
+  "businessName": "南島原イルカウォッチング",
+  "cruiseName": "南島原イルカウォッチング",
+  "portId": "JP42115",
+  "water": "sea",
+  "url": "https://www.discover-nagasaki.com/en/sightseeing/548",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "イルカウォッチング",
+      "durationInfo": "約60～80分",
+      "fare": "大人 4,000円"
+    }
+  ],
+  "info": "要予約。大人2名以上で出航。波が高い日は休み",
+  "lastChecked": "2026-12-18"
+}

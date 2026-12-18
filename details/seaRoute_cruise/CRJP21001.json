@@ -1,0 +1,34 @@
+{
+  "businessName": "東鉄アシスト",
+  "cruiseName": "恵那峡遊覧船",
+  "portId": "JP21003",
+  "water": "lake",
+  "url": "https://www.tohsyoh.jp/ship/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "恵那峡周遊",
+      "durationInfo": "一周 約30分",
+      "fare": "大人 1,700円",
+      "spots": [
+        "軍艦岩",
+        "金床岩",
+        "獅子岩",
+        "屏風岩",
+        "品の字岩"
+      ]
+    }
+  ],
+  "info": "12月～3月中旬は火曜運休。ジェット船で運航",
+  "wikipedia": [
+    {
+      "title": "恵那峡",
+      "url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E9%82%A3%E5%B3%A1"
+    },
+    {
+      "title": "大井ダム",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E3%83%80%E3%83%A0"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

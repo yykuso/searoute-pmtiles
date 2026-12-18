@@ -1,0 +1,37 @@
+{
+  "businessName": "嵐山通船",
+  "cruiseName": "嵐山 乗合遊覧船",
+  "portId": "JP26013",
+  "water": "river",
+  "url": "https://arashiyama-yakatabune.com/plan/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "乗合遊覧船",
+      "durationInfo": "約30分（嵐山渓谷まで往復）",
+      "fare": "大人 1,500円",
+      "spots": [
+        "渡月橋",
+        "嵐山渓谷"
+      ]
+    },
+    {
+      "name": "乗合鵜飼見物船",
+      "durationInfo": "約1時間",
+      "fare": "大人 3,000円",
+      "season": "7月～9月"
+    }
+  ],
+  "info": "乗合遊覧船は予約不要で約20～30分間隔の出船。乗り場は北乗り場と南乗り場（京都市西京区嵐山中尾下町61）がある",
+  "wikipedia": [
+    {
+      "title": "嵐山",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B5%90%E5%B1%B1"
+    },
+    {
+      "title": "渡月橋",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E6%9C%88%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "businessName": "きむら荘",
+  "cruiseName": "日御碕クルージング",
+  "portId": "JP32019",
+  "water": "sea",
+  "url": "https://izumo-yuran.com/",
+  "season": "4月下旬～12月",
+  "courses": [
+    {
+      "name": "日御碕クルージング",
+      "durationInfo": "約30分",
+      "fare": "大人 2,000～2,500円",
+      "spots": [
+        "出雲日御碕灯台",
+        "出雲松島",
+        "経島"
+      ]
+    }
+  ],
+  "info": "「出雲遊覧」の名で運航。料金は1階席 2,000円・屋上席 2,500円。予約が5名に満たないと運休",
+  "wikipedia": [
+    {
+      "title": "出雲日御碕灯台",
+      "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E6%97%A5%E5%BE%A1%E7%A2%95%E7%81%AF%E5%8F%B0"
+    },
+    {
+      "title": "経島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B5%8C%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

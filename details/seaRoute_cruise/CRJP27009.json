@@ -1,0 +1,30 @@
+{
+  "businessName": "大阪水上バス",
+  "cruiseName": "よりみちSunsetCruise",
+  "portId": "JP27030",
+  "water": "river",
+  "url": "https://suijo-bus.osaka/cruiselist/detail.php?seq=258",
+  "season": "9月～10月",
+  "courses": [
+    {
+      "name": "よりみちSunsetCruise",
+      "durationInfo": "約25分",
+      "fare": "大人 1,600円",
+      "spots": [
+        "中之島"
+      ]
+    }
+  ],
+  "info": "金・土曜のみ運航。要予約",
+  "wikipedia": [
+    {
+      "title": "大阪水上バス",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%B0%B4%E4%B8%8A%E3%83%90%E3%82%B9"
+    },
+    {
+      "title": "中之島 (大阪府)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6_(%E5%A4%A7%E9%98%AA%E5%BA%9C)"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

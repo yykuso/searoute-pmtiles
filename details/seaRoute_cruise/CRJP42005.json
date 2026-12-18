@@ -1,0 +1,35 @@
+{
+  "businessName": "佐世保パールシー",
+  "cruiseName": "九十九島遊覧船パールクィーン",
+  "portId": "JP42145",
+  "water": "sea",
+  "url": "https://www.99cruising.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "パールクィーン通常便",
+      "durationInfo": "約50分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "九十九島"
+      ]
+    },
+    {
+      "name": "サンセットクルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "九十九島"
+      ]
+    }
+  ],
+  "shipName": "パールクィーン",
+  "info": "サンセットクルーズはゴールデンウィークと8～10月の週末が中心。ドック入りで運休する期間あり",
+  "wikipedia": [
+    {
+      "title": "九十九島 (西海国立公園)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%8D%81%E4%B9%9D%E5%B3%B6_(%E8%A5%BF%E6%B5%B7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92)"
+    }
+  ],
+  "lastChecked": "2026-12-12"
+}

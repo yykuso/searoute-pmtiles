@@ -1,0 +1,33 @@
+{
+  "businessName": "愛西市観光協会",
+  "cruiseName": "木曽川観光船",
+  "portId": "JP23028",
+  "water": "river",
+  "url": "https://www.aisaikankou.jp/wgs/blog/fp/17/",
+  "season": "3月下旬～11月上旬（7月中旬～8月下旬は運休）",
+  "courses": [
+    {
+      "name": "木曽川・長良川周遊",
+      "durationInfo": "約1時間",
+      "fare": "大人 1,600円",
+      "spots": [
+        "船頭平閘門",
+        "木曽川",
+        "長良川"
+      ]
+    }
+  ],
+  "shipName": "葛木丸",
+  "info": "土日祝のみ運航。完全予約制（1週間前まで）、2名未満は運休",
+  "wikipedia": [
+    {
+      "title": "船頭平閘門",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E9%A0%AD%E5%B9%B3%E9%96%98%E9%96%80"
+    },
+    {
+      "title": "船頭平河川公園",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E9%A0%AD%E5%B9%B3%E6%B2%B3%E5%B7%9D%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

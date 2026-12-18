@@ -1,0 +1,28 @@
+{
+  "businessName": "Y Cruise",
+  "cruiseName": "シーバス 横浜みなと周遊クルーズ",
+  "portId": "JP14031",
+  "water": "sea",
+  "url": "https://yokohama-cruising.jp/seabass/plan/000056.php",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "横浜みなと周遊クルーズ",
+      "durationInfo": "約40分",
+      "fare": "大人 2,000円"
+    }
+  ],
+  "shipName": "シーバス",
+  "info": "平日のみ運航",
+  "wikipedia": [
+    {
+      "title": "ポートサービス",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9"
+    },
+    {
+      "title": "横浜港",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

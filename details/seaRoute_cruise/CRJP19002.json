@@ -1,0 +1,18 @@
+{
+  "businessName": "富士汽船",
+  "cruiseName": "山中湖遊覧船 白鳥の湖",
+  "portId": "JP19003",
+  "water": "lake",
+  "url": "https://www.yamanakako-yuransen.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "山中湖遊覧",
+      "durationInfo": "一周 約20～25分",
+      "fare": "大人 1,200円"
+    }
+  ],
+  "shipName": "白鳥の湖, ニューわかふじ",
+  "info": "12月～2月は運航便を減らす。住所は会社の所在地",
+  "lastChecked": "2026-12-12"
+}

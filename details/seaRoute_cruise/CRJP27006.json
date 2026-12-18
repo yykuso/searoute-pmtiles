@@ -1,0 +1,26 @@
+{
+  "businessName": "大阪バスワンダークルーズ",
+  "cruiseName": "ワンダークルーズ",
+  "portId": "JP27038",
+  "water": "river",
+  "url": "https://wondercruise.jp/",
+  "courses": [
+    {
+      "name": "道頓堀周遊（Day Cruise / Night Cruise）",
+      "durationInfo": "約20分（湊町リバープレイス前・日本橋で折り返し）",
+      "fare": "大人 2,000円",
+      "spots": [
+        "道頓堀川",
+        "湊町リバープレイス"
+      ]
+    }
+  ],
+  "info": "昼の便は月・金・土・日のみ。夜は毎時00分・30分に出航",
+  "wikipedia": [
+    {
+      "title": "道頓堀",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E9%A0%93%E5%A0%80"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

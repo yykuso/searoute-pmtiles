@@ -1,0 +1,26 @@
+{
+  "businessName": "松江市観光振興公社",
+  "cruiseName": "堀川遊覧船",
+  "portId": "JP32015",
+  "water": "river",
+  "url": "https://www.matsue-horikawameguri.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "ぐるっと松江堀川めぐり",
+      "durationInfo": "一周 約50分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "松江城"
+      ]
+    }
+  ],
+  "info": "大手前広場・カラコロ広場の乗船場でも乗降でき、料金は一日乗船券。冬はこたつ船",
+  "wikipedia": [
+    {
+      "title": "松江城",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

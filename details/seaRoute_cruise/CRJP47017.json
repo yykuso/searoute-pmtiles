@@ -1,0 +1,28 @@
+{
+  "businessName": "座間味村ホエールウォッチング協会",
+  "cruiseName": "座間味ホエールウォッチング",
+  "portId": "JP47016",
+  "water": "sea",
+  "url": "http://zwwa.okinawa/",
+  "season": "1月～3月",
+  "courses": [
+    {
+      "name": "ホエールウォッチング",
+      "spots": [
+        "ザトウクジラ"
+      ]
+    }
+  ],
+  "info": "協会加盟の各船ショップに直接予約。座間味港ターミナル内の受付カウンター前などに集合",
+  "wikipedia": [
+    {
+      "title": "座間味島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E9%96%93%E5%91%B3%E5%B3%B6"
+    },
+    {
+      "title": "慶良間諸島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E8%89%AF%E9%96%93%E8%AB%B8%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

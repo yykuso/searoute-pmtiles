@@ -1,0 +1,46 @@
+{
+  "businessName": "しまなみ",
+  "cruiseName": "しまなみ来島海峡遊覧船",
+  "portId": "JP38092",
+  "water": "sea",
+  "url": "https://imabari-shimanami.jp/kyuuryuu/",
+  "courses": [
+    {
+      "name": "しまなみ来島海峡遊覧船",
+      "durationInfo": "約50分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "来島海峡",
+        "来島海峡大橋",
+        "馬島",
+        "小島",
+        "来島"
+      ]
+    },
+    {
+      "name": "上陸コース（小島・来島・馬島）",
+      "durationInfo": "約2時間～2時間30分（島内散策を含む）",
+      "fare": "大人 2,000～2,700円"
+    }
+  ],
+  "info": "2名から運航。予約がなくても空席があれば当日乗船可。潮流により出航時刻が変わる",
+  "wikipedia": [
+    {
+      "title": "来島海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%A5%E5%B3%B6%E6%B5%B7%E5%B3%A1"
+    },
+    {
+      "title": "来島海峡大橋",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%A5%E5%B3%B6%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B"
+    },
+    {
+      "title": "来島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%A5%E5%B3%B6"
+    },
+    {
+      "title": "小島 (愛媛県)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B3%B6_(%E6%84%9B%E5%AA%9B%E7%9C%8C)"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

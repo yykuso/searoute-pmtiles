@@ -1,0 +1,31 @@
+{
+  "businessName": "屋形船なっとく",
+  "cruiseName": "屋形船なっとく",
+  "portId": "JP39021",
+  "water": "river",
+  "url": "http://www.yakatabune-nattoku.com/teikibin/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "定期便",
+      "durationInfo": "約40～50分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "高瀬沈下橋",
+        "四万十川"
+      ]
+    }
+  ],
+  "info": "1時間ごとに出航。2日前までの予約制",
+  "wikipedia": [
+    {
+      "title": "四万十川",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D"
+    },
+    {
+      "title": "沈下橋",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%88%E4%B8%8B%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

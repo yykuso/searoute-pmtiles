@@ -1,0 +1,38 @@
+{
+  "businessName": "あみ達",
+  "cruiseName": "屋形船 あみ達 乗合屋形船",
+  "portId": "JP13060",
+  "water": "sea",
+  "url": "https://www.amitatsu.jp/noriai/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "お台場・スカイツリーコース",
+      "durationInfo": "約2時間30分～3時間",
+      "fare": "大人 13,800円",
+      "spots": [
+        "お台場",
+        "レインボーブリッジ",
+        "東京スカイツリー"
+      ]
+    },
+    {
+      "name": "隅田川お花見コース",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 14,800円",
+      "spots": [
+        "隅田川",
+        "東京スカイツリー"
+      ],
+      "season": "3月下旬～4月上旬"
+    }
+  ],
+  "info": "屋形船の乗合便（2名から・食事込み）。普段は吾妻橋発着で、日程により晴海（お花見コースなど）から出船。出船日は公式の出船スケジュールで告知",
+  "wikipedia": [
+    {
+      "title": "屋形船",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%BD%A2%E8%88%B9"
+    }
+  ],
+  "lastChecked": "2026-12-15"
+}

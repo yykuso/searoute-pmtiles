@@ -1,0 +1,32 @@
+{
+  "businessName": "アイコム",
+  "cruiseName": "釧路夕日観光クルーズ船シークレイン",
+  "portId": "JP01044",
+  "water": "sea",
+  "url": "https://ja.kushiro-lakeakan.com/things_to_do/12596/",
+  "season": "4月下旬～12月",
+  "courses": [
+    {
+      "name": "サンセットクルーズ",
+      "durationInfo": "約1時間30分",
+      "fare": "大人 6,000円",
+      "spots": [
+        "釧路港",
+        "幣舞橋"
+      ]
+    }
+  ],
+  "shipName": "SEA CRANE",
+  "info": "日没1時間前に出航、水曜定休、予約制",
+  "wikipedia": [
+    {
+      "title": "釧路港",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E6%B8%AF"
+    },
+    {
+      "title": "幣舞橋",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%A3%E8%88%9E%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

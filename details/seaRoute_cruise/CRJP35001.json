@@ -1,0 +1,46 @@
+{
+  "businessName": "青海島観光汽船",
+  "cruiseName": "青海島遊覧船",
+  "portId": "JP35058",
+  "water": "sea",
+  "url": "http://www.omijimakankoukisen.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "青海島一周コース",
+      "durationInfo": "一周 約1時間20分",
+      "fare": "大人 2,800円"
+    },
+    {
+      "name": "観音洞コース",
+      "durationInfo": "約1時間",
+      "fare": "大人 2,400円",
+      "spots": [
+        "観音洞"
+      ]
+    },
+    {
+      "name": "大島コース",
+      "durationInfo": "約1時間",
+      "fare": "大人 2,200円"
+    },
+    {
+      "name": "赤瀬コース",
+      "durationInfo": "約50分",
+      "fare": "大人 2,200円"
+    },
+    {
+      "name": "花津浦・紫津浦コース",
+      "durationInfo": "約50分",
+      "fare": "大人 2,000円"
+    }
+  ],
+  "info": "気象・海象により一周コースから他のコースに変更して運航。12月～2月は1日3便",
+  "wikipedia": [
+    {
+      "title": "青海島",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%B5%B7%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

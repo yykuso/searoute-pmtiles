@@ -1,0 +1,34 @@
+{
+  "businessName": "ウエストマリン",
+  "cruiseName": "那覇港クルーズ（オルカ号・モビーディック号）",
+  "portId": "JP47022",
+  "water": "sea",
+  "url": "https://ja.westmarine.co.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "水中観光船オルカ号",
+      "durationInfo": "約50～60分",
+      "fare": "大人 2,400円"
+    },
+    {
+      "name": "サンセットディナークルーズ",
+      "durationInfo": "約1時間30分～2時間",
+      "fare": "大人 7,000円"
+    },
+    {
+      "name": "ナイトディナークルーズ",
+      "durationInfo": "約1時間30分",
+      "fare": "大人 7,000円"
+    }
+  ],
+  "shipName": "オルカ号, モビーディック号",
+  "info": "ディナークルーズは那覇港湾内を周遊。1月1日と船舶検査期間は休航",
+  "wikipedia": [
+    {
+      "title": "那覇港",
+      "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%A6%87%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

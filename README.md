@@ -19,7 +19,8 @@ tippecanoe -zg -o searoute.pmtiles --force \
 	-L seaRoute:geojson/seaRoute.geojson \
 	-L seaRoute_limited:geojson/seaRoute_limited.geojson \
 	-L seaRoute_international:geojson/seaRoute_international.geojson \
-	-L seaRoute_KR:geojson/seaRoute_KR.geojson
+	-L seaRoute_KR:geojson/seaRoute_KR.geojson \
+	-L seaRoute_cruise:geojson/seaRoute_cruise.geojson
 
 docker run --rm \
 	-v "$PWD:/data" \
@@ -37,8 +38,25 @@ tippecanoe -Z0 -z12 -o searoute.pmtiles --force \
 	-L seaRoute:geojson/seaRoute.geojson \
 	-L seaRoute_limited:geojson/seaRoute_limited.geojson \
 	-L seaRoute_international:geojson/seaRoute_international.geojson \
-	-L seaRoute_KR:geojson/seaRoute_KR.geojson
+	-L seaRoute_KR:geojson/seaRoute_KR.geojson \
+	-L seaRoute_cruise:geojson/seaRoute_cruise.geojson
 ```
+
+## 観光周遊船データ
+
+同じ港に戻ってくる遊覧船・観光クルーズを、発着の乗り場 1 点で持ちます（線は引かない）。
+
+- `details/seaRoute_cruise/<cruiseId>.json`: 1 事業者 × 1 発着乗り場ごとに 1 件。`cruiseId` は `CR` + 乗り場 ID と同じ地域コード（国内は `JP` + 都道府県コード 2 桁、海外は国コード + `00`）+ 連番 3 桁（例 `CRJP04001`、`CRKR00001`）。一度付けた ID は変えず、再利用しない
+  - `businessName`・`cruiseName`（地図のラベル）・`portId`（`ports/ports.geojson`）・`water`（`sea` / `lake` / `river`）・`url`・`lastChecked` は必須
+  - `season`（運航期間・月単位）・`courses`（`name`・`durationInfo`・`fare`・`spots`・`season` の配列。1 コースでも配列）・`shipName`・`info`・`wikipedia`・`color` は任意
+  - 車・バイク・自転車・`freq` は持たない。廃止したら `status: "closed"` と `closedDate` を付ける（点から外れる）
+- `geojson/seaRoute_cruise.geojson`: details と乗り場マスターから作る点（`cruiseId`・`businessName`・`cruiseName`・`portId`・`color` と、ドロワー用の `water`・`url`・`season`・`shipName`・`info`・`courses`・`wikipedia`。`courses`・`wikipedia` は JSON 文字列）。手で編集せず、details を直したら作り直す
+
+```
+node scripts/build-cruise-geojson.mjs          # 点を作る（--check で検証だけ、--list で乗り場未登録を表示）
+```
+
+PMTiles では点が低ズームで間引かれないよう `-r1` を付けています（線のレイヤーには影響しない）。
 
 ## 港（乗り場）データ
 

@@ -1,0 +1,28 @@
+{
+  "businessName": "積丹観光振興公社",
+  "cruiseName": "水中展望船ニューしゃこたん号",
+  "portId": "JP01037",
+  "water": "sea",
+  "url": "https://www.shakotan-glassboat.com/",
+  "season": "4月下旬～10月",
+  "courses": [
+    {
+      "name": "水中展望船ニューしゃこたん号",
+      "durationInfo": "一周 約40分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "黄金岬",
+        "ゴメ島",
+        "宝島"
+      ]
+    }
+  ],
+  "shipName": "ニューしゃこたん号",
+  "wikipedia": [
+    {
+      "title": "積丹半島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%8D%E4%B8%B9%E5%8D%8A%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

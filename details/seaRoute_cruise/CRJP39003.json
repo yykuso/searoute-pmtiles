@@ -1,0 +1,40 @@
+{
+  "businessName": "屋形舟さこや",
+  "cruiseName": "屋形舟さこや",
+  "portId": "JP39022",
+  "water": "river",
+  "url": "https://www.sakoya-shimanto.com/",
+  "courses": [
+    {
+      "name": "通常遊覧",
+      "durationInfo": "約50分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "佐田沈下橋",
+        "三里沈下橋",
+        "四万十川"
+      ]
+    },
+    {
+      "name": "ほたる舟",
+      "durationInfo": "約120分",
+      "fare": "大人 3,000円",
+      "season": "5月上旬～6月上旬",
+      "spots": [
+        "四万十川"
+      ]
+    }
+  ],
+  "info": "川漁師の船頭が案内。申し込み優先の随時運航（GW・お盆は定期運航）",
+  "wikipedia": [
+    {
+      "title": "四万十川",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D"
+    },
+    {
+      "title": "沈下橋",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%88%E4%B8%8B%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

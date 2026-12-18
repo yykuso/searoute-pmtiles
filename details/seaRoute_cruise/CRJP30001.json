@@ -1,0 +1,31 @@
+{
+  "businessName": "串本海中公園",
+  "cruiseName": "海中観光船ステラマリス",
+  "portId": "JP30011",
+  "water": "sea",
+  "url": "https://www.kushimoto.co.jp/facilities_stella.php",
+  "courses": [
+    {
+      "name": "通常航路",
+      "durationInfo": "約25分",
+      "fare": "大人 1,300円",
+      "spots": [
+        "串本海中公園",
+        "サンゴ群生地"
+      ]
+    }
+  ],
+  "shipName": "ステラマリス",
+  "info": "半潜水型海中観光船。乗船券は当日のみ水族館窓口で販売。海況によりショート航路（約15分・大人1,000円）",
+  "wikipedia": [
+    {
+      "title": "串本海中公園",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%B2%E6%9C%AC%E6%B5%B7%E4%B8%AD%E5%85%AC%E5%9C%92"
+    },
+    {
+      "title": "吉野熊野国立公園",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E7%86%8A%E9%87%8E%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

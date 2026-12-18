@@ -1,0 +1,30 @@
+{
+  "businessName": "わくわくクルージング",
+  "cruiseName": "小樽青の洞窟 わくわくクルージング",
+  "portId": "JP01036",
+  "water": "sea",
+  "url": "https://otarublue.com/",
+  "season": "4月～10月上旬",
+  "courses": [
+    {
+      "name": "ニセコ積丹小樽海岸国定公園クルーズ",
+      "durationInfo": "約70～80分",
+      "fare": "大人 6,000～6,500円",
+      "spots": [
+        "高島岬",
+        "オタモイ海岸",
+        "つるかけ岩",
+        "青の洞窟",
+        "窓岩"
+      ]
+    }
+  ],
+  "info": "定員12名の小型ボート、予約制・2名から、現金のみ",
+  "wikipedia": [
+    {
+      "title": "ニセコ積丹小樽海岸国定公園",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%B3%E7%A9%8D%E4%B8%B9%E5%B0%8F%E6%A8%BD%E6%B5%B7%E5%B2%B8%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}

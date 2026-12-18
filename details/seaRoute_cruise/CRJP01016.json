@@ -1,0 +1,44 @@
+{
+  "businessName": "道東観光開発",
+  "cruiseName": "知床観光船おーろら",
+  "portId": "JP01042",
+  "water": "sea",
+  "url": "https://www.ms-aurora.com/shiretoko/",
+  "season": "4月下旬～10月",
+  "courses": [
+    {
+      "name": "秘境知床岬航路",
+      "durationInfo": "約4時間",
+      "fare": "大人 10,000円",
+      "spots": [
+        "知床岬"
+      ],
+      "season": "GW・6月～10月中旬"
+    },
+    {
+      "name": "ルシャ湾航路",
+      "durationInfo": "約2時間15分",
+      "fare": "大人 8,000円",
+      "spots": [
+        "ルシャ湾"
+      ],
+      "season": "4月下旬～10月上旬"
+    },
+    {
+      "name": "カムイワッカの滝航路",
+      "durationInfo": "約1時間30分",
+      "fare": "大人 5,000円",
+      "spots": [
+        "カムイワッカの滝"
+      ]
+    }
+  ],
+  "shipName": "おーろら, おーろら3",
+  "wikipedia": [
+    {
+      "title": "知床半島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A%E5%8D%8A%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-11"
+}
