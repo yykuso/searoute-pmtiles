@@ -10,7 +10,9 @@
     "JP46061"
   ],
   "url": "https://www.aline-ferry.com/amami/time/",
+  "info": "沖永良部島（知名）への寄港は休止中（2025年6月から）",
   "freq": 2,
+  "freqInfo": "週4便",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -44,5 +46,5 @@
     130.70100473305615,
     31.594257060407806
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-18"
 }
