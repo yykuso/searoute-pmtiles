@@ -145,6 +145,7 @@ const state = {
   route: null,           // { layer, routeId, lineIndex? }
   portId: null,
   addMode: false,
+  edit: null,            // 形を編集中の線 { layer, lineIndex, routeId, multi, parts }
   bg: "photo",
 };
 
@@ -209,18 +210,44 @@ mapReady.then(() => {
     const p = e.features[0].properties;
     hoverPopup.setLngLat(e.lngLat).setHTML(`${esc(p.portId)} ${esc(p.name)}（${esc(p.source)}）`).addTo(map);
   });
+  // 線の形の編集（頂点・中点）。乗り場より上に描く
+  map.addSource("editLine", { type: "geojson", data: empty });
+  map.addSource("editMids", { type: "geojson", data: empty });
+  map.addSource("editVerts", { type: "geojson", data: empty });
+  map.addLayer({ id: "editLine", type: "line", source: "editLine", paint: { "line-color": "#f97316", "line-width": 3 } });
+  map.addLayer({ id: "editMids", type: "circle", source: "editMids", paint: { "circle-radius": 4, "circle-color": "#f97316", "circle-opacity": 0.5, "circle-stroke-color": "#ffffff", "circle-stroke-width": 1 } });
+  map.addLayer({
+    id: "editVerts", type: "circle", source: "editVerts",
+    paint: {
+      "circle-radius": ["case", ["get", "end"], 7, 5],
+      "circle-color": "#ffffff",
+      "circle-stroke-color": ["case", ["get", "end"], "#b91c1c", "#f97316"],
+      "circle-stroke-width": 3,
+    },
+  });
+  for (const id of ["editVerts", "editMids"]) {
+    map.on("mouseenter", id, () => { map.getCanvas().style.cursor = "move"; });
+    map.on("mouseleave", id, () => { if (!lineDrag) map.getCanvas().style.cursor = ""; });
+  }
+  map.on("mousedown", editMouseDown);
+  map.on("mousemove", editMouseMove);
   map.on("mouseleave", "ports", () => { map.getCanvas().style.cursor = ""; hoverPopup.remove(); });
   map.on("click", "ports", (e) => {
+    if (state.edit) return;
     const portId = e.features[0].properties.portId;
     if (state.addMode && state.route) addPortToRoute(portId);
     else selectPort(portId);
   });
-  map.on("contextmenu", (e) => createPortAt([e.lngLat.lng, e.lngLat.lat]));
+  map.on("contextmenu", (e) => {
+    // 線の編集中は右クリックで頂点を消す（乗り場は作らない）
+    if (state.edit) { editContextMenu(e); return; }
+    createPortAt([e.lngLat.lng, e.lngLat.lat]);
+  });
   // 航路の線をクリックしたら、その航路を選ぶ（重なっていれば一覧から選ぶ）
-  map.on("mouseenter", "linesHit", () => { if (!state.addMode) map.getCanvas().style.cursor = "pointer"; });
-  map.on("mouseleave", "linesHit", () => { map.getCanvas().style.cursor = ""; });
+  map.on("mouseenter", "linesHit", () => { if (!state.addMode && !state.edit) map.getCanvas().style.cursor = "pointer"; });
+  map.on("mouseleave", "linesHit", () => { if (!lineDrag) map.getCanvas().style.cursor = ""; });
   map.on("click", "linesHit", (e) => {
-    if (state.addMode || map.queryRenderedFeatures(e.point, { layers: ["ports"] }).length) return;
+    if (state.addMode || state.edit || map.queryRenderedFeatures(e.point, { layers: ["ports"] }).length) return;
     const routes = [...new Map(e.features.map((f) => [`${f.properties.layer}/${f.properties.routeId}`, f.properties])).values()];
     if (routes.length === 1) { selectRoute(routes[0].layer, String(routes[0].routeId)); return; }
     const box = document.createElement("div");
@@ -302,6 +329,8 @@ function refreshMap() {
     addLabel(ends[0], `始: ${f.properties.portName1}`, "end", [0, 16]);
     addLabel(ends[1], `終: ${f.properties.portName2}`, "end", [0, 16]);
   }
+
+  drawEdit();
 
   if (dragMarker) { dragMarker.remove(); dragMarker = null; }
   const sel = state.portId && byId.get(state.portId);
@@ -403,6 +432,8 @@ async function load(root) {
   try { state.review = JSON.parse(await readText(portsDir, "review-state.json")); } catch { state.review = { reviewed: {} }; }
   try { state.retired = JSON.parse(await readText(portsDir, "retired.json")); } catch { state.retired = []; }
   try { state.places = JSON.parse(await readText(portsDir, "places.json")); } catch { state.places = []; }
+  state.edit = null;
+  lineHistory.length = 0;
   try { state.urlReport = JSON.parse(await readText(root, "url-health-report.json")); } catch { state.urlReport = null; }
   state.placesDirty = false;
   state.root = root;
@@ -420,6 +451,9 @@ $("save").onclick = save;
 document.addEventListener("keydown", (e) => {
   if ((e.ctrlKey || e.metaKey) && e.key === "s") { e.preventDefault(); save(); }
   if (e.key === "Escape" && state.addMode) toggleAddMode(false);
+  if (e.key === "Escape" && state.edit) endLineEdit();
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName ?? "");
+  if ((e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === "z" && !typing && lineHistory.length) { e.preventDefault(); undoLineEdit(); }
 });
 window.addEventListener("beforeunload", (e) => { if (dirtyCount()) { e.preventDefault(); e.returnValue = ""; } });
 
@@ -797,7 +831,7 @@ function routeSection() {
     <div class="muted">荒天時・季節・一部の便だけ使う港など。条件は自由に書く。</div>
     <ul class="ports">${altRows || "<li class='muted'>なし</li>"}</ul>
     <div class="actions">${addButton("alt", "地図の乗り場をクリックして条件付きで追加")}</div>
-    <h2>線</h2><ul class="ports">${lines}</ul>`;
+    <h2>線</h2><ul class="ports">${lines}</ul>${lineEditHelp()}`;
 }
 
 function portSection() {
@@ -882,6 +916,11 @@ function panelAction(ds) {
     case "pick": selectPort(ds.id); break;
     case "focus": state.route.lineIndex = Number(ds.line); refreshMap(); renderPanel(); break;
     case "flip": flipLine(route.layer, Number(ds.line)); break;
+    case "editLine":
+      if (isEditing(route.layer, Number(ds.line))) endLineEdit();
+      else startLineEdit(route.layer, Number(ds.line));
+      break;
+    case "undoLine": undoLineEdit(); break;
     case "newDetail": newDetail(route.layer, route.routeId); break;
     case "syncToLines":
       for (const x of C.lineDiffs(routeFeatures(route.layer, route.routeId), d)) setLinesField(key, x.field, x.detail ?? "");
@@ -937,7 +976,8 @@ function lineRows(layer, routeId, lineIndex) {
   return routeFeatures(layer, routeId).map((f) =>
     `<li><span>line ${f.properties.lineId}：${esc(f.properties.portName1)} → ${esc(f.properties.portName2)}</span>
       <button data-act="focus" data-line="${f.lineIndex}" class="${f.lineIndex === lineIndex ? "on" : ""}">表示</button>
-      <button data-act="flip" data-line="${f.lineIndex}">向きを反転</button></li>`).join("")
+      <button data-act="flip" data-line="${f.lineIndex}">向きを反転</button>
+      <button data-act="editLine" data-line="${f.lineIndex}" class="${isEditing(layer, f.lineIndex) ? "on" : ""}">${isEditing(layer, f.lineIndex) ? "編集を終わる" : "形を編集"}</button></li>`).join("")
     || closedFeatures(layer, routeId).map((f) => `<li class="muted">廃止した線 line ${f.properties.lineId}：${esc(f.properties.portName1)} → ${esc(f.properties.portName2)}（${esc(layer)}_closed.geojson・表示のみ）</li>`).join("")
     || "<li class='muted'>線がありません</li>";
 }
@@ -1135,12 +1175,197 @@ function flipLine(layer, lineIndex) {
   const line = l.lines[lineIndex];
   const comma = line.endsWith(",");
   const next = C.reverseFeatureLine(line);
+  lineHistory.push({ layer, lineIndex, line });
   const parsed = JSON.parse(comma ? next.slice(0, -1) : next);
   l.lines[lineIndex] = next;
   f.geometry = parsed.geometry;
   l.dirty = true;
+  if (state.edit && isEditing(layer, lineIndex)) loadEditParts();
   status(`line ${f.properties.lineId} の向きを反転しました`);
   recompute();
+}
+
+// ---------------- 線の形の編集 ----------------
+// 頂点をドラッグで移動（乗り場・ほかの線の端に吸着）、中点をドラッグで頂点を追加、右クリックで頂点を削除。
+// geojson はその線の行の座標だけを書き換え、さわっていない頂点の数値の表記は変えない。
+
+const SNAP_PX = 12;
+const lineHistory = []; // 元に戻す用：{ layer, lineIndex, line }（変更前の行）
+let lineDrag = null;    // { part, i, parts, moved, candidates }
+
+const isEditing = (layer, lineIndex) => state.edit?.layer === layer && state.edit.lineIndex === lineIndex;
+const toNum = (parts) => parts.map((part) => part.map((c) => [Number(c[0]), Number(c[1])]));
+const layerOf = (layer) => state.layers.find((x) => x.layer === layer);
+const featureAt = (layer, lineIndex) => layerOf(layer).features.find((x) => x.lineIndex === lineIndex);
+
+/** 編集中の線の座標を geojson の行から読み直す（文字列のまま） */
+function loadEditParts() {
+  const e = state.edit;
+  const coords = C.readCoordTexts(layerOf(e.layer).lines[e.lineIndex]);
+  e.parts = e.multi ? coords : [coords];
+}
+
+function startLineEdit(layer, lineIndex) {
+  const f = featureAt(layer, lineIndex);
+  if (!f) return;
+  toggleAddMode(false, true);
+  state.portId = null;
+  state.edit = { layer, lineIndex, routeId: String(f.properties.routeId), multi: f.geometry.type === "MultiLineString" };
+  loadEditParts();
+  state.route.lineIndex = lineIndex;
+  $("mapHint").style.display = "block";
+  $("mapHint").textContent = "線の編集中：頂点をドラッグ／中点をドラッグで追加／右クリックで削除／Ctrl+Z で元に戻す／Esc で終了";
+  renderPanel();
+  refreshMap();
+  fitTo(toNum(state.edit.parts).flat());
+}
+
+function endLineEdit() {
+  state.edit = null;
+  lineDrag = null;
+  map.dragPan.enable();
+  $("mapHint").style.display = "none";
+  renderPanel();
+  refreshMap();
+}
+
+function lineEditHelp() {
+  if (!state.edit) return "";
+  return `<div class="muted" style="margin-top:4px">頂点をドラッグで移動（乗り場・ほかの線の端に吸着。Alt を押しながらだと吸着しない）。
+    辺の中点（半透明の点）をドラッグで頂点を追加、頂点を右クリックで削除。赤い枠は線の端。</div>
+    <div class="actions"><button data-act="undoLine" ${lineHistory.length ? "" : "disabled"}>元に戻す（Ctrl+Z）${lineHistory.length ? `：${lineHistory.length}` : ""}</button></div>`;
+}
+
+/** 編集中の線（またはドラッグ中の仮の形）を地図に描く */
+function drawEdit(parts) {
+  if (!map.getSource("editVerts")) return;
+  // 別の航路を選んだら編集をやめる
+  if (state.edit && (state.route?.layer !== state.edit.layer || String(state.route?.routeId) !== state.edit.routeId)) {
+    state.edit = null;
+    $("mapHint").style.display = "none";
+  }
+  const src = parts ?? (state.edit ? toNum(state.edit.parts) : null);
+  if (!src) {
+    for (const id of ["editLine", "editMids", "editVerts"]) map.getSource(id).setData(empty);
+    return;
+  }
+  map.getSource("editLine").setData({ type: "Feature", properties: {}, geometry: { type: "MultiLineString", coordinates: src } });
+  const verts = [];
+  const mids = [];
+  src.forEach((part, p) => part.forEach((c, i) => {
+    verts.push({ type: "Feature", properties: { part: p, i, end: i === 0 || i === part.length - 1 }, geometry: { type: "Point", coordinates: c } });
+    if (i > 0) {
+      const a = part[i - 1];
+      mids.push({ type: "Feature", properties: { part: p, i }, geometry: { type: "Point", coordinates: [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2] } });
+    }
+  }));
+  map.getSource("editVerts").setData({ type: "FeatureCollection", features: verts });
+  map.getSource("editMids").setData({ type: "FeatureCollection", features: mids });
+}
+
+/** 吸着先：画面の近くにある乗り場と、編集中の線以外の線の端 */
+function snapCandidates() {
+  const b = map.getBounds();
+  const inView = (c) => c[0] >= b.getWest() && c[0] <= b.getEast() && c[1] >= b.getSouth() && c[1] <= b.getNorth();
+  const out = state.ports.map((p) => p.coord).filter(inView);
+  for (const l of state.layers) {
+    for (const f of l.features) {
+      if (l.layer === state.edit.layer && f.lineIndex === state.edit.lineIndex) continue;
+      for (const c of C.getEndpoints(f.geometry) ?? []) if (inView(c)) out.push(c);
+    }
+  }
+  // 編集中の線の、ほかの部分の端（MultiLineString の部分どうしをつなぐ）
+  state.edit.parts.forEach((part, p) => {
+    if (p === lineDrag?.part) return;
+    for (const c of [part[0], part[part.length - 1]]) out.push([Number(c[0]), Number(c[1])]);
+  });
+  return out;
+}
+
+function editMouseDown(e) {
+  if (!state.edit || e.originalEvent.button !== 0) return;
+  const hit = map.queryRenderedFeatures(e.point, { layers: ["editVerts", "editMids"] })[0];
+  if (!hit) return;
+  e.preventDefault();
+  map.dragPan.disable();
+  const parts = state.edit.parts.map((part) => part.map((c) => [...c]));
+  const { part, i } = hit.properties;
+  if (hit.layer.id === "editMids") parts[part].splice(i, 0, [round(e.lngLat.lng), round(e.lngLat.lat)]);
+  lineDrag = { part, i, parts, moved: hit.layer.id === "editMids" };
+  lineDrag.candidates = snapCandidates();
+  document.addEventListener("mouseup", editMouseUp, { once: true });
+}
+
+function editMouseMove(e) {
+  if (!lineDrag) return;
+  let c = [round(e.lngLat.lng), round(e.lngLat.lat)];
+  if (!e.originalEvent.altKey) {
+    const px = lineDrag.candidates.map((x) => { const q = map.project(x); return [q.x, q.y]; });
+    const n = C.nearestPoint(px, [e.point.x, e.point.y], SNAP_PX);
+    if (n >= 0) c = lineDrag.candidates[n];
+  }
+  lineDrag.parts[lineDrag.part][lineDrag.i] = c;
+  lineDrag.moved = true;
+  drawEdit(toNum(lineDrag.parts));
+}
+
+function editMouseUp() {
+  const d = lineDrag;
+  lineDrag = null;
+  map.dragPan.enable();
+  map.getCanvas().style.cursor = "";
+  if (d?.moved) applyLineEdit(d.parts, "頂点を動かしました");
+  else drawEdit();
+}
+
+function editContextMenu(e) {
+  e.preventDefault();
+  const hit = map.queryRenderedFeatures(e.point, { layers: ["editVerts"] })[0];
+  if (!hit) return;
+  const { part, i } = hit.properties;
+  if (state.edit.parts[part].length <= 2) { status("線の頂点は 2 つより減らせません"); return; }
+  const parts = state.edit.parts.map((p) => p.map((c) => [...c]));
+  parts[part].splice(i, 1);
+  applyLineEdit(parts, "頂点を削除しました");
+}
+
+/** 編集した形を geojson の行に書き、元に戻す履歴と bbox を更新する */
+function applyLineEdit(parts, message) {
+  const e = state.edit;
+  const l = layerOf(e.layer);
+  const before = l.lines[e.lineIndex];
+  const next = C.writeCoordTexts(before, e.multi ? parts : parts[0]);
+  if (next === before) { drawEdit(); return; }
+  lineHistory.push({ layer: e.layer, lineIndex: e.lineIndex, line: before });
+  setLineText(e.layer, e.lineIndex, next);
+  e.parts = parts;
+  status(message);
+  recompute();
+}
+
+function undoLineEdit() {
+  const h = lineHistory.pop();
+  if (!h) return;
+  setLineText(h.layer, h.lineIndex, h.line);
+  if (state.edit && isEditing(h.layer, h.lineIndex)) loadEditParts();
+  status("元に戻しました");
+  recompute();
+}
+
+/** 線の行を差し替え、地物の形と詳細データの bbox を合わせる */
+function setLineText(layer, lineIndex, text) {
+  const l = layerOf(layer);
+  const f = featureAt(layer, lineIndex);
+  l.lines[lineIndex] = text;
+  f.geometry = JSON.parse(text.endsWith(",") ? text.slice(0, -1) : text).geometry;
+  l.dirty = true;
+  const key = C.routeKey(layer, f.properties.routeId);
+  const d = state.details.get(key);
+  if (!d) return;
+  const bbox = C.computeBbox(routeFeatures(layer, f.properties.routeId));
+  if (JSON.stringify(bbox) === JSON.stringify(d.bbox)) return;
+  state.details.set(key, C.setDetailField(d, "bbox", bbox));
+  state.dirtyDetails.add(key);
 }
 
 function createPortAt(coord) {

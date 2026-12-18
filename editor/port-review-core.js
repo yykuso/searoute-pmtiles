@@ -54,6 +54,15 @@
 
   /** 地物 1 行の座標の並びを反転する。数値の文字列表現はそのまま保つ */
   function reverseFeatureLine(line) {
+    const coords = readCoordTexts(line);
+    const type = /"type": "(\w*LineString)"/.exec(line)[1];
+    const reversed =
+      type === "LineString" ? [...coords].reverse() : [...coords].reverse().map((part) => [...part].reverse());
+    return writeCoordTexts(line, reversed);
+  }
+
+  /** 地物 1 行の "coordinates": [ … ] の範囲 */
+  function coordsRange(line) {
     const key = '"coordinates": ';
     const start = line.indexOf(key) + key.length;
     let depth = 0;
@@ -65,11 +74,30 @@
         break;
       }
     }
-    const coords = JSON.parse(line.slice(start, end).replace(NUM, '"$&"'));
-    const type = /"type": "(\w*LineString)"/.exec(line)[1];
-    const reversed =
-      type === "LineString" ? [...coords].reverse() : [...coords].reverse().map((part) => [...part].reverse());
-    return line.slice(0, start) + formatCoords(reversed) + line.slice(end);
+    return [start, end];
+  }
+
+  /** 座標を元の表記の文字列のまま読む（書き戻したときに、さわっていない点の数値が変わらないように） */
+  function readCoordTexts(line) {
+    const [start, end] = coordsRange(line);
+    return JSON.parse(line.slice(start, end).replace(NUM, '"$&"'));
+  }
+
+  /** 座標を書き戻す。文字列はそのまま、数値は JavaScript の表記で書く */
+  function writeCoordTexts(line, coords) {
+    const [start, end] = coordsRange(line);
+    return line.slice(0, start) + formatCoords(coords) + line.slice(end);
+  }
+
+  /** points のうち p から maxDist 以内でいちばん近い点の番号（平面の距離。なければ -1） */
+  function nearestPoint(points, p, maxDist) {
+    let best = -1;
+    let bestD = maxDist;
+    points.forEach((q, i) => {
+      const d = Math.hypot(q[0] - p[0], q[1] - p[1]);
+      if (d <= bestD) { best = i; bestD = d; }
+    });
+    return best;
   }
 
   /** 地物 1 行の "properties": { … } の範囲（文字列中の括弧は数えない） */
@@ -533,6 +561,9 @@
     getEndpoints,
     parseLayerText,
     reverseFeatureLine,
+    readCoordTexts,
+    writeCoordTexts,
+    nearestPoint,
     setLineProperty,
     LINE_SYNC_FIELDS,
     lineDiffs,

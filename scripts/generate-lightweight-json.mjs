@@ -320,6 +320,7 @@ const DETAIL_KEYS = [
   "bicycle",
   "shipName",
   "durationInfo",
+  "description",
   "wikipedia",
   "note",
   "bbox",
