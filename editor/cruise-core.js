@@ -1,0 +1,122 @@
+// 周遊船データの検証・点の作成・採番・項目の差し込み（ブラウザでは window.CruiseCore、node では module.exports）
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.CruiseCore = api;
+})(typeof self !== "undefined" ? self : this, function () {
+  const KEY_ORDER = [
+    "businessName", "cruiseName", "portId", "port", "water", "url", "season", "courses",
+    "shipName", "info", "wikipedia", "color", "status", "closedDate", "memo", "lastChecked",
+  ];
+  const COURSE_KEYS = ["name", "durationInfo", "fare", "spots", "season"];
+  const WATER = new Set(["sea", "lake", "river"]);
+  // CR + 乗り場 ID と同じ地域コード（国内 JP + 都道府県 2 桁、海外 国コード + 00）+ 連番 3 桁。例 CRJP04001、CRKR00001
+  const CRUISE_ID = /^CR(JP(0[1-9]|[1-3]\d|4[0-7])|(?!JP)[A-Z]{2}00)\d{3}$/;
+
+  /** details 1 件の問題点を文字列の配列で返す（portIds は .has を持つ Set / Map） */
+  function validateCruise(cruiseId, d, portIds) {
+    const errors = [];
+    if (!CRUISE_ID.test(cruiseId)) errors.push("cruiseId の形式（CR + 地域コード + 連番 3 桁）");
+    for (const key of Object.keys(d)) if (!KEY_ORDER.includes(key)) errors.push(`未知の項目 ${key}`);
+    for (const key of ["businessName", "cruiseName", "water", "url", "lastChecked"]) {
+      if (typeof d[key] !== "string" || d[key] === "") errors.push(`${key} が空`);
+    }
+    if (d.water && !WATER.has(d.water)) errors.push(`water が不正 ${d.water}`);
+    if (d.portId && d.port) errors.push("portId と port の両方がある");
+    if (!d.portId && !d.port) errors.push("portId も port もない");
+    if (d.portId && !portIds.has(d.portId)) errors.push(`portId ${d.portId} が乗り場マスターにない`);
+    if (d.port && (typeof d.port.name !== "string" || !d.port.name)) errors.push("port.name が空");
+    if (!Array.isArray(d.courses) || d.courses.length === 0) errors.push("courses が空");
+    else d.courses.forEach((c, i) => {
+      if (typeof c.name !== "string" || !c.name) errors.push(`courses[${i}].name が空`);
+      for (const key of Object.keys(c)) if (!COURSE_KEYS.includes(key)) errors.push(`courses[${i}] に未知の項目 ${key}`);
+      if (c.spots && (!Array.isArray(c.spots) || c.spots.length === 0)) errors.push(`courses[${i}].spots が空`);
+    });
+    if (d.lastChecked && !/^\d{4}-\d{2}-\d{2}$/.test(d.lastChecked)) errors.push("lastChecked の形式");
+    return errors;
+  }
+
+  // 点に持たせる詳細（ピンを押したときに details を読みに行かずにドロワーを出すため）。入れ子はベクタータイルに入らないので JSON 文字列にする
+  const FEATURE_TEXT_KEYS = ["water", "url", "season", "shipName", "info"];
+  const FEATURE_JSON_KEYS = ["courses", "wikipedia"];
+
+  /** 点の地物を作る。乗り場が未登録・廃止なら null。coordOf(portId) は [lon, lat] か undefined */
+  function cruiseFeature(cruiseId, d, coordOf) {
+    if (d.status === "closed" || !d.portId) return null;
+    const coordinates = coordOf(d.portId);
+    if (!coordinates) return null;
+    const properties = { cruiseId, businessName: d.businessName, cruiseName: d.cruiseName, portId: d.portId };
+    for (const key of FEATURE_TEXT_KEYS) if (d[key]) properties[key] = d[key];
+    for (const key of FEATURE_JSON_KEYS) if (d[key]?.length) properties[key] = JSON.stringify(d[key]);
+    if (d.color) properties.color = d.color;
+    return { type: "Feature", properties, geometry: { type: "Point", coordinates } };
+  }
+
+  function toGeojsonText(features) {
+    const lines = features.map((f) => JSON.stringify(f));
+    return [
+      "{",
+      '"type": "FeatureCollection",',
+      '"name": "seaRoute_cruise",',
+      '"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },',
+      '"features": [',
+      lines.join(",\n"),
+      "]",
+      "}",
+      "",
+    ].join("\n");
+  }
+
+  /** cruises（cruiseId → details）から点と geojson 本文を作る。cruiseId の昇順 */
+  function buildCruiseGeojson(cruises, coordOf) {
+    const features = [];
+    const unplaced = [];
+    for (const cruiseId of [...cruises.keys()].sort()) {
+      const d = cruises.get(cruiseId);
+      const feature = cruiseFeature(cruiseId, d, coordOf);
+      if (feature) features.push(feature);
+      else if (d.status !== "closed") unplaced.push(`${cruiseId} ${d.businessName} ${d.cruiseName}（${d.port?.name ?? d.portId}）`);
+    }
+    return { text: toGeojsonText(features), features, unplaced };
+  }
+
+  /** 乗り場 ID の地域コード（先頭 4 文字）で CR + 地域コード + 連番 3 桁。既存の最大 + 1 */
+  function nextCruiseId(existingIds, portId) {
+    const prefix = `CR${String(portId).slice(0, 4)}`;
+    let max = 0;
+    for (const id of existingIds) {
+      if (id.startsWith(prefix) && /^\d{3}$/.test(id.slice(prefix.length))) max = Math.max(max, Number(id.slice(prefix.length)));
+    }
+    return prefix + String(max + 1).padStart(3, "0");
+  }
+
+  function isEmpty(value) {
+    return value === undefined || value === null || value === "" || (Array.isArray(value) && value.length === 0);
+  }
+
+  /** 項目を差し込んだ新しい details を返す。既存キーの位置は動かさず、新しいキーだけ KEY_ORDER の位置に入れる。空ならキーを消す */
+  function setCruiseField(detail, key, value) {
+    const entries = Object.entries(detail);
+    const index = entries.findIndex(([k]) => k === key);
+    if (isEmpty(value)) return Object.fromEntries(entries.filter(([k]) => k !== key));
+    if (index >= 0) {
+      entries[index] = [key, value];
+      return Object.fromEntries(entries);
+    }
+    const rank = KEY_ORDER.indexOf(key);
+    let at = entries.length;
+    if (rank >= 0) {
+      const next = entries.findIndex(([k]) => KEY_ORDER.indexOf(k) > rank);
+      if (next >= 0) at = next;
+    }
+    entries.splice(at, 0, [key, value]);
+    return Object.fromEntries(entries);
+  }
+
+  /** 改行（CRLF / LF）の違いを無視して同じ文字列か */
+  function sameText(a, b) {
+    return String(a).replace(/\r\n/g, "\n") === String(b).replace(/\r\n/g, "\n");
+  }
+
+  return { KEY_ORDER, COURSE_KEYS, WATER, validateCruise, cruiseFeature, toGeojsonText, buildCruiseGeojson, nextCruiseId, setCruiseField, sameText };
+});
