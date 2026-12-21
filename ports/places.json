@@ -313,6 +313,12 @@
     "region": "CN"
   },
   {
+    "placeId": "dogashima-shizuoka",
+    "name": "堂ヶ島",
+    "kind": "town",
+    "region": "22"
+  },
+  {
     "placeId": "dogo-shimane",
     "name": "島後",
     "kind": "island",
@@ -400,6 +406,12 @@
     "kind": "town",
     "region": "40",
     "page": true
+  },
+  {
+    "placeId": "fukushima-hokkaido",
+    "name": "福島",
+    "kind": "town",
+    "region": "01"
   },
   {
     "placeId": "fukushima-nagasaki",
@@ -1804,6 +1816,12 @@
     "name": "岬",
     "kind": "town",
     "region": "27"
+  },
+  {
+    "placeId": "mishima-fukushima",
+    "name": "三島",
+    "kind": "town",
+    "region": "07"
   },
   {
     "placeId": "mishima-yamaguchi",

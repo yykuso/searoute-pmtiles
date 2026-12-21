@@ -1,0 +1,15 @@
+{
+  "businessName": "広島城遊覧船",
+  "cruiseName": "広島城遊覧船",
+  "portId": "JP34107",
+  "water": "river",
+  "url": "https://hiroshimacastle.jp/cruiseline",
+  "courses": [
+    {
+      "name": "お堀めぐり",
+      "durationInfo": "約20分"
+    }
+  ],
+  "info": "土日祝を中心に運航（冬季は運休）",
+  "lastChecked": "2026-12-21"
+}

@@ -1,0 +1,37 @@
+{
+  "businessName": "堂ヶ島マリン",
+  "cruiseName": "堂ヶ島洞くつめぐり",
+  "portId": "JP22035",
+  "water": "sea",
+  "url": "https://dogashimamarine.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "洞くつめぐり",
+      "durationInfo": "約20分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "三四郎島",
+        "天窓洞"
+      ]
+    },
+    {
+      "name": "プレミアムクルーズ",
+      "durationInfo": "約30分",
+      "fare": "大人 2,400円"
+    },
+    {
+      "name": "ジオサイトクルーズ",
+      "durationInfo": "約45分",
+      "fare": "大人 2,700円"
+    }
+  ],
+  "info": "荒天時は欠航",
+  "wikipedia": [
+    {
+      "title": "堂ヶ島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A0%82%E3%83%B6%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-21"
+}

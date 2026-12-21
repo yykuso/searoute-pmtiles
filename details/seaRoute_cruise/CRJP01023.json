@@ -1,0 +1,20 @@
+{
+  "businessName": "岩部クルーズ",
+  "cruiseName": "岩部クルーズ",
+  "portId": "JP01047",
+  "water": "sea",
+  "url": "https://iwabecruise.com/",
+  "season": "4月下旬～10月中旬",
+  "courses": [
+    {
+      "name": "往復コース",
+      "durationInfo": "約1時間15分",
+      "spots": [
+        "青の洞窟",
+        "耳岩",
+        "熊岩"
+      ]
+    }
+  ],
+  "lastChecked": "2026-12-21"
+}
