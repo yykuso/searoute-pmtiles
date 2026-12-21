@@ -10,7 +10,7 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."
 const DETAILS_DIR = "details/seaRoute_cruise";
 const OUT = "geojson/seaRoute_cruise.geojson";
 
-const { validateCruise, cruiseFeature, toGeojsonText } = createRequire(import.meta.url)("../editor/cruise-core.js");
+const { validateCruise, buildCruiseGeojson } = createRequire(import.meta.url)("../editor/cruise-core.js");
 
 async function main() {
   const checkOnly = process.argv.includes("--check");
@@ -19,25 +19,23 @@ async function main() {
   const coordOf = (id) => portsById.get(id)?.geometry.coordinates;
   const files = (await readdir(path.join(repoRoot, DETAILS_DIR))).filter((f) => f.endsWith(".json")).sort();
 
-  const features = [];
-  const unplaced = [];
+  const cruises = new Map();
   let errorCount = 0;
   for (const file of files) {
     const cruiseId = file.replace(/\.json$/, "");
     const d = JSON.parse(await readFile(path.join(repoRoot, DETAILS_DIR, file), "utf8"));
+    cruises.set(cruiseId, d);
     const errors = validateCruise(cruiseId, d, portsById);
     if (errors.length) {
       errorCount += errors.length;
       console.error(`${cruiseId}: ${errors.join(" / ")}`);
     }
-    const feature = cruiseFeature(cruiseId, d, coordOf);
-    if (feature) features.push(feature);
-    else if (d.status !== "closed") unplaced.push(`${cruiseId} ${d.businessName} ${d.cruiseName}（${d.port?.name ?? d.portId}）`);
   }
+  const { text, features, unplaced } = buildCruiseGeojson(cruises, coordOf);
 
   console.log(`details ${files.length} 件 / 点 ${features.length} 件 / 乗り場未登録 ${unplaced.length} 件 / 問題 ${errorCount} 件`);
   if (unplaced.length && process.argv.includes("--list")) for (const line of unplaced) console.log(`  未登録: ${line}`);
-  if (!checkOnly) await writeFile(path.join(repoRoot, OUT), toGeojsonText(features));
+  if (!checkOnly) await writeFile(path.join(repoRoot, OUT), text);
   if (errorCount) process.exitCode = 1;
 }
 
