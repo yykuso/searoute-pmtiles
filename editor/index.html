@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>データエディター</title>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div id="app">
+  <div id="side">
+    <header>
+      <h1>データエディター</h1>
+      <button id="open" class="primary">フォルダを開く</button>
+      <button id="reload" disabled title="ファイルを読み込み直す（ほかで変更した内容を取り込む）">再読み込み</button>
+      <button id="save" disabled>保存</button>
+      <button id="bg">背景：航空写真</button>
+    </header>
+    <div id="tabs"></div>
+    <div id="filters">
+      <input id="q" type="search" placeholder="名前・ID・routeId で絞り込み">
+      <label><input id="showReviewed" type="checkbox"> 確認済みも表示</label>
+      <label title="日本の乗り場に発着しない航路（韓国国内・廈門～金門など）と、その乗り場・地名"><input id="showForeign" type="checkbox"> 国外完結も表示</label>
+    </div>
+    <div id="routeFilters" class="filters2">
+      <select id="layerFilter"><option value="">全レイヤー</option></select>
+      <label>確認日が <select id="stale">
+        <option value="30">30 日</option><option value="90">90 日</option><option value="180" selected>180 日</option><option value="365">1 年</option>
+      </select> より古いものを要確認にする（タブの件数）</label>
+    </div>
+    <div id="list"><p class="muted" style="padding:8px">searoute-pmtiles のフォルダを開いてください。</p></div>
+    <div id="panel"></div>
+    <div id="status"></div>
+  </div>
+  <div id="map"><div id="mapHint"></div></div>
+</div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="core.js"></script>
+<script src="state.js"></script>
+<script src="io.js"></script>
+<script src="map.js"></script>
+<script src="list.js"></script>
+<script src="panel.js"></script>
+<script src="route-form.js"></script>
+<script src="place.js"></script>
+<script src="line-edit.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

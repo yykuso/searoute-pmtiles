@@ -1,8 +1,8 @@
-// 港データ確認ツールの処理部（ブラウザでは window.PortReviewCore、node では module.exports）
+// 港データ確認ツールの処理部（ブラウザでは window.EditorCore、node では module.exports）
 (function (root, factory) {
   const api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
-  else root.PortReviewCore = api;
+  else root.EditorCore = api;
 })(typeof self !== "undefined" ? self : this, function () {
   const NEAR_M = 1000;
   const FAR_M = 500;

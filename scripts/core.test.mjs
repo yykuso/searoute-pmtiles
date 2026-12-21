@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const C = require("../editor/port-review-core.js");
+const C = require("../editor/core.js");
 
 const featureLine = (routeId, lineId, n1, n2, coords, comma = ",") =>
   `{ "type": "Feature", "properties": { "routeId": ${routeId}, "lineId": ${lineId}, "portName1": "${n1}", "portName2": "${n2}" }, "geometry": { "type": "MultiLineString", "coordinates": ${coords} } }${comma}`;
