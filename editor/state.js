@@ -1,4 +1,4 @@
-const C = window.PortReviewCore;
+const C = window.EditorCore;
 const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
 // 上の段は「航路」「港」。それぞれ最初は全件の一覧で、下の段で問題の種類に絞り込む
 const MAIN_TABS = [

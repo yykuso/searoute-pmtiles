@@ -35,3 +35,23 @@ test("editor の script: トップレベルの実行文は main.js だけ", () =
     });
   }
 });
+
+test("core.js と state.js を実際に読み込むと C が EditorCore になる", () => {
+  const sandbox = { document: { getElementById: () => null } };
+  sandbox.window = sandbox;
+  sandbox.self = sandbox;
+  const ctx = vm.createContext(sandbox);
+  for (const name of ["core.js", "state.js"]) {
+    const file = path.join(dir, name);
+    new vm.Script(fs.readFileSync(file, "utf8"), { filename: file }).runInContext(ctx);
+  }
+  assert.ok(sandbox.EditorCore, "window.EditorCore がない");
+  assert.equal(vm.runInContext("C", ctx), sandbox.EditorCore);
+});
+
+test("editor/ に旧名 PortReviewCore が残っていない", () => {
+  for (const name of fs.readdirSync(dir)) {
+    if (!/\.(js|html)$/.test(name)) continue;
+    assert.ok(!fs.readFileSync(path.join(dir, name), "utf8").includes("PortReviewCore"), name);
+  }
+});
