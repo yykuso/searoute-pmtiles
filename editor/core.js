@@ -292,7 +292,7 @@
   /** details の項目の並び（既存ファイルの並びに合わせる。新しい項目はこの順で差し込む） */
   const DETAIL_FIELD_ORDER = [
     "businessName", "routeName", "portIds", "altPorts", "url", "info", "note", "freq", "freqInfo",
-    "car", "bike", "bicycle", "shipName", "durationInfo", "description", "wikipedia", "status", "closedDate", "bbox", "lastChecked",
+    "car", "bike", "bicycle", "shipName", "durationInfo", "description", "wikipedia", "status", "closedDate", "memo", "bbox", "lastChecked",
   ];
 
   const isEmptyValue = (v) => v === undefined || v === null || v === "";
