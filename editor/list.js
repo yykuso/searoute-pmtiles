@@ -160,20 +160,23 @@ function editBusy() {
 
 /**
  * 編集欄に出すものを切り替える。編集中は切り替えずに false。
- * keepPrev = false のときは、1 つ前（prevView）を書き換えない（削除したあとなど）。
  * key を渡すと一覧のその行を選択にする。渡さなければ、表示中の一覧で同じものを指す行を選ぶ
+ * （航路は、表示中の一覧になければ航路の全件から選ぶ。どのタブからでも「確認日を今日にして次へ」を出すため）
  */
-function openView(view, { keepPrev = true, key } = {}) {
+function openView(view, { key } = {}) {
   if (editBusy()) return false;
   const cur = state.view;
-  if (keepPrev && cur && !sameView(cur, view)) state.prevView = cur;
+  if (cur && !sameView(cur, view)) state.prevView = cur;
   if (sameView(state.prevView, view)) state.prevView = null;
   state.view = view;
   if (key !== undefined) state.selectedKey = key;
   else {
     const sel = currentItem();
     if (!view) state.selectedKey = null;
-    else if (!sel || !sameView(viewOfItem(sel), view)) state.selectedKey = visibleItems().find((i) => sameView(viewOfItem(i), view))?.key ?? null;
+    else if (!sel || !sameView(viewOfItem(sel), view)) {
+      const match = (i) => sameView(viewOfItem(i), view);
+      state.selectedKey = (visibleItems().find(match) ?? (view.kind === "route" ? state.routeItems.find(match) : null))?.key ?? null;
+    }
   }
   renderList();
   renderPanel();

@@ -62,7 +62,7 @@ const portById = () => new Map(state.ports.map((p) => [p.portId, p]));
 // ---------------- 編集欄に出すもの（view） ----------------
 
 const KIND_COLORS = { route: "#2563eb", cruise: "#dc2626", port: "#059669", place: "#7c3aed" };
-const KIND_NAMES = { route: "航路", cruise: "周遊船", port: "乗り場", place: "地名" };
+const KIND_NAMES = { route: "航路", cruise: "周遊船", port: "港", place: "地名" };
 const routeView = () => (state.view?.kind === "route" ? state.view : null);
 
 /** 同じものを指しているか（航路の線の選択 lineIndex は見ない） */
