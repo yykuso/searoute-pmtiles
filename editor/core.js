@@ -448,7 +448,17 @@
 
   /** 航路が使う乗り場 ID（通常の portIds と条件付きの altPorts） */
   function routePortIds(detail) {
-    return [...(detail?.portIds ?? []), ...(detail?.altPorts ?? []).map((a) => a.portId)];
+    const ports = Array.isArray(detail?.portIds) ? detail.portIds : [];
+    const alts = Array.isArray(detail?.altPorts) ? detail.altPorts : [];
+    return [...ports, ...alts.map((a) => a?.portId)];
+  }
+
+  /** 「JSON で編集」の反映前の形の検査。画面や再計算が壊れる形なら理由を返す（問題なければ ""） */
+  function detailShapeError(d) {
+    if (d.portIds !== undefined && !Array.isArray(d.portIds)) return "portIds は配列にしてください";
+    if (d.altPorts !== undefined && (!Array.isArray(d.altPorts) || d.altPorts.some((a) => a === null || typeof a !== "object"))) return "altPorts は { portId, note } の配列にしてください";
+    if (d.wikipedia !== undefined && !Array.isArray(d.wikipedia)) return "wikipedia は配列にしてください";
+    return "";
   }
 
   /**
@@ -598,6 +608,7 @@
 
   return {
     parseDetailJson,
+    detailShapeError,
     nextRouteId,
     distanceMeters,
     normalizeName,

@@ -180,6 +180,7 @@ function openView(view, { key } = {}) {
   const cur = state.view;
   if (cur && !sameView(cur, view)) state.prevView = cur;
   if (sameView(state.prevView, view)) state.prevView = null;
+  if (!sameView(cur, view)) state.jsonEdit = null; // JSON 編集中の内容は別の項目に持ち越さない
   state.view = view;
   if (key !== undefined) state.selectedKey = key;
   else {

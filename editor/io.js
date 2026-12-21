@@ -144,5 +144,5 @@ function updateSaveButton() {
   $("save").className = n ? "primary" : "";
 }
 function markPortsDirty() { state.portsDirty = true; recompute(); }
-function markDetailDirty(key) { state.dirtyDetails.add(key); recompute(); }
+function markDetailDirty(key) { state.jsonEdit = null; state.dirtyDetails.add(key); recompute(); }
 function status(text) { $("status").textContent = text; }

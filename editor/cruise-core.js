@@ -25,9 +25,11 @@
     if (d.portId && d.port) errors.push("portId と port の両方がある");
     if (!d.portId && !d.port) errors.push("portId も port もない");
     if (d.portId && !portIds.has(d.portId)) errors.push(`portId ${d.portId} が乗り場マスターにない`);
-    if (d.port && (typeof d.port.name !== "string" || !d.port.name)) errors.push("port.name が空");
-    if (!Array.isArray(d.courses) || d.courses.length === 0) errors.push("courses が空");
+    if (d.port && (typeof d.port !== "object" || typeof d.port.name !== "string" || !d.port.name)) errors.push("port.name が空");
+    if (d.courses !== undefined && !Array.isArray(d.courses)) errors.push("courses が配列でない");
+    else if (!Array.isArray(d.courses) || d.courses.length === 0) errors.push("courses が空");
     else d.courses.forEach((c, i) => {
+      if (c === null || typeof c !== "object" || Array.isArray(c)) { errors.push(`courses[${i}] がオブジェクトでない`); return; }
       if (typeof c.name !== "string" || !c.name) errors.push(`courses[${i}].name が空`);
       for (const key of Object.keys(c)) if (!COURSE_KEYS.includes(key)) errors.push(`courses[${i}] に未知の項目 ${key}`);
       if (c.spots && (!Array.isArray(c.spots) || c.spots.length === 0)) errors.push(`courses[${i}].spots が空`);
@@ -88,6 +90,15 @@
       if (id.startsWith(prefix) && /^\d{3}$/.test(id.slice(prefix.length))) max = Math.max(max, Number(id.slice(prefix.length)));
     }
     return prefix + String(max + 1).padStart(3, "0");
+  }
+
+  /** 「JSON で編集」の反映前の形の検査。画面が壊れる形なら理由を返す（問題なければ ""） */
+  function shapeError(d) {
+    if (d.courses !== undefined && !Array.isArray(d.courses)) return "courses は配列にしてください";
+    if (Array.isArray(d.courses) && d.courses.some((c) => c === null || typeof c !== "object" || Array.isArray(c))) return "courses の各要素はオブジェクトにしてください";
+    if (d.wikipedia !== undefined && !Array.isArray(d.wikipedia)) return "wikipedia は配列にしてください";
+    if (d.port !== undefined && (d.port === null || typeof d.port !== "object")) return "port はオブジェクトにしてください";
+    return "";
   }
 
   function isEmpty(value) {
@@ -167,7 +178,7 @@
   }
 
   return {
-    KEY_ORDER, COURSE_KEYS, WATER, validateCruise, cruiseFeature, toGeojsonText, buildCruiseGeojson, nextCruiseId,
+    KEY_ORDER, COURSE_KEYS, WATER, validateCruise, shapeError, cruiseFeature, toGeojsonText, buildCruiseGeojson, nextCruiseId,
     setCruiseField, setCourseField, spotsFromText, cruiseItems, sameText,
   };
 });

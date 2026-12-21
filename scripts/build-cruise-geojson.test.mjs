@@ -173,3 +173,12 @@ test("spotsFromText: 1 行 1 つ。空行と前後の空白は除く", () => {
   assert.deepEqual(spotsFromText(" 仁王島 \r\n\n 鐘島\n"), ["仁王島", "鐘島"]);
   assert.deepEqual(spotsFromText("  \n"), []);
 });
+
+test("validateCruise: courses が配列でない・要素がオブジェクトでなくても落ちず、問題として返す", () => {
+  const ports = new Set(["JP04001"]);
+  const ok = { businessName: "a", cruiseName: "b", portId: "JP04001", water: "sea", url: "u", lastChecked: "2026-01-01" };
+  assert.ok(validateCruise("CRJP04001", { ...ok, courses: "x" }, ports).includes("courses が配列でない"));
+  assert.ok(validateCruise("CRJP04001", { ...ok, courses: [null, 3] }, ports).includes("courses[0] がオブジェクトでない"));
+  assert.notEqual(CruiseCore.shapeError({ courses: {} }), "");
+  assert.equal(CruiseCore.shapeError({ courses: [{ name: "a" }] }), "");
+});

@@ -314,3 +314,15 @@ test("nextRouteId: 同じ接頭辞の最大 + 1。全レイヤーの ID を見�
   assert.equal(C.nextRouteId(new Set(["10101"]), 10101), "10102");
   assert.throws(() => C.nextRouteId(["10199"], "10101"));
 });
+
+test("routePortIds: portIds / altPorts が配列でなくても落ちない", () => {
+  assert.deepEqual(C.routePortIds({ portIds: "x", altPorts: { a: 1 } }), []);
+  assert.deepEqual(C.routePortIds({ portIds: ["A"], altPorts: [null, { portId: "B" }] }), ["A", undefined, "B"]);
+});
+
+test("detailShapeError: 壊れる形を見つける", () => {
+  assert.equal(C.detailShapeError({ portIds: [], altPorts: [{ portId: "A" }], wikipedia: [] }), "");
+  assert.notEqual(C.detailShapeError({ portIds: "A" }), "");
+  assert.notEqual(C.detailShapeError({ altPorts: [null] }), "");
+  assert.notEqual(C.detailShapeError({ wikipedia: "x" }), "");
+});

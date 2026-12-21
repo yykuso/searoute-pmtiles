@@ -12,12 +12,15 @@ function setCruise(cruiseId, key, value, redraw = true) {
   cruiseChanged(cruiseId, redraw);
 }
 function cruiseChanged(cruiseId, redraw = true) {
+  const jsonWasOpen = !!state.jsonEdit; // 開いたままだと古い内容で反映してしまうので閉じる
+  state.jsonEdit = null;
   state.cruiseDirty.add(cruiseId);
   if (redraw) { recompute(); return; }
   computeCruiseItems();
   renderTabs();
   renderList();
   updateSaveButton();
+  if (jsonWasOpen) renderPanel();
 }
 
 /** 周遊船の検証の問題の件数（保存後のステータス用） */
@@ -33,6 +36,7 @@ function cruiseSection() {
   const d = state.cruises.get(cruiseId);
   if (!d) return `<p>周遊船がありません：${esc(cruiseId)}</p>`;
   const problems = CruiseCore.validateCruise(cruiseId, d, portById());
+  const courses = Array.isArray(d.courses) ? d.courses.map((c) => (c && typeof c === "object" ? c : {})) : [];
   const text = (field, label, ph = "") =>
     `<div class="row"><label>${label}</label><input data-field="${field}" value="${esc(d[field] ?? "")}" placeholder="${esc(ph)}"></div>`;
   const port = d.portId ? portById().get(d.portId) : null;
@@ -52,8 +56,8 @@ function cruiseSection() {
     ${text("season", "運航期間", "例：4月下旬～11月下旬")}
     ${text("shipName", "船名")}
     ${text("info", "情報", "補足（地図のドロワーに出る）")}
-    <h2>コース（${(d.courses ?? []).length}）</h2>
-    ${(d.courses ?? []).map((c, n) => courseBlock(c, n, d.courses.length)).join("")}
+    <h2>コース（${courses.length}）</h2>
+    ${courses.map((c, n) => courseBlock(c, n, courses.length)).join("")}
     <div class="actions"><button data-cact="courseAdd">コースを追加</button></div>
     <h2>Wikipedia</h2>
     ${wikiFieldHtml("cruise", d.wikipedia)}

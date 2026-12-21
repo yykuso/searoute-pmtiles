@@ -12,6 +12,8 @@ function lineRows(layer, routeId, lineIndex) {
 
 /** details の項目を変えて保存対象にする。redraw=false ならパネルを描き直さない（入力中のフォーカスを保つ） */
 function setDetail(key, field, value, redraw = true) {
+  const jsonWasOpen = !!state.jsonEdit; // 開いたままだと古い内容で反映してしまうので閉じる
+  state.jsonEdit = null;
   state.details.set(key, C.setDetailField(state.details.get(key), field, value));
   if (C.LINE_SYNC_FIELDS.includes(field)) setLinesField(key, field, value);
   if (redraw) { markDetailDirty(key); return; }
@@ -20,6 +22,7 @@ function setDetail(key, field, value, redraw = true) {
   renderTabs();
   renderList();
   updateSaveButton();
+  if (jsonWasOpen) renderPanel();
 }
 /** 航路の全ての線（geojson の行）の項目を書き換える。地図の表示は geojson から作られるため */
 function setLinesField(key, field, value) {
@@ -145,6 +148,15 @@ function bindJsonEdit(id, getDetail, apply) {
     } else if (act === "apply") {
       const text = $("jsonText").value;
       const r = C.parseDetailJson(text);
+      if (r.ok) {
+        // 反映前の試し：画面や再計算が壊れる形なら、何も変えずにエラーを出す
+        try {
+          const bad = C.detailShapeError(r.value) || (id.startsWith("cruise:") ? CruiseCore.shapeError(r.value) : "");
+          if (bad) throw new Error(bad);
+          C.routePortIds(r.value);
+          if (id.startsWith("cruise:")) CruiseCore.validateCruise(id.slice(7), r.value, portById());
+        } catch (e) { r.ok = false; r.error = `反映できません：${e.message}`; }
+      }
       if (!r.ok) { state.jsonEdit = { id, text, error: r.error }; renderPanel(); return; }
       state.jsonEdit = null;
       apply(r.value);

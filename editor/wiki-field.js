@@ -13,7 +13,7 @@ function wikiRowHtml(w) {
 
 /** Wikipedia 欄の HTML。idPrefix は同じ画面で重ならない名前 */
 function wikiFieldHtml(idPrefix, list) {
-  return `<div id="${esc(idPrefix)}Wiki"><ul class="ports">${(list ?? []).map(wikiRowHtml).join("")}</ul>
+  return `<div id="${esc(idPrefix)}Wiki"><ul class="ports">${(Array.isArray(list) ? list : []).map(wikiRowHtml).join("")}</ul>
     <div class="actions"><button type="button" data-wiki-act="add">記事を追加</button></div></div>`;
 }
 
