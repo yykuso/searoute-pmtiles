@@ -8,12 +8,17 @@ function renderPanel() {
   const found = currentItem();
   const item = found && sameView(viewOfItem(found), view) ? found : null;
   let html = viewHead(view);
-  if (item) html += `<div class="r" style="color:#b45309">${esc([item.type === "endpoint" ? itemTitle(item) : "", ...item.reasons].filter(Boolean).join(" / "))}</div>`;
+  // 周遊船の問題は編集欄の上（cruiseSection）に出すので、ここでは確認日だけ
+  const reasons = item?.type === "cruise" ? item.reasons.filter((r) => !item.problems.includes(r)) : item?.reasons ?? [];
+  if (item && reasons.length) html += `<div class="r" style="color:#b45309">${esc([item.type === "endpoint" ? itemTitle(item) : "", ...reasons].filter(Boolean).join(" / "))}</div>`;
   if (view) html += viewSection(view);
-  else html += `<p class="muted">左の一覧から項目を選んでください。地図上の乗り場をクリックすると編集、右クリックで乗り場を追加します。</p>`;
-  if (item && item.type === "route") {
+  else {
+    html += `<p class="muted">左の一覧から項目を選んでください。地図上の乗り場をクリックすると編集、右クリックで乗り場を追加します。</p>`;
+    if (state.main === "cruises") html += `<div class="actions">${newCruiseButton()}</div>`;
+  }
+  if (item && (item.type === "route" || item.type === "cruise")) {
     html += `<div class="actions">
-      <button id="rvRoute" class="primary">確認日を今日にして次へ</button>
+      <button id="${item.type === "route" ? "rvRoute" : "rvCruise"}" class="primary">確認日を今日にして次へ</button>
       <button id="nx">次へ</button></div>`;
   } else if (item) {
     html += `<div class="actions">
@@ -58,12 +63,12 @@ function viewHead(view) {
     ${back}</div>`;
 }
 
-/** 種類ごとの編集欄。周遊船（cruiseSection）は Task 5 でここに入れる */
+/** 種類ごとの編集欄 */
 function viewSection(view) {
   if (view.kind === "route") return routeSection();
+  if (view.kind === "cruise") return cruiseSection();
   if (view.kind === "port") return portSection();
-  if (view.kind === "place") return placeSection();
-  return `<p class="muted">周遊船の編集は次の作業で追加</p>`;
+  return placeSection();
 }
 
 function routeSection() {
@@ -117,8 +122,8 @@ function portSection() {
     <div class="row"><label>補足</label><input id="pInfo" value="${esc(p.info ?? "")}" placeholder="同名の乗り場の区別など（内部用）"></div>
     <div class="muted">位置：${p.coord[1].toFixed(6)}, ${p.coord[0].toFixed(6)}（緑の印をドラッグで移動すると own になります）</div>
     <h2>使っている航路・周遊船（${users.length + cruises.length}）</h2>
-    <ul class="ports">${users.map((u) => `<li><span>${esc(u.layer)} ${u.routeId} ${esc(u.businessName)} ${esc(u.routeName)}${u.alt ? `（条件付き：${esc(u.alt.note || "未記入")}）` : ""}</span><button data-act="route" data-layer="${esc(u.layer)}" data-route="${u.routeId}">開く</button></li>`).join("")}${cruises.map((c) => `<li><span>周遊船 ${esc(c.cruiseId)} ${esc(c.businessName)} ${esc(c.cruiseName)}</span></li>`).join("")}${users.length + cruises.length ? "" : "<li class='muted'>なし</li>"}</ul>
-    <div class="actions"><button id="pZoom">ここへ移動</button>${users.length + cruises.length ? "" : `<button id="pDel">この乗り場を削除</button>`}</div>`;
+    <ul class="ports">${users.map((u) => `<li><span>${esc(u.layer)} ${u.routeId} ${esc(u.businessName)} ${esc(u.routeName)}${u.alt ? `（条件付き：${esc(u.alt.note || "未記入")}）` : ""}</span><button data-act="route" data-layer="${esc(u.layer)}" data-route="${u.routeId}">開く</button></li>`).join("")}${cruises.map((c) => `<li><span>周遊船 ${esc(c.cruiseId)} ${esc(c.businessName)} ${esc(c.cruiseName)}</span><button data-act="cruise" data-cruise="${esc(c.cruiseId)}">開く</button></li>`).join("")}${users.length + cruises.length ? "" : "<li class='muted'>なし</li>"}</ul>
+    <div class="actions"><button id="pZoom">ここへ移動</button><button id="pNewCruise">この乗り場で新しい周遊船</button>${users.length + cruises.length ? "" : `<button id="pDel">この乗り場を削除</button>`}</div>`;
 }
 
 function bindPanel(item) {
@@ -136,7 +141,9 @@ function bindPanel(item) {
   if ($("rv")) $("rv").onclick = () => { const was = item.reviewed; setReviewed(item.key, !was); if (!was) selectNext(); };
   if ($("nx")) $("nx").onclick = selectNext;
   if ($("rvRoute")) $("rvRoute").onclick = () => { setDetail(C.routeKey(item.layer, item.routeId), "lastChecked", today()); selectNext(); };
+  if ($("rvCruise")) $("rvCruise").onclick = () => { setCruise(item.cruiseId, "lastChecked", today()); selectNext(); };
   bindDetailForm();
+  bindCruiseForm();
   const p = state.view?.kind === "port" && portById().get(state.view.portId);
   if (p) {
     $("pName").onchange = (e) => { p.name = e.target.value.trim() || p.name; markPortsDirty(); };
@@ -155,6 +162,7 @@ function bindPanel(item) {
     $("pGuide").onchange = (e) => { const v = e.target.value.trim(); if (v) p.guide = v; else delete p.guide; markPortsDirty(); };
     $("pInfo").onchange = (e) => { const v = e.target.value.trim(); if (v) p.info = v; else delete p.info; markPortsDirty(); };
     $("pZoom").onclick = () => map.flyTo({ center: p.coord, zoom: 17, duration: 600 });
+    $("pNewCruise").onclick = () => newCruise(p.portId);
     if ($("pDel")) $("pDel").onclick = () => {
       if (!confirm(`${p.portId} ${p.name} を削除します。ID は再利用されません。よろしいですか？`)) return;
       state.ports = state.ports.filter((x) => x !== p);
@@ -200,14 +208,22 @@ function panelAction(ds) {
       break;
     case "fixBbox": setDetail(key, "bbox", C.computeBbox(routeFeatures(route.layer, route.routeId))); break;
     case "route": selectRoute(ds.layer, ds.route); break;
+    case "cruise": if (openView({ kind: "cruise", cruiseId: ds.cruise })) fitView(state.view); break;
   }
 }
 
-/** @param {false | "main" | "alt"} mode */
+const ADD_MODE_HINTS = {
+  main: "追加する乗り場をクリック（Esc で終了）",
+  alt: "条件付きで追加する乗り場をクリック（Esc で終了）",
+  cruisePort: "周遊船の乗り場にする港をクリック（Esc で終了）",
+  newCruise: "新しい周遊船の乗り場にする港をクリック（Esc で終了）",
+};
+
+/** @param {false | "main" | "alt" | "cruisePort" | "newCruise"} mode */
 function toggleAddMode(mode, silent) {
   state.addMode = mode;
   $("mapHint").style.display = mode ? "block" : "none";
-  $("mapHint").textContent = mode === "alt" ? "条件付きで追加する乗り場をクリック（Esc で終了）" : "追加する乗り場をクリック（Esc で終了）";
+  $("mapHint").textContent = ADD_MODE_HINTS[mode] ?? "";
   if (!silent) renderPanel();
 }
 

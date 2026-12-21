@@ -34,6 +34,7 @@ async function load(root) {
   state.details = new Map();
   state.cruises = new Map();
   state.cruiseDirty.clear();
+  state.newCruises.clear();
   for (const layer of LAYERS) {
     const parsed = C.parseLayerText(await readText(geojsonDir, `${layer}.geojson`));
     state.layers.push({ layer, ...parsed, dirty: false });
@@ -76,8 +77,17 @@ async function load(root) {
 }
 
 
+/** 周遊船と乗り場から作り直した geojson/seaRoute_cruise.geojson の本文。読み込んだとき（前に書いたとき）と同じなら null */
+function cruiseGeojsonToWrite() {
+  if (!state.root) return null;
+  const byId = portById();
+  const { text } = CruiseCore.buildCruiseGeojson(state.cruises, (id) => byId.get(id)?.coord);
+  return CruiseCore.sameText(text, state.cruiseGeojsonText) ? null : text;
+}
+
 function dirtyCount() {
-  return state.dirtyDetails.size + state.layers.filter((l) => l.dirty).length + (state.portsDirty ? 1 : 0) + (state.reviewDirty ? 1 : 0) + (state.retiredDirty ? 1 : 0) + (state.placesDirty ? 1 : 0);
+  return state.dirtyDetails.size + state.layers.filter((l) => l.dirty).length + (state.portsDirty ? 1 : 0) + (state.reviewDirty ? 1 : 0) + (state.retiredDirty ? 1 : 0) + (state.placesDirty ? 1 : 0)
+    + state.cruiseDirty.size + (cruiseGeojsonToWrite() === null ? 0 : 1);
 }
 
 async function save() {
@@ -95,8 +105,13 @@ async function save() {
       const [layer, routeId] = key.split("/");
       writes.push([await detailsDir.getDirectoryHandle(layer), `${routeId}.json`, `${JSON.stringify(state.details.get(key), null, 2)}\n`]);
     }
+    const cruiseDir = await detailsDir.getDirectoryHandle("seaRoute_cruise");
+    for (const cruiseId of state.cruiseDirty) writes.push([cruiseDir, `${cruiseId}.json`, `${JSON.stringify(state.cruises.get(cruiseId), null, 2)}\n`]);
     const geojsonDir = await state.root.getDirectoryHandle("geojson");
     for (const l of state.layers.filter((x) => x.dirty)) writes.push([geojsonDir, `${l.layer}.geojson`, l.lines.join(l.eol)]);
+    // 周遊船の点は、周遊船か乗り場の位置が変わって中身が変わるときだけ作り直す（build-cruise-geojson.mjs と同じ LF の本文）
+    const cruiseText = cruiseGeojsonToWrite();
+    if (cruiseText !== null) writes.push([geojsonDir, "seaRoute_cruise.geojson", cruiseText]);
     const changed = [];
     for (const [dir, name] of writes) if (await changedOutside(dir, name)) changed.push(fileKey(dir, name));
     if (changed.length && !confirm(`読み込んだあとに、ほかで変更されたファイルがあります：\n${changed.join("\n")}\n\n上書きするとその変更は消えます。上書きしますか？\n（キャンセルして「再読み込み」すると最新を読めますが、このツールの未保存の変更は消えます）`)) {
@@ -111,8 +126,11 @@ async function save() {
     state.reviewDirty = false;
     state.retiredDirty = false;
     state.placesDirty = false;
+    state.cruiseDirty.clear();
+    if (cruiseText !== null) state.cruiseGeojsonText = cruiseText;
     updateSaveButton();
-    status(`${n} ファイルを保存しました`);
+    const problems = cruiseProblemCount();
+    status(`${n} ファイルを保存しました${problems ? `（周遊船の問題 ${problems} 件。周遊船タブの「問題あり」で確認）` : ""}`);
   } catch (e) {
     console.error(e);
     alert(`保存に失敗：${e.message}`);

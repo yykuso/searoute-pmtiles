@@ -94,23 +94,71 @@
     return value === undefined || value === null || value === "" || (Array.isArray(value) && value.length === 0);
   }
 
-  /** 項目を差し込んだ新しい details を返す。既存キーの位置は動かさず、新しいキーだけ KEY_ORDER の位置に入れる。空ならキーを消す */
-  function setCruiseField(detail, key, value) {
-    const entries = Object.entries(detail);
+  /** 項目を差し込んだ新しいオブジェクトを返す。既存キーの位置は動かさず、新しいキーだけ order の位置に入れる。空ならキーを消す */
+  function setOrderedField(obj, key, value, order) {
+    const entries = Object.entries(obj);
     const index = entries.findIndex(([k]) => k === key);
     if (isEmpty(value)) return Object.fromEntries(entries.filter(([k]) => k !== key));
     if (index >= 0) {
       entries[index] = [key, value];
       return Object.fromEntries(entries);
     }
-    const rank = KEY_ORDER.indexOf(key);
+    const rank = order.indexOf(key);
     let at = entries.length;
     if (rank >= 0) {
-      const next = entries.findIndex(([k]) => KEY_ORDER.indexOf(k) > rank);
+      const next = entries.findIndex(([k]) => order.indexOf(k) > rank);
       if (next >= 0) at = next;
     }
     entries.splice(at, 0, [key, value]);
     return Object.fromEntries(entries);
+  }
+
+  /** details の項目（KEY_ORDER の順） */
+  function setCruiseField(detail, key, value) {
+    return setOrderedField(detail, key, value, KEY_ORDER);
+  }
+
+  /** コース 1 件の項目（COURSE_KEYS の順） */
+  function setCourseField(course, key, value) {
+    return setOrderedField(course, key, value, COURSE_KEYS);
+  }
+
+  /** 見どころの textarea（1 行 1 つ）を配列にする */
+  function spotsFromText(text) {
+    return String(text ?? "").split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
+  }
+
+  function daysSince(date, today) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? "")) return null;
+    return Math.round((Date.parse(today) - Date.parse(date)) / 86400000);
+  }
+
+  /**
+   * 周遊船タブの一覧の項目。確認日の古い順（なしが先頭）、同じなら cruiseId 順。
+   * reviewed は「廃止」か「確認日が staleDays 日以内」（航路と同じ判定）
+   */
+  function cruiseItems({ cruises, portIds, today, staleDays = 180 }) {
+    const items = [];
+    for (const [cruiseId, d] of cruises) {
+      const closed = d.status === "closed";
+      const problems = validateCruise(cruiseId, d, portIds);
+      const age = daysSince(d.lastChecked, today);
+      const head = closed ? [`廃止 ${d.closedDate ?? ""}`.trim()] : d.lastChecked ? [`確認日 ${d.lastChecked}（${age} 日前）`] : [];
+      items.push({
+        key: `cruise:${cruiseId}`,
+        type: "cruise",
+        cruiseId,
+        portId: d.portId,
+        name: `${d.businessName ?? ""} ${d.cruiseName ?? ""}`.trim(),
+        lastChecked: d.lastChecked ?? null,
+        problems,
+        reasons: [...head, ...problems],
+        reviewed: closed || (age !== null && age <= staleDays),
+        memo: typeof d.memo === "string" && d.memo.trim() !== "",
+      });
+    }
+    items.sort((a, b) => (a.lastChecked ?? "").localeCompare(b.lastChecked ?? "") || a.cruiseId.localeCompare(b.cruiseId));
+    return items;
   }
 
   /** 改行（CRLF / LF）の違いを無視して同じ文字列か */
@@ -118,5 +166,8 @@
     return String(a).replace(/\r\n/g, "\n") === String(b).replace(/\r\n/g, "\n");
   }
 
-  return { KEY_ORDER, COURSE_KEYS, WATER, validateCruise, cruiseFeature, toGeojsonText, buildCruiseGeojson, nextCruiseId, setCruiseField, sameText };
+  return {
+    KEY_ORDER, COURSE_KEYS, WATER, validateCruise, cruiseFeature, toGeojsonText, buildCruiseGeojson, nextCruiseId,
+    setCruiseField, setCourseField, spotsFromText, cruiseItems, sameText,
+  };
 });

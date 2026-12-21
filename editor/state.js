@@ -1,6 +1,6 @@
 const C = window.EditorCore;
 const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
-// 上の段は「航路」「港」。それぞれ最初は全件の一覧で、下の段で問題の種類に絞り込む
+// 上の段は「航路」「周遊船」「港」。それぞれ最初は全件の一覧で、下の段で問題の種類に絞り込む
 const MAIN_TABS = [
   { id: "routes", label: "航路", filters: [
     { id: "route", label: "すべて" },
@@ -10,6 +10,7 @@ const MAIN_TABS = [
     { id: "endpoint", label: "端点の照合" },
     { id: "single", label: "乗り場 1 件" },
   ] },
+  { id: "cruises", label: "周遊船", filters: [{ id: "cruiseAll", label: "すべて" }, { id: "cruiseStale", label: "確認日が古い" }, { id: "cruiseIssue", label: "問題あり" }, { id: "cruiseMemo", label: "メモあり" }] },
   { id: "ports", label: "港", filters: [
     { id: "portAll", label: "すべて" },
     { id: "draftName", label: "draft 名前" },
@@ -20,8 +21,9 @@ const MAIN_TABS = [
   ] },
 ];
 const ROUTE_TABS = MAIN_TABS[0].filters.map((f) => f.id);
+const CRUISE_TABS = MAIN_TABS[1].filters.map((f) => f.id);
 // 全件の一覧（確認済みでも隠さない。タブの数字は全件数）
-const LIST_TABS = ["route", "url", "portAll", "place"];
+const LIST_TABS = ["route", "url", "portAll", "place", "cruiseAll", "cruiseIssue", "cruiseMemo"];
 const today = () => new Date().toLocaleDateString("sv-SE"); // YYYY-MM-DD（ローカル時刻）
 
 const state = {
@@ -31,7 +33,9 @@ const state = {
   dirtyDetails: new Set(),
   cruises: new Map(),    // cruiseId -> 周遊船の detail（details/seaRoute_cruise/*.json）
   cruiseDirty: new Set(),
-  cruiseGeojsonText: "", // 読み込んだときの geojson/seaRoute_cruise.geojson
+  cruiseGeojsonText: "", // 読み込んだとき（保存後は書いたとき）の geojson/seaRoute_cruise.geojson
+  newCruises: new Set(), // 読み込んだあとに作った周遊船（間違えて作ったときだけ削除できる）
+  cruiseItems: [],       // 周遊船タブの一覧の項目（CruiseCore.cruiseItems）
   ports: [],
   portsDirty: false,
   review: { reviewed: {} },
@@ -50,7 +54,7 @@ const state = {
   // 編集欄に出している 1 件。{ kind: "route", layer, routeId, lineIndex } | { kind: "cruise", cruiseId } | { kind: "port", portId } | { kind: "place", placeId }
   view: null,
   prevView: null,        // 1 つ前に開いていたもの（「← … に戻る」で入れ替える）
-  addMode: false,
+  addMode: false,         // false | "main" | "alt"（航路に乗り場を追加）| "cruisePort"（周遊船の乗り場を選ぶ）| "newCruise"（乗り場を選んで周遊船を作る）
   edit: null,            // 形を編集中の線 { layer, lineIndex, routeId, multi, parts }
   bg: "photo",
 };
