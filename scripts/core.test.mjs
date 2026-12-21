@@ -280,3 +280,22 @@ test("computeIssues: extraUsed の乗り場は未使用に出さない", () => {
   assert.deepEqual(unused(), ["JP13062", "JP13063"]);
   assert.deepEqual(unused(new Set(["JP13062"])), ["JP13063"]);
 });
+
+test("setDetailField: description は shipName と bbox の間に入り、空配列の wikipedia は消える", () => {
+  const d = { businessName: "A", routeName: "B", portIds: [], url: "u", freq: 2, shipName: "s", bbox: [1,2,3,4], lastChecked: "2026-12-21" };
+  assert.deepEqual(Object.keys(C.setDetailField(d, "description", "紹介")), ["businessName","routeName","portIds","url","freq","shipName","description","bbox","lastChecked"]);
+  assert.equal("wikipedia" in C.setDetailField({ ...d, wikipedia: [{ title: "t", url: "u" }] }, "wikipedia", []), false);
+  // portIds だけは空配列でもキーを残す
+  assert.deepEqual(C.setDetailField(d, "portIds", []).portIds, []);
+});
+
+test("setDetailField: durationInfo と wikipedia は決まった位置に入る", () => {
+  const d = { shipName: "s", description: "x", bbox: [1,2,3,4] };
+  assert.deepEqual(Object.keys(C.setDetailField(d, "durationInfo", "30分")), ["shipName", "durationInfo", "description", "bbox"]);
+  assert.deepEqual(Object.keys(C.setDetailField(d, "wikipedia", [{ title: "t" }])), ["shipName", "description", "wikipedia", "bbox"]);
+});
+
+test("normalizeWikiList: 空の行を捨て、title・url の順にそろえる", () => {
+  assert.deepEqual(C.normalizeWikiList([{ title: " A ", url: "" }, { title: "", url: "" }, { url: "u", title: "B" }, {}]), [{ title: "A" }, { title: "B", url: "u" }]);
+  assert.deepEqual(C.normalizeWikiList([{ title: "", url: " " }]), []);
+});

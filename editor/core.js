@@ -292,7 +292,7 @@
   /** details の項目の並び（既存ファイルの並びに合わせる。新しい項目はこの順で差し込む） */
   const DETAIL_FIELD_ORDER = [
     "businessName", "routeName", "portIds", "altPorts", "url", "info", "note", "freq", "freqInfo",
-    "car", "bike", "bicycle", "shipName", "status", "closedDate", "bbox", "lastChecked",
+    "car", "bike", "bicycle", "shipName", "durationInfo", "description", "wikipedia", "status", "closedDate", "bbox", "lastChecked",
   ];
 
   const isEmptyValue = (v) => v === undefined || v === null || v === "";
@@ -324,7 +324,7 @@
   /** 項目を設定した新しい details を返す。空なら消す。既存の項目は位置を保ち、新しい項目は DETAIL_FIELD_ORDER の位置に入れる */
   function setDetailField(detail, key, value) {
     const src = detail ?? {};
-    if (isEmptyValue(value)) {
+    if (isEmptyValue(value) || (Array.isArray(value) && value.length === 0 && key !== "portIds")) {
       const { [key]: _drop, ...rest } = src;
       return rest;
     }
@@ -338,6 +338,22 @@
       out[k] = v;
     }
     if (!placed) out[key] = value;
+    return out;
+  }
+
+  /** Wikipedia の行の一覧を保存用にする。title も url も空の行は捨て、title・url の順にそろえる（ほかのキーはその後ろ） */
+  function normalizeWikiList(list) {
+    const out = [];
+    for (const w of list ?? []) {
+      const title = String(w?.title ?? "").trim();
+      const url = String(w?.url ?? "").trim();
+      if (!title && !url) continue;
+      const e = {};
+      if (title) e.title = title;
+      if (url) e.url = url;
+      for (const [k, v] of Object.entries(w)) if (k !== "title" && k !== "url") e[k] = v;
+      out.push(e);
+    }
     return out;
   }
 
@@ -581,6 +597,7 @@
     computePlaceIssues,
     DETAIL_FIELD_ORDER,
     setDetailField,
+    normalizeWikiList,
     computeBbox,
     daysSince,
     computeRouteItems,

@@ -76,6 +76,9 @@ function detailForm(key, d) {
     ${select("bike", "バイク", CARRY, "num")}
     ${select("bicycle", "自転車", CARRY, "num")}
     ${text("shipName", "船名", "複数はカンマ区切り")}
+    <div class="row"><label>乗船時間</label><textarea data-field="durationInfo" rows="3" placeholder="例：約25分">${esc(d.durationInfo ?? "")}</textarea></div>
+    <div class="row"><label>紹介文</label><textarea data-field="description" rows="6" placeholder="空行で段落を分ける">${esc(d.description ?? "")}</textarea></div>
+    <div class="row"><label>Wikipedia</label><div style="flex:1">${wikiFieldHtml("route", d.wikipedia)}</div></div>
     ${select("status", "廃止", [["", "運航中"], ["closed", "廃止"]])}
     ${d.status === "closed" || d.closedDate ? `<div class="row"><label>廃止日</label><input type="date" data-field="closedDate" value="${esc(d.closedDate ?? "")}"></div>` : ""}
     <div class="row"><label>確認日</label><input type="date" data-field="lastChecked" value="${esc(d.lastChecked ?? "")}"><button data-today="lastChecked">今日</button></div>
@@ -92,6 +95,7 @@ function bindDetailForm() {
     const field = el.dataset.field;
     setDetail(key, field, el.dataset.kind === "num" && v !== "" ? Number(v) : v, REDRAW_FIELDS.has(field));
   }));
+  bindWikiField("route", state.details.get(key).wikipedia, (list) => setDetail(key, "wikipedia", list, false));
   $("panel").querySelectorAll("button[data-today]").forEach((b) => (b.onclick = () => setDetail(key, b.dataset.today, today())));
 }
 

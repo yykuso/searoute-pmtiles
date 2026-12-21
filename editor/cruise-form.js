@@ -37,12 +37,6 @@ function cruiseSection() {
     `<div class="row"><label>${label}</label><input data-field="${field}" value="${esc(d[field] ?? "")}" placeholder="${esc(ph)}"></div>`;
   const port = d.portId ? portById().get(d.portId) : null;
   const picking = state.addMode === "cruisePort";
-  const wiki = (d.wikipedia ?? []).map((w, n) => `<li>
-      <input data-field="w:${n}:title" value="${esc(w.title ?? "")}" placeholder="記事名" style="flex:1">
-      <input data-field="w:${n}:url" value="${esc(w.url ?? "")}" placeholder="https://ja.wikipedia.org/wiki/…" style="flex:2">
-      <button data-cact="wikiMove" data-n="${n}" data-d="-1" ${n === 0 ? "disabled" : ""}>↑</button>
-      <button data-cact="wikiMove" data-n="${n}" data-d="1" ${n === d.wikipedia.length - 1 ? "disabled" : ""}>↓</button>
-      <button data-cact="wikiRm" data-n="${n}">削除</button></li>`).join("");
   return `${problems.length ? `<div style="color:#b45309;margin:4px 0">問題（保存はできます）：
       <ul style="margin:2px 0;padding-left:18px">${problems.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     <h2>詳細</h2>
@@ -62,8 +56,7 @@ function cruiseSection() {
     ${(d.courses ?? []).map((c, n) => courseBlock(c, n, d.courses.length)).join("")}
     <div class="actions"><button data-cact="courseAdd">コースを追加</button></div>
     <h2>Wikipedia</h2>
-    <ul class="ports">${wiki || "<li class='muted'>なし</li>"}</ul>
-    <div class="actions"><button data-cact="wikiAdd">記事を追加</button></div>
+    ${wikiFieldHtml("cruise", d.wikipedia)}
     <h2>状態</h2>
     <div class="row"><label>廃止</label><label style="width:auto"><input type="checkbox" id="cClosed" ${d.status === "closed" ? "checked" : ""}> 廃止（地図の点から外す。details は残す）</label></div>
     ${d.status === "closed" || d.closedDate ? `<div class="row"><label>廃止日</label><input type="date" data-field="closedDate" value="${esc(d.closedDate ?? "")}"></div>` : ""}
@@ -85,15 +78,6 @@ function courseBlock(c, n, count) {
     <div class="row"><label>見どころ</label><textarea data-field="c:${n}:spots" rows="2" placeholder="1 行に 1 つ">${esc((c.spots ?? []).join("\n"))}</textarea></div>
     ${field("season", "運航期間", "コースだけ違うとき")}
   </div>`;
-}
-
-/** Wikipedia の 1 件の key を v にする。title・url の順を保ち、空ならキーを消す */
-function wikiEntry(w, key, v) {
-  const next = { ...w, [key]: v };
-  const out = {};
-  for (const k of ["title", "url"]) if (next[k]) out[k] = next[k];
-  for (const [k, value] of Object.entries(w)) if (k !== "title" && k !== "url") out[k] = value;
-  return out;
 }
 
 /** 配列の n 番目を delta だけ動かした新しい配列 */
@@ -118,9 +102,6 @@ function bindCruiseForm() {
       const value = key === "spots" ? CruiseCore.spotsFromText(el.value) : v;
       const courses = get().courses.map((c, i) => (i === Number(n) ? CruiseCore.setCourseField(c, key, value) : c));
       setCruise(id, "courses", courses, false);
-    } else if (kind === "w") {
-      const list = get().wikipedia.map((w, i) => (i === Number(n) ? wikiEntry(w, key, v) : w));
-      setCruise(id, "wikipedia", list, false);
     } else if (field === "portId") {
       setCruisePort(id, v);
     } else {
@@ -138,6 +119,7 @@ function bindCruiseForm() {
     state.cruises.set(id, d);
     cruiseChanged(id);
   };
+  bindWikiField("cruise", get().wikipedia, (list) => setCruise(id, "wikipedia", list, false));
   $("panel").querySelectorAll("button[data-cact]").forEach((b) => (b.onclick = () => cruiseAction(id, b.dataset)));
 }
 
@@ -153,9 +135,6 @@ function cruiseAction(id, ds) {
       if (d.courses.length === 1 && !confirm("最後のコースです。消すと「courses が空」の問題になります。消しますか？")) return;
       setCruise(id, "courses", d.courses.filter((_, i) => i !== n));
       break;
-    case "wikiAdd": setCruise(id, "wikipedia", [...(d.wikipedia ?? []), {}]); break;
-    case "wikiMove": setCruise(id, "wikipedia", moved(d.wikipedia, n, Number(ds.d))); break;
-    case "wikiRm": setCruise(id, "wikipedia", d.wikipedia.filter((_, i) => i !== n)); break;
     case "delete": deleteCruise(id); break;
   }
 }

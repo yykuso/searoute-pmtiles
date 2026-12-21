@@ -6,8 +6,8 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "editor");
-const ORDER = ["core.js", "cruise-core.js", "state.js", "io.js", "map.js", "list.js", "panel.js", "route-form.js", "cruise-form.js", "place.js", "line-edit.js", "main.js"];
-// 後の Task で script を足すとき（wiki-field.js）は、この配列も直す
+const ORDER = ["core.js", "cruise-core.js", "state.js", "io.js", "map.js", "list.js", "panel.js", "wiki-field.js", "route-form.js", "cruise-form.js", "place.js", "line-edit.js", "main.js"];
+// script を足すときは、この配列も直す
 
 function localScripts() {
   const html = fs.readFileSync(path.join(dir, "index.html"), "utf8");
