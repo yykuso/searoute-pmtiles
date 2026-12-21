@@ -1,7 +1,12 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; color: #1f2937; }
-#app { display: grid; grid-template-columns: 400px 1fr; height: 100vh; }
-#side { display: flex; flex-direction: column; border-right: 1px solid #d1d5db; min-height: 0; }
+#app { display: grid; grid-template-columns: 400px 6px 1fr; height: 100vh; }
+#side { display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+/* 左の列の幅・一覧と編集欄の境目（ドラッグで変える） */
+.splitter { background: #d1d5db; flex: none; touch-action: none; }
+.splitter:hover, .splitter.dragging { background: #93c5fd; }
+#sideSplit { cursor: col-resize; }
+#listSplit { height: 6px; cursor: row-resize; }
 header { padding: 8px; border-bottom: 1px solid #e5e7eb; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 header h1 { font-size: 14px; margin: 0 8px 0 0; }
 button { font: inherit; padding: 3px 8px; border: 1px solid #9ca3af; background: #fff; border-radius: 4px; cursor: pointer; }
@@ -22,15 +27,20 @@ button:disabled { opacity: .5; cursor: default; }
 .filters2.show { display: flex; }
 .row a { white-space: nowrap; }
 .row input[type=date] { flex: none; }
-#list { overflow-y: auto; flex: 1 1 40%; min-height: 120px; }
+#list { overflow-y: auto; flex: 4 1 0; min-height: 60px; }
 .item { padding: 6px 8px; border-bottom: 1px solid #f3f4f6; cursor: pointer; }
 .item:hover { background: #f9fafb; }
-.item.selected { background: #dbeafe; }
+.item.selected { background: #dbeafe; box-shadow: inset 4px 0 0 var(--kind, #2563eb); }
 .item.reviewed { color: #9ca3af; }
 .item .t { font-weight: 600; }
 .item .r { font-size: 12px; color: #b45309; }
 .item.reviewed .r { color: #9ca3af; }
-#panel { flex: 1 1 60%; overflow-y: auto; border-top: 2px solid #d1d5db; padding: 8px; min-height: 0; }
+#panel { flex: 6 1 0; overflow-y: auto; padding: 8px; min-height: 60px; }
+/* 編集欄の先頭：種類の色帯（航路＝青・周遊船＝赤・乗り場＝緑・地名＝紫）と名前・戻る */
+.viewHead { margin-bottom: 6px; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
+.kindBar { color: #fff; font-weight: 700; padding: 3px 8px; border-radius: 3px; }
+.viewName { font-size: 14px; margin-top: 4px; }
+.viewHead #back { display: inline-block; margin-top: 4px; font-size: 12px; color: #2563eb; }
 #panel h2 { font-size: 13px; margin: 10px 0 4px; }
 #panel h2:first-child { margin-top: 0; }
 .row { display: flex; gap: 6px; align-items: center; margin: 3px 0; }
@@ -48,8 +58,9 @@ button:disabled { opacity: .5; cursor: default; }
 .lbl { background: rgba(255,255,255,.9); border: 1px solid #374151; border-radius: 3px; padding: 0 4px; font-size: 12px; white-space: nowrap; pointer-events: none; }
 .lbl.end { border-color: #ea580c; color: #9a3412; }
 .lbl.route { border-color: #2563eb; color: #1e3a8a; font-weight: 600; }
+.lbl.place { border-color: #7c3aed; color: #4c1d95; font-weight: 600; }
 .lbl.alt { border-color: #9333ea; color: #581c87; }
 .ports input.note { flex: 1; min-width: 0; font: inherit; padding: 1px 4px; }
 textarea { flex: 1; font: inherit; padding: 2px 4px; resize: vertical; }
-.drag { width: 18px; height: 18px; border-radius: 50%; background: #2563eb; border: 3px solid #fff; box-shadow: 0 0 0 2px #2563eb; cursor: move; }
+.drag { width: 18px; height: 18px; border-radius: 50%; background: #059669; border: 3px solid #fff; box-shadow: 0 0 0 2px #059669; cursor: move; }
 #status { padding: 4px 8px; font-size: 12px; color: #6b7280; border-top: 1px solid #e5e7eb; }

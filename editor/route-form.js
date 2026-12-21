@@ -83,8 +83,9 @@ function detailForm(key, d) {
 }
 
 function bindDetailForm() {
-  if (!state.route) return;
-  const key = C.routeKey(state.route.layer, state.route.routeId);
+  const route = routeView();
+  if (!route) return;
+  const key = C.routeKey(route.layer, route.routeId);
   if (!state.details.has(key)) return;
   $("panel").querySelectorAll("[data-field]").forEach((el) => (el.onchange = () => {
     const v = el.value.trim();

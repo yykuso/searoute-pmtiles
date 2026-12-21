@@ -22,10 +22,9 @@ function startLineEdit(layer, lineIndex) {
   const f = featureAt(layer, lineIndex);
   if (!f) return;
   toggleAddMode(false, true);
-  state.portId = null;
   state.edit = { layer, lineIndex, routeId: String(f.properties.routeId), multi: f.geometry.type === "MultiLineString" };
   loadEditParts();
-  state.route.lineIndex = lineIndex;
+  routeView().lineIndex = lineIndex;
   $("mapHint").style.display = "block";
   $("mapHint").textContent = "線の編集中：頂点をドラッグ／中点をドラッグで追加／右クリックで削除／Ctrl+Z で元に戻す／Esc で終了";
   renderPanel();
@@ -53,7 +52,8 @@ function lineEditHelp() {
 function drawEdit(parts) {
   if (!map.getSource("editVerts")) return;
   // 別の航路を選んだら編集をやめる
-  if (state.edit && (state.route?.layer !== state.edit.layer || String(state.route?.routeId) !== state.edit.routeId)) {
+  const route = routeView();
+  if (state.edit && (route?.layer !== state.edit.layer || String(route?.routeId) !== state.edit.routeId)) {
     state.edit = null;
     $("mapHint").style.display = "none";
   }
@@ -195,8 +195,10 @@ function createPortAt(coord) {
     portId = C.nextPortId([...state.ports.map((p) => p.portId), ...state.retired], region.trim());
   } catch (e) { alert(e.message); return; }
   state.ports.push({ portId, name: name.trim(), source: "own", coord: [round(coord[0]), round(coord[1])] });
-  state.portId = portId;
   status(`${portId} ${name} を追加しました`);
   markPortsDirty();
-  if (state.route && confirm(`表示中の航路（${state.route.routeId}）の portIds にも追加しますか？`)) addPortToRoute(portId);
+  const route = routeView();
+  if (route && confirm(`表示中の航路（${route.routeId}）の portIds にも追加しますか？`)) addPortToRoute(portId);
+  // 追加モード中は航路のまま。そうでなければ新しい乗り場を開く
+  if (!state.addMode) selectPort(portId);
 }

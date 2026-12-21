@@ -8,21 +8,15 @@ function placeLabel(placeId) {
 }
 
 function selectPlace(placeId) {
-  state.placeId = placeId;
-  state.portId = null;
-  state.route = null;
-  const coords = state.ports.filter((p) => p.placeId === placeId).map((p) => p.coord);
-  if (coords.length) fitTo(coords, 15);
-  renderPanel();
-  refreshMap();
+  const view = { kind: "place", placeId };
+  if (openView(view)) fitView(view);
 }
 
 function placeSection() {
-  const pl = placeById(state.placeId);
-  if (!pl) return `<p>地名がありません：${esc(state.placeId)}</p>`;
+  const pl = placeById(state.view.placeId);
+  if (!pl) return `<p>地名がありません：${esc(state.view.placeId)}</p>`;
   const ports = state.ports.filter((p) => p.placeId === pl.placeId);
-  return `<h2>地名 ${esc(pl.placeId)}</h2>
-    <div class="row"><label>名前</label><input id="plName" value="${esc(pl.name)}"></div>
+  return `<div class="row"><label>名前</label><input id="plName" value="${esc(pl.name)}"></div>
     <div class="row"><label>種別</label><select id="plKind"><option value="island" ${pl.kind === "island" ? "selected" : ""}>島</option><option value="town" ${pl.kind === "town" ? "selected" : ""}>まち</option></select></div>
     <div class="row"><label>地域</label><span>${esc(pl.region)}</span></div>
     <div class="row"><label>港一覧</label><label><input type="checkbox" id="plPage" ${pl.page ? "checked" : ""}> 載せる</label></div>
@@ -33,7 +27,7 @@ function placeSection() {
 }
 
 function bindPlaceSection() {
-  const pl = state.placeId && placeById(state.placeId);
+  const pl = state.view?.kind === "place" && placeById(state.view.placeId);
   if (!pl || !$("plName")) return;
   $("plName").onchange = (e) => { pl.name = e.target.value.trim() || pl.name; markPlacesDirty(); };
   $("plKind").onchange = (e) => { pl.kind = e.target.value; markPlacesDirty(); };
@@ -48,15 +42,16 @@ function bindPlaceSection() {
     if (!C.isValidPlaceId(next, pl.region)) { alert("小文字英数字とハイフンで、末尾を地域にしてください"); return; }
     if (placeById(next)) { alert("その ID は既にあります"); return; }
     for (const p of state.ports) if (p.placeId === pl.placeId) p.placeId = next;
+    if (state.selectedKey === `place:${pl.placeId}`) state.selectedKey = `place:${next}`;
     pl.placeId = next;
-    state.placeId = next;
+    state.view = { kind: "place", placeId: next };
     state.portsDirty = true;
     markPlacesDirty();
   };
   if ($("plDel")) $("plDel").onclick = () => {
     if (!confirm(`地名 ${pl.name}（${pl.placeId}）を削除しますか？`)) return;
     state.places = state.places.filter((x) => x !== pl);
-    state.placeId = null;
+    state.view = null; // 1 つ前（prevView）はそのまま
     markPlacesDirty();
   };
 }
@@ -81,9 +76,7 @@ function createPlace(region, defaultName) {
 function markPlacesDirty() { state.placesDirty = true; recompute(); }
 
 function selectPort(portId) {
-  state.portId = portId;
-  renderPanel();
-  refreshMap();
+  return openView({ kind: "port", portId });
 }
 
 function flipLine(layer, lineIndex) {

@@ -36,3 +36,4 @@ renderTabs();
 $("layerFilter").innerHTML += LAYERS.map((l) => `<option>${l}</option>`).join("");
 $("layerFilter").onchange = renderList;
 $("stale").onchange = () => { if (state.root) recompute(); };
+initSplitters();

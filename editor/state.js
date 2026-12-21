@@ -40,7 +40,6 @@ const state = {
   retiredDirty: false,
   places: [],            // 地名マスター { placeId, name, kind, region }
   placesDirty: false,
-  placeId: null,         // 選択中の地名
   issues: [],
   routeItems: [],
   closed: [],            // 廃止した航路の線（geojson/<layer>_closed.geojson。表示だけ）
@@ -48,8 +47,9 @@ const state = {
   main: "routes",
   tab: "route",
   selectedKey: null,
-  route: null,           // { layer, routeId, lineIndex? }
-  portId: null,
+  // 編集欄に出している 1 件。{ kind: "route", layer, routeId, lineIndex } | { kind: "cruise", cruiseId } | { kind: "port", portId } | { kind: "place", placeId }
+  view: null,
+  prevView: null,        // 1 つ前に開いていたもの（「← … に戻る」で入れ替える）
   addMode: false,
   edit: null,            // 形を編集中の線 { layer, lineIndex, routeId, multi, parts }
   bg: "photo",
@@ -58,3 +58,34 @@ const state = {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const portById = () => new Map(state.ports.map((p) => [p.portId, p]));
+
+// ---------------- 編集欄に出すもの（view） ----------------
+
+const KIND_COLORS = { route: "#2563eb", cruise: "#dc2626", port: "#059669", place: "#7c3aed" };
+const KIND_NAMES = { route: "航路", cruise: "周遊船", port: "乗り場", place: "地名" };
+const routeView = () => (state.view?.kind === "route" ? state.view : null);
+
+/** 同じものを指しているか（航路の線の選択 lineIndex は見ない） */
+function sameView(a, b) {
+  if (!a || !b) return !a && !b;
+  if (a.kind !== b.kind) return false;
+  if (a.kind === "route") return a.layer === b.layer && String(a.routeId) === String(b.routeId);
+  if (a.kind === "cruise") return a.cruiseId === b.cruiseId;
+  if (a.kind === "port") return a.portId === b.portId;
+  return a.placeId === b.placeId;
+}
+
+/** 戻るの文言用：航路「大阪～新門司」／周遊船「…」／乗り場「JP27019 大阪南港」／地名「横浜」 */
+function viewLabel(view) {
+  if (!view) return "";
+  if (view.kind === "route") {
+    const d = state.details.get(C.routeKey(view.layer, view.routeId));
+    return `航路「${d?.routeName || `${view.layer} / ${view.routeId}`}」`;
+  }
+  if (view.kind === "cruise") return `周遊船「${state.cruises.get(view.cruiseId)?.cruiseName || view.cruiseId}」`;
+  if (view.kind === "port") {
+    const p = state.ports.find((x) => x.portId === view.portId);
+    return `乗り場「${p ? `${p.portId} ${p.name}` : view.portId}」`;
+  }
+  return `地名「${state.places.find((pl) => pl.placeId === view.placeId)?.name || view.placeId}」`;
+}

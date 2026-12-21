@@ -55,3 +55,30 @@ test("editor/ に旧名 PortReviewCore が残っていない", () => {
     assert.ok(!fs.readFileSync(path.join(dir, name), "utf8").includes("PortReviewCore"), name);
   }
 });
+
+test("state.js: sameView と viewLabel（編集欄の切り替え・戻るの文言）", () => {
+  const sandbox = { document: { getElementById: () => null } };
+  sandbox.window = sandbox;
+  sandbox.self = sandbox;
+  const ctx = vm.createContext(sandbox);
+  for (const name of ["core.js", "state.js"]) {
+    const file = path.join(dir, name);
+    new vm.Script(fs.readFileSync(file, "utf8"), { filename: file }).runInContext(ctx);
+  }
+  const run = (code) => vm.runInContext(code, ctx);
+  run(`state.details.set("seaRoute/10", { businessName: "名門大洋フェリー", routeName: "大阪～新門司" });
+    state.cruises.set("CRJP13001", { cruiseName: "東京湾クルーズ" });
+    state.ports = [{ portId: "JP27019", name: "大阪南港" }];
+    state.places = [{ placeId: "yokohama-kanagawa", name: "横浜" }];`);
+  assert.equal(run(`viewLabel({ kind: "route", layer: "seaRoute", routeId: "10", lineIndex: 3 })`), "航路「大阪～新門司」");
+  assert.equal(run(`viewLabel({ kind: "route", layer: "seaRoute", routeId: "99" })`), "航路「seaRoute / 99」");
+  assert.equal(run(`viewLabel({ kind: "cruise", cruiseId: "CRJP13001" })`), "周遊船「東京湾クルーズ」");
+  assert.equal(run(`viewLabel({ kind: "port", portId: "JP27019" })`), "乗り場「JP27019 大阪南港」");
+  assert.equal(run(`viewLabel({ kind: "place", placeId: "yokohama-kanagawa" })`), "地名「横浜」");
+  // 線の選択（lineIndex）が違っても同じ航路。routeId は文字列と数値を区別しない
+  assert.equal(run(`sameView({ kind: "route", layer: "seaRoute", routeId: "10", lineIndex: 1 }, { kind: "route", layer: "seaRoute", routeId: 10, lineIndex: null })`), true);
+  assert.equal(run(`sameView({ kind: "route", layer: "seaRoute", routeId: "10" }, { kind: "route", layer: "seaRoute_KR", routeId: "10" })`), false);
+  assert.equal(run(`sameView({ kind: "port", portId: "JP27019" }, { kind: "place", placeId: "JP27019" })`), false);
+  assert.equal(run(`sameView(null, null)`), true);
+  assert.equal(run(`sameView(null, { kind: "port", portId: "JP27019" })`), false);
+});

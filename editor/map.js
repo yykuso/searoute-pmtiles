@@ -37,15 +37,15 @@ mapReady.then(() => {
   // 細い線はクリックしにくいので、見えない太い線でクリックを受ける
   map.addLayer({ id: "linesHit", type: "line", source: "lines", paint: { "line-color": "#000000", "line-opacity": 0, "line-width": 12 } });
   map.addLayer({ id: "closedLines", type: "line", source: "closedLines", paint: { "line-color": "#6b7280", "line-width": 4, "line-dasharray": [2, 1.5] } });
-  map.addLayer({ id: "routeLines", type: "line", source: "routeLines", paint: { "line-color": "#2563eb", "line-width": 4 } });
+  map.addLayer({ id: "routeLines", type: "line", source: "routeLines", paint: { "line-color": KIND_COLORS.route, "line-width": 4 } });
   map.addLayer({ id: "focusLine", type: "line", source: "focusLine", paint: { "line-color": "#f97316", "line-width": 5 } });
   map.addLayer({
     id: "ports", type: "circle", source: "ports",
     paint: {
-      "circle-radius": ["match", ["get", "inRoute"], ["main", "alt"], 7, 5],
+      "circle-radius": ["match", ["get", "inRoute"], ["main", "alt", "place"], 7, 5],
       "circle-color": ["match", ["get", "source"], "own", "#059669", "#f97316"],
-      "circle-stroke-color": ["match", ["get", "inRoute"], "main", "#2563eb", "alt", "#9333ea", "cruise", "#dc2626", "#ffffff"],
-      "circle-stroke-width": ["match", ["get", "inRoute"], ["main", "alt", "cruise"], 3, 1.5],
+      "circle-stroke-color": ["match", ["get", "inRoute"], "main", KIND_COLORS.route, "alt", "#9333ea", "place", KIND_COLORS.place, "cruise", KIND_COLORS.cruise, "#ffffff"],
+      "circle-stroke-width": ["match", ["get", "inRoute"], ["main", "alt", "place", "cruise"], 3, 1.5],
     },
   });
   map.on("mouseenter", "ports", (e) => {
@@ -76,9 +76,10 @@ mapReady.then(() => {
   map.on("mousemove", editMouseMove);
   map.on("mouseleave", "ports", () => { map.getCanvas().style.cursor = ""; hoverPopup.remove(); });
   map.on("click", "ports", (e) => {
-    if (state.edit) return;
+    // 線の編集中に頂点・中点を押したときは何もしない（それ以外は selectPort が案内を出して切り替えない）
+    if (state.edit && map.queryRenderedFeatures(e.point, { layers: ["editVerts", "editMids"] }).length) return;
     const portId = e.features[0].properties.portId;
-    if (state.addMode && state.route) addPortToRoute(portId);
+    if (state.addMode && routeView()) addPortToRoute(portId);
     else selectPort(portId);
   });
   map.on("contextmenu", (e) => {
@@ -90,7 +91,9 @@ mapReady.then(() => {
   map.on("mouseenter", "linesHit", () => { if (!state.addMode && !state.edit) map.getCanvas().style.cursor = "pointer"; });
   map.on("mouseleave", "linesHit", () => { if (!lineDrag) map.getCanvas().style.cursor = ""; });
   map.on("click", "linesHit", (e) => {
-    if (state.addMode || state.edit || map.queryRenderedFeatures(e.point, { layers: ["ports"] }).length) return;
+    if (map.queryRenderedFeatures(e.point, { layers: ["ports"] }).length) return;
+    if (state.edit && map.queryRenderedFeatures(e.point, { layers: ["editVerts", "editMids"] }).length) return;
+    if (editBusy()) return;
     const routes = [...new Map(e.features.map((f) => [`${f.properties.layer}/${f.properties.routeId}`, f.properties])).values()];
     if (routes.length === 1) { selectRoute(routes[0].layer, String(routes[0].routeId)); return; }
     const box = document.createElement("div");
@@ -129,12 +132,12 @@ function routeFeatures(layer, routeId) {
 
 function refreshMap() {
   if (!map.getSource("ports")) return;
-  const route = state.route;
+  const route = routeView();
   const routeDetail = route ? state.details.get(C.routeKey(route.layer, route.routeId)) : null;
-  // 地名を選んでいるときは、その地名の乗り場を強調する
-  const routeIds = new Set(
-    routeDetail?.portIds ?? (state.placeId ? state.ports.filter((p) => p.placeId === state.placeId).map((p) => p.portId) : []),
-  );
+  const routeIds = new Set(routeDetail?.portIds ?? []);
+  // 地名を開いているときは、その地名の乗り場を強調する
+  const placeId = state.view?.kind === "place" ? state.view.placeId : null;
+  const placeIds = new Set(placeId ? state.ports.filter((p) => p.placeId === placeId).map((p) => p.portId) : []);
   const altIds = new Set((routeDetail?.altPorts ?? []).map((a) => a.portId));
   const cruiseIds = new Set([...state.cruises.values()].map((c) => c.portId));
   map.getSource("lines").setData({ type: "FeatureCollection", features: state.layers.flatMap((l) => l.features.map((f) => ({ ...stripFeature(f), properties: { routeId: f.properties.routeId, layer: l.layer } }))) });
@@ -142,7 +145,7 @@ function refreshMap() {
     type: "FeatureCollection",
     features: state.ports.map((p) => ({
       type: "Feature",
-      properties: { portId: p.portId, name: p.name, source: p.source, inRoute: routeIds.has(p.portId) ? "main" : altIds.has(p.portId) ? "alt" : cruiseIds.has(p.portId) ? "cruise" : "" },
+      properties: { portId: p.portId, name: p.name, source: p.source, inRoute: routeIds.has(p.portId) ? "main" : altIds.has(p.portId) ? "alt" : placeIds.has(p.portId) ? "place" : cruiseIds.has(p.portId) ? "cruise" : "" },
       geometry: { type: "Point", coordinates: p.coord },
     })),
   });
@@ -159,6 +162,10 @@ function refreshMap() {
     const p = byId.get(id);
     if (p) addLabel(p.coord, p.name, "route", [0, -14]);
   }
+  for (const id of placeIds) {
+    const p = byId.get(id);
+    if (p) addLabel(p.coord, p.name, "place", [0, -14]);
+  }
   for (const a of routeDetail?.altPorts ?? []) {
     const p = byId.get(a.portId);
     if (p) addLabel(p.coord, `${p.name}（${a.note || "条件付き"}）`, "alt", [0, -14]);
@@ -173,7 +180,7 @@ function refreshMap() {
   drawEdit();
 
   if (dragMarker) { dragMarker.remove(); dragMarker = null; }
-  const sel = state.portId && byId.get(state.portId);
+  const sel = state.view?.kind === "port" && byId.get(state.view.portId);
   if (sel) {
     const el = document.createElement("div");
     el.className = "drag";

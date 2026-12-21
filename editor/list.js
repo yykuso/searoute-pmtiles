@@ -135,6 +135,7 @@ function renderList() {
   for (const i of items.slice(0, 2000)) {
     const div = document.createElement("div");
     div.className = `item${i.key === state.selectedKey ? " selected" : ""}${i.reviewed ? " reviewed" : ""}`;
+    if (i.key === state.selectedKey) div.style.setProperty("--kind", KIND_COLORS[viewOfItem(i).kind]);
     div.innerHTML = `<div class="t">${esc(itemTitle(i))}</div><div class="r">${esc(i.reasons.join(" / "))}</div>`;
     div.onclick = () => selectItem(i);
     frag.appendChild(div);
@@ -150,43 +151,83 @@ function renderList() {
   if (items.length > 2000) list.insertAdjacentHTML("beforeend", `<p class="muted" style="padding:8px">ほか ${items.length - 2000} 件（絞り込んでください）</p>`);
 }
 
-function selectItem(i) {
-  state.selectedKey = i.key;
-  toggleAddMode(false, true);
-  state.placeId = null;
-  if (i.type === "place" || i.type === "emptyplace" || i.type === "badplace") {
-    selectPlace(i.placeId);
-    renderList();
-    return;
+/** 線の形の編集中・追加モード中は true（ステータスに案内を出す） */
+function editBusy() {
+  if (!state.edit && !state.addMode) return false;
+  status("編集中です（Esc で抜けてから選んでください）");
+  return true;
+}
+
+/**
+ * 編集欄に出すものを切り替える。編集中は切り替えずに false。
+ * keepPrev = false のときは、1 つ前（prevView）を書き換えない（削除したあとなど）。
+ * key を渡すと一覧のその行を選択にする。渡さなければ、表示中の一覧で同じものを指す行を選ぶ
+ */
+function openView(view, { keepPrev = true, key } = {}) {
+  if (editBusy()) return false;
+  const cur = state.view;
+  if (keepPrev && cur && !sameView(cur, view)) state.prevView = cur;
+  if (sameView(state.prevView, view)) state.prevView = null;
+  state.view = view;
+  if (key !== undefined) state.selectedKey = key;
+  else {
+    const sel = currentItem();
+    if (!view) state.selectedKey = null;
+    else if (!sel || !sameView(viewOfItem(sel), view)) state.selectedKey = visibleItems().find((i) => sameView(viewOfItem(i), view))?.key ?? null;
   }
-  if (i.type === "route" || i.type === "routeissue" || i.type === "urlcheck") {
-    state.route = { layer: i.layer, routeId: i.routeId, lineIndex: null };
-    state.portId = null;
-    const rf = routeFeatures(i.layer, i.routeId);
-    const b = C.computeBbox(rf.length ? rf : closedFeatures(i.layer, i.routeId));
+  renderList();
+  renderPanel();
+  refreshMap();
+  return true;
+}
+
+/** 一覧の行が指すもの */
+function viewOfItem(i) {
+  if (i.type === "place" || i.type === "emptyplace" || i.type === "badplace") return { kind: "place", placeId: i.placeId };
+  if (i.layer && i.routeId != null) {
+    const lineIndex = i.type === "endpoint" ? routeFeatures(i.layer, i.routeId).find((f) => f.properties.lineId === i.lineId && endpointMatches(f, i))?.lineIndex ?? null : null;
+    return { kind: "route", layer: i.layer, routeId: String(i.routeId), lineIndex };
+  }
+  return { kind: "port", portId: i.portId };
+}
+
+/** 開いたものが見えるように地図を動かす */
+function fitView(view) {
+  if (view?.kind === "route") {
+    const rf = routeFeatures(view.layer, view.routeId);
+    if (view.lineIndex != null) {
+      const coords = [];
+      rf.filter((f) => f.lineIndex === view.lineIndex).forEach((f) => { const e = C.getEndpoints(f.geometry); if (e) coords.push(...e); });
+      fitTo(coords, 15);
+      return;
+    }
+    const b = C.computeBbox(rf.length ? rf : closedFeatures(view.layer, view.routeId));
     if (b) fitTo([[b[0], b[1]], [b[2], b[3]]], 14);
-  } else if (i.type === "endpoint" || i.type === "single") {
+  } else if (view?.kind === "port") {
+    const p = portById().get(view.portId);
+    if (p) map.flyTo({ center: p.coord, zoom: 16, duration: 600 });
+  } else if (view?.kind === "place") {
+    fitTo(state.ports.filter((p) => p.placeId === view.placeId).map((p) => p.coord), 15);
+  }
+}
+
+function selectItem(i) {
+  const view = viewOfItem(i);
+  // 港の一覧で乗り場を選んでも、航路は開かない（航路へは「使っている航路・周遊船」から移る）
+  if (!openView(view, { key: i.key })) return;
+  if (i.type === "endpoint" || i.type === "single") {
     const rf = routeFeatures(i.layer, i.routeId);
-    const lineIndex = i.type === "endpoint" ? rf.find((f) => f.properties.lineId === i.lineId && endpointMatches(f, i))?.lineIndex : null;
-    state.route = { layer: i.layer, routeId: i.routeId, lineIndex };
-    state.portId = null;
     const coords = [];
-    const target = lineIndex != null ? rf.filter((f) => f.lineIndex === lineIndex) : rf;
+    const target = view.lineIndex != null ? rf.filter((f) => f.lineIndex === view.lineIndex) : rf;
     target.forEach((f) => { const e = C.getEndpoints(f.geometry); if (e) coords.push(...e); });
     if (i.type === "endpoint") {
       const p = portById().get(i.assignedPortId);
       if (p) coords.push(p.coord);
     }
     fitTo(coords, 15);
-  } else {
-    state.portId = i.portId;
-    const users = routesUsing(i.portId);
-    state.route = users.length === 1 ? { ...users[0], lineIndex: null } : null;
+  } else if (view.kind === "port" && i.coord) {
     map.flyTo({ center: i.coord, zoom: 16, duration: 600 });
-  }
-  renderList();
-  renderPanel();
-  refreshMap();
+  } else fitView(view);
 }
 function endpointMatches(f, i) {
   const e = C.getEndpoints(f.geometry);
@@ -209,11 +250,8 @@ function portItems() {
 
 /** 航路を選んで、その航路へ移動する（地図の線のクリックなどから） */
 function selectRoute(layer, routeId) {
-  const item = state.routeItems.find((i) => i.layer === layer && i.routeId === String(routeId));
-  if (item) { selectItem(item); return; }
-  state.route = { layer, routeId: String(routeId), lineIndex: null };
-  state.portId = null;
-  renderPanel(); refreshMap();
+  const view = { kind: "route", layer, routeId: String(routeId), lineIndex: null };
+  if (openView(view)) fitView(view);
 }
 
 function routesUsing(portId) {
