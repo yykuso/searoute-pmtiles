@@ -61,6 +61,10 @@ function cruiseSection() {
     <div class="row"><label>廃止</label><label style="width:auto"><input type="checkbox" id="cClosed" ${d.status === "closed" ? "checked" : ""}> 廃止（地図の点から外す。details は残す）</label></div>
     ${d.status === "closed" || d.closedDate ? `<div class="row"><label>廃止日</label><input type="date" data-field="closedDate" value="${esc(d.closedDate ?? "")}"></div>` : ""}
     <div class="row"><label>確認日</label><input type="date" data-field="lastChecked" value="${esc(d.lastChecked ?? "")}"><button data-cact="today">今日</button></div>
+    <div class="row"><label>メモ</label><textarea data-field="memo" rows="3" placeholder="申し送り・確認の覚え書き">${esc(d.memo ?? "")}</textarea></div>
+    <div class="row"><label></label><span class="muted" style="font-size:11px">公開リポジトリに入るので、公開してよい内容だけ書く</span></div>
+    <div class="actions"><button data-cact="dupCruise">この周遊船を複製</button></div>
+    ${jsonEditHtml(`cruise:${cruiseId}`, d)}
     <div class="actions">${newCruiseButton()}${state.newCruises.has(cruiseId) ? `<button data-cact="delete">この周遊船を削除</button>` : ""}</div>`;
 }
 
@@ -119,6 +123,7 @@ function bindCruiseForm() {
     state.cruises.set(id, d);
     cruiseChanged(id);
   };
+  bindJsonEdit(`cruise:${id}`, get, (value) => { state.cruises.set(id, value); cruiseChanged(id); });
   bindWikiField("cruise", get().wikipedia, (list) => setCruise(id, "wikipedia", list, false));
   $("panel").querySelectorAll("button[data-cact]").forEach((b) => (b.onclick = () => cruiseAction(id, b.dataset)));
 }
@@ -135,6 +140,7 @@ function cruiseAction(id, ds) {
       if (d.courses.length === 1 && !confirm("最後のコースです。消すと「courses が空」の問題になります。消しますか？")) return;
       setCruise(id, "courses", d.courses.filter((_, i) => i !== n));
       break;
+    case "dupCruise": duplicateCruise(id); break;
     case "delete": deleteCruise(id); break;
   }
 }
@@ -176,6 +182,22 @@ function newCruise(portId) {
   openView({ kind: "cruise", cruiseId });
   recompute();
   status(`周遊船 ${cruiseId} を作りました（保存で details/seaRoute_cruise/${cruiseId}.json を書き出します）`);
+}
+
+/** 周遊船を複製して新しい ID にする（読み込み後に作った扱い） */
+function duplicateCruise(cruiseId) {
+  if (editBusy()) return;
+  const src = state.cruises.get(cruiseId);
+  if (!src) return;
+  if (!src.portId) { alert("乗り場（portId）が未設定なので、新しい ID を付けられません"); return; }
+  const newId = CruiseCore.nextCruiseId(state.cruises.keys(), src.portId);
+  state.cruises.set(newId, duplicateDetail(src, CruiseCore.setCruiseField));
+  state.newCruises.add(newId);
+  state.cruiseDirty.add(newId);
+  computeCruiseItems();
+  openView({ kind: "cruise", cruiseId: newId });
+  recompute();
+  status(`周遊船 ${newId} を作りました（${cruiseId} の複製。保存で details/seaRoute_cruise/${newId}.json を書き出します）`);
 }
 
 /** 読み込み後に作った周遊船だけ削除できる。保存済みならファイルも消す（既存の周遊船は廃止で扱う） */

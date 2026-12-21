@@ -197,6 +197,7 @@ function panelAction(ds) {
       else startLineEdit(route.layer, Number(ds.line));
       break;
     case "undoLine": undoLineEdit(); break;
+    case "dupRoute": duplicateRoute(route.layer, route.routeId); break;
     case "newDetail": newDetail(route.layer, route.routeId); break;
     case "syncToLines":
       for (const x of C.lineDiffs(routeFeatures(route.layer, route.routeId), d)) setLinesField(key, x.field, x.detail ?? "");

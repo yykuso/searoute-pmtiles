@@ -299,3 +299,18 @@ test("normalizeWikiList: 空の行を捨て、title・url の順にそろえる"
   assert.deepEqual(C.normalizeWikiList([{ title: " A ", url: "" }, { title: "", url: "" }, { url: "u", title: "B" }, {}]), [{ title: "A" }, { title: "B", url: "u" }]);
   assert.deepEqual(C.normalizeWikiList([{ title: "", url: " " }]), []);
 });
+
+test("parseDetailJson: 壊れた JSON とオブジェクト以外は ok: false", () => {
+  assert.equal(C.parseDetailJson("{").ok, false);
+  assert.equal(C.parseDetailJson("[1]").ok, false);
+  assert.equal(C.parseDetailJson("null").ok, false);
+  assert.equal(C.parseDetailJson("3").ok, false);
+  assert.deepEqual(C.parseDetailJson('{"a":1}'), { ok: true, value: { a: 1 } });
+});
+
+test("nextRouteId: 同じ接頭辞の最大 + 1。全レイヤーの ID を見る", () => {
+  assert.equal(C.nextRouteId(["131101", "131102", "131201"], "131101"), "131103");
+  assert.equal(C.nextRouteId(["JP000201"], "JP000201"), "JP000202");
+  assert.equal(C.nextRouteId(new Set(["10101"]), 10101), "10102");
+  assert.throws(() => C.nextRouteId(["10199"], "10101"));
+});

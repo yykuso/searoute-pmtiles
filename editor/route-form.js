@@ -82,7 +82,11 @@ function detailForm(key, d) {
     ${select("status", "廃止", [["", "運航中"], ["closed", "廃止"]])}
     ${d.status === "closed" || d.closedDate ? `<div class="row"><label>廃止日</label><input type="date" data-field="closedDate" value="${esc(d.closedDate ?? "")}"></div>` : ""}
     <div class="row"><label>確認日</label><input type="date" data-field="lastChecked" value="${esc(d.lastChecked ?? "")}"><button data-today="lastChecked">今日</button></div>
-    ${bboxBad ? `<div class="row"><label>bbox</label><span style="flex:1;color:#b45309">線の範囲と合いません</span><button data-act="fixBbox">線から作り直す</button></div>` : ""}`;
+    ${bboxBad ? `<div class="row"><label>bbox</label><span style="flex:1;color:#b45309">線の範囲と合いません</span><button data-act="fixBbox">線から作り直す</button></div>` : ""}
+    <div class="row"><label>メモ</label><textarea data-field="memo" rows="3" placeholder="申し送り・確認の覚え書き">${esc(d.memo ?? "")}</textarea></div>
+    <div class="row"><label></label><span class="muted" style="font-size:11px">公開リポジトリに入るので、公開してよい内容だけ書く</span></div>
+    <div class="actions"><button data-act="dupRoute">この航路を複製（線は複製しない）</button></div>
+    ${jsonEditHtml(`route:${key}`, d)}`;
 }
 
 function bindDetailForm() {
@@ -95,6 +99,7 @@ function bindDetailForm() {
     const field = el.dataset.field;
     setDetail(key, field, el.dataset.kind === "num" && v !== "" ? Number(v) : v, REDRAW_FIELDS.has(field));
   }));
+  bindJsonEdit(`route:${key}`, () => state.details.get(key), (value) => { state.details.set(key, value); markDetailDirty(key); });
   bindWikiField("route", state.details.get(key).wikipedia, (list) => setDetail(key, "wikipedia", list, false));
   $("panel").querySelectorAll("button[data-today]").forEach((b) => (b.onclick = () => setDetail(key, b.dataset.today, today())));
 }
@@ -112,4 +117,66 @@ function newDetail(layer, routeId) {
   });
   markDetailDirty(key);
   status(`details/${key}.json を作りました（保存で書き出します）`);
+}
+
+// ---------------- JSON で編集（航路・周遊船で共通） ----------------
+// state.jsonEdit = { id, text, error }。id は "route:layer/routeId" か "cruise:cruiseId"（別の項目を開くと表示されない）
+
+function jsonEditHtml(id, d) {
+  const je = state.jsonEdit;
+  if (!je || je.id !== id) return `<div class="actions"><button data-jedit="open">JSON で編集</button></div>`;
+  return `<h2>JSON で編集</h2>
+    <textarea id="jsonText" rows="14" spellcheck="false" style="width:100%;box-sizing:border-box;font-family:monospace;font-size:12px">${esc(je.text)}</textarea>
+    ${je.error ? `<div style="color:#dc2626;margin:4px 0">${esc(je.error)}</div>` : ""}
+    <div class="actions"><button data-jedit="apply">反映</button><button data-jedit="cancel">やめる</button></div>`;
+}
+
+/** 「JSON で編集」の動き。apply(value) は parseDetailJson が ok のときだけ呼ぶ（キーの順は書いたまま） */
+function bindJsonEdit(id, getDetail, apply) {
+  const panel = $("panel");
+  panel.querySelectorAll("button[data-jedit]").forEach((b) => (b.onclick = () => {
+    const act = b.dataset.jedit;
+    if (act === "open") {
+      state.jsonEdit = { id, text: JSON.stringify(getDetail(), null, 2), error: "" };
+      renderPanel();
+    } else if (act === "cancel") {
+      state.jsonEdit = null;
+      renderPanel();
+    } else if (act === "apply") {
+      const text = $("jsonText").value;
+      const r = C.parseDetailJson(text);
+      if (!r.ok) { state.jsonEdit = { id, text, error: r.error }; renderPanel(); return; }
+      state.jsonEdit = null;
+      apply(r.value);
+    }
+  }));
+  if ($("jsonText")) $("jsonText").oninput = (e) => { state.jsonEdit.text = e.target.value; };
+}
+
+/** 複製した details：確認日を今日にし、廃止の印は外す（既存キーの位置は保つ） */
+function duplicateDetail(d, setField) {
+  let copy = structuredClone(d);
+  copy = setField(copy, "lastChecked", today());
+  copy = setField(copy, "status", "");
+  copy = setField(copy, "closedDate", "");
+  return copy;
+}
+
+/** 航路の details だけを複製して新しい ID にする（線は複製しない） */
+function duplicateRoute(layer, routeId) {
+  if (editBusy()) return;
+  const src = state.details.get(C.routeKey(layer, routeId));
+  if (!src) return;
+  const ids = [];
+  for (const k of state.details.keys()) ids.push(k.split("/")[1]);
+  for (const l of state.layers) for (const f of l.features) ids.push(f.properties.routeId);
+  for (const f of state.closed ?? []) ids.push(f.properties.routeId);
+  let newId;
+  try { newId = C.nextRouteId(ids, routeId); } catch (e) { alert(e.message); return; }
+  const key = C.routeKey(layer, newId);
+  state.details.set(key, duplicateDetail(src, C.setDetailField));
+  state.dirtyDetails.add(key);
+  recompute();
+  selectRoute(layer, newId);
+  status(`details/${key}.json を作りました（${layer} / ${routeId} の複製。線はありません。保存で書き出します）`);
 }

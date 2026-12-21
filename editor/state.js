@@ -54,6 +54,7 @@ const state = {
   // 編集欄に出している 1 件。{ kind: "route", layer, routeId, lineIndex } | { kind: "cruise", cruiseId } | { kind: "port", portId } | { kind: "place", placeId }
   view: null,
   prevView: null,        // 1 つ前に開いていたもの（「← … に戻る」で入れ替える）
+  jsonEdit: null,         // 「JSON で編集」中の { id, text, error }
   addMode: false,         // false | "main" | "alt"（航路に乗り場を追加）| "cruisePort"（周遊船の乗り場を選ぶ）| "newCruise"（乗り場を選んで周遊船を作る）
   edit: null,            // 形を編集中の線 { layer, lineIndex, routeId, multi, parts }
   bg: "photo",

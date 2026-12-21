@@ -571,7 +571,34 @@
     );
   }
 
+  /** details の JSON テキストを読む。オブジェクト以外（配列・null・数値など）は受け付けない */
+  function parseDetailJson(text) {
+    let value;
+    try {
+      value = JSON.parse(text);
+    } catch (e) {
+      return { ok: false, error: `JSON として読めません：${e.message}` };
+    }
+    if (value === null || typeof value !== "object" || Array.isArray(value)) return { ok: false, error: "{ ... } の形（オブジェクト）で書いてください" };
+    return { ok: true, value };
+  }
+
+  /** 航路の複製用の次の ID。baseId の末尾 2 桁を除いた接頭辞が同じ ID の、末尾 2 桁の最大 + 1（文字列で返す） */
+  function nextRouteId(allRouteIds, baseId) {
+    const base = String(baseId);
+    const prefix = base.slice(0, -2);
+    let max = 0;
+    for (const raw of allRouteIds) {
+      const id = String(raw);
+      if (id.length === base.length && id.startsWith(prefix) && /^\d{2}$/.test(id.slice(-2))) max = Math.max(max, Number(id.slice(-2)));
+    }
+    if (max >= 99) throw new Error(`${prefix}xx の ID が 99 を超えます`);
+    return prefix + String(max + 1).padStart(2, "0");
+  }
+
   return {
+    parseDetailJson,
+    nextRouteId,
     distanceMeters,
     normalizeName,
     getEndpoints,
