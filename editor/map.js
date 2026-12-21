@@ -43,9 +43,9 @@ mapReady.then(() => {
     id: "ports", type: "circle", source: "ports",
     paint: {
       "circle-radius": ["match", ["get", "inRoute"], ["main", "alt"], 7, 5],
-      "circle-color": ["match", ["get", "source"], "own", "#059669", "#dc2626"],
-      "circle-stroke-color": ["match", ["get", "inRoute"], "main", "#2563eb", "alt", "#9333ea", "#ffffff"],
-      "circle-stroke-width": ["match", ["get", "inRoute"], ["main", "alt"], 3, 1.5],
+      "circle-color": ["match", ["get", "source"], "own", "#059669", "#f97316"],
+      "circle-stroke-color": ["match", ["get", "inRoute"], "main", "#2563eb", "alt", "#9333ea", "cruise", "#dc2626", "#ffffff"],
+      "circle-stroke-width": ["match", ["get", "inRoute"], ["main", "alt", "cruise"], 3, 1.5],
     },
   });
   map.on("mouseenter", "ports", (e) => {
@@ -136,12 +136,13 @@ function refreshMap() {
     routeDetail?.portIds ?? (state.placeId ? state.ports.filter((p) => p.placeId === state.placeId).map((p) => p.portId) : []),
   );
   const altIds = new Set((routeDetail?.altPorts ?? []).map((a) => a.portId));
+  const cruiseIds = new Set([...state.cruises.values()].map((c) => c.portId));
   map.getSource("lines").setData({ type: "FeatureCollection", features: state.layers.flatMap((l) => l.features.map((f) => ({ ...stripFeature(f), properties: { routeId: f.properties.routeId, layer: l.layer } }))) });
   map.getSource("ports").setData({
     type: "FeatureCollection",
     features: state.ports.map((p) => ({
       type: "Feature",
-      properties: { portId: p.portId, name: p.name, source: p.source, inRoute: routeIds.has(p.portId) ? "main" : altIds.has(p.portId) ? "alt" : "" },
+      properties: { portId: p.portId, name: p.name, source: p.source, inRoute: routeIds.has(p.portId) ? "main" : altIds.has(p.portId) ? "alt" : cruiseIds.has(p.portId) ? "cruise" : "" },
       geometry: { type: "Point", coordinates: p.coord },
     })),
   });

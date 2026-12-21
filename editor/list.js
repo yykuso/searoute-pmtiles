@@ -1,7 +1,8 @@
 // ---------------- 確認リスト ----------------
 
 function recompute() {
-  state.issues = C.computeIssues({ layers: state.layers, details: state.details, ports: state.ports, reviewed: state.review.reviewed });
+  state.issues = C.computeIssues({ layers: state.layers, details: state.details, ports: state.ports, reviewed: state.review.reviewed,
+    extraUsed: new Set([...state.cruises.values()].map((c) => c.portId).filter(Boolean)) });
   state.foreign = C.createForeignOnly({ details: state.details, ports: state.ports });
   state.routeItems = C.computeRouteItems({ layers: state.layers, details: state.details, urlReport: state.urlReport, today: today(), staleDays: Number($("stale").value) });
   renderTabs();
@@ -196,11 +197,13 @@ function endpointMatches(f, i) {
 function portItems() {
   const uses = new Map();
   for (const d of state.details.values()) for (const id of C.routePortIds(d)) uses.set(id, (uses.get(id) ?? 0) + 1);
+  const cruiseUses = new Map();
+  for (const c of state.cruises.values()) if (c.portId) cruiseUses.set(c.portId, (cruiseUses.get(c.portId) ?? 0) + 1);
   // 日本の乗り場を先に、ID 順
   const order = (p) => `${C.isJapanPortId(p.portId) ? 0 : 1}${p.portId}`;
   return [...state.ports].sort((a, b) => order(a).localeCompare(order(b))).map((p) => ({
     key: `port:${p.portId}`, type: "port", portId: p.portId, name: p.name, coord: p.coord,
-    reasons: [`${p.source}・${placeLabel(p.placeId)}・航路 ${uses.get(p.portId) ?? 0}`], reviewed: false,
+    reasons: [`${p.source}・${placeLabel(p.placeId)}・航路 ${uses.get(p.portId) ?? 0}・周遊船 ${cruiseUses.get(p.portId) ?? 0}`], reviewed: false,
   }));
 }
 
@@ -221,6 +224,15 @@ function routesUsing(portId) {
       const alt = (d.altPorts ?? []).find((a) => a.portId === portId);
       out.push({ layer, routeId, routeName: d.routeName, businessName: d.businessName, alt });
     }
+  }
+  return out;
+}
+
+/** 乗り場を使っている周遊船（廃止した closed も含める。乗り場を消すと details が壊れるため） */
+function cruisesUsing(portId) {
+  const out = [];
+  for (const [cruiseId, d] of state.cruises) {
+    if (d.portId === portId) out.push({ cruiseId, businessName: d.businessName, cruiseName: d.cruiseName });
   }
   return out;
 }

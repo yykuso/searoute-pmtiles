@@ -73,6 +73,7 @@ function portSection() {
   const p = portById().get(state.portId);
   if (!p) return "";
   const users = routesUsing(p.portId);
+  const cruises = cruisesUsing(p.portId);
   return `<h2>乗り場 ${esc(p.portId)}</h2>
     <div class="row"><label>名前</label><input id="pName" value="${esc(p.name)}"></div>
     <div class="row"><label>出典</label><select id="pSource">${["own", "draft"].map((s) => `<option ${s === p.source ? "selected" : ""}>${s}</option>`).join("")}</select></div>
@@ -83,9 +84,9 @@ function portSection() {
     <div class="row"><label>乗り場の案内</label><textarea id="pGuide" rows="2" placeholder="分かりにくい乗り場だけ。例：漁協の裏の岸壁。待合所はなし">${esc(p.guide ?? "")}</textarea></div>
     <div class="row"><label>補足</label><input id="pInfo" value="${esc(p.info ?? "")}" placeholder="同名の乗り場の区別など（内部用）"></div>
     <div class="muted">位置：${p.coord[1].toFixed(6)}, ${p.coord[0].toFixed(6)}（青い点をドラッグで移動すると own になります）</div>
-    <h2>使っている航路（${users.length}）</h2>
-    <ul class="ports">${users.map((u) => `<li><span>${esc(u.layer)} ${u.routeId} ${esc(u.businessName)} ${esc(u.routeName)}${u.alt ? `（条件付き：${esc(u.alt.note || "未記入")}）` : ""}</span><button data-act="route" data-layer="${esc(u.layer)}" data-route="${u.routeId}">開く</button></li>`).join("") || "<li class='muted'>なし</li>"}</ul>
-    <div class="actions"><button id="pZoom">ここへ移動</button>${users.length ? "" : `<button id="pDel">この乗り場を削除</button>`}</div>`;
+    <h2>使っている航路・周遊船（${users.length + cruises.length}）</h2>
+    <ul class="ports">${users.map((u) => `<li><span>${esc(u.layer)} ${u.routeId} ${esc(u.businessName)} ${esc(u.routeName)}${u.alt ? `（条件付き：${esc(u.alt.note || "未記入")}）` : ""}</span><button data-act="route" data-layer="${esc(u.layer)}" data-route="${u.routeId}">開く</button></li>`).join("")}${cruises.map((c) => `<li><span>周遊船 ${esc(c.cruiseId)} ${esc(c.businessName)} ${esc(c.cruiseName)}</span></li>`).join("")}${users.length + cruises.length ? "" : "<li class='muted'>なし</li>"}</ul>
+    <div class="actions"><button id="pZoom">ここへ移動</button>${users.length + cruises.length ? "" : `<button id="pDel">この乗り場を削除</button>`}</div>`;
 }
 
 function bindPanel(item) {

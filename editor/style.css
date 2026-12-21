@@ -40,7 +40,7 @@ button:disabled { opacity: .5; cursor: default; }
 .ports li span { flex: 1; }
 .ports { list-style: none; padding: 0; margin: 0; }
 .src { font-size: 11px; padding: 0 4px; border-radius: 3px; color: #fff; }
-.src-own { background: #059669; } .src-draft { background: #dc2626; }
+.src-own { background: #059669; } .src-draft { background: #f97316; }
 .muted { color: #6b7280; }
 .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 #map { position: relative; }

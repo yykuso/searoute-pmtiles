@@ -32,6 +32,8 @@ async function load(root) {
   state.layers = [];
   state.closed = [];
   state.details = new Map();
+  state.cruises = new Map();
+  state.cruiseDirty.clear();
   for (const layer of LAYERS) {
     const parsed = C.parseLayerText(await readText(geojsonDir, `${layer}.geojson`));
     state.layers.push({ layer, ...parsed, dirty: false });
@@ -48,6 +50,12 @@ async function load(root) {
       state.details.set(`${layer}/${name.slice(0, -5)}`, JSON.parse(await file.text()));
     }
   }
+  const cruiseDir = await detailsDir.getDirectoryHandle("seaRoute_cruise");
+  for await (const [name, handle] of cruiseDir.entries()) {
+    if (handle.kind !== "file" || !name.endsWith(".json")) continue;
+    state.cruises.set(name.slice(0, -5), JSON.parse(await readText(cruiseDir, name)));
+  }
+  state.cruiseGeojsonText = await readText(geojsonDir, "seaRoute_cruise.geojson");
   state.ports = C.parsePorts(JSON.parse(await readText(portsDir, "ports.geojson")));
   try { state.review = JSON.parse(await readText(portsDir, "review-state.json")); } catch { state.review = { reviewed: {} }; }
   try { state.retired = JSON.parse(await readText(portsDir, "retired.json")); } catch { state.retired = []; }
@@ -64,7 +72,7 @@ async function load(root) {
   await mapReady;
   recompute();
   $("reload").disabled = false;
-  status(`乗り場 ${state.ports.length} 件・航路 ${state.details.size} 件を読み込みました（${new Date().toLocaleTimeString("ja-JP")}）`);
+  status(`乗り場 ${state.ports.length} 件・航路 ${state.details.size} 件・周遊船 ${state.cruises.size} 件を読み込みました（${new Date().toLocaleTimeString("ja-JP")}）`);
 }
 
 

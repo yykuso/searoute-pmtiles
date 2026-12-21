@@ -439,10 +439,10 @@
    * @param {{ layers: {layer, features}[], details: Map<string, object>, ports: object[], reviewed: object }} data
    * @returns 確認項目の配列（type: endpoint | draft | unused | single）
    */
-  function computeIssues({ layers, details, ports, reviewed = {} }) {
+  function computeIssues({ layers, details, ports, reviewed = {}, extraUsed = new Set() }) {
     const portById = new Map(ports.map((p) => [p.portId, p]));
     const issues = [];
-    const used = new Set();
+    const used = new Set(extraUsed); // 周遊船の乗り場など、航路以外から使われているもの
     const endpointNamesNear = new Map(); // draft portId -> Set(name)
 
     for (const { layer, features } of layers) {

@@ -269,3 +269,14 @@ test("nearestPoint: 最大距離以内でいちばん近い点の番号。なけ
   assert.equal(C.nearestPoint(pts, [50, 50], 5), -1);
   assert.equal(C.nearestPoint([], [0, 0], 5), -1);
 });
+
+test("computeIssues: extraUsed の乗り場は未使用に出さない", () => {
+  const ports = [
+    { portId: "JP13062", name: "周遊船の乗り場", source: "own", coord: [139.0, 35.0] },
+    { portId: "JP13063", name: "どこも使わない", source: "own", coord: [139.5, 35.0] },
+  ];
+  const unused = (extra) => C.computeIssues({ layers: [], details: new Map(), ports, extraUsed: extra })
+    .filter((i) => i.type === "unused").map((i) => i.portId);
+  assert.deepEqual(unused(), ["JP13062", "JP13063"]);
+  assert.deepEqual(unused(new Set(["JP13062"])), ["JP13063"]);
+});

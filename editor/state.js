@@ -29,6 +29,9 @@ const state = {
   layers: [],            // { layer, eol, lines, features, dirty }
   details: new Map(),    // "layer/routeId" -> detail
   dirtyDetails: new Set(),
+  cruises: new Map(),    // cruiseId -> 周遊船の detail（details/seaRoute_cruise/*.json）
+  cruiseDirty: new Set(),
+  cruiseGeojsonText: "", // 読み込んだときの geojson/seaRoute_cruise.geojson
   ports: [],
   portsDirty: false,
   review: { reviewed: {} },
