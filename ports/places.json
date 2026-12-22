@@ -833,6 +833,12 @@
     "region": "46"
   },
   {
+    "placeId": "ichinoseki-iwate",
+    "name": "一関",
+    "kind": "town",
+    "region": "03"
+  },
+  {
     "placeId": "iejima-okinawa",
     "name": "伊江島",
     "kind": "island",
