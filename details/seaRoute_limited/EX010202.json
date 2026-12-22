@@ -6,7 +6,9 @@
     "JP27032"
   ],
   "url": "https://mahoroba2025.book.ntmg.com/",
-  "info": "万博航路, 火・金・土曜日運航",
+  "info": "万博航路, 火・金・土曜日運航, 2025年10月13日で運航終了",
+  "status": "closed",
+  "closedDate": "2025-10-13",
   "freq": 2,
   "freqInfo": "1日4往復",
   "shipName": "まほろば",
