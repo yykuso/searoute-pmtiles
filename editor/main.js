@@ -25,7 +25,7 @@ $("reload").onclick = async () => {
     await reloadRules();
     if (!(await load(state.root))) return;
     const after = problemCounts();
-    status(`読み直しました（${new Date().toLocaleTimeString("ja-JP")}）。${PROBLEM_TABS.map(([, label], i) => `${label} ${before[i] === after[i] ? "" : `${before[i]} → `}${after[i]} 件`).join("・")}`);
+    status(`読み直しました（${new Date().toLocaleTimeString("ja-JP")}）。問題：${PROBLEM_TABS.map(([, label], i) => `${label} ${before[i] === after[i] ? "" : `${before[i]} → `}${after[i]} 件`).join("・")}`);
   } catch (e) { console.error(e); alert(`読み込みに失敗：${e.message}`); }
 };
 $("save").onclick = save;
@@ -43,5 +43,6 @@ $("showForeign").onchange = () => { renderTabs(); renderList(); };
 renderTabs();
 $("layerFilter").innerHTML += LAYERS.map((l) => `<option>${l}</option>`).join("");
 $("layerFilter").onchange = renderList;
+$("kindFilter").onchange = (e) => { state.issueKind = e.target.value; renderList(); };
 $("stale").onchange = () => { if (state.root) recompute(); };
 initSplitters();

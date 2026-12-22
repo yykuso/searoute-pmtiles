@@ -1,28 +1,19 @@
 const C = window.EditorCore;
 const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
-// 上の段は「航路」「周遊船」「港」「地名」。それぞれ最初は全件の一覧で、下の段で問題の種類に絞り込む
+// 上の段は「航路」「周遊船」「港」「地名」。どれも「すべて」「問題あり」（と「確認日が古い・なし」）で、問題の細かい種類は「問題あり」の中で選ぶ
 const MAIN_TABS = [
-  { id: "routes", label: "航路", filters: [
-    { id: "route", label: "すべて" },
-    { id: "routeStale", label: "確認日が古い" },
-    { id: "routeIssue", label: "問題あり" },
-    { id: "url", label: "URL" },
-    { id: "endpoint", label: "端点の照合" },
-    { id: "single", label: "乗り場 1 件" },
-  ] },
-  { id: "cruises", label: "周遊船", filters: [{ id: "cruiseAll", label: "すべて" }, { id: "cruiseStale", label: "確認日が古い" }, { id: "cruiseIssue", label: "問題あり" }, { id: "cruiseMemo", label: "メモあり" }] },
-  { id: "ports", label: "港", filters: [
-    { id: "portAll", label: "すべて" },
-    { id: "draftName", label: "draft 名前" },
-    { id: "draft", label: "draft 位置" },
-    { id: "unused", label: "未使用" },
-  ] },
-  { id: "places", label: "地名", filters: [{ id: "place", label: "すべて" }, { id: "noplace", label: "要確認" }] },
+  { id: "routes", label: "航路", filters: [{ id: "route", label: "すべて" }, { id: "routeIssue", label: "問題あり" }, { id: "routeStale", label: "確認日が古い・なし" }] },
+  { id: "cruises", label: "周遊船", filters: [{ id: "cruiseAll", label: "すべて" }, { id: "cruiseIssue", label: "問題あり" }, { id: "cruiseStale", label: "確認日が古い・なし" }, { id: "cruiseMemo", label: "メモあり" }] },
+  { id: "ports", label: "港", filters: [{ id: "portAll", label: "すべて" }, { id: "portIssue", label: "問題あり" }] },
+  { id: "places", label: "地名", filters: [{ id: "place", label: "すべて" }, { id: "placeIssue", label: "問題あり" }] },
 ];
-const ROUTE_TABS = MAIN_TABS[0].filters.map((f) => f.id);
-const CRUISE_TABS = MAIN_TABS[1].filters.map((f) => f.id);
+// 「問題あり」の中の種類（項目の kinds と照らす）
+const ISSUE_KINDS = {
+  routeIssue: [["url", "URL に届かない"], ["endpoint", "端点の照合"], ["port", "主な港が足りない"], ["data", "データの不足・食い違い"]],
+  portIssue: [["draftName", "仮置き（港名も違う）"], ["draft", "仮置き（位置）"], ["unused", "未使用"]],
+};
 // 全件の一覧（確認済みでも隠さない。タブの数字は全件数）
-const LIST_TABS = ["route", "url", "portAll", "place", "cruiseAll", "cruiseIssue", "cruiseMemo"];
+const LIST_TABS = ["route", "portAll", "place", "cruiseAll", "cruiseIssue", "cruiseMemo"];
 const today = () => new Date().toLocaleDateString("sv-SE"); // YYYY-MM-DD（ローカル時刻）
 
 const state = {
@@ -49,6 +40,7 @@ const state = {
   urlReport: null,       // url-health-report.json（あれば）
   main: "routes",
   tab: "route",
+  issueKind: "",         // 「問題あり」で選んでいる種類（ISSUE_KINDS。空はすべて）
   selectedKey: null,
   // 編集欄に出している 1 件。{ kind: "route", layer, routeId, lineIndex } | { kind: "cruise", cruiseId } | { kind: "port", portId } | { kind: "place", placeId }
   view: null,

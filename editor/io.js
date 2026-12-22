@@ -89,7 +89,7 @@ async function reloadRules() {
 }
 
 /** 読み直しの前後で比べる問題の件数（タブの数字と同じ） */
-const PROBLEM_TABS = [["routeIssue", "航路の問題"], ["endpoint", "端点の照合"], ["cruiseIssue", "周遊船の問題"]];
+const PROBLEM_TABS = [["routeIssue", "航路"], ["cruiseIssue", "周遊船"], ["portIssue", "港"], ["placeIssue", "地名"]];
 const problemCounts = () => PROBLEM_TABS.map(([tab]) => tabCount(tab));
 
 async function load(root) {

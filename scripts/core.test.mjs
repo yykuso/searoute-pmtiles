@@ -129,7 +129,7 @@ test("nextPortId: 削除済みも含めた最大値の次。地域コードの�
   assert.equal(C.regionOf("KR00012"), "KR");
 });
 
-test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () => {
+test("computeIssues: 端点・draft・未使用を拾う", () => {
   const feature = (routeId, lineId, n1, n2, a, b) => ({
     properties: { routeId, lineId, portName1: n1, portName2: n2 },
     geometry: { type: "LineString", coordinates: [a, b] },
@@ -159,7 +159,6 @@ test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () 
   assert.deepEqual(keys, [
     "endpoint:seaRoute/1/1/0",
     "draft:JP23004",
-    "single:seaRoute/2",
     "unused:JP23003",
     "unused:JP23005",
   ]);
@@ -234,7 +233,7 @@ test("computeRouteItems: 確認日が古い順に並べ、問題点を拾う", (
     f(3, [[1, 1], [2, 2]]),
   ] }];
   const details = new Map([
-    ["seaRoute/1", { businessName: "A", routeName: "r1", portIds: ["X"], url: "https://a", freq: 3, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" }],
+    ["seaRoute/1", { businessName: "A", routeName: "r1", portIds: ["X", "Z"], url: "https://a", freq: 3, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" }],
     ["seaRoute/2", { businessName: "B", routeName: "r2", portIds: [], url: "https://b", freq: 1, bbox: [130, 33, 131, 34], lastChecked: "2025-01-01" }],
     ["seaRoute/9", { businessName: "C", routeName: "r9", portIds: ["Y"], url: "", freq: 1 }],
   ]);
@@ -247,7 +246,12 @@ test("computeRouteItems: 確認日が古い順に並べ、問題点を拾う", (
   assert.equal(by("2").reviewed, false);
   assert.deepEqual(by("2").problems, ["主な港がない", "bbox が線と合わない", "URL に届かない（404）"]);
   assert.deepEqual(by("3").problems, ["詳細データがない"]);
-  assert.deepEqual(by("9").problems, ["線がない", "空の項目：url", "確認日がない"]);
+  assert.deepEqual(by("9").problems, ["線がない", "空の項目：url", "主な港が 1 件だけ"]);
+  // 確認日がないのは「確認日が古い」の側で扱い、問題には入れない
+  assert.ok(by("9").reasons.includes("確認日なし"));
+  assert.equal(by("9").reviewed, false);
+  // URL チェックの結果がない・古い航路は確認事項にする
+  assert.deepEqual(by("1").hints, ["確認：URL が未チェック"]);
   // 廃止した航路は線がなくても問題にしない
   details.set("seaRoute/8", { businessName: "D", routeName: "r8", url: "", freq: 1, status: "closed", closedDate: "2023-10-15" });
   const closed = C.computeRouteItems({ layers, details, today: "2026-11-30" }).find((i) => i.routeId === "8");
@@ -256,7 +260,7 @@ test("computeRouteItems: 確認日が古い順に並べ、問題点を拾う", (
 
 test("computeRouteItems: 車などが線のまとめと合わないのは確認、名前の違いは問題", () => {
   const f = (props) => ({ properties: { routeId: 1, businessName: "A", routeName: "r", freq: 2, ...props }, geometry: { type: "LineString", coordinates: [[130, 33], [131, 34]] } });
-  const d = { businessName: "A", routeName: "r", portIds: ["X"], url: "https://a", freq: 2, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" };
+  const d = { businessName: "A", routeName: "r", portIds: ["X", "Z"], url: "https://a", freq: 2, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" };
   const run = (features, detail) => C.computeRouteItems({ layers: [{ layer: "seaRoute", features }], details: new Map([["seaRoute/1", detail]]), today: "2026-11-30" })[0];
   const car = run([f({ car: 0 }), f({ car: 0 })], { ...d, car: 1 });
   assert.deepEqual([car.problems, car.hints], [[], ["確認：詳細が線のまとめと合わない（car）"]]);

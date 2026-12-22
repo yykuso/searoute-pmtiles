@@ -24,8 +24,7 @@ function itemsForTab(tab) {
     // 近い地名が並ぶように、都道府県（海外は国）ごとにまとめる
     return [...state.places].sort((a, b) => a.region.localeCompare(b.region) || a.placeId.localeCompare(b.placeId)).map((pl) => ({
       key: `place:${pl.placeId}`, type: "place", placeId: pl.placeId, name: pl.name,
-      reasons: [`${pl.kind === "island" ? "島" : "まち"}・乗り場 ${portNames.get(pl.placeId)?.length ?? 0}${pl.page ? "・港一覧に掲載" : ""}`, ...(portNames.has(pl.placeId) ? [portNames.get(pl.placeId).join("、")] : [])],
-      portNames: portNames.get(pl.placeId), reviewed: false,
+      reasons: [`${pl.kind === "island" ? "島" : "まち"}・乗り場 ${portNames.get(pl.placeId)?.length ?? 0}${pl.page ? "・港一覧に掲載" : ""}`, ...(portNames.has(pl.placeId) ? [portNames.get(pl.placeId).join("、")] : [])], reviewed: false,
     }));
   }
   if (tab === "route") return state.routeItems;
@@ -35,24 +34,29 @@ function itemsForTab(tab) {
   if (tab === "cruiseMemo") return state.cruiseItems.filter((i) => i.memo);
   if (tab === "routeStale") return state.routeItems.filter((i) => !i.reviewed);
   if (tab === "portAll") return portItems();
-  if (tab === "url") return urlItems();
   if (tab === "routeIssue") {
     return state.routeItems.filter((i) => i.problems.length).map((i) => {
       const key = `routeissue:${i.layer}/${i.routeId}`;
-      return { ...i, key, type: "routeissue", reasons: i.problems, reviewed: Boolean(state.review.reviewed[key]) };
-    });
+      return { ...i, key, type: "routeissue", reasons: i.problems, kinds: i.problems.map(problemKind), reviewed: Boolean(state.review.reviewed[key]) };
+    }).concat(state.issues.filter((i) => i.type === "endpoint").map((i) => ({ ...i, kinds: ["endpoint"] })));
   }
-  if (tab === "noplace") return C.computePlaceIssues(state.ports, state.places);
-  if (tab === "draftName") return state.issues.filter((i) => i.type === "draft" && i.priority === 0);
-  if (tab === "draft") return state.issues.filter((i) => i.type === "draft" && i.priority !== 0);
-  return state.issues.filter((i) => i.type === tab);
+  if (tab === "portIssue") {
+    const kind = (i) => (i.type === "unused" ? "unused" : i.priority === 0 ? "draftName" : "draft");
+    const order = ISSUE_KINDS.portIssue.map(([id]) => id);
+    return state.issues.filter((i) => i.type === "draft" || i.type === "unused").map((i) => ({ ...i, kinds: [kind(i)] }))
+      .sort((a, b) => order.indexOf(a.kinds[0]) - order.indexOf(b.kinds[0]));
+  }
+  if (tab === "placeIssue") return C.computePlaceIssues(state.ports, state.places);
+  return [];
 }
+
+/** 航路の問題の文言（computeRouteItems の problems）→ 種類（ISSUE_KINDS.routeIssue） */
+const problemKind = (text) => (text.startsWith("URL に届かない") ? "url" : text.startsWith("主な港") ? "port" : "data");
 
 /** 港の作業は日本に関わる分が対象。国外で完結する航路・乗り場・地名は既定で隠す（航路タブは対象外） */
 function isForeignItem(i) {
   const f = state.foreign;
-  if (!f || i.type === "route" || i.type === "routeissue" || i.type === "urlcheck" || i.type === "cruise") return false;
-  if (i.layer && i.routeId != null) return f.route(state.details.get(C.routeKey(i.layer, i.routeId)));
+  if (!f || i.routeId != null || i.type === "cruise") return false;
   if (i.portId) return f.port(i.portId);
   if (i.placeId) {
     const pl = placeById(i.placeId);
@@ -65,38 +69,20 @@ function tabItems(tab) {
   return $("showForeign").checked ? items : items.filter((i) => !isForeignItem(i));
 }
 
-/** URL の確認結果の一覧（OK も含む全航路）。NG → 未確認 → OK の順。OK は reviewed（灰色・タブの件数に数えない） */
-function urlItems() {
-  const results = new Map((state.urlReport?.results ?? []).map((r) => [C.routeKey(String(r.layer).replace(/^details\//, ""), r.routeId), r]));
-  const rank = { ng: 0, none: 1, unchecked: 2, ok: 3 };
-  return state.routeItems.filter((i) => state.details.has(C.routeKey(i.layer, i.routeId))).map((i) => {
-    const d = state.details.get(C.routeKey(i.layer, i.routeId));
-    const r = results.get(C.routeKey(i.layer, i.routeId));
-    const url = d.url ?? "";
-    let kind; let label;
-    if (!url) { kind = "none"; label = "URL なし"; }
-    else if (!r || r.url !== url) { kind = "unchecked"; label = "未確認（確認後に URL が変わった）"; }
-    else if (r.ok) { kind = "ok"; label = `OK ${r.status}`; }
-    else { kind = "ng"; label = `NG ${r.status ?? r.error ?? ""}`; }
-    if (d.status === "closed") label += "・廃止";
-    return { ...i, key: `url:${i.layer}/${i.routeId}`, type: "urlcheck", url, urlKind: kind, reasons: [label, url], reviewed: kind === "ok" };
-  }).sort((a, b) => rank[a.urlKind] - rank[b.urlKind] || a.layer.localeCompare(b.layer) || a.routeId.localeCompare(b.routeId, undefined, { numeric: true }));
-}
-
 function visibleItems() {
   const q = $("q").value.trim();
-  const layer = ROUTE_TABS.includes(state.tab) ? $("layerFilter").value : "";
+  const layer = state.main === "routes" ? $("layerFilter").value : "";
   return tabItems(state.tab).filter((i) => {
+    if (ISSUE_KINDS[state.tab] && state.issueKind && !i.kinds.includes(state.issueKind)) return false;
     if (!$("showReviewed").checked && i.reviewed && !LIST_TABS.includes(state.tab)) return false;
     if (layer && i.layer !== layer) return false;
     if (!q) return true;
-    return [i.name, i.portId, i.routeId, i.cruiseId, i.assignedPortId, i.layer, i.placeId, i.url, i.type === "urlcheck" ? i.reasons[0] : "", ...(i.portNames ?? [])].some((v) => String(v ?? "").includes(q));
+    return [i.name, i.portId, i.routeId, i.cruiseId, i.assignedPortId, i.layer, i.placeId, ...i.reasons].some((v) => String(v ?? "").includes(q));
   });
 }
 
 function tabCount(id) {
   const items = tabItems(id);
-  if (id === "url") return items.filter((i) => i.urlKind === "ng").length; // URL は NG の件数
   return LIST_TABS.includes(id) ? items.length : items.filter((i) => !i.reviewed).length;
 }
 function renderTabs() {
@@ -112,6 +98,7 @@ function renderTabs() {
       if (state.main === m.id) return;
       state.main = m.id;
       state.tab = m.filters[0].id;
+      state.issueKind = "";
       renderTabs(); renderList(); renderPanel();
     };
     row1.appendChild(b);
@@ -122,20 +109,31 @@ function renderTabs() {
     const b = document.createElement("button");
     b.textContent = `${t.label} ${state.root ? tabCount(t.id) : ""}`.trim();
     b.className = state.tab === t.id ? "active" : "";
-    b.onclick = () => { state.tab = t.id; renderTabs(); renderList(); };
+    b.onclick = () => { state.tab = t.id; state.issueKind = ""; renderTabs(); renderList(); };
     row2.appendChild(b);
   }
   $("tabs").append(row1, row2);
-  // 確認日の日数（#stale）は航路と周遊船で共通。レイヤーの絞り込みは航路だけ
-  $("routeFilters").classList.toggle("show", ROUTE_TABS.includes(state.tab) || CRUISE_TABS.includes(state.tab));
-  $("layerFilter").style.display = ROUTE_TABS.includes(state.tab) ? "" : "none";
+  // 絞り込みの欄は、いまの一覧に効くものだけ出す
+  const show = {
+    layerFilter: state.main === "routes",
+    kindFilter: Boolean(ISSUE_KINDS[state.tab]),
+    staleLabel: state.tab === "routeStale" || state.tab === "cruiseStale",
+    reviewedLabel: ["routeIssue", "portIssue", "placeIssue"].includes(state.tab),
+    foreignLabel: state.main === "ports" || state.main === "places",
+  };
+  for (const [id, on] of Object.entries(show)) $(id).style.display = on ? "" : "none";
+  $("subFilters").classList.toggle("show", Object.values(show).some(Boolean));
+  if (show.kindFilter) {
+    const items = tabItems(state.tab).filter((i) => !i.reviewed);
+    $("kindFilter").innerHTML = `<option value="">すべての種類</option>${ISSUE_KINDS[state.tab].map(([id, label]) => `<option value="${id}">${label}（${items.filter((i) => i.kinds.includes(id)).length}）</option>`).join("")}`;
+    $("kindFilter").value = state.issueKind;
+  }
 }
 
 function itemTitle(i) {
   if (i.type === "endpoint") return `${i.layer} ${i.routeId}（line ${i.lineId}・${i.end === 0 ? "始点" : "終点"}）${i.name}`;
-  if (i.type === "route" || i.type === "routeissue" || i.type === "urlcheck") return `${i.layer} ${i.routeId} ${i.name}`;
+  if (i.type === "route" || i.type === "routeissue") return `${i.layer} ${i.routeId} ${i.name}`;
   if (i.type === "cruise") return `${i.cruiseId} ${i.name}`;
-  if (i.type === "single") return `${i.layer} ${i.routeId} ${i.name ?? ""}`;
   if (i.type === "place" || i.type === "emptyplace" || i.type === "badplace") return `${i.name}（${i.placeId}）`;
   return `${i.portId} ${i.name}`;
 }
@@ -154,7 +152,7 @@ function renderList() {
     div.onclick = () => selectItem(i);
     frag.appendChild(div);
   }
-  if (state.tab === "url") {
+  if (state.tab === "routeIssue" && state.issueKind === "url") {
     const at = state.urlReport?.generatedAt;
     frag.prepend(Object.assign(document.createElement("p"), {
       className: "muted", style: "padding:4px 8px;margin:0",
@@ -235,15 +233,13 @@ function selectItem(i) {
   const view = viewOfItem(i);
   // 港の一覧で乗り場を選んでも、航路は開かない（航路へは「使っている航路・周遊船」から移る）
   if (!openView(view, { key: i.key })) return;
-  if (i.type === "endpoint" || i.type === "single") {
+  if (i.type === "endpoint") {
     const rf = routeFeatures(i.layer, i.routeId);
     const coords = [];
     const target = view.lineIndex != null ? rf.filter((f) => f.lineIndex === view.lineIndex) : rf;
     target.forEach((f) => { const e = C.getEndpoints(f.geometry); if (e) coords.push(...e); });
-    if (i.type === "endpoint") {
-      const p = portById().get(i.assignedPortId);
-      if (p) coords.push(p.coord);
-    }
+    const p = portById().get(i.assignedPortId);
+    if (p) coords.push(p.coord);
     fitTo(coords, 15);
   } else if (view.kind === "port" && i.coord) {
     map.flyTo({ center: i.coord, zoom: 16, duration: 600 });
@@ -296,7 +292,7 @@ function cruisesUsing(portId) {
 }
 
 function currentItem() {
-  return [...state.issues, ...state.cruiseItems, ...itemsForTab("noplace"), ...itemsForTab("place"), ...itemsForTab("route"), ...itemsForTab("routeIssue"), ...itemsForTab("url"), ...itemsForTab("portAll")]
+  return [...state.issues, ...state.cruiseItems, ...itemsForTab("placeIssue"), ...itemsForTab("place"), ...itemsForTab("route"), ...itemsForTab("routeIssue"), ...itemsForTab("portAll")]
     .find((i) => i.key === state.selectedKey) ?? null;
 }
 

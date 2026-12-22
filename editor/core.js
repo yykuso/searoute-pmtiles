@@ -443,7 +443,8 @@
       if (d && !closed) {
         const empty = ["businessName", "routeName", "url", "freq"].filter((k) => isEmptyValue(d[k]));
         if (empty.length) problems.push(`空の項目：${empty.join(", ")}`);
-        if (!(d.portIds ?? []).length) problems.push("主な港がない");
+        const portCount = (d.portIds ?? []).length;
+        if (portCount < 2) problems.push(portCount ? "主な港が 1 件だけ" : "主な港がない");
         const bbox = computeBbox(r.features);
         if (bbox && (!Array.isArray(d.bbox) || d.bbox.some((v, i) => Math.abs(v - bbox[i]) > 1e-9))) problems.push("bbox が線と合わない");
         const u = urls.get(key);
@@ -454,7 +455,7 @@
         const loose = fields.filter((k) => LINE_SUMMARY_FIELDS.includes(k));
         if (names.length) problems.push(`名前が線と違う：${names.join(", ")}`);
         if (loose.length) hints.push(`確認：詳細が線のまとめと合わない（${loose.join(", ")}）`);
-        if (isEmptyValue(d.lastChecked)) problems.push("確認日がない");
+        if (urlReport && !isEmptyValue(d.url) && u?.url !== d.url) hints.push("確認：URL が未チェック");
       }
       const age = daysSince(d?.lastChecked, today);
       items.push({
@@ -468,7 +469,7 @@
         lastChecked: d?.lastChecked ?? null,
         problems,
         hints,
-        reasons: closed ? [`廃止 ${d.closedDate ?? ""}`.trim(), ...problems] : [...(d?.lastChecked ? [`確認日 ${d.lastChecked}（${age} 日前）`] : []), ...problems, ...hints],
+        reasons: closed ? [`廃止 ${d.closedDate ?? ""}`.trim(), ...problems] : [...(d ? [d.lastChecked ? `確認日 ${d.lastChecked}（${age} 日前）` : "確認日なし"] : []), ...problems, ...hints],
         reviewed: closed || (age !== null && age <= staleDays),
       });
     }
@@ -541,7 +542,7 @@
 
   /**
    * @param {{ layers: {layer, features}[], details: Map<string, object>, ports: object[], reviewed: object }} data
-   * @returns 確認項目の配列（type: endpoint | draft | unused | single）
+   * @returns 確認項目の配列（type: endpoint | draft | unused）
    */
   function computeIssues({ layers, details, ports, reviewed = {}, extraUsed = new Set() }) {
     const portById = new Map(ports.map((p) => [p.portId, p]));
@@ -646,25 +647,7 @@
       }
     }
 
-    for (const { layer, features } of layers) {
-      const routeIds = [...new Set(features.map((f) => f.properties.routeId))];
-      for (const routeId of routeIds) {
-        const detail = details.get(routeKey(layer, routeId));
-        if (!detail || (detail.portIds ?? []).length >= 2) continue;
-        const key = `single:${layer}/${routeId}`;
-        issues.push({
-          key,
-          type: "single",
-          layer,
-          routeId,
-          name: detail.routeName,
-          reasons: [`乗り場が ${(detail.portIds ?? []).length} 件だけ`],
-          reviewed: Boolean(reviewed[key]),
-        });
-      }
-    }
-
-    const order = { endpoint: 0, draft: 1, single: 2, unused: 3 };
+    const order = { endpoint: 0, draft: 1, unused: 2 };
     return issues.sort(
       (a, b) => order[a.type] - order[b.type] || (a.priority ?? 0) - (b.priority ?? 0),
     );

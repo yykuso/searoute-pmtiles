@@ -24,7 +24,7 @@ button:disabled { opacity: .5; cursor: default; }
 #tabs .subTabs button.active { background: #dbeafe; border-color: #2563eb; color: #1e3a8a; }
 #filters { padding: 4px 8px; border-bottom: 1px solid #e5e7eb; display: flex; gap: 8px; align-items: center; }
 #filters input[type=search] { flex: 1; padding: 3px 6px; }
-.filters2 { padding: 4px 8px; border-bottom: 1px solid #e5e7eb; display: none; gap: 8px; align-items: center; }
+.filters2 { padding: 4px 8px; border-bottom: 1px solid #e5e7eb; display: none; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
 .filters2.show { display: flex; }
 .row a { white-space: nowrap; }
 .row input[type=date] { flex: none; }
