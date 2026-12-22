@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const C = require("../editor/port-review-core.js");
+const C = require("../editor/core.js");
 
 const featureLine = (routeId, lineId, n1, n2, coords, comma = ",") =>
   `{ "type": "Feature", "properties": { "routeId": ${routeId}, "lineId": ${lineId}, "portName1": "${n1}", "portName2": "${n2}" }, "geometry": { "type": "MultiLineString", "coordinates": ${coords} } }${comma}`;
@@ -129,7 +129,7 @@ test("nextPortId: 削除済みも含めた最大値の次。地域コードの�
   assert.equal(C.regionOf("KR00012"), "KR");
 });
 
-test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () => {
+test("computeIssues: 端点・draft・未使用を拾う", () => {
   const feature = (routeId, lineId, n1, n2, a, b) => ({
     properties: { routeId, lineId, portName1: n1, portName2: n2 },
     geometry: { type: "LineString", coordinates: [a, b] },
@@ -159,7 +159,6 @@ test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () 
   assert.deepEqual(keys, [
     "endpoint:seaRoute/1/1/0",
     "draft:JP23004",
-    "single:seaRoute/2",
     "unused:JP23003",
     "unused:JP23005",
   ]);
@@ -168,6 +167,53 @@ test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () 
   assert.match(byKey("draft:JP23004").reasons[0], /仮名/);
   assert.equal(byKey("draft:JP23004").priority, 0);
   assert.equal(issues.find((i) => i.key === "unused:JP23003").reviewed, true);
+});
+
+test("computeIssues: 主線から分かれる枝線の端は、たどって港名どおりの港に着けば出さない", () => {
+  const port = (portId, name, coord) => ({ portId, name, source: "own", coord });
+  const ports = [port("A", "甲", [133, 34]), port("B", "乙", [133.2, 34]), port("C", "丙", [133.1, 34.1])];
+  const line = (lineId, portName1, portName2, coordinates, props = {}) => ({ properties: { routeId: 1, lineId, portName1, portName2, ...props }, geometry: { type: "MultiLineString", coordinates: [coordinates] } });
+  const run = (features, portIds = ["A", "B", "C"]) => C.computeIssues({ layers: [{ layer: "seaRoute", features }], details: new Map([["seaRoute/1", { portIds }]]), ports })
+    .filter((i) => i.type === "endpoint").map((i) => [i.lineId, i.end, i.reasons]);
+  const trunk = (props) => line(1, "甲", "乙", [[133, 34], [133.2, 34]], props);
+  const branch = (name, props) => line(2, name, "丙", [[133.1, 34], [133.1, 34.1]], props); // 主線の辺の途中から分かれる
+  const far = ["端点の近く（1km 以内）に航路の乗り場がない"];
+
+  assert.deepEqual(run([trunk(), branch("甲")]), []);
+  // 枝線からさらに分かれる線も、順にたどる
+  assert.deepEqual(run([trunk(), branch("甲"), line(3, "甲", "乙", [[133.1, 34.05], [133.2, 34]])]), []);
+  // 港名が航路の乗り場にない・ほかの線に乗っていない・たどっても着かない
+  assert.deepEqual(run([trunk(), branch("丁")]), [[2, 0, far]]);
+  assert.deepEqual(run([trunk(), line(2, "甲", "丙", [[133.1, 34.001], [133.1, 34.1]])]), [[2, 0, far]]);
+  assert.deepEqual(run([line(1, "乙", "乙", [[133.05, 34], [133.2, 34]]), branch("甲")]), [[1, 0, far], [2, 0, far]]);
+  // 主線だけが絞り込みで消えると、枝線が海の途中から始まって見える
+  assert.deepEqual(run([trunk({ car: 0, bike: 1 }), branch("甲", { car: 1, bike: 1 })]), [[2, 0, ["車で絞り込むと「甲」まで線がつながらない（港から描く）"]]]);
+  assert.deepEqual(run([trunk({ car: 1 }), branch("甲", { car: 0 })]), []);
+});
+
+test("matchesPortName: 乗り場名のかっこの外・中のどちらかと同じなら同じ港とみなす", () => {
+  assert.ok(C.matchesPortName("笠岡（伏越）", "笠岡"));
+  assert.ok(C.matchesPortName("壱岐(郷ノ浦)", "郷ノ浦"));
+  assert.ok(C.matchesPortName("宇品", "宇品"));
+  // 線の側に区別が添えてある場合
+  assert.ok(C.matchesPortName("来居", "来居（知夫村）"));
+  assert.ok(!C.matchesPortName("来居（海士町）", "来居（知夫村）"));
+  assert.ok(!C.matchesPortName("大多府島", "大多府"));
+  assert.ok(!C.matchesPortName("宇品", ""));
+});
+
+test("computeIssues: かっこ付きの乗り場は近くに同名の別港があっても出さず、枝線は航路内の同じ港名の端をたどる", () => {
+  const port = (portId, name, coord) => ({ portId, name, source: "own", coord });
+  const ports = [port("A", "甲（東）", [133, 34]), port("A2", "甲", [133.005, 34]), port("B", "乙島", [133.2, 34]), port("C", "丙", [133.1, 34.1])];
+  const line = (lineId, portName1, portName2, coordinates) => ({ properties: { routeId: 1, lineId, portName1, portName2 }, geometry: { type: "LineString", coordinates } });
+  const run = (features) => C.computeIssues({ layers: [{ layer: "seaRoute", features }], details: new Map([["seaRoute/1", { portIds: ["A", "B", "C"] }]]), ports })
+    .filter((i) => i.type === "endpoint").map((i) => [i.lineId, i.end]);
+  const trunk = line(1, "甲", "乙", [[133, 34], [133.2, 34]]);
+  assert.deepEqual(run([trunk]), []);
+  // 線の「乙」は乗り場「乙島」と表記が違うが、主線の「乙」の端が乗り場のそばにあるのでよい
+  assert.deepEqual(run([trunk, line(2, "丙", "乙", [[133.1, 34.1], [133.1, 34]])]), []);
+  // 同じ港名の端が、乗り場から離れている（500m 超）ならよしとしない
+  assert.deepEqual(run([line(1, "甲", "乙", [[133, 34], [133.193, 34]]), line(2, "丙", "乙", [[133.1, 34.1], [133.1, 34]])]), [[1, 1], [2, 1]]);
 });
 
 test("setDetailField: 既存の項目は位置を保ち、新しい項目は決まった位置に入れ、空なら消す", () => {
@@ -187,7 +233,7 @@ test("computeRouteItems: 確認日が古い順に並べ、問題点を拾う", (
     f(3, [[1, 1], [2, 2]]),
   ] }];
   const details = new Map([
-    ["seaRoute/1", { businessName: "A", routeName: "r1", portIds: ["X"], url: "https://a", freq: 3, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" }],
+    ["seaRoute/1", { businessName: "A", routeName: "r1", portIds: ["X", "Z"], url: "https://a", freq: 3, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" }],
     ["seaRoute/2", { businessName: "B", routeName: "r2", portIds: [], url: "https://b", freq: 1, bbox: [130, 33, 131, 34], lastChecked: "2025-01-01" }],
     ["seaRoute/9", { businessName: "C", routeName: "r9", portIds: ["Y"], url: "", freq: 1 }],
   ]);
@@ -200,11 +246,28 @@ test("computeRouteItems: 確認日が古い順に並べ、問題点を拾う", (
   assert.equal(by("2").reviewed, false);
   assert.deepEqual(by("2").problems, ["主な港がない", "bbox が線と合わない", "URL に届かない（404）"]);
   assert.deepEqual(by("3").problems, ["詳細データがない"]);
-  assert.deepEqual(by("9").problems, ["線がない", "空の項目：url", "確認日がない"]);
+  assert.deepEqual(by("9").problems, ["線がない", "空の項目：url", "主な港が 1 件だけ"]);
+  // 確認日がないのは「確認日が古い」の側で扱い、問題には入れない
+  assert.ok(by("9").reasons.includes("確認日なし"));
+  assert.equal(by("9").reviewed, false);
+  // URL チェックの結果がない・古い航路は確認事項にする
+  assert.deepEqual(by("1").hints, ["確認：URL が未チェック"]);
   // 廃止した航路は線がなくても問題にしない
   details.set("seaRoute/8", { businessName: "D", routeName: "r8", url: "", freq: 1, status: "closed", closedDate: "2023-10-15" });
   const closed = C.computeRouteItems({ layers, details, today: "2026-11-30" }).find((i) => i.routeId === "8");
   assert.deepEqual([closed.problems, closed.reviewed, closed.reasons], [[], true, ["廃止 2023-10-15"]]);
+});
+
+test("computeRouteItems: 車などが線のまとめと合わないのは確認、名前の違いは問題", () => {
+  const f = (props) => ({ properties: { routeId: 1, businessName: "A", routeName: "r", freq: 2, ...props }, geometry: { type: "LineString", coordinates: [[130, 33], [131, 34]] } });
+  const d = { businessName: "A", routeName: "r", portIds: ["X", "Z"], url: "https://a", freq: 2, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" };
+  const run = (features, detail) => C.computeRouteItems({ layers: [{ layer: "seaRoute", features }], details: new Map([["seaRoute/1", detail]]), today: "2026-11-30" })[0];
+  const car = run([f({ car: 0 }), f({ car: 0 })], { ...d, car: 1 });
+  assert.deepEqual([car.problems, car.hints], [[], ["確認：詳細が線のまとめと合わない（car）"]]);
+  assert.ok(car.reasons.includes(car.hints[0]));
+  assert.deepEqual(run([f({ car: 1 }), f({ car: 0 })], { ...d, car: 1 }).hints, []);
+  const name = run([f({})], { ...d, routeName: "x" });
+  assert.deepEqual([name.problems, name.hints], [["名前が線と違う：routeName"], []]);
 });
 
 test("setLineProperty: properties の 1 項目だけ変え、座標の表記は保つ", () => {
@@ -225,6 +288,32 @@ test("lineDiffs: 線と details で違う項目（空と未設定は同じ扱い
   assert.deepEqual(C.lineDiffs([f({ routeName: "r", freq: 2 })], { routeName: "r", freq: 1 }), [{ field: "freq", detail: 1, lines: [2], expected: 2 }]);
   assert.deepEqual(C.lineDiffs([f({ routeName: "r", car: "" })], { routeName: "r" }).map((x) => x.field), []);
   assert.deepEqual(C.lineDiffs([f({ routeName: "r" })], { routeName: "r", note: "season" }).map((x) => x.field), ["note"]);
+});
+
+test("lineDiffs: 車・バイク・自転車・運航状態は線ごとに違ってよく、詳細は線のまとめと比べる", () => {
+  const f = (props) => ({ properties: { routeName: "r", ...props } });
+  // フェリーの線と高速船の線
+  const mixed = [f({ car: 1, bike: 1, bicycle: 1 }), f({ car: 0, bicycle: 1 })];
+  assert.deepEqual(C.lineDiffs(mixed, { routeName: "r", car: 1, bike: 1, bicycle: 1 }), []);
+  assert.deepEqual(C.lineDiffs(mixed, { routeName: "r", car: 0, bike: 1, bicycle: 1 }), [{ field: "car", detail: 0, lines: [1, 0], expected: 1 }]);
+  // 全部の線が未記入なら、詳細だけに値があるのは違い
+  assert.deepEqual(C.lineDiffs([f({}), f({})], { routeName: "r", car: 1 }).map((x) => x.field), ["car"]);
+  // 一部の区間だけ運休なら、航路は通常
+  const part = [f({}), f({ note: "suspend" })];
+  assert.deepEqual(C.lineDiffs(part, { routeName: "r" }), []);
+  assert.deepEqual(C.lineDiffs(part, { routeName: "r", note: "suspend" }), [{ field: "note", detail: "suspend", lines: [null, "suspend"], expected: null }]);
+  // 名前は線ごとに違ってはいけない
+  assert.deepEqual(C.lineDiffs([f({}), { properties: { routeName: "x" } }], { routeName: "r" }).map((x) => x.field), ["routeName"]);
+});
+
+test("summarizeLines: 線の値を詳細用にまとめる", () => {
+  const s = (field, ...values) => C.summarizeLines(values.map((v) => ({ properties: { [field]: v } })), field);
+  assert.equal(s("car", 0, undefined), 0);
+  assert.equal(s("car", undefined, ""), null);
+  assert.equal(s("freq", 1, 3, 2), 3);
+  assert.equal(s("note", "season", "suspend"), "season");
+  assert.equal(s("note", "suspend", "suspend"), "suspend");
+  assert.equal(s("note", "season", undefined), null);
 });
 
 test("createForeignOnly: 日本国外で完結する航路・乗り場・地名を見分ける", () => {
@@ -268,4 +357,61 @@ test("nearestPoint: 最大距離以内でいちばん近い点の番号。なけ
   assert.equal(C.nearestPoint(pts, [9, 1], 5), 1);
   assert.equal(C.nearestPoint(pts, [50, 50], 5), -1);
   assert.equal(C.nearestPoint([], [0, 0], 5), -1);
+});
+
+test("computeIssues: extraUsed の乗り場は未使用に出さない", () => {
+  const ports = [
+    { portId: "JP13062", name: "周遊船の乗り場", source: "own", coord: [139.0, 35.0] },
+    { portId: "JP13063", name: "どこも使わない", source: "own", coord: [139.5, 35.0] },
+  ];
+  const unused = (extra) => C.computeIssues({ layers: [], details: new Map(), ports, extraUsed: extra })
+    .filter((i) => i.type === "unused").map((i) => i.portId);
+  assert.deepEqual(unused(), ["JP13062", "JP13063"]);
+  assert.deepEqual(unused(new Set(["JP13062"])), ["JP13063"]);
+});
+
+test("setDetailField: description は shipName と bbox の間に入り、空配列の wikipedia は消える", () => {
+  const d = { businessName: "A", routeName: "B", portIds: [], url: "u", freq: 2, shipName: "s", bbox: [1,2,3,4], lastChecked: "2026-12-21" };
+  assert.deepEqual(Object.keys(C.setDetailField(d, "description", "紹介")), ["businessName","routeName","portIds","url","freq","shipName","description","bbox","lastChecked"]);
+  assert.equal("wikipedia" in C.setDetailField({ ...d, wikipedia: [{ title: "t", url: "u" }] }, "wikipedia", []), false);
+  // portIds だけは空配列でもキーを残す
+  assert.deepEqual(C.setDetailField(d, "portIds", []).portIds, []);
+});
+
+test("setDetailField: durationInfo と wikipedia は決まった位置に入る", () => {
+  const d = { shipName: "s", description: "x", bbox: [1,2,3,4] };
+  assert.deepEqual(Object.keys(C.setDetailField(d, "durationInfo", "30分")), ["shipName", "durationInfo", "description", "bbox"]);
+  assert.deepEqual(Object.keys(C.setDetailField(d, "wikipedia", [{ title: "t" }])), ["shipName", "description", "wikipedia", "bbox"]);
+});
+
+test("normalizeWikiList: 空の行を捨て、title・url の順にそろえる", () => {
+  assert.deepEqual(C.normalizeWikiList([{ title: " A ", url: "" }, { title: "", url: "" }, { url: "u", title: "B" }, {}]), [{ title: "A" }, { title: "B", url: "u" }]);
+  assert.deepEqual(C.normalizeWikiList([{ title: "", url: " " }]), []);
+});
+
+test("parseDetailJson: 壊れた JSON とオブジェクト以外は ok: false", () => {
+  assert.equal(C.parseDetailJson("{").ok, false);
+  assert.equal(C.parseDetailJson("[1]").ok, false);
+  assert.equal(C.parseDetailJson("null").ok, false);
+  assert.equal(C.parseDetailJson("3").ok, false);
+  assert.deepEqual(C.parseDetailJson('{"a":1}'), { ok: true, value: { a: 1 } });
+});
+
+test("nextRouteId: 同じ接頭辞の最大 + 1。全レイヤーの ID を見る", () => {
+  assert.equal(C.nextRouteId(["131101", "131102", "131201"], "131101"), "131103");
+  assert.equal(C.nextRouteId(["JP000201"], "JP000201"), "JP000202");
+  assert.equal(C.nextRouteId(new Set(["10101"]), 10101), "10102");
+  assert.throws(() => C.nextRouteId(["10199"], "10101"));
+});
+
+test("routePortIds: portIds / altPorts が配列でなくても落ちない", () => {
+  assert.deepEqual(C.routePortIds({ portIds: "x", altPorts: { a: 1 } }), []);
+  assert.deepEqual(C.routePortIds({ portIds: ["A"], altPorts: [null, { portId: "B" }] }), ["A", undefined, "B"]);
+});
+
+test("detailShapeError: 壊れる形を見つける", () => {
+  assert.equal(C.detailShapeError({ portIds: [], altPorts: [{ portId: "A" }], wikipedia: [] }), "");
+  assert.notEqual(C.detailShapeError({ portIds: "A" }), "");
+  assert.notEqual(C.detailShapeError({ altPorts: [null] }), "");
+  assert.notEqual(C.detailShapeError({ wikipedia: "x" }), "");
 });

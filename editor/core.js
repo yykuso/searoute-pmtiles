@@ -1,8 +1,8 @@
-// 港データ確認ツールの処理部（ブラウザでは window.PortReviewCore、node では module.exports）
+// データエディターの処理部（ブラウザでは window.EditorCore、node では module.exports）
 (function (root, factory) {
   const api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
-  else root.PortReviewCore = api;
+  else root.EditorCore = api;
 })(typeof self !== "undefined" ? self : this, function () {
   const NEAR_M = 1000;
   const FAR_M = 500;
@@ -18,6 +18,14 @@
 
   function normalizeName(name) {
     return String(name ?? "").replace(/[（(]/g, "(").replace(/[）)]/g, ")").replace(/\s+/g, "");
+  }
+
+  /** 線の港名 name が乗り場名と同じか。「笠岡（伏越）」「壱岐（郷ノ浦）」のように区別を添えた名前は、かっこの外・中のどちらかと同じでもよい（両方にかっこがあれば全体で比べる） */
+  function matchesPortName(portName, name) {
+    const p = normalizeName(portName);
+    const n = normalizeName(name);
+    const parts = (s) => s.match(/^(.+)\((.+)\)$/)?.slice(1) ?? [];
+    return n !== "" && (p === n || parts(p).includes(n) || parts(n).includes(p));
   }
 
   function getEndpoints(geometry) {
@@ -292,7 +300,7 @@
   /** details の項目の並び（既存ファイルの並びに合わせる。新しい項目はこの順で差し込む） */
   const DETAIL_FIELD_ORDER = [
     "businessName", "routeName", "portIds", "altPorts", "url", "info", "note", "freq", "freqInfo",
-    "car", "bike", "bicycle", "shipName", "status", "closedDate", "bbox", "lastChecked",
+    "car", "bike", "bicycle", "shipName", "durationInfo", "description", "wikipedia", "status", "closedDate", "memo", "bbox", "lastChecked",
   ];
 
   const isEmptyValue = (v) => v === undefined || v === null || v === "";
@@ -300,23 +308,44 @@
   /** 地図の線（geojson）にも持っていて、details と揃えておく項目。地図の表示は geojson、一覧は details から作られる */
   const LINE_SYNC_FIELDS = ["businessName", "routeName", "freq", "car", "bike", "bicycle", "note"];
 
+  /** 線ごとに値が違ってよい項目。details には線をまとめた値を持つ（同じ航路でもフェリーと高速船で積めるものが違う） */
+  const LINE_SUMMARY_FIELDS = ["freq", "car", "bike", "bicycle", "note"];
+
+  /** 項目の線ごとの値（重複を除く）。空は null */
+  const lineValues = (features, field) =>
+    [...new Set(features.map((f) => (isEmptyValue(f.properties[field]) ? null : f.properties[field])))];
+
+  /** 線ごとに値を変えている項目か */
+  const lineFieldVaries = (features, field) => LINE_SUMMARY_FIELDS.includes(field) && lineValues(features, field).length > 1;
+
+  /**
+   * 線の値を details 用にまとめる。1 本でも当てはまれば可とする、ゆるい側に寄せる。
+   * freq・車・バイク・自転車は最大値（未記入の線は無視）。note は、通常運航の線があれば通常、なければ季節運航、全部運休なら運休。
+   */
+  function summarizeLines(features, field) {
+    const values = lineValues(features, field);
+    if (field === "note") {
+      if (values.includes(null)) return null;
+      return values.find((v) => v !== "suspend") ?? "suspend";
+    }
+    const known = values.filter((v) => v !== null).map(Number);
+    return known.length ? Math.max(...known) : null;
+  }
+
   /**
    * 線と details で値が違う項目。[{ field, detail, lines: [線の値…], expected }]
-   * freq は区間ごとに線の太さを変えていることがあるので、details は線の最大値と比べる。
+   * 線ごとに値が違ってよい項目は、線をまとめた値と比べる。
    */
   function lineDiffs(features, detail) {
     if (!detail || !features.length) return [];
-    const norm = (v) => (isEmptyValue(v) ? null : v);
     const out = [];
     for (const field of LINE_SYNC_FIELDS) {
-      const want = norm(detail[field]);
-      const values = [...new Set(features.map((f) => norm(f.properties[field])))];
-      if (field === "freq" && values.length > 1) {
-        const max = Math.max(...values.filter((v) => typeof v === "number"));
-        if (max !== want) out.push({ field, detail: want, lines: values, expected: max });
-        continue;
-      }
-      if (values.some((v) => v !== want)) out.push({ field, detail: want, lines: values, expected: values.length === 1 ? values[0] : undefined });
+      const want = isEmptyValue(detail[field]) ? null : detail[field];
+      const values = lineValues(features, field);
+      if (lineFieldVaries(features, field)) {
+        const expected = summarizeLines(features, field);
+        if (expected !== want) out.push({ field, detail: want, lines: values, expected });
+      } else if (values.some((v) => v !== want)) out.push({ field, detail: want, lines: values, expected: values.length === 1 ? values[0] : undefined });
     }
     return out;
   }
@@ -324,7 +353,7 @@
   /** 項目を設定した新しい details を返す。空なら消す。既存の項目は位置を保ち、新しい項目は DETAIL_FIELD_ORDER の位置に入れる */
   function setDetailField(detail, key, value) {
     const src = detail ?? {};
-    if (isEmptyValue(value)) {
+    if (isEmptyValue(value) || (Array.isArray(value) && value.length === 0 && key !== "portIds")) {
       const { [key]: _drop, ...rest } = src;
       return rest;
     }
@@ -338,6 +367,22 @@
       out[k] = v;
     }
     if (!placed) out[key] = value;
+    return out;
+  }
+
+  /** Wikipedia の行の一覧を保存用にする。title も url も空の行は捨て、title・url の順にそろえる（ほかのキーはその後ろ） */
+  function normalizeWikiList(list) {
+    const out = [];
+    for (const w of list ?? []) {
+      const title = String(w?.title ?? "").trim();
+      const url = String(w?.url ?? "").trim();
+      if (!title && !url) continue;
+      const e = {};
+      if (title) e.title = title;
+      if (url) e.url = url;
+      for (const [k, v] of Object.entries(w)) if (k !== "title" && k !== "url") e[k] = v;
+      out.push(e);
+    }
     return out;
   }
 
@@ -368,7 +413,7 @@
 
   /**
    * 全航路の一覧と、機械的に分かる問題点。
-   * reviewed は「確認日が staleDays 日以内」。問題点は problems に入れる。
+   * reviewed は「確認日が staleDays 日以内」。問題点は problems、直すとは限らない確認事項は hints に入れる。
    */
   function computeRouteItems({ layers, details, urlReport, today, staleDays = 180 }) {
     const byRoute = new Map();
@@ -390,6 +435,7 @@
     for (const [key, r] of byRoute) {
       const d = details.get(key);
       const problems = [];
+      const hints = [];
       // 廃止した航路は線を消して詳細だけ残す決まりなので、問題点は見ない
       const closed = d?.status === "closed";
       if (!d) problems.push("詳細データがない");
@@ -397,14 +443,19 @@
       if (d && !closed) {
         const empty = ["businessName", "routeName", "url", "freq"].filter((k) => isEmptyValue(d[k]));
         if (empty.length) problems.push(`空の項目：${empty.join(", ")}`);
-        if (!(d.portIds ?? []).length) problems.push("主な港がない");
+        const portCount = (d.portIds ?? []).length;
+        if (portCount < 2) problems.push(portCount ? "主な港が 1 件だけ" : "主な港がない");
         const bbox = computeBbox(r.features);
         if (bbox && (!Array.isArray(d.bbox) || d.bbox.some((v, i) => Math.abs(v - bbox[i]) > 1e-9))) problems.push("bbox が線と合わない");
         const u = urls.get(key);
         if (u && !u.ok && u.url === d.url) problems.push(`URL に届かない（${u.status ?? u.error ?? "不明"}）`);
-        const diffs = lineDiffs(r.features, d);
-        if (diffs.length) problems.push(`地図の線と違う：${diffs.map((x) => x.field).join(", ")}`);
-        if (isEmptyValue(d.lastChecked)) problems.push("確認日がない");
+        // 名前は揃っているべきなので問題。便数・車などは詳細が線よりゆるいまとめなので、違っても確認にとどめる
+        const fields = lineDiffs(r.features, d).map((x) => x.field);
+        const names = fields.filter((k) => !LINE_SUMMARY_FIELDS.includes(k));
+        const loose = fields.filter((k) => LINE_SUMMARY_FIELDS.includes(k));
+        if (names.length) problems.push(`名前が線と違う：${names.join(", ")}`);
+        if (loose.length) hints.push(`確認：詳細が線のまとめと合わない（${loose.join(", ")}）`);
+        if (urlReport && !isEmptyValue(d.url) && u?.url !== d.url) hints.push("確認：URL が未チェック");
       }
       const age = daysSince(d?.lastChecked, today);
       items.push({
@@ -417,7 +468,8 @@
         routeName: d?.routeName,
         lastChecked: d?.lastChecked ?? null,
         problems,
-        reasons: closed ? [`廃止 ${d.closedDate ?? ""}`.trim(), ...problems] : d?.lastChecked ? [`確認日 ${d.lastChecked}（${age} 日前）`, ...problems] : problems,
+        hints,
+        reasons: closed ? [`廃止 ${d.closedDate ?? ""}`.trim(), ...problems] : [...(d ? [d.lastChecked ? `確認日 ${d.lastChecked}（${age} 日前）` : "確認日なし"] : []), ...problems, ...hints],
         reviewed: closed || (age !== null && age <= staleDays),
       });
     }
@@ -432,20 +484,78 @@
 
   /** 航路が使う乗り場 ID（通常の portIds と条件付きの altPorts） */
   function routePortIds(detail) {
-    return [...(detail?.portIds ?? []), ...(detail?.altPorts ?? []).map((a) => a.portId)];
+    const ports = Array.isArray(detail?.portIds) ? detail.portIds : [];
+    const alts = Array.isArray(detail?.altPorts) ? detail.altPorts : [];
+    return [...ports, ...alts.map((a) => a?.portId)];
+  }
+
+  /** 「JSON で編集」の反映前の形の検査。画面や再計算が壊れる形なら理由を返す（問題なければ ""） */
+  function detailShapeError(d) {
+    if (d.portIds !== undefined && !Array.isArray(d.portIds)) return "portIds は配列にしてください";
+    if (d.altPorts !== undefined && (!Array.isArray(d.altPorts) || d.altPorts.some((a) => a === null || typeof a !== "object"))) return "altPorts は { portId, note } の配列にしてください";
+    if (d.wikipedia !== undefined && !Array.isArray(d.wikipedia)) return "wikipedia は配列にしてください";
+    return "";
+  }
+
+  const FILTER_FIELDS = [["car", "車"], ["bike", "バイク"], ["bicycle", "自転車"]];
+  const ON_LINE_M = 1; // 枝線の端が、ほかの線に乗っているとみなす距離
+
+  /** 点から線までの最短距離（m）。近い距離だけ正確ならよいので平面で近似する */
+  function distanceToLine(p, geometry) {
+    const kx = 111320 * Math.cos((p[1] * Math.PI) / 180);
+    const ky = 110574;
+    let min = Infinity;
+    for (const path of geometry.type === "LineString" ? [geometry.coordinates] : geometry.coordinates) {
+      for (let i = 1; i < path.length; i++) {
+        const ax = (path[i - 1][0] - p[0]) * kx, ay = (path[i - 1][1] - p[1]) * ky;
+        const dx = (path[i][0] - path[i - 1][0]) * kx, dy = (path[i][1] - path[i - 1][1]) * ky;
+        const len2 = dx * dx + dy * dy;
+        const t = len2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2)) : 0;
+        min = Math.min(min, Math.hypot(ax + t * dx, ay + t * dy));
+      }
+    }
+    return min;
+  }
+
+  /**
+   * 枝線の端（同じ航路のほかの線の上から始まる端）から線をたどり、name の港に端が着く線まで行けるか。
+   * 着いたとみなすのは、港名の合う乗り場のそば（1km）か、線の港名が name の端で、航路の乗り場のそば（500m。乗り場名と表記が違う場合）。
+   * @param usable たどってよい線の条件
+   */
+  function reachesPort(feature, coord, name, routeFeatures, routePorts, usable = () => true) {
+    const near = (e, max, test) => routePorts.some((p) => test(p) && distanceMeters(e, p.coord) <= max);
+    const arrives = (f, e, end) => near(e, NEAR_M, (p) => matchesPortName(p.name, name)) ||
+      (normalizeName(f.properties[end === 0 ? "portName1" : "portName2"]) === normalizeName(name) && near(e, FAR_M, () => true));
+    const rest = new Set(routeFeatures.filter((f) => f !== feature && usable(f) && getEndpoints(f.geometry)));
+    const touches = (pt, f) => distanceToLine(pt, f.geometry) <= ON_LINE_M;
+    const queue = [];
+    const take = (test) => { for (const f of rest) if (test(f)) { rest.delete(f); queue.push(f); } };
+    take((f) => touches(coord, f));
+    while (queue.length) {
+      const f = queue.pop();
+      const ends = getEndpoints(f.geometry);
+      if (ends.some((e, end) => arrives(f, e, end))) return true;
+      take((g) => ends.some((e) => touches(e, g)) || getEndpoints(g.geometry).some((e) => touches(e, f)));
+    }
+    return false;
   }
 
   /**
    * @param {{ layers: {layer, features}[], details: Map<string, object>, ports: object[], reviewed: object }} data
-   * @returns 確認項目の配列（type: endpoint | draft | unused | single）
+   * @returns 確認項目の配列（type: endpoint | draft | unused）
    */
-  function computeIssues({ layers, details, ports, reviewed = {} }) {
+  function computeIssues({ layers, details, ports, reviewed = {}, extraUsed = new Set() }) {
     const portById = new Map(ports.map((p) => [p.portId, p]));
     const issues = [];
-    const used = new Set();
+    const used = new Set(extraUsed); // 周遊船の乗り場など、航路以外から使われているもの
     const endpointNamesNear = new Map(); // draft portId -> Set(name)
 
     for (const { layer, features } of layers) {
+      const byRoute = new Map();
+      for (const f of features) {
+        if (!byRoute.has(f.properties.routeId)) byRoute.set(f.properties.routeId, []);
+        byRoute.get(f.properties.routeId).push(f);
+      }
       for (const feature of features) {
         const { routeId, lineId } = feature.properties;
         const detail = details.get(routeKey(layer, routeId));
@@ -460,16 +570,22 @@
             .map((p) => ({ p, d: distanceMeters(coord, p.coord) }))
             .sort((a, b) => a.d - b.d);
           const assigned = ranked[0];
-          if (assigned && assigned.p.source === "draft" && assigned.d <= DRAFT_NAME_RADIUS_M) {
+          const atNamedPort = assigned && assigned.d <= NEAR_M && matchesPortName(assigned.p.name, name);
+          // 主線から分かれるところだけを描いた枝線。端は港になくてよい
+          const isBranch = !atNamedPort && reachesPort(feature, coord, name, byRoute.get(routeId), routePorts);
+          if (!isBranch && assigned && assigned.p.source === "draft" && assigned.d <= DRAFT_NAME_RADIUS_M) {
             if (!endpointNamesNear.has(assigned.p.portId)) endpointNamesNear.set(assigned.p.portId, new Set());
             endpointNamesNear.get(assigned.p.portId).add(name);
           }
           const reasons = [];
-          if (!assigned || assigned.d > NEAR_M) {
+          if (isBranch) {
+            const cut = FILTER_FIELDS.filter(([k]) => Number(feature.properties[k]) === 1 &&
+              !reachesPort(feature, coord, name, byRoute.get(routeId), routePorts, (f) => Number(f.properties[k]) === 1));
+            if (cut.length) reasons.push(`${cut.map(([, label]) => label).join("・")}で絞り込むと「${name}」まで線がつながらない（港から描く）`);
+          } else if (!assigned || assigned.d > NEAR_M) {
             reasons.push("端点の近く（1km 以内）に航路の乗り場がない");
           } else {
-            const sameName = normalizeName(assigned.p.name) === normalizeName(name);
-            if (!sameName) {
+            if (!atNamedPort) {
               const rival = ports.find(
                 (p) =>
                   p !== assigned.p &&
@@ -531,31 +647,41 @@
       }
     }
 
-    for (const { layer, features } of layers) {
-      const routeIds = [...new Set(features.map((f) => f.properties.routeId))];
-      for (const routeId of routeIds) {
-        const detail = details.get(routeKey(layer, routeId));
-        if (!detail || (detail.portIds ?? []).length >= 2) continue;
-        const key = `single:${layer}/${routeId}`;
-        issues.push({
-          key,
-          type: "single",
-          layer,
-          routeId,
-          name: detail.routeName,
-          reasons: [`乗り場が ${(detail.portIds ?? []).length} 件だけ`],
-          reviewed: Boolean(reviewed[key]),
-        });
-      }
-    }
-
-    const order = { endpoint: 0, draft: 1, single: 2, unused: 3 };
+    const order = { endpoint: 0, draft: 1, unused: 2 };
     return issues.sort(
       (a, b) => order[a.type] - order[b.type] || (a.priority ?? 0) - (b.priority ?? 0),
     );
   }
 
+  /** details の JSON テキストを読む。オブジェクト以外（配列・null・数値など）は受け付けない */
+  function parseDetailJson(text) {
+    let value;
+    try {
+      value = JSON.parse(text);
+    } catch (e) {
+      return { ok: false, error: `JSON として読めません：${e.message}` };
+    }
+    if (value === null || typeof value !== "object" || Array.isArray(value)) return { ok: false, error: "{ ... } の形（オブジェクト）で書いてください" };
+    return { ok: true, value };
+  }
+
+  /** 航路の複製用の次の ID。baseId の末尾 2 桁を除いた接頭辞が同じ ID の、末尾 2 桁の最大 + 1（文字列で返す） */
+  function nextRouteId(allRouteIds, baseId) {
+    const base = String(baseId);
+    const prefix = base.slice(0, -2);
+    let max = 0;
+    for (const raw of allRouteIds) {
+      const id = String(raw);
+      if (id.length === base.length && id.startsWith(prefix) && /^\d{2}$/.test(id.slice(-2))) max = Math.max(max, Number(id.slice(-2)));
+    }
+    if (max >= 99) throw new Error(`${prefix}xx の ID が 99 を超えます`);
+    return prefix + String(max + 1).padStart(2, "0");
+  }
+
   return {
+    parseDetailJson,
+    detailShapeError,
+    nextRouteId,
     distanceMeters,
     normalizeName,
     getEndpoints,
@@ -566,12 +692,16 @@
     nearestPoint,
     setLineProperty,
     LINE_SYNC_FIELDS,
+    LINE_SUMMARY_FIELDS,
     lineDiffs,
+    lineFieldVaries,
+    summarizeLines,
     parsePorts,
     serializePorts,
     nextPortId,
     regionOf,
     computeIssues,
+    matchesPortName,
     routeKey,
     routePortIds,
     PREFECTURES,
@@ -581,6 +711,7 @@
     computePlaceIssues,
     DETAIL_FIELD_ORDER,
     setDetailField,
+    normalizeWikiList,
     computeBbox,
     daysSince,
     computeRouteItems,

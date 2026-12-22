@@ -285,3 +285,10 @@ test("buildPortPages: 航路が 1 本だけで page: true でもない地名は�
   assert.deepEqual(list.map((p) => p.hasPage), [false, false]);
   assert.deepEqual(pages, []);
 });
+
+test("buildRoutePageRecords: memo は載せない", () => {
+  const f = { properties: { routeId: 1, portName1: "A" }, geometry: { type: "LineString", coordinates: [[1, 2], [3, 4]] } };
+  const records = buildRoutePageRecords([{ layer: "seaRoute", features: [f], detailsMap: new Map([["1", { businessName: "H", memo: "内部メモ" }]]) }]);
+  assert.equal(records[0].memo, undefined);
+  assert.equal(records[0].businessName, "H");
+});
