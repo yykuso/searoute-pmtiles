@@ -204,6 +204,8 @@
 {"type":"Feature","properties":{"portId":"JP13060","name":"吾妻橋乗船場","placeId":"tokyo-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.80064,35.711056]}},
 {"type":"Feature","properties":{"portId":"JP13061","name":"竹芝小型船船着場","placeId":"takeshiba-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.761529,35.652309]}},
 {"type":"Feature","properties":{"portId":"JP13062","name":"新木場","placeId":"tokyo-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.83286127,35.63967527]}},
+{"type":"Feature","properties":{"portId":"JP13063","name":"パレットタウン","placeId":"tokyo-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.78258,35.62459]}},
+{"type":"Feature","properties":{"portId":"JP13064","name":"東京ビッグサイト","placeId":"ariake-tokyo","source":"own"},"geometry":{"type":"Point","coordinates":[139.7925,35.6295]}},
 {"type":"Feature","properties":{"portId":"JP14001","name":"横浜","placeId":"yokohama-kanagawa","source":"own"},"geometry":{"type":"Point","coordinates":[139.64777925,35.45168379]}},
 {"type":"Feature","properties":{"portId":"JP14002","name":"久里浜","placeId":"yokosuka-kanagawa","source":"own"},"geometry":{"type":"Point","coordinates":[139.71533224,35.22007219]}},
 {"type":"Feature","properties":{"portId":"JP14003","name":"三笠桟橋","placeId":"yokosuka-kanagawa","source":"own"},"geometry":{"type":"Point","coordinates":[139.67426673,35.28426024]}},
