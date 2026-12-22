@@ -170,6 +170,28 @@ test("computeIssues: 端点・draft・未使用・乗り場 1 件を拾う", () 
   assert.equal(issues.find((i) => i.key === "unused:JP23003").reviewed, true);
 });
 
+test("computeIssues: 主線から分かれる枝線の端は、たどって港名どおりの港に着けば出さない", () => {
+  const port = (portId, name, coord) => ({ portId, name, source: "own", coord });
+  const ports = [port("A", "甲", [133, 34]), port("B", "乙", [133.2, 34]), port("C", "丙", [133.1, 34.1])];
+  const line = (lineId, portName1, portName2, coordinates, props = {}) => ({ properties: { routeId: 1, lineId, portName1, portName2, ...props }, geometry: { type: "MultiLineString", coordinates: [coordinates] } });
+  const run = (features, portIds = ["A", "B", "C"]) => C.computeIssues({ layers: [{ layer: "seaRoute", features }], details: new Map([["seaRoute/1", { portIds }]]), ports })
+    .filter((i) => i.type === "endpoint").map((i) => [i.lineId, i.end, i.reasons]);
+  const trunk = (props) => line(1, "甲", "乙", [[133, 34], [133.2, 34]], props);
+  const branch = (name, props) => line(2, name, "丙", [[133.1, 34], [133.1, 34.1]], props); // 主線の辺の途中から分かれる
+  const far = ["端点の近く（1km 以内）に航路の乗り場がない"];
+
+  assert.deepEqual(run([trunk(), branch("甲")]), []);
+  // 枝線からさらに分かれる線も、順にたどる
+  assert.deepEqual(run([trunk(), branch("甲"), line(3, "甲", "乙", [[133.1, 34.05], [133.2, 34]])]), []);
+  // 港名が航路の乗り場にない・ほかの線に乗っていない・たどっても着かない
+  assert.deepEqual(run([trunk(), branch("丁")]), [[2, 0, far]]);
+  assert.deepEqual(run([trunk(), line(2, "甲", "丙", [[133.1, 34.001], [133.1, 34.1]])]), [[2, 0, far]]);
+  assert.deepEqual(run([line(1, "乙", "乙", [[133.05, 34], [133.2, 34]]), branch("甲")]), [[1, 0, far], [2, 0, far]]);
+  // 主線だけが絞り込みで消えると、枝線が海の途中から始まって見える
+  assert.deepEqual(run([trunk({ car: 0, bike: 1 }), branch("甲", { car: 1, bike: 1 })]), [[2, 0, ["車で絞り込むと「甲」まで線がつながらない（港から描く）"]]]);
+  assert.deepEqual(run([trunk({ car: 1 }), branch("甲", { car: 0 })]), []);
+});
+
 test("setDetailField: 既存の項目は位置を保ち、新しい項目は決まった位置に入れ、空なら消す", () => {
   const d = { businessName: "A", routeName: "B", portIds: [], url: "u", freq: 2, bbox: [0, 0, 1, 1], lastChecked: "2026-01-01" };
   assert.deepEqual(Object.keys(C.setDetailField(d, "freqInfo", "1日3便")), ["businessName", "routeName", "portIds", "url", "freq", "freqInfo", "bbox", "lastChecked"]);

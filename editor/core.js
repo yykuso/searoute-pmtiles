@@ -488,6 +488,45 @@
     return "";
   }
 
+  const FILTER_FIELDS = [["car", "車"], ["bike", "バイク"], ["bicycle", "自転車"]];
+  const ON_LINE_M = 1; // 枝線の端が、ほかの線に乗っているとみなす距離
+
+  /** 点から線までの最短距離（m）。近い距離だけ正確ならよいので平面で近似する */
+  function distanceToLine(p, geometry) {
+    const kx = 111320 * Math.cos((p[1] * Math.PI) / 180);
+    const ky = 110574;
+    let min = Infinity;
+    for (const path of geometry.type === "LineString" ? [geometry.coordinates] : geometry.coordinates) {
+      for (let i = 1; i < path.length; i++) {
+        const ax = (path[i - 1][0] - p[0]) * kx, ay = (path[i - 1][1] - p[1]) * ky;
+        const dx = (path[i][0] - path[i - 1][0]) * kx, dy = (path[i][1] - path[i - 1][1]) * ky;
+        const len2 = dx * dx + dy * dy;
+        const t = len2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2)) : 0;
+        min = Math.min(min, Math.hypot(ax + t * dx, ay + t * dy));
+      }
+    }
+    return min;
+  }
+
+  /**
+   * 枝線の端（同じ航路のほかの線の上から始まる端）から線をたどり、targets のどれかに端が着く線まで行けるか。
+   * @param usable たどってよい線の条件
+   */
+  function reachesPort(feature, coord, routeFeatures, targets, usable = () => true) {
+    const rest = new Set(routeFeatures.filter((f) => f !== feature && usable(f) && getEndpoints(f.geometry)));
+    const touches = (pt, f) => distanceToLine(pt, f.geometry) <= ON_LINE_M;
+    const queue = [];
+    const take = (test) => { for (const f of rest) if (test(f)) { rest.delete(f); queue.push(f); } };
+    take((f) => touches(coord, f));
+    while (queue.length) {
+      const f = queue.pop();
+      const ends = getEndpoints(f.geometry);
+      if (ends.some((e) => targets.some((p) => distanceMeters(e, p.coord) <= NEAR_M))) return true;
+      take((g) => ends.some((e) => touches(e, g)) || getEndpoints(g.geometry).some((e) => touches(e, f)));
+    }
+    return false;
+  }
+
   /**
    * @param {{ layers: {layer, features}[], details: Map<string, object>, ports: object[], reviewed: object }} data
    * @returns 確認項目の配列（type: endpoint | draft | unused | single）
@@ -499,6 +538,11 @@
     const endpointNamesNear = new Map(); // draft portId -> Set(name)
 
     for (const { layer, features } of layers) {
+      const byRoute = new Map();
+      for (const f of features) {
+        if (!byRoute.has(f.properties.routeId)) byRoute.set(f.properties.routeId, []);
+        byRoute.get(f.properties.routeId).push(f);
+      }
       for (const feature of features) {
         const { routeId, lineId } = feature.properties;
         const detail = details.get(routeKey(layer, routeId));
@@ -513,12 +557,20 @@
             .map((p) => ({ p, d: distanceMeters(coord, p.coord) }))
             .sort((a, b) => a.d - b.d);
           const assigned = ranked[0];
-          if (assigned && assigned.p.source === "draft" && assigned.d <= DRAFT_NAME_RADIUS_M) {
+          const targets = routePorts.filter((p) => normalizeName(p.name) === normalizeName(name));
+          const atNamedPort = assigned && assigned.d <= NEAR_M && targets.includes(assigned.p);
+          // 主線から分かれるところだけを描いた枝線。端は港になくてよい
+          const isBranch = !atNamedPort && targets.length > 0 && reachesPort(feature, coord, byRoute.get(routeId), targets);
+          if (!isBranch && assigned && assigned.p.source === "draft" && assigned.d <= DRAFT_NAME_RADIUS_M) {
             if (!endpointNamesNear.has(assigned.p.portId)) endpointNamesNear.set(assigned.p.portId, new Set());
             endpointNamesNear.get(assigned.p.portId).add(name);
           }
           const reasons = [];
-          if (!assigned || assigned.d > NEAR_M) {
+          if (isBranch) {
+            const cut = FILTER_FIELDS.filter(([k]) => Number(feature.properties[k]) === 1 &&
+              !reachesPort(feature, coord, byRoute.get(routeId), targets, (f) => Number(f.properties[k]) === 1));
+            if (cut.length) reasons.push(`${cut.map(([, label]) => label).join("・")}で絞り込むと「${name}」まで線がつながらない（港から描く）`);
+          } else if (!assigned || assigned.d > NEAR_M) {
             reasons.push("端点の近く（1km 以内）に航路の乗り場がない");
           } else {
             const sameName = normalizeName(assigned.p.name) === normalizeName(name);
