@@ -1,0 +1,21 @@
+{
+  "businessName": "横浜八景島",
+  "cruiseName": "パラダイスクルーズⅡ",
+  "portId": "JP14036",
+  "water": "sea",
+  "url": "https://www.seaparadise.co.jp/pleasureland/attraction/paradise_cruise.html",
+  "courses": [
+    {
+      "name": "八景島周遊"
+    }
+  ],
+  "shipName": "Paradise CruiseⅡ",
+  "info": "2025年7月19日就航。天候・風向きにより運休あり",
+  "wikipedia": [
+    {
+      "title": "横浜・八景島シーパラダイス",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%BB%E5%85%AB%E6%99%AF%E5%B3%B6%E3%82%B7%E3%83%BC%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9"
+    }
+  ],
+  "lastChecked": "2026-12-21"
+}

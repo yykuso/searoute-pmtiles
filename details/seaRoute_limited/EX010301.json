@@ -5,8 +5,9 @@
     "JP27033",
     "JP27031"
   ],
-  "url": "https://watercityportal.jp/expo-shuttle",
-  "info": "万博航路",
+  "info": "万博航路, 2025年10月13日で運航終了",
+  "status": "closed",
+  "closedDate": "2025-10-13",
   "freq": 3,
   "freqInfo": "1日2往路（夢洲方面のみ）",
   "shipName": "UC70",

@@ -6,7 +6,9 @@
     "JP27031"
   ],
   "url": "https://awajishima-resort.com/access/",
-  "info": "万博航路",
+  "info": "万博航路, 2025年10月13日で運航終了",
+  "status": "closed",
+  "closedDate": "2025-10-13",
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "awalineきらら",

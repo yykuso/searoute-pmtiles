@@ -5,7 +5,7 @@
     "JP46068",
     "JP46069"
   ],
-  "url": "http://nankyu-ferry.com/liner/",
+  "url": "https://www.kagoshima-kankou.com/traffic/70767",
   "info": "2025年5月～運休中",
   "note": "suspend",
   "freq": 1,
@@ -16,5 +16,5 @@
     130.76764542376048,
     31.538147694348073
   ],
-  "lastChecked": "2026-11-30"
+  "lastChecked": "2026-12-22"
 }

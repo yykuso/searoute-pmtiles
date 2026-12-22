@@ -1,0 +1,18 @@
+{
+  "businessName": "江戸前汽船",
+  "cruiseName": "江戸前汽船",
+  "portId": "JP13062",
+  "water": "sea",
+  "url": "https://edomaekisen.com/",
+  "courses": [
+    {
+      "name": "お台場コース"
+    },
+    {
+      "name": "隅田川コース",
+      "season": "7月以降の日曜・祝日の昼便"
+    }
+  ],
+  "info": "予約制（2名以上）。新木場駅から無料送迎バスあり",
+  "lastChecked": "2026-12-21"
+}

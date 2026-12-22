@@ -84,6 +84,12 @@
     "region": "05"
   },
   {
+    "placeId": "akune-kagoshima",
+    "name": "阿久根",
+    "kind": "town",
+    "region": "46"
+  },
+  {
     "placeId": "akuneoshima-kagoshima",
     "name": "阿久根大島",
     "kind": "island",
@@ -153,6 +159,12 @@
     "page": true
   },
   {
+    "placeId": "atatajima-hiroshima",
+    "name": "阿多田島",
+    "kind": "island",
+    "region": "34"
+  },
+  {
     "placeId": "awajishima-hyogo",
     "name": "淡路島",
     "kind": "island",
@@ -182,12 +194,6 @@
     "name": "的山大島",
     "kind": "island",
     "region": "42"
-  },
-  {
-    "placeId": "bentenjima-hiroshima",
-    "name": "弁天島",
-    "kind": "island",
-    "region": "34"
   },
   {
     "placeId": "beppu-oita",
@@ -277,6 +283,12 @@
     "region": "14"
   },
   {
+    "placeId": "chigirishima-hiroshima",
+    "name": "契島",
+    "kind": "island",
+    "region": "34"
+  },
+  {
     "placeId": "chikubushima-shiga",
     "name": "竹生島",
     "kind": "island",
@@ -311,6 +323,12 @@
     "name": "丹東",
     "kind": "town",
     "region": "CN"
+  },
+  {
+    "placeId": "dogashima-shizuoka",
+    "name": "堂ヶ島",
+    "kind": "town",
+    "region": "22"
   },
   {
     "placeId": "dogo-shimane",
@@ -357,12 +375,6 @@
     "region": "01"
   },
   {
-    "placeId": "eshima-hyogo",
-    "name": "絵島",
-    "kind": "island",
-    "region": "28"
-  },
-  {
     "placeId": "etajima-hiroshima",
     "name": "江田島",
     "kind": "island",
@@ -400,6 +412,12 @@
     "kind": "town",
     "region": "40",
     "page": true
+  },
+  {
+    "placeId": "fukushima-hokkaido",
+    "name": "福島",
+    "kind": "town",
+    "region": "01"
   },
   {
     "placeId": "fukushima-nagasaki",
@@ -572,6 +590,12 @@
     "region": "42"
   },
   {
+    "placeId": "hashima-nagasaki",
+    "name": "端島（軍艦島）",
+    "kind": "island",
+    "region": "42"
+  },
+  {
     "placeId": "hashima-yamaguchi",
     "name": "端島",
     "kind": "island",
@@ -706,12 +730,6 @@
     "region": "07"
   },
   {
-    "placeId": "hirado-nagasaki",
-    "name": "平戸",
-    "kind": "town",
-    "region": "42"
-  },
-  {
     "placeId": "hiradoshima-nagasaki",
     "name": "平戸島",
     "kind": "island",
@@ -821,6 +839,12 @@
     "region": "46"
   },
   {
+    "placeId": "ichinoseki-iwate",
+    "name": "一関",
+    "kind": "town",
+    "region": "03"
+  },
+  {
     "placeId": "iejima-okinawa",
     "name": "伊江島",
     "kind": "island",
@@ -863,12 +887,6 @@
     "region": "42"
   },
   {
-    "placeId": "iki-nagasaki",
-    "name": "壱岐",
-    "kind": "island",
-    "region": "42"
-  },
-  {
     "placeId": "ikinajima-ehime",
     "name": "生名島",
     "kind": "island",
@@ -887,6 +905,12 @@
     "kind": "island",
     "region": "34",
     "page": true
+  },
+  {
+    "placeId": "ikunoshima-hiroshima",
+    "name": "生野島",
+    "kind": "island",
+    "region": "34"
   },
   {
     "placeId": "imabari-ehime",
@@ -933,12 +957,6 @@
     "page": true
   },
   {
-    "placeId": "inokojima-hiroshima",
-    "name": "猪子島",
-    "kind": "island",
-    "region": "34"
-  },
-  {
     "placeId": "inujima-okayama",
     "name": "犬島",
     "kind": "island",
@@ -963,17 +981,17 @@
     "region": "42"
   },
   {
+    "placeId": "irabujima-okinawa",
+    "name": "伊良部島",
+    "kind": "island",
+    "region": "47"
+  },
+  {
     "placeId": "iriomotejima-okinawa",
     "name": "西表島",
     "kind": "island",
     "region": "47",
     "page": true
-  },
-  {
-    "placeId": "ishigaki-okinawa",
-    "name": "石垣",
-    "kind": "town",
-    "region": "47"
   },
   {
     "placeId": "ishigakijima-okinawa",
@@ -1129,6 +1147,12 @@
     "region": "15"
   },
   {
+    "placeId": "jogashima-kanagawa",
+    "name": "城ヶ島",
+    "kind": "island",
+    "region": "14"
+  },
+  {
     "placeId": "jukdo-kr",
     "name": "竹島",
     "kind": "island",
@@ -1194,12 +1218,6 @@
     "name": "上甑島",
     "kind": "island",
     "region": "46"
-  },
-  {
-    "placeId": "kaminoseki-yamaguchi",
-    "name": "上関",
-    "kind": "town",
-    "region": "35"
   },
   {
     "placeId": "kamishima-kumamoto",
@@ -1279,12 +1297,6 @@
     "name": "頭島",
     "kind": "island",
     "region": "33"
-  },
-  {
-    "placeId": "kashirajima-yamaguchi",
-    "name": "頭島",
-    "kind": "island",
-    "region": "35"
   },
   {
     "placeId": "kashiwajima-kochi",
@@ -1404,12 +1416,6 @@
     "page": true
   },
   {
-    "placeId": "kojima-nagasaki",
-    "name": "小島",
-    "kind": "island",
-    "region": "42"
-  },
-  {
     "placeId": "kojima-okayama",
     "name": "鴻島",
     "kind": "island",
@@ -1451,6 +1457,12 @@
     "kind": "island",
     "region": "13",
     "page": true
+  },
+  {
+    "placeId": "kuchinoerabujima-kagoshima",
+    "name": "口永良部島",
+    "kind": "island",
+    "region": "46"
   },
   {
     "placeId": "kuchinoshima-kagoshima",
@@ -1509,14 +1521,32 @@
     "page": true
   },
   {
+    "placeId": "kurobeko-toyama",
+    "name": "黒部湖",
+    "kind": "town",
+    "region": "16"
+  },
+  {
+    "placeId": "kuroshima-goto-nagasaki",
+    "name": "黒島（五島市）",
+    "kind": "island",
+    "region": "42"
+  },
+  {
     "placeId": "kuroshima-kagoshima",
     "name": "黒島",
     "kind": "island",
     "region": "46"
   },
   {
+    "placeId": "kuroshima-matsuura-nagasaki",
+    "name": "黒島（松浦市）",
+    "kind": "island",
+    "region": "42"
+  },
+  {
     "placeId": "kuroshima-nagasaki",
-    "name": "黒島",
+    "name": "黒島（佐世保市）",
     "kind": "island",
     "region": "42"
   },
@@ -1734,12 +1764,6 @@
     "page": true
   },
   {
-    "placeId": "mikadojima-nagasaki",
-    "name": "三角島",
-    "kind": "island",
-    "region": "42"
-  },
-  {
     "placeId": "mikadoshima-hiroshima",
     "name": "三角島",
     "kind": "island",
@@ -1804,6 +1828,12 @@
     "name": "岬",
     "kind": "town",
     "region": "27"
+  },
+  {
+    "placeId": "mishima-fukushima",
+    "name": "三島",
+    "kind": "town",
+    "region": "07"
   },
   {
     "placeId": "mishima-yamaguchi",
@@ -1898,12 +1928,6 @@
     "region": "47"
   },
   {
-    "placeId": "motonoshima-kagoshima",
-    "name": "元之島",
-    "kind": "island",
-    "region": "46"
-  },
-  {
     "placeId": "mugi-tokushima",
     "name": "牟岐",
     "kind": "town",
@@ -1944,6 +1968,12 @@
     "name": "室蘭",
     "kind": "town",
     "region": "01"
+  },
+  {
+    "placeId": "murotsu-yamaguchi",
+    "name": "室津",
+    "kind": "town",
+    "region": "35"
   },
   {
     "placeId": "mushima-nagasaki",
@@ -2265,12 +2295,6 @@
     "name": "能古島",
     "kind": "island",
     "region": "40"
-  },
-  {
-    "placeId": "nomishima-hiroshima",
-    "name": "能美島",
-    "kind": "island",
-    "region": "34"
   },
   {
     "placeId": "nonoshima-miyagi",
@@ -2610,10 +2634,22 @@
     "region": "42"
   },
   {
+    "placeId": "oshima-saikai-nagasaki",
+    "name": "大島（西海）",
+    "kind": "island",
+    "region": "42"
+  },
+  {
     "placeId": "oshima-yamaguchi",
     "name": "大島",
     "kind": "island",
     "region": "35"
+  },
+  {
+    "placeId": "oshima-yawatahama-ehime",
+    "name": "大島（八幡浜）",
+    "kind": "island",
+    "region": "38"
   },
   {
     "placeId": "otabushima-okayama",
@@ -2817,6 +2853,12 @@
     "name": "大阪南港",
     "kind": "town",
     "region": "27"
+  },
+  {
+    "placeId": "sakurajima-kagoshima",
+    "name": "桜島",
+    "kind": "island",
+    "region": "46"
   },
   {
     "placeId": "sakushima-aichi",
@@ -3035,7 +3077,7 @@
   },
   {
     "placeId": "shimoshima-kumamoto",
-    "name": "下島",
+    "name": "天草下島",
     "kind": "island",
     "region": "43"
   },
@@ -3052,10 +3094,10 @@
     "region": "40"
   },
   {
-    "placeId": "shinko-kanagawa",
-    "name": "新港",
+    "placeId": "shinjima-kagoshima",
+    "name": "新島（鹿児島市）",
     "kind": "island",
-    "region": "14"
+    "region": "46"
   },
   {
     "placeId": "shinojima-aichi",
@@ -3162,6 +3204,12 @@
     "region": "46"
   },
   {
+    "placeId": "tabira-nagasaki",
+    "name": "田平",
+    "kind": "town",
+    "region": "42"
+  },
+  {
     "placeId": "tabuse-yamaguchi",
     "name": "田布施",
     "kind": "town",
@@ -3245,6 +3293,12 @@
     "name": "高崎",
     "kind": "town",
     "region": "10"
+  },
+  {
+    "placeId": "takashima-matsuura-nagasaki",
+    "name": "鷹島",
+    "kind": "island",
+    "region": "42"
   },
   {
     "placeId": "takashima-nagasakishi-nagasaki",
@@ -3366,12 +3420,6 @@
     "region": "12"
   },
   {
-    "placeId": "tateyama-toyama",
-    "name": "立山",
-    "kind": "town",
-    "region": "16"
-  },
-  {
     "placeId": "tatsunoshima-nagasaki",
     "name": "辰ノ島",
     "kind": "island",
@@ -3382,6 +3430,12 @@
     "name": "出羽島",
     "kind": "island",
     "region": "36"
+  },
+  {
+    "placeId": "terashima-nagasaki",
+    "name": "寺島",
+    "kind": "island",
+    "region": "42"
   },
   {
     "placeId": "teshima-kagawa",
@@ -3712,12 +3766,6 @@
     "region": "26"
   },
   {
-    "placeId": "ujinajima-hiroshima",
-    "name": "宇品島",
-    "kind": "island",
-    "region": "34"
-  },
-  {
     "placeId": "ukashima-yamaguchi",
     "name": "浮島",
     "kind": "island",
@@ -3939,12 +3987,6 @@
   {
     "placeId": "yashima-yamaguchi",
     "name": "八島",
-    "kind": "island",
-    "region": "35"
-  },
-  {
-    "placeId": "yashirojima-yamaguchi",
-    "name": "屋代島",
     "kind": "island",
     "region": "35"
   },

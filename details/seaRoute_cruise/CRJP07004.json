@@ -1,0 +1,20 @@
+{
+  "businessName": "霧幻峡の渡し",
+  "cruiseName": "霧幻峡の渡し",
+  "portId": "JP07005",
+  "water": "river",
+  "url": "https://www.mugenkyo.info/",
+  "season": "4月下旬～11月下旬",
+  "courses": [
+    {
+      "name": "周遊プラン",
+      "durationInfo": "約45分"
+    },
+    {
+      "name": "散策付プラン",
+      "durationInfo": "約1時間30分"
+    }
+  ],
+  "info": "予約制。JR只見線早戸駅から徒歩約3分",
+  "lastChecked": "2026-12-21"
+}
