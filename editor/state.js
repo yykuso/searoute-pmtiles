@@ -1,6 +1,6 @@
 const C = window.EditorCore;
 const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
-// 上の段は「航路」「周遊船」「港」。それぞれ最初は全件の一覧で、下の段で問題の種類に絞り込む
+// 上の段は「航路」「周遊船」「港」「地名」。それぞれ最初は全件の一覧で、下の段で問題の種類に絞り込む
 const MAIN_TABS = [
   { id: "routes", label: "航路", filters: [
     { id: "route", label: "すべて" },
@@ -16,9 +16,8 @@ const MAIN_TABS = [
     { id: "draftName", label: "draft 名前" },
     { id: "draft", label: "draft 位置" },
     { id: "unused", label: "未使用" },
-    { id: "noplace", label: "地名の確認" },
-    { id: "place", label: "地名一覧" },
   ] },
+  { id: "places", label: "地名", filters: [{ id: "place", label: "すべて" }, { id: "noplace", label: "要確認" }] },
 ];
 const ROUTE_TABS = MAIN_TABS[0].filters.map((f) => f.id);
 const CRUISE_TABS = MAIN_TABS[1].filters.map((f) => f.id);
