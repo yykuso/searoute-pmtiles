@@ -53,8 +53,10 @@ tippecanoe -Z0 -z12 -o searoute.pmtiles --force \
 - `geojson/seaRoute_cruise.geojson`: details と乗り場マスターから作る点（`cruiseId`・`businessName`・`cruiseName`・`portId`・`color` と、ドロワー用の `water`・`url`・`season`・`shipName`・`info`・`courses`・`wikipedia`。`courses`・`wikipedia` は JSON 文字列）。手で編集せず、details を直したら作り直す（データエディターで周遊船を保存したときも、点が変わるときだけ作り直す）
 
 ```
-node scripts/build-cruise-geojson.mjs          # 点を作る（エディターでも保存時に同じ処理が走る。スクリプトはそのまま使える）（--check で検証だけ、--list で乗り場未登録を表示）
+node scripts/build-cruise-geojson.mjs          # 点を作る（--check で検証だけ、--list で乗り場未登録を表示）
 ```
+
+データエディターで保存したときも同じ処理が走ります。スクリプトもそのまま使えます。
 
 PMTiles では点が低ズームで間引かれないよう `-r1` を付けています（線のレイヤーには影響しない）。
 
@@ -103,7 +105,7 @@ PMTiles では点が低ズームで間引かれないよう `-r1` を付けて�
 
 周遊船タブ:
 
-- 事業者名・周遊船名・乗り場（「地図で選ぶ」で地図上の乗り場を選べる）・水域・URL・運航期間・コース（`courses`）・船名・紹介文などを編集できる。新規追加と複製ができる
+- 事業者名・周遊船名・乗り場（「地図で選ぶ」で地図上の乗り場を選べる）・水域・URL・運航期間・コース（`courses`）・船名・情報（`info`）などを編集できる。新規追加と複製ができる
 - 「廃止」で `status: "closed"` と `closedDate` が付く（点から外れる）。削除できるのは、読み込み後にエディターで作った周遊船だけ
 - 保存すると details を書き、`geojson/seaRoute_cruise.geojson` は内容が変わるときだけ作り直す
 

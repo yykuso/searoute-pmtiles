@@ -27,7 +27,7 @@ function renderPanel() {
   }
   // 描き直しでフォーカスが外れないようにする（Tab で次の欄へ進めるように）
   const active = document.activeElement;
-  const focusSel = panel.contains(active) ? (active.id ? `#${active.id}` : active.dataset.field ? `[data-field="${active.dataset.field}"]` : null) : null;
+  const focusSel = panel.contains(active) ? focusSelector(active) : null;
   const scroll = panel.scrollTop;
   panel.innerHTML = html;
   bindPanel(item);
@@ -35,6 +35,9 @@ function renderPanel() {
   panel.scrollTop = scroll;
   if (focusSel) panel.querySelector(focusSel)?.focus();
 }
+
+/** 描き直したあとに同じ欄を探すためのセレクター（探せない欄は null） */
+const focusSelector = (el) => (el.id ? `#${el.id}` : el.dataset.field ? `[data-field="${el.dataset.field}"]` : null);
 
 /** 編集欄の先頭：種類の色帯・名前・ID・「← … に戻る」 */
 function viewHead(view) {

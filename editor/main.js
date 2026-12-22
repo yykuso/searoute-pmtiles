@@ -9,6 +9,8 @@ $("open").onclick = async () => {
   if (!window.showDirectoryPicker) { alert("このブラウザはフォルダの読み書きに対応していません（Chrome / Edge を使ってください）"); return; }
   try {
     const root = await window.showDirectoryPicker({ mode: "readwrite" });
+    // 選ぶ画面はボタンを押した直後でないと開けないので、確かめるのは選んだあと
+    if (!confirmDiscard()) return;
     await load(root);
   } catch (e) {
     if (e.name !== "AbortError") { console.error(e); alert(`読み込みに失敗：${e.message}`); }
@@ -17,7 +19,7 @@ $("open").onclick = async () => {
 
 $("reload").onclick = async () => {
   if (!state.root) return;
-  if (dirtyCount() && !confirm(`保存していない変更（${dirtyCount()} ファイル）を捨てて読み込み直しますか？`)) return;
+  if (!confirmDiscard()) return;
   try { await load(state.root); } catch (e) { console.error(e); alert(`読み込みに失敗：${e.message}`); }
 };
 $("save").onclick = save;

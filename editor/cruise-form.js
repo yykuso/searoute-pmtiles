@@ -207,11 +207,14 @@ function duplicateCruise(cruiseId) {
 /** 読み込み後に作った周遊船だけ削除できる。保存済みならファイルも消す（既存の周遊船は廃止で扱う） */
 async function deleteCruise(cruiseId) {
   if (!state.newCruises.has(cruiseId)) return;
+  if (ioBusyNotice()) return; // 保存中に消すと、あとからファイルが書かれて残る
   if (!confirm(`周遊船 ${cruiseId} を削除します。保存済みならファイルも今すぐ消します。よろしいですか？`)) return;
   try {
     const dir = await (await state.root.getDirectoryHandle("details")).getDirectoryHandle("seaRoute_cruise");
-    await dir.removeEntry(`${cruiseId}.json`);
-    fileTimes.delete(fileKey(dir, `${cruiseId}.json`));
+    const key = fileKey(dir, `${cruiseId}.json`);
+    // 一度も保存していないのに同じ名前のファイルがあれば、ほかで作られたものなので消さない
+    if (fileTimes.has(key)) await dir.removeEntry(`${cruiseId}.json`);
+    fileTimes.delete(key);
   } catch (e) {
     if (e.name !== "NotFoundError") { console.error(e); alert(`削除に失敗：${e.message}`); return; }
   }
