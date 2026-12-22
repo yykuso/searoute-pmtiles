@@ -20,7 +20,13 @@ $("open").onclick = async () => {
 $("reload").onclick = async () => {
   if (!state.root) return;
   if (!confirmDiscard()) return;
-  try { await load(state.root); } catch (e) { console.error(e); alert(`読み込みに失敗：${e.message}`); }
+  try {
+    const before = problemCounts();
+    await reloadRules();
+    if (!(await load(state.root))) return;
+    const after = problemCounts();
+    status(`読み直しました（${new Date().toLocaleTimeString("ja-JP")}）。${PROBLEM_TABS.map(([, label], i) => `${label} ${before[i] === after[i] ? "" : `${before[i]} → `}${after[i]} 件`).join("・")}`);
+  } catch (e) { console.error(e); alert(`読み込みに失敗：${e.message}`); }
 };
 $("save").onclick = save;
 document.addEventListener("keydown", (e) => {

@@ -74,6 +74,24 @@ async function readFolder(root) {
   return { data, times };
 }
 
+/** 判定ルール（core.js・cruise-core.js）を読み直し、今使っているものの中身を入れ替える。ページを開いたあとの変更を取り込むため */
+async function reloadRules() {
+  for (const [file, name, current] of [["core.js", "EditorCore", C], ["cruise-core.js", "CruiseCore", CruiseCore]]) {
+    await new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = `${file}?t=${Date.now()}`; // 前に読んだ内容を使わせない
+      s.onload = resolve;
+      s.onerror = () => reject(new Error(`${file} を読み込めません`));
+      document.head.append(s);
+    }).finally(() => document.head.querySelector(`script[src^="${file}?"]`)?.remove());
+    window[name] = Object.assign(current, window[name]);
+  }
+}
+
+/** 読み直しの前後で比べる問題の件数（タブの数字と同じ） */
+const PROBLEM_TABS = [["routeIssue", "航路の問題"], ["endpoint", "端点の照合"], ["cruiseIssue", "周遊船の問題"]];
+const problemCounts = () => PROBLEM_TABS.map(([tab]) => tabCount(tab));
+
 async function load(root) {
   if (ioBusyNotice()) return;
   ioBusy = true;
@@ -101,6 +119,7 @@ async function load(root) {
     recompute();
     $("reload").disabled = false;
     status(`乗り場 ${state.ports.length} 件・航路 ${state.details.size} 件・周遊船 ${state.cruises.size} 件を読み込みました（${new Date().toLocaleTimeString("ja-JP")}）`);
+    return true;
   } catch (e) {
     status("読み込めませんでした");
     throw e;
