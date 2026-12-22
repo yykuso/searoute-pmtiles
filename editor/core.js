@@ -1,4 +1,4 @@
-// 港データ確認ツールの処理部（ブラウザでは window.EditorCore、node では module.exports）
+// データエディターの処理部（ブラウザでは window.EditorCore、node では module.exports）
 (function (root, factory) {
   const api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
