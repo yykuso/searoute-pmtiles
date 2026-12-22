@@ -300,23 +300,44 @@
   /** 地図の線（geojson）にも持っていて、details と揃えておく項目。地図の表示は geojson、一覧は details から作られる */
   const LINE_SYNC_FIELDS = ["businessName", "routeName", "freq", "car", "bike", "bicycle", "note"];
 
+  /** 線ごとに値が違ってよい項目。details には線をまとめた値を持つ（同じ航路でもフェリーと高速船で積めるものが違う） */
+  const LINE_SUMMARY_FIELDS = ["freq", "car", "bike", "bicycle", "note"];
+
+  /** 項目の線ごとの値（重複を除く）。空は null */
+  const lineValues = (features, field) =>
+    [...new Set(features.map((f) => (isEmptyValue(f.properties[field]) ? null : f.properties[field])))];
+
+  /** 線ごとに値を変えている項目か */
+  const lineFieldVaries = (features, field) => LINE_SUMMARY_FIELDS.includes(field) && lineValues(features, field).length > 1;
+
+  /**
+   * 線の値を details 用にまとめる。1 本でも当てはまれば可とする、ゆるい側に寄せる。
+   * freq・車・バイク・自転車は最大値（未記入の線は無視）。note は、通常運航の線があれば通常、なければ季節運航、全部運休なら運休。
+   */
+  function summarizeLines(features, field) {
+    const values = lineValues(features, field);
+    if (field === "note") {
+      if (values.includes(null)) return null;
+      return values.find((v) => v !== "suspend") ?? "suspend";
+    }
+    const known = values.filter((v) => v !== null).map(Number);
+    return known.length ? Math.max(...known) : null;
+  }
+
   /**
    * 線と details で値が違う項目。[{ field, detail, lines: [線の値…], expected }]
-   * freq は区間ごとに線の太さを変えていることがあるので、details は線の最大値と比べる。
+   * 線ごとに値が違ってよい項目は、線をまとめた値と比べる。
    */
   function lineDiffs(features, detail) {
     if (!detail || !features.length) return [];
-    const norm = (v) => (isEmptyValue(v) ? null : v);
     const out = [];
     for (const field of LINE_SYNC_FIELDS) {
-      const want = norm(detail[field]);
-      const values = [...new Set(features.map((f) => norm(f.properties[field])))];
-      if (field === "freq" && values.length > 1) {
-        const max = Math.max(...values.filter((v) => typeof v === "number"));
-        if (max !== want) out.push({ field, detail: want, lines: values, expected: max });
-        continue;
-      }
-      if (values.some((v) => v !== want)) out.push({ field, detail: want, lines: values, expected: values.length === 1 ? values[0] : undefined });
+      const want = isEmptyValue(detail[field]) ? null : detail[field];
+      const values = lineValues(features, field);
+      if (lineFieldVaries(features, field)) {
+        const expected = summarizeLines(features, field);
+        if (expected !== want) out.push({ field, detail: want, lines: values, expected });
+      } else if (values.some((v) => v !== want)) out.push({ field, detail: want, lines: values, expected: values.length === 1 ? values[0] : undefined });
     }
     return out;
   }
@@ -621,6 +642,8 @@
     setLineProperty,
     LINE_SYNC_FIELDS,
     lineDiffs,
+    lineFieldVaries,
+    summarizeLines,
     parsePorts,
     serializePorts,
     nextPortId,

@@ -5,9 +5,34 @@ function lineRows(layer, routeId, lineIndex) {
     `<li><span>line ${f.properties.lineId}：${esc(f.properties.portName1)} → ${esc(f.properties.portName2)}</span>
       <button data-act="focus" data-line="${f.lineIndex}" class="${f.lineIndex === lineIndex ? "on" : ""}">表示</button>
       <button data-act="flip" data-line="${f.lineIndex}">向きを反転</button>
-      <button data-act="editLine" data-line="${f.lineIndex}" class="${isEditing(layer, f.lineIndex) ? "on" : ""}">${isEditing(layer, f.lineIndex) ? "編集を終わる" : "形を編集"}</button></li>`).join("")
+      <button data-act="editLine" data-line="${f.lineIndex}" class="${isEditing(layer, f.lineIndex) ? "on" : ""}">${isEditing(layer, f.lineIndex) ? "編集を終わる" : "形を編集"}</button>
+      ${lineFieldSelects(f)}</li>`).join("")
     || closedFeatures(layer, routeId).map((f) => `<li class="muted">廃止した線 line ${f.properties.lineId}：${esc(f.properties.portName1)} → ${esc(f.properties.portName2)}（${esc(layer)}_closed.geojson・表示のみ）</li>`).join("")
     || "<li class='muted'>線がありません</li>";
+}
+
+/** 線ごとに変えられる項目（便数・車など）の選択欄 */
+function lineFieldSelects(f) {
+  const select = (field, label, options) => {
+    const id = `lf-${f.lineIndex}-${field}`;
+    return `<label>${label} <select id="${id}" data-line="${f.lineIndex}" data-line-field="${field}">${options.map(([v, l]) => opt(v, l, f.properties[field])).join("")}</select></label>`;
+  };
+  return `<div class="lineFields">${select("freq", "便数", [["", "－"], [1, "1"], [2, "2"], [3, "3"]])}${select("car", "車", LINE_CARRY)}${select("bike", "バイク", LINE_CARRY)}${select("bicycle", "自転車", LINE_CARRY)}${select("note", "運航", [["", "通常"], ["season", "季節"], ["suspend", "運休"]])}</div>`;
+}
+
+/** 線 1 本だけの項目を変え、詳細は線をまとめた値にそろえる */
+function setLineField(layer, routeId, lineIndex, field, value) {
+  const key = C.routeKey(layer, routeId);
+  const l = state.layers.find((x) => x.layer === layer);
+  const f = routeFeatures(layer, routeId).find((x) => x.lineIndex === lineIndex);
+  if (!f) return;
+  writeLineProperty(l, f, field, value);
+  const d = state.details.get(key);
+  const summary = C.summarizeLines(routeFeatures(layer, routeId), field);
+  if (d && (d[field] ?? "") !== (summary ?? "")) {
+    state.details.set(key, C.setDetailField(d, field, summary));
+    markDetailDirty(key);
+  } else recompute();
 }
 
 /** details の項目を変えて保存対象にする。redraw=false ならパネルを描き直さない（入力中のフォーカスを保つ） */
@@ -29,21 +54,25 @@ function setLinesField(key, field, value) {
   const [layer, routeId] = key.split("/");
   const l = state.layers.find((x) => x.layer === layer);
   const features = routeFeatures(layer, routeId);
-  // 区間ごとに太さを変えている航路の freq は線をさわらない（QGIS で直す）
-  if (field === "freq" && new Set(features.map((f) => f.properties.freq)).size > 1) return;
-  for (const f of features) {
-    const next = C.setLineProperty(l.lines[f.lineIndex], field, value);
-    if (next === l.lines[f.lineIndex]) continue;
-    l.lines[f.lineIndex] = next;
-    if (value === "" || value == null) delete f.properties[field]; else f.properties[field] = value;
-    l.dirty = true;
-  }
+  // 線ごとに値を変えている項目は線をさわらない（「線」の欄で 1 本ずつ直す）
+  if (C.lineFieldVaries(features, field)) return;
+  for (const f of features) writeLineProperty(l, f, field, value);
+}
+function writeLineProperty(l, f, field, value) {
+  const next = C.setLineProperty(l.lines[f.lineIndex], field, value);
+  if (next === l.lines[f.lineIndex]) return;
+  l.lines[f.lineIndex] = next;
+  // 形の編集を Ctrl+Z で戻しても、この項目の変更は消えないようにする
+  for (const h of lineHistory) if (h.layer === l.layer && h.lineIndex === f.lineIndex) h.line = C.setLineProperty(h.line, field, value);
+  if (value === "" || value == null) delete f.properties[field]; else f.properties[field] = value;
+  l.dirty = true;
 }
 // パネルの表示が変わる項目だけ描き直す
 const REDRAW_FIELDS = new Set(["businessName", "routeName", "url", "status"]);
 
 const opt = (value, label, current) => `<option value="${esc(value)}" ${String(current ?? "") === String(value) ? "selected" : ""}>${esc(label)}</option>`;
 const CARRY = [["", "未設定"], [0, "不可"], [1, "可"]];
+const LINE_CARRY = [["", "－"], [0, "不可"], [1, "可"]];
 
 function detailForm(key, d) {
   const text = (field, label, ph = "") =>
@@ -59,11 +88,12 @@ function detailForm(key, d) {
     : "";
   const diffs = C.lineDiffs(routeFeatures(layer, routeId), d);
   const show = (v) => (v === null ? "なし" : String(v));
+  const varied = diffs.filter((x) => C.lineFieldVaries(routeFeatures(layer, routeId), x.field));
   const diffNote = diffs.length
     ? `<div style="color:#b45309;margin:4px 0">地図の線と違う項目（地図は線、一覧は詳細の値で表示される）：
         <ul style="margin:2px 0;padding-left:18px">${diffs.map((x) => `<li>${esc(x.field)}：詳細 ${esc(show(x.detail))} ／ 線 ${esc(x.lines.map(show).join(", "))}</li>`).join("")}</ul>
-        <div class="actions" style="margin-top:2px">${diffs.some((x) => !(x.field === "freq" && x.lines.length > 1)) ? `<button data-act="syncToLines">線を詳細に合わせる</button>` : ""}${diffs.every((x) => x.expected !== undefined) ? `<button data-act="syncToDetail">詳細を線に合わせる</button>` : ""}</div>
-        ${diffs.some((x) => x.field === "freq" && x.lines.length > 1) ? `<div class="muted">freq は区間ごとに線の太さが違うので、詳細は線の最大値（${diffs.find((x) => x.field === "freq").expected}）にする</div>` : ""}</div>`
+        <div class="actions" style="margin-top:2px">${varied.length < diffs.length ? `<button data-act="syncToLines">線を詳細に合わせる</button>` : ""}${diffs.every((x) => x.expected !== undefined) ? `<button data-act="syncToDetail">詳細を線に合わせる</button>` : ""}</div>
+        ${varied.length ? `<div class="muted">線ごとに値が違う項目は、詳細を線のまとめにする（${varied.map((x) => `${esc(x.field)}：${esc(show(x.expected))}`).join("、")}）。線の値は下の「線」で 1 本ずつ変える</div>` : ""}</div>`
     : "";
   return `<h2>詳細</h2>
     ${diffNote}
@@ -96,6 +126,10 @@ function bindDetailForm() {
   const route = routeView();
   if (!route) return;
   const key = C.routeKey(route.layer, route.routeId);
+  $("panel").querySelectorAll("[data-line-field]").forEach((el) => (el.onchange = () => {
+    const field = el.dataset.lineField;
+    setLineField(route.layer, route.routeId, Number(el.dataset.line), field, el.value === "" || field === "note" ? el.value : Number(el.value));
+  }));
   if (!state.details.has(key)) return;
   $("panel").querySelectorAll("[data-field]").forEach((el) => (el.onchange = () => {
     const v = el.value.trim();

@@ -50,6 +50,12 @@ button:disabled { opacity: .5; cursor: default; }
 .ports li { display: flex; gap: 4px; align-items: center; padding: 2px 0; }
 .ports li span { flex: 1; }
 .ports { list-style: none; padding: 0; margin: 0; }
+.ports li:has(.lineFields) { flex-wrap: wrap; }
+/* 入力欄が縮まず、編集欄が横にはみ出すのを防ぐ */
+.row > div, .ports li input { min-width: 0; }
+.lineFields { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 2px 8px; font-size: 12px; color: #6b7280; padding: 0 0 4px 8px; }
+.lineFields label { white-space: nowrap; }
+.lineFields select { font: inherit; }
 .src { font-size: 11px; padding: 0 4px; border-radius: 3px; color: #fff; }
 .src-own { background: #059669; } .src-draft { background: #f97316; }
 .muted { color: #6b7280; }

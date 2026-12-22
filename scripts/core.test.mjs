@@ -227,6 +227,32 @@ test("lineDiffs: 線と details で違う項目（空と未設定は同じ扱い
   assert.deepEqual(C.lineDiffs([f({ routeName: "r" })], { routeName: "r", note: "season" }).map((x) => x.field), ["note"]);
 });
 
+test("lineDiffs: 車・バイク・自転車・運航状態は線ごとに違ってよく、詳細は線のまとめと比べる", () => {
+  const f = (props) => ({ properties: { routeName: "r", ...props } });
+  // フェリーの線と高速船の線
+  const mixed = [f({ car: 1, bike: 1, bicycle: 1 }), f({ car: 0, bicycle: 1 })];
+  assert.deepEqual(C.lineDiffs(mixed, { routeName: "r", car: 1, bike: 1, bicycle: 1 }), []);
+  assert.deepEqual(C.lineDiffs(mixed, { routeName: "r", car: 0, bike: 1, bicycle: 1 }), [{ field: "car", detail: 0, lines: [1, 0], expected: 1 }]);
+  // 全部の線が未記入なら、詳細だけに値があるのは違い
+  assert.deepEqual(C.lineDiffs([f({}), f({})], { routeName: "r", car: 1 }).map((x) => x.field), ["car"]);
+  // 一部の区間だけ運休なら、航路は通常
+  const part = [f({}), f({ note: "suspend" })];
+  assert.deepEqual(C.lineDiffs(part, { routeName: "r" }), []);
+  assert.deepEqual(C.lineDiffs(part, { routeName: "r", note: "suspend" }), [{ field: "note", detail: "suspend", lines: [null, "suspend"], expected: null }]);
+  // 名前は線ごとに違ってはいけない
+  assert.deepEqual(C.lineDiffs([f({}), { properties: { routeName: "x" } }], { routeName: "r" }).map((x) => x.field), ["routeName"]);
+});
+
+test("summarizeLines: 線の値を詳細用にまとめる", () => {
+  const s = (field, ...values) => C.summarizeLines(values.map((v) => ({ properties: { [field]: v } })), field);
+  assert.equal(s("car", 0, undefined), 0);
+  assert.equal(s("car", undefined, ""), null);
+  assert.equal(s("freq", 1, 3, 2), 3);
+  assert.equal(s("note", "season", "suspend"), "season");
+  assert.equal(s("note", "suspend", "suspend"), "suspend");
+  assert.equal(s("note", "season", undefined), null);
+});
+
 test("createForeignOnly: 日本国外で完結する航路・乗り場・地名を見分ける", () => {
   const details = new Map([
     ["seaRoute_international/1", { portIds: ["JP40001", "KR00001"] }], // 博多～釜山
