@@ -207,6 +207,18 @@ test("computeRouteItems: 確認日が古い順に並べ、問題点を拾う", (
   assert.deepEqual([closed.problems, closed.reviewed, closed.reasons], [[], true, ["廃止 2023-10-15"]]);
 });
 
+test("computeRouteItems: 車などが線のまとめと合わないのは確認、名前の違いは問題", () => {
+  const f = (props) => ({ properties: { routeId: 1, businessName: "A", routeName: "r", freq: 2, ...props }, geometry: { type: "LineString", coordinates: [[130, 33], [131, 34]] } });
+  const d = { businessName: "A", routeName: "r", portIds: ["X"], url: "https://a", freq: 2, bbox: [130, 33, 131, 34], lastChecked: "2026-11-01" };
+  const run = (features, detail) => C.computeRouteItems({ layers: [{ layer: "seaRoute", features }], details: new Map([["seaRoute/1", detail]]), today: "2026-11-30" })[0];
+  const car = run([f({ car: 0 }), f({ car: 0 })], { ...d, car: 1 });
+  assert.deepEqual([car.problems, car.hints], [[], ["確認：詳細が線のまとめと合わない（car）"]]);
+  assert.ok(car.reasons.includes(car.hints[0]));
+  assert.deepEqual(run([f({ car: 1 }), f({ car: 0 })], { ...d, car: 1 }).hints, []);
+  const name = run([f({})], { ...d, routeName: "x" });
+  assert.deepEqual([name.problems, name.hints], [["名前が線と違う：routeName"], []]);
+});
+
 test("setLineProperty: properties の 1 項目だけ変え、座標の表記は保つ", () => {
   const line = featureLine(1, 1, "A{", "B", "[ [ [ 140.000000000000001, 35.1 ], [ 140.5, 35.2 ] ] ]");
   const withNote = C.setLineProperty(line, "note", "suspend");

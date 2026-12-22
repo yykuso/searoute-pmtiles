@@ -405,7 +405,7 @@
 
   /**
    * 全航路の一覧と、機械的に分かる問題点。
-   * reviewed は「確認日が staleDays 日以内」。問題点は problems に入れる。
+   * reviewed は「確認日が staleDays 日以内」。問題点は problems、直すとは限らない確認事項は hints に入れる。
    */
   function computeRouteItems({ layers, details, urlReport, today, staleDays = 180 }) {
     const byRoute = new Map();
@@ -427,6 +427,7 @@
     for (const [key, r] of byRoute) {
       const d = details.get(key);
       const problems = [];
+      const hints = [];
       // 廃止した航路は線を消して詳細だけ残す決まりなので、問題点は見ない
       const closed = d?.status === "closed";
       if (!d) problems.push("詳細データがない");
@@ -439,8 +440,12 @@
         if (bbox && (!Array.isArray(d.bbox) || d.bbox.some((v, i) => Math.abs(v - bbox[i]) > 1e-9))) problems.push("bbox が線と合わない");
         const u = urls.get(key);
         if (u && !u.ok && u.url === d.url) problems.push(`URL に届かない（${u.status ?? u.error ?? "不明"}）`);
-        const diffs = lineDiffs(r.features, d);
-        if (diffs.length) problems.push(`地図の線と違う：${diffs.map((x) => x.field).join(", ")}`);
+        // 名前は揃っているべきなので問題。便数・車などは詳細が線よりゆるいまとめなので、違っても確認にとどめる
+        const fields = lineDiffs(r.features, d).map((x) => x.field);
+        const names = fields.filter((k) => !LINE_SUMMARY_FIELDS.includes(k));
+        const loose = fields.filter((k) => LINE_SUMMARY_FIELDS.includes(k));
+        if (names.length) problems.push(`名前が線と違う：${names.join(", ")}`);
+        if (loose.length) hints.push(`確認：詳細が線のまとめと合わない（${loose.join(", ")}）`);
         if (isEmptyValue(d.lastChecked)) problems.push("確認日がない");
       }
       const age = daysSince(d?.lastChecked, today);
@@ -454,7 +459,8 @@
         routeName: d?.routeName,
         lastChecked: d?.lastChecked ?? null,
         problems,
-        reasons: closed ? [`廃止 ${d.closedDate ?? ""}`.trim(), ...problems] : d?.lastChecked ? [`確認日 ${d.lastChecked}（${age} 日前）`, ...problems] : problems,
+        hints,
+        reasons: closed ? [`廃止 ${d.closedDate ?? ""}`.trim(), ...problems] : [...(d?.lastChecked ? [`確認日 ${d.lastChecked}（${age} 日前）`] : []), ...problems, ...hints],
         reviewed: closed || (age !== null && age <= staleDays),
       });
     }
@@ -641,6 +647,7 @@
     nearestPoint,
     setLineProperty,
     LINE_SYNC_FIELDS,
+    LINE_SUMMARY_FIELDS,
     lineDiffs,
     lineFieldVaries,
     summarizeLines,

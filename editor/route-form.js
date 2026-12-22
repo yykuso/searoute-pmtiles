@@ -89,8 +89,9 @@ function detailForm(key, d) {
   const diffs = C.lineDiffs(routeFeatures(layer, routeId), d);
   const show = (v) => (v === null ? "なし" : String(v));
   const varied = diffs.filter((x) => C.lineFieldVaries(routeFeatures(layer, routeId), x.field));
+  const nameDiff = diffs.some((x) => !C.LINE_SUMMARY_FIELDS.includes(x.field));
   const diffNote = diffs.length
-    ? `<div style="color:#b45309;margin:4px 0">地図の線と違う項目（地図は線、一覧は詳細の値で表示される）：
+    ? `<div style="color:${nameDiff ? "#b45309" : "#6b7280"};margin:4px 0">${nameDiff ? "名前が線と違う" : "確認：詳細が線のまとめと合わない。意図した違いならこのままでよい"}（地図は線、一覧は詳細の値で表示される）：
         <ul style="margin:2px 0;padding-left:18px">${diffs.map((x) => `<li>${esc(x.field)}：詳細 ${esc(show(x.detail))} ／ 線 ${esc(x.lines.map(show).join(", "))}</li>`).join("")}</ul>
         <div class="actions" style="margin-top:2px">${varied.length < diffs.length ? `<button data-act="syncToLines">線を詳細に合わせる</button>` : ""}${diffs.every((x) => x.expected !== undefined) ? `<button data-act="syncToDetail">詳細を線に合わせる</button>` : ""}</div>
         ${varied.length ? `<div class="muted">線ごとに値が違う項目は、詳細を線のまとめにする（${varied.map((x) => `${esc(x.field)}：${esc(show(x.expected))}`).join("、")}）。線の値は下の「線」で 1 本ずつ変える</div>` : ""}</div>`
