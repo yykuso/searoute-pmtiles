@@ -192,6 +192,31 @@ test("computeIssues: 主線から分かれる枝線の端は、たどって港�
   assert.deepEqual(run([trunk({ car: 1 }), branch("甲", { car: 0 })]), []);
 });
 
+test("matchesPortName: 乗り場名のかっこの外・中のどちらかと同じなら同じ港とみなす", () => {
+  assert.ok(C.matchesPortName("笠岡（伏越）", "笠岡"));
+  assert.ok(C.matchesPortName("壱岐(郷ノ浦)", "郷ノ浦"));
+  assert.ok(C.matchesPortName("宇品", "宇品"));
+  // 線の側に区別が添えてある場合
+  assert.ok(C.matchesPortName("来居", "来居（知夫村）"));
+  assert.ok(!C.matchesPortName("来居（海士町）", "来居（知夫村）"));
+  assert.ok(!C.matchesPortName("大多府島", "大多府"));
+  assert.ok(!C.matchesPortName("宇品", ""));
+});
+
+test("computeIssues: かっこ付きの乗り場は近くに同名の別港があっても出さず、枝線は航路内の同じ港名の端をたどる", () => {
+  const port = (portId, name, coord) => ({ portId, name, source: "own", coord });
+  const ports = [port("A", "甲（東）", [133, 34]), port("A2", "甲", [133.005, 34]), port("B", "乙島", [133.2, 34]), port("C", "丙", [133.1, 34.1])];
+  const line = (lineId, portName1, portName2, coordinates) => ({ properties: { routeId: 1, lineId, portName1, portName2 }, geometry: { type: "LineString", coordinates } });
+  const run = (features) => C.computeIssues({ layers: [{ layer: "seaRoute", features }], details: new Map([["seaRoute/1", { portIds: ["A", "B", "C"] }]]), ports })
+    .filter((i) => i.type === "endpoint").map((i) => [i.lineId, i.end]);
+  const trunk = line(1, "甲", "乙", [[133, 34], [133.2, 34]]);
+  assert.deepEqual(run([trunk]), []);
+  // 線の「乙」は乗り場「乙島」と表記が違うが、主線の「乙」の端が乗り場のそばにあるのでよい
+  assert.deepEqual(run([trunk, line(2, "丙", "乙", [[133.1, 34.1], [133.1, 34]])]), []);
+  // 同じ港名の端が、乗り場から離れている（500m 超）ならよしとしない
+  assert.deepEqual(run([line(1, "甲", "乙", [[133, 34], [133.193, 34]]), line(2, "丙", "乙", [[133.1, 34.1], [133.1, 34]])]), [[1, 1], [2, 1]]);
+});
+
 test("setDetailField: 既存の項目は位置を保ち、新しい項目は決まった位置に入れ、空なら消す", () => {
   const d = { businessName: "A", routeName: "B", portIds: [], url: "u", freq: 2, bbox: [0, 0, 1, 1], lastChecked: "2026-01-01" };
   assert.deepEqual(Object.keys(C.setDetailField(d, "freqInfo", "1日3便")), ["businessName", "routeName", "portIds", "url", "freq", "freqInfo", "bbox", "lastChecked"]);

@@ -19,11 +19,13 @@ function computeCruiseItems() {
 
 function itemsForTab(tab) {
   if (tab === "place") {
-    const counts = new Map();
-    for (const p of state.ports) if (p.placeId) counts.set(p.placeId, (counts.get(p.placeId) ?? 0) + 1);
-    return [...state.places].sort((a, b) => a.placeId.localeCompare(b.placeId)).map((pl) => ({
+    const portNames = new Map();
+    for (const p of state.ports) if (p.placeId) portNames.set(p.placeId, [...(portNames.get(p.placeId) ?? []), p.name]);
+    // 近い地名が並ぶように、都道府県（海外は国）ごとにまとめる
+    return [...state.places].sort((a, b) => a.region.localeCompare(b.region) || a.placeId.localeCompare(b.placeId)).map((pl) => ({
       key: `place:${pl.placeId}`, type: "place", placeId: pl.placeId, name: pl.name,
-      reasons: [`${pl.kind === "island" ? "島" : "まち"}・乗り場 ${counts.get(pl.placeId) ?? 0}${pl.page ? "・港一覧に掲載" : ""}`], reviewed: false,
+      reasons: [`${pl.kind === "island" ? "島" : "まち"}・乗り場 ${portNames.get(pl.placeId)?.length ?? 0}${pl.page ? "・港一覧に掲載" : ""}`, ...(portNames.has(pl.placeId) ? [portNames.get(pl.placeId).join("、")] : [])],
+      portNames: portNames.get(pl.placeId), reviewed: false,
     }));
   }
   if (tab === "route") return state.routeItems;
@@ -88,7 +90,7 @@ function visibleItems() {
     if (!$("showReviewed").checked && i.reviewed && !LIST_TABS.includes(state.tab)) return false;
     if (layer && i.layer !== layer) return false;
     if (!q) return true;
-    return [i.name, i.portId, i.routeId, i.cruiseId, i.assignedPortId, i.layer, i.placeId, i.url, i.type === "urlcheck" ? i.reasons[0] : ""].some((v) => String(v ?? "").includes(q));
+    return [i.name, i.portId, i.routeId, i.cruiseId, i.assignedPortId, i.layer, i.placeId, i.url, i.type === "urlcheck" ? i.reasons[0] : "", ...(i.portNames ?? [])].some((v) => String(v ?? "").includes(q));
   });
 }
 

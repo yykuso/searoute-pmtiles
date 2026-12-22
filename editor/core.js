@@ -20,6 +20,14 @@
     return String(name ?? "").replace(/[（(]/g, "(").replace(/[）)]/g, ")").replace(/\s+/g, "");
   }
 
+  /** 線の港名 name が乗り場名と同じか。「笠岡（伏越）」「壱岐（郷ノ浦）」のように区別を添えた名前は、かっこの外・中のどちらかと同じでもよい（両方にかっこがあれば全体で比べる） */
+  function matchesPortName(portName, name) {
+    const p = normalizeName(portName);
+    const n = normalizeName(name);
+    const parts = (s) => s.match(/^(.+)\((.+)\)$/)?.slice(1) ?? [];
+    return n !== "" && (p === n || parts(p).includes(n) || parts(n).includes(p));
+  }
+
   function getEndpoints(geometry) {
     let lines = [];
     if (geometry?.type === "LineString") lines = [geometry.coordinates];
@@ -509,10 +517,14 @@
   }
 
   /**
-   * 枝線の端（同じ航路のほかの線の上から始まる端）から線をたどり、targets のどれかに端が着く線まで行けるか。
+   * 枝線の端（同じ航路のほかの線の上から始まる端）から線をたどり、name の港に端が着く線まで行けるか。
+   * 着いたとみなすのは、港名の合う乗り場のそば（1km）か、線の港名が name の端で、航路の乗り場のそば（500m。乗り場名と表記が違う場合）。
    * @param usable たどってよい線の条件
    */
-  function reachesPort(feature, coord, routeFeatures, targets, usable = () => true) {
+  function reachesPort(feature, coord, name, routeFeatures, routePorts, usable = () => true) {
+    const near = (e, max, test) => routePorts.some((p) => test(p) && distanceMeters(e, p.coord) <= max);
+    const arrives = (f, e, end) => near(e, NEAR_M, (p) => matchesPortName(p.name, name)) ||
+      (normalizeName(f.properties[end === 0 ? "portName1" : "portName2"]) === normalizeName(name) && near(e, FAR_M, () => true));
     const rest = new Set(routeFeatures.filter((f) => f !== feature && usable(f) && getEndpoints(f.geometry)));
     const touches = (pt, f) => distanceToLine(pt, f.geometry) <= ON_LINE_M;
     const queue = [];
@@ -521,7 +533,7 @@
     while (queue.length) {
       const f = queue.pop();
       const ends = getEndpoints(f.geometry);
-      if (ends.some((e) => targets.some((p) => distanceMeters(e, p.coord) <= NEAR_M))) return true;
+      if (ends.some((e, end) => arrives(f, e, end))) return true;
       take((g) => ends.some((e) => touches(e, g)) || getEndpoints(g.geometry).some((e) => touches(e, f)));
     }
     return false;
@@ -557,10 +569,9 @@
             .map((p) => ({ p, d: distanceMeters(coord, p.coord) }))
             .sort((a, b) => a.d - b.d);
           const assigned = ranked[0];
-          const targets = routePorts.filter((p) => normalizeName(p.name) === normalizeName(name));
-          const atNamedPort = assigned && assigned.d <= NEAR_M && targets.includes(assigned.p);
+          const atNamedPort = assigned && assigned.d <= NEAR_M && matchesPortName(assigned.p.name, name);
           // 主線から分かれるところだけを描いた枝線。端は港になくてよい
-          const isBranch = !atNamedPort && targets.length > 0 && reachesPort(feature, coord, byRoute.get(routeId), targets);
+          const isBranch = !atNamedPort && reachesPort(feature, coord, name, byRoute.get(routeId), routePorts);
           if (!isBranch && assigned && assigned.p.source === "draft" && assigned.d <= DRAFT_NAME_RADIUS_M) {
             if (!endpointNamesNear.has(assigned.p.portId)) endpointNamesNear.set(assigned.p.portId, new Set());
             endpointNamesNear.get(assigned.p.portId).add(name);
@@ -568,13 +579,12 @@
           const reasons = [];
           if (isBranch) {
             const cut = FILTER_FIELDS.filter(([k]) => Number(feature.properties[k]) === 1 &&
-              !reachesPort(feature, coord, byRoute.get(routeId), targets, (f) => Number(f.properties[k]) === 1));
+              !reachesPort(feature, coord, name, byRoute.get(routeId), routePorts, (f) => Number(f.properties[k]) === 1));
             if (cut.length) reasons.push(`${cut.map(([, label]) => label).join("・")}で絞り込むと「${name}」まで線がつながらない（港から描く）`);
           } else if (!assigned || assigned.d > NEAR_M) {
             reasons.push("端点の近く（1km 以内）に航路の乗り場がない");
           } else {
-            const sameName = normalizeName(assigned.p.name) === normalizeName(name);
-            if (!sameName) {
+            if (!atNamedPort) {
               const rival = ports.find(
                 (p) =>
                   p !== assigned.p &&
@@ -708,6 +718,7 @@
     nextPortId,
     regionOf,
     computeIssues,
+    matchesPortName,
     routeKey,
     routePortIds,
     PREFECTURES,
