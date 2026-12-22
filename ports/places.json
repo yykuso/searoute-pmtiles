@@ -277,6 +277,12 @@
     "region": "14"
   },
   {
+    "placeId": "chigirishima-hiroshima",
+    "name": "契島",
+    "kind": "island",
+    "region": "34"
+  },
+  {
     "placeId": "chikubushima-shiga",
     "name": "竹生島",
     "kind": "island",
@@ -907,6 +913,12 @@
     "page": true
   },
   {
+    "placeId": "ikunoshima-hiroshima",
+    "name": "生野島",
+    "kind": "island",
+    "region": "34"
+  },
+  {
     "placeId": "imabari-ehime",
     "name": "今治",
     "kind": "town",
@@ -1297,12 +1309,6 @@
     "name": "頭島",
     "kind": "island",
     "region": "33"
-  },
-  {
-    "placeId": "kashirajima-yamaguchi",
-    "name": "頭島",
-    "kind": "island",
-    "region": "35"
   },
   {
     "placeId": "kashiwajima-kochi",
@@ -2289,12 +2295,6 @@
     "name": "能古島",
     "kind": "island",
     "region": "40"
-  },
-  {
-    "placeId": "nomishima-hiroshima",
-    "name": "能美島",
-    "kind": "island",
-    "region": "34"
   },
   {
     "placeId": "nonoshima-miyagi",
