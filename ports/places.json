@@ -730,12 +730,6 @@
     "region": "07"
   },
   {
-    "placeId": "hirado-nagasaki",
-    "name": "平戸",
-    "kind": "town",
-    "region": "42"
-  },
-  {
     "placeId": "hiradoshima-nagasaki",
     "name": "平戸島",
     "kind": "island",
@@ -1226,12 +1220,6 @@
     "region": "46"
   },
   {
-    "placeId": "kaminoseki-yamaguchi",
-    "name": "上関",
-    "kind": "town",
-    "region": "35"
-  },
-  {
     "placeId": "kamishima-kumamoto",
     "name": "上島",
     "kind": "island",
@@ -1531,6 +1519,12 @@
     "kind": "town",
     "region": "34",
     "page": true
+  },
+  {
+    "placeId": "kurobeko-toyama",
+    "name": "黒部湖",
+    "kind": "town",
+    "region": "16"
   },
   {
     "placeId": "kuroshima-goto-nagasaki",
@@ -1974,6 +1968,12 @@
     "name": "室蘭",
     "kind": "town",
     "region": "01"
+  },
+  {
+    "placeId": "murotsu-yamaguchi",
+    "name": "室津",
+    "kind": "town",
+    "region": "35"
   },
   {
     "placeId": "mushima-nagasaki",
@@ -3077,7 +3077,7 @@
   },
   {
     "placeId": "shimoshima-kumamoto",
-    "name": "下島",
+    "name": "天草下島",
     "kind": "island",
     "region": "43"
   },
@@ -3202,6 +3202,12 @@
     "name": "諏訪之瀬島",
     "kind": "island",
     "region": "46"
+  },
+  {
+    "placeId": "tabira-nagasaki",
+    "name": "田平",
+    "kind": "town",
+    "region": "42"
   },
   {
     "placeId": "tabuse-yamaguchi",
@@ -3412,12 +3418,6 @@
     "name": "館山",
     "kind": "town",
     "region": "12"
-  },
-  {
-    "placeId": "tateyama-toyama",
-    "name": "立山",
-    "kind": "town",
-    "region": "16"
   },
   {
     "placeId": "tatsunoshima-nagasaki",
