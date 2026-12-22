@@ -265,14 +265,22 @@ function addPortToRoute(portId) {
 
 const SIDE_MIN = 320;
 const SIDE_MAX = 800;
+const LIST_RATIO = 0.25; // 初期値。編集欄を広くとる
+const LIST_RATIO_MIN = 0.1;
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
 function applyLayout() {
   const w = clamp(Number(localStorage.getItem("editor.sideWidth")) || 400, SIDE_MIN, SIDE_MAX);
-  const r = clamp(Number(localStorage.getItem("editor.listRatio")) || 0.4, 0.1, 0.9);
   $("app").style.gridTemplateColumns = `${w}px 6px 1fr`;
+  setListRatio(Number(localStorage.getItem("editor.listRatio")) || LIST_RATIO);
+}
+
+/** 一覧：編集欄の高さの比を変え、実際に使った比を返す */
+function setListRatio(value) {
+  const r = clamp(value, LIST_RATIO_MIN, 0.9);
   $("list").style.flexGrow = r;
   $("panel").style.flexGrow = 1 - r;
+  return r;
 }
 
 /** 境目をドラッグしている間 move(e) を呼び、離したら保存する */
@@ -303,9 +311,13 @@ function initSplitters() {
   let ratio = null;
   dragSplitter($("listSplit"), (e) => {
     const top = $("list").getBoundingClientRect().top;
-    const total = $("panel").getBoundingClientRect().bottom - top - 6;
-    ratio = clamp((e.clientY - top) / total, 0.1, 0.9);
-    $("list").style.flexGrow = ratio;
-    $("panel").style.flexGrow = 1 - ratio;
+    const total = $("panel").getBoundingClientRect().bottom - top - $("listSplit").offsetHeight;
+    ratio = setListRatio((e.clientY - top) / total);
   }, () => { if (ratio) localStorage.setItem("editor.listRatio", ratio.toFixed(3)); });
+  // ダブルクリックで一覧を最小にする。最小のときは初期値に戻す
+  $("listSplit").ondblclick = () => {
+    const now = Number($("list").style.flexGrow);
+    ratio = setListRatio(now > LIST_RATIO_MIN + 0.01 ? LIST_RATIO_MIN : LIST_RATIO);
+    localStorage.setItem("editor.listRatio", ratio.toFixed(3));
+  };
 }
