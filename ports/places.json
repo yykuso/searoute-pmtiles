@@ -590,6 +590,12 @@
     "region": "42"
   },
   {
+    "placeId": "hashima-nagasaki",
+    "name": "端島（軍艦島）",
+    "kind": "island",
+    "region": "42"
+  },
+  {
     "placeId": "hashima-yamaguchi",
     "name": "端島",
     "kind": "island",
@@ -1159,6 +1165,12 @@
     "region": "15"
   },
   {
+    "placeId": "jogashima-kanagawa",
+    "name": "城ヶ島",
+    "kind": "island",
+    "region": "14"
+  },
+  {
     "placeId": "jukdo-kr",
     "name": "竹島",
     "kind": "island",
@@ -1426,12 +1438,6 @@
     "kind": "island",
     "region": "47",
     "page": true
-  },
-  {
-    "placeId": "kojima-nagasaki",
-    "name": "小島",
-    "kind": "island",
-    "region": "42"
   },
   {
     "placeId": "kojima-okayama",
@@ -2634,6 +2640,12 @@
     "region": "42"
   },
   {
+    "placeId": "oshima-saikai-nagasaki",
+    "name": "大島（西海）",
+    "kind": "island",
+    "region": "42"
+  },
+  {
     "placeId": "oshima-yamaguchi",
     "name": "大島",
     "kind": "island",
@@ -2841,6 +2853,12 @@
     "name": "大阪南港",
     "kind": "town",
     "region": "27"
+  },
+  {
+    "placeId": "sakurajima-kagoshima",
+    "name": "桜島",
+    "kind": "island",
+    "region": "46"
   },
   {
     "placeId": "sakushima-aichi",
@@ -3074,6 +3092,12 @@
     "name": "新宮",
     "kind": "town",
     "region": "40"
+  },
+  {
+    "placeId": "shinjima-kagoshima",
+    "name": "新島（鹿児島市）",
+    "kind": "island",
+    "region": "46"
   },
   {
     "placeId": "shinko-kanagawa",
@@ -3406,6 +3430,12 @@
     "name": "出羽島",
     "kind": "island",
     "region": "36"
+  },
+  {
+    "placeId": "terashima-nagasaki",
+    "name": "寺島",
+    "kind": "island",
+    "region": "42"
   },
   {
     "placeId": "teshima-kagawa",
