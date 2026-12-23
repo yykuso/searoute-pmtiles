@@ -7,12 +7,13 @@ function renderPanel() {
   // 一覧で選んだ行が、いま開いているものと同じときだけ、確認の理由とボタンを出す
   const found = currentItem();
   const item = found && sameView(viewOfItem(found), view) ? found : null;
-  let html = viewHead(view);
+  const claude = item?.type === "claude" ? item.claude : null;
+  let html = `${claude ? claudeSection(claude) : ""}${viewHead(view)}`;
   // 周遊船の問題は編集欄の上（cruiseSection）に出すので、ここでは確認日だけ
-  const reasons = item?.type === "cruise" ? item.reasons.filter((r) => !item.problems.includes(r)) : item?.reasons ?? [];
+  const reasons = item?.type === "cruise" ? item.reasons.filter((r) => !item.problems.includes(r)) : claude ? [] : item?.reasons ?? [];
   if (item && reasons.length) html += `<div class="r" style="color:#b45309">${esc([item.type === "endpoint" ? itemTitle(item) : "", ...reasons].filter(Boolean).join(" / "))}</div>`;
   if (view) html += viewSection(view);
-  else {
+  else if (!claude) {
     html += `<p class="muted">左の一覧から項目を選んでください。地図上の乗り場をクリックすると編集、右クリックで乗り場を追加します。</p>`;
     if (state.main === "cruises") html += `<div class="actions">${newCruiseButton()}</div>`;
   }
@@ -20,7 +21,7 @@ function renderPanel() {
     html += `<div class="actions">
       <button id="${item.type === "route" ? "rvRoute" : "rvCruise"}" class="primary">確認日を今日にして次へ</button>
       <button id="nx">次へ</button></div>`;
-  } else if (item) {
+  } else if (item && !claude) {
     html += `<div class="actions">
       <button id="rv" class="primary">${item.reviewed ? "確認済みを取り消す" : "確認済みにして次へ"}</button>
       <button id="nx">次へ</button></div>`;
@@ -31,6 +32,7 @@ function renderPanel() {
   const scroll = panel.scrollTop;
   panel.innerHTML = html;
   bindPanel(item);
+  bindClaudeSection(claude);
   if ($("back")) $("back").onclick = (e) => { e.preventDefault(); if (openView(state.prevView)) fitView(state.view); };
   panel.scrollTop = scroll;
   if (focusSel) panel.querySelector(focusSel)?.focus();

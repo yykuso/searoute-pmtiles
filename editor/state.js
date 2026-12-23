@@ -6,11 +6,17 @@ const MAIN_TABS = [
   { id: "cruises", label: "周遊船", filters: [{ id: "cruiseAll", label: "すべて" }, { id: "cruiseIssue", label: "問題あり" }, { id: "cruiseStale", label: "確認日が古い・なし" }, { id: "cruiseMemo", label: "メモあり" }] },
   { id: "ports", label: "港", filters: [{ id: "portAll", label: "すべて" }, { id: "portIssue", label: "問題あり" }] },
   { id: "places", label: "地名", filters: [{ id: "place", label: "すべて" }, { id: "placeIssue", label: "問題あり" }] },
+  { id: "claude", label: "Claude確認", filters: [{ id: "claudeOpen", label: "未確認" }, { id: "claudeDone", label: "返事済み" }, { id: "claudeAll", label: "すべて" }] },
 ];
+// Claude確認の項目の種類
+const CLAUDE_KINDS = [["change", "変更"], ["add", "追加"], ["ask", "質問"], ["skip", "見送り"]];
 // 「問題あり」の中の種類（項目の kinds と照らす）
 const ISSUE_KINDS = {
   routeIssue: [["url", "URL に届かない"], ["endpoint", "端点の照合"], ["port", "主な港が足りない"], ["data", "データの不足・食い違い"]],
   portIssue: [["draftName", "仮置き（港名も違う）"], ["draft", "仮置き（位置）"], ["unused", "未使用"]],
+  claudeOpen: CLAUDE_KINDS,
+  claudeDone: CLAUDE_KINDS,
+  claudeAll: CLAUDE_KINDS,
 };
 // 全件の一覧（確認済みでも隠さない。タブの数字は全件数）
 const LIST_TABS = ["route", "portAll", "place", "cruiseAll", "cruiseIssue", "cruiseMemo"];
@@ -34,6 +40,9 @@ const state = {
   retiredDirty: false,
   places: [],            // 地名マスター { placeId, name, kind, region }
   placesDirty: false,
+  claudeItems: [],       // tools/review/items.json（Claude が書く。読むだけ）
+  claudeReplies: {},     // tools/review/replies.json（項目 id -> 返事）
+  claudeDirty: false,
   issues: [],
   routeItems: [],
   closed: [],            // 廃止した航路の線（geojson/<layer>_closed.geojson。表示だけ）
@@ -58,6 +67,7 @@ const portById = () => new Map(state.ports.map((p) => [p.portId, p]));
 // ---------------- 編集欄に出すもの（view） ----------------
 
 const KIND_COLORS = { route: "#2563eb", cruise: "#dc2626", port: "#059669", place: "#7c3aed" };
+const CLAUDE_COLOR = "#d97706";
 const KIND_NAMES = { route: "航路", cruise: "周遊船", port: "港", place: "地名" };
 const routeView = () => (state.view?.kind === "route" ? state.view : null);
 
