@@ -5,21 +5,25 @@
     "KR00011",
     "KR00012"
   ],
-  "url": "https://www.rome2rio.com/map/Ulleungdo/Dokdo-Station",
-  "info": "不定期運航",
+  "url": "https://www.seaspovill.co.kr/",
+  "info": "不定期運航、VPN必須",
   "note": "season",
   "freq": 2,
-  "shipName": "씨스타11호",
+  "shipName": "씨스타1호",
+  "durationInfo": "往復 約4時間",
+  "description": "鬱陵島の道洞（도동）港から独島（日本名・竹島）へ向かい、鬱陵島に戻る往復の船旅。シースポビル（씨스포빌）の高速船「シースター1号（씨스타1호）」で渡る。\n\n不定期の運航で、毎日出るわけではない。気象状況によって運航の有無や、上陸するか船上から周回して眺めるかが変わることがある。鬱陵島滞在の日程に余裕を持たせ、直前に運航を確かめておくとよい。",
   "wikipedia": [
     {
       "title": "鬱陵島",
       "url": "https://ja.wikipedia.org/wiki/%E9%AC%B1%E9%99%B5%E5%B3%B6"
     }
   ],
+  "memo": "【VPN】公式サイト（seaspovill.co.kr）は日本からだと開かず、韓国のVPNで開いた（2026-12-23確認）。",
   "bbox": [
     130.91015314642647,
     37.229316861426106,
     131.8672284617628,
     37.48075383639808
-  ]
+  ],
+  "lastChecked": "2026-12-23"
 }

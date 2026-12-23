@@ -6,7 +6,7 @@
     "TW00004"
   ],
   "url": "https://www.taiwancsf.com/",
-  "info": "休止中",
+  "info": "休止中（旅客・貨物とも）",
   "note": "suspend",
   "freq": 1,
   "shipName": "HAI XIA HAO（海峽號）",
@@ -22,5 +22,5 @@
     121.3960967329995,
     25.467268587411358
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }
