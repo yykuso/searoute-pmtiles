@@ -5,18 +5,20 @@
     "KR00008",
     "KR00009"
   ],
-  "url": "https://www.rome2rio.com/map/Gangneung-Ferry-Terminal/Ulleungdo",
-  "info": "2025年10月～休止中",
+  "url": "https://www.seaspovill.co.kr/",
+  "info": "2025年10月～休止中（再開時期は未定）、VPN必須",
   "note": "suspend",
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "씨스타5호",
+  "durationInfo": "約3時間",
   "wikipedia": [
     {
       "title": "鬱陵島",
       "url": "https://ja.wikipedia.org/wiki/%E9%AC%B1%E9%99%B5%E5%B3%B6"
     }
   ],
+  "memo": "【VPN】公式サイト（seaspovill.co.kr）は日本からだと開かず、韓国のVPNで開いた（2026-12-23確認）。",
   "bbox": [
     128.95282215333182,
     37.496383753556174,
