@@ -27,7 +27,7 @@ const DATASETS = [
     layer: "seaRoute_limited",
     geojson: "geojson/seaRoute_limited.geojson",
     detailsDir: "details/seaRoute_limited",
-    output: "lightweight/seaRoute_limited.json",
+    output: null, // 港データの発着航路にだけ使う（一覧には出さない）
   },
   {
     layer: "seaRoute_international",
@@ -447,11 +447,13 @@ export function buildPortPages(datasets, portsGeojson, places) {
 async function generateDataset(dataset) {
   const geojsonPath = path.join(repoRoot, dataset.geojson);
   const detailsDirPath = path.join(repoRoot, dataset.detailsDir);
-  const outputPath = path.join(repoRoot, dataset.output);
-
   const geojson = await readJson(geojsonPath);
   const features = Array.isArray(geojson.features) ? geojson.features : [];
   const detailsMap = await loadDetailsMap(detailsDirPath);
+  const loaded = { layer: dataset.layer, features, detailsMap };
+  if (!dataset.output) return loaded;
+
+  const outputPath = path.join(repoRoot, dataset.output);
   const { records, missingDetailsCount, skippedFeaturesCount } = buildLightweightRecords(features, detailsMap);
 
   const output = {
@@ -466,8 +468,6 @@ async function generateDataset(dataset) {
 
   await mkdir(path.dirname(outputPath), { recursive: true });
   await writeFile(outputPath, `${JSON.stringify(output, null, 2)}\n`, "utf8");
-
-  const loaded = { layer: dataset.layer, features, detailsMap };
 
   console.log(
     `[${dataset.layer}] generated ${dataset.output} (records=${records.length}, features=${features.length}, missingDetails=${missingDetailsCount})`

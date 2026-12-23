@@ -13,8 +13,9 @@ GeoJSON からベクタタイルを生成し、各レイヤーに対応する詳
 
 ## PMTiles の生成
 
-点（港・観光周遊船）は、先に `node scripts/build-tile-geojson.mjs` で `tiles/`（git に入れない）へタイル用の GeoJSON を作ります。地図に描くのに要る項目だけを持たせ、詳しい情報はサイトがタップ時に JSON で読みます。
+先に `node scripts/build-tile-geojson.mjs` で `tiles/`（git に入れない）へタイル用の GeoJSON を作ります。地図に描くのに要る項目だけを持たせ、詳しい情報はサイトがタップ時に JSON で読みます。
 
+- 航路: ズーム 5 までは `routeName`・`portName1`・`portName2` を除く
 - `port`: ズーム 7 は `portId` だけ、8 からは `portName` も持つ
 - `seaRoute_cruise`: ズーム 7 から。乗り場ごとに 1 点で、`portId`・`portName`・`cruiseIds`（カンマ区切り）を持つ
 
@@ -22,10 +23,10 @@ GeoJSON からベクタタイルを生成し、各レイヤーに対応する詳
 node scripts/build-tile-geojson.mjs
 
 tippecanoe -zg -o searoute.pmtiles --force \
-	-L seaRoute:geojson/seaRoute.geojson \
-	-L seaRoute_limited:geojson/seaRoute_limited.geojson \
-	-L seaRoute_international:geojson/seaRoute_international.geojson \
-	-L seaRoute_KR:geojson/seaRoute_KR.geojson \
+	-L seaRoute:tiles/seaRoute.geojson \
+	-L seaRoute_limited:tiles/seaRoute_limited.geojson \
+	-L seaRoute_international:tiles/seaRoute_international.geojson \
+	-L seaRoute_KR:tiles/seaRoute_KR.geojson \
 	-L seaRoute_cruise:tiles/seaRoute_cruise.geojson \
 	-L port:tiles/port.geojson
 
@@ -42,10 +43,10 @@ docker run --rm \
 
 ```
 tippecanoe -Z0 -z12 -o searoute.pmtiles --force \
-	-L seaRoute:geojson/seaRoute.geojson \
-	-L seaRoute_limited:geojson/seaRoute_limited.geojson \
-	-L seaRoute_international:geojson/seaRoute_international.geojson \
-	-L seaRoute_KR:geojson/seaRoute_KR.geojson \
+	-L seaRoute:tiles/seaRoute.geojson \
+	-L seaRoute_limited:tiles/seaRoute_limited.geojson \
+	-L seaRoute_international:tiles/seaRoute_international.geojson \
+	-L seaRoute_KR:tiles/seaRoute_KR.geojson \
 	-L seaRoute_cruise:tiles/seaRoute_cruise.geojson \
 	-L port:tiles/port.geojson
 ```
@@ -97,7 +98,7 @@ PMTiles では点が低ズームで間引かれないよう `-r1` を付けて�
 - 共通：「再読み込み」でデータ・URL チェックの結果・判定ルール（`core.js`・`cruise-core.js`）を読み込み直し、問題を調べ直す（QGIS やスクリプトでの変更を取り込む。問題の件数の変化を下に出す）。URL への接続は確かめ直さないので、先に `node scripts/check-details-urls.mjs` を実行する。画面そのものの変更はブラウザの再読み込み（F5）で取り込む。保存の前に、読み込んだあとでほかで変更されたファイルがないか確かめ、あれば上書きしてよいか聞く。左の列の幅と、一覧・編集欄の高さは境目のドラッグで変えられる（一覧と編集欄の境目はダブルクリックで一覧を最小にする・戻す）
 - 共通：「JSON で編集」で details をそのまま書き換え、「複製」で航路・周遊船を写して新規にできる
 - 共通：どのタブも「すべて」「問題あり」（航路と周遊船は「確認日が古い・なし」も）で絞り込む。上の検索欄は、名前・ID のほか、一覧の 2 行目に出ている内容でも探せる
-- 共通：「メモ」（`memo`）に調査メモを書ける。details は公開リポジトリにあり配信もされるので、公開してよいことだけを書く
+- 共通：「メモ」（`memo`）に調査メモを書ける。サイトへは配信しないが、details は公開リポジトリにあるので、公開してよいことだけを書く
 - 背景は「航空写真」「地図（地理院）」「地図（世界）」を切り替えられる。土台は OpenFreeMap（OSM データ・キー不要）の世界地図で、その上に日本周辺だけ国土地理院の航空写真・標準地図を重ねる（OSM 本家のタイルは `file://` から開くと Referer がなく 403 になるため使わない）
 
 航路タブ:
@@ -200,8 +201,7 @@ node scripts/check-details-urls.mjs --verbose
 GitHub Actions で `main` ブランチへの push 時に以下を Cloudflare R2 へ同期します。
 
 - `searoute.pmtiles`
-- `details/`
-- `geojson/`
+- `details/`（`scripts/build-public-details.mjs` で、地図で使わない `description`・`memo` を除いたもの）
 - `lightweight/`
 
 認証には GitHub Secrets に登録した R2 のアクセス情報を使用します。
