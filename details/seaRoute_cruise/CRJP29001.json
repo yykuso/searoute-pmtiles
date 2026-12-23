@@ -1,0 +1,23 @@
+{
+  "businessName": "津風呂湖観光",
+  "cruiseName": "津風呂湖遊覧船",
+  "portId": "JP29001",
+  "water": "lake",
+  "url": "http://tuburoko.net/",
+  "season": "4月～11月",
+  "courses": [
+    {
+      "name": "津風呂湖一周",
+      "durationInfo": "一周 約30分",
+      "fare": "大人 800円"
+    }
+  ],
+  "info": "毎日11時・14時の2便",
+  "wikipedia": [
+    {
+      "title": "津風呂ダム",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E9%A2%A8%E5%91%82%E3%83%80%E3%83%A0"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

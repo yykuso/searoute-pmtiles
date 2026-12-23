@@ -6,9 +6,10 @@
     "JP25004"
   ],
   "url": "https://www.ohmitetudo.co.jp/marine/time-price/takeshima/",
-  "info": "冬季運休",
-  "note": "season",
+  "info": "運休中（2026年8月14日～、再開未定）。例年は冬季運休",
+  "note": "suspend",
   "freq": 2,
+  "freqInfo": "金土日祝 1日1便",
   "durationInfo": "約20分",
   "wikipedia": [
     {
@@ -26,5 +27,5 @@
     136.24728850365514,
     35.29621095799776
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

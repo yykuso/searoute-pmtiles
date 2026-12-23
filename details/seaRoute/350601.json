@@ -7,7 +7,8 @@
     "JP35043"
   ],
   "url": "https://www.city-yanai.jp/soshiki/15/heigunferry.html",
-  "freq": 3,
+  "freq": 2,
+  "freqInfo": "1日2往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -26,5 +27,5 @@
     132.2797346285509,
     33.95640283246035
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

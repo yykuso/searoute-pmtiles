@@ -11,6 +11,7 @@
   ],
   "url": "https://sanyo-kisen.jp/%e6%99%82%e5%88%bb%e8%a1%a8/%e7%ac%a0%e5%b2%a1%ef%bd%9e%e9%a3%9b%e5%b3%b6%ef%bd%9e%e5%85%ad%e5%b3%b6-%e6%99%82%e5%88%bb%e8%a1%a8",
   "freq": 3,
+  "freqInfo": "1日4往復",
   "car": 0,
   "bike": 1,
   "bicycle": 1,
@@ -28,5 +29,5 @@
     133.5411543225454,
     34.50258440087189
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

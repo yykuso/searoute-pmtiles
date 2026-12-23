@@ -1,0 +1,26 @@
+{
+  "businessName": "ブルーケーブ沖縄",
+  "cruiseName": "那覇発ホエールウォッチング（ブルーケーブ沖縄）",
+  "portId": "JP47058",
+  "water": "sea",
+  "url": "https://bluecave-okinawa.jp/whale-watching/",
+  "season": "12月下旬～4月上旬",
+  "courses": [
+    {
+      "name": "乗り合い便",
+      "durationInfo": "約3時間",
+      "fare": "大人 4,980円",
+      "spots": [
+        "ザトウクジラ"
+      ]
+    }
+  ],
+  "info": "1日3便。定員12名、要予約",
+  "wikipedia": [
+    {
+      "title": "慶良間諸島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E8%89%AF%E9%96%93%E8%AB%B8%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

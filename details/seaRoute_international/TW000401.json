@@ -7,8 +7,9 @@
   ],
   "url": "https://kmos.com.tw/msg.php?id=28",
   "freq": 2,
-  "freqInfo": "1日1～2往復",
+  "freqInfo": "1日0～2往復（当番制）",
   "shipName": "NEW ORIENTAL（新東方）",
+  "durationInfo": "約30分",
   "wikipedia": [
     {
       "title": "金門県",
@@ -21,5 +22,5 @@
     118.28742756765048,
     24.533877551975678
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

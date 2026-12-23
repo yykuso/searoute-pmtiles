@@ -1,0 +1,33 @@
+{
+  "businessName": "沖縄アイランドクルー",
+  "cruiseName": "本部発ホエールウォッチング",
+  "portId": "JP47009",
+  "water": "sea",
+  "url": "https://oi-crew.com/plan/main/winter/whalewatching/",
+  "season": "冬季",
+  "courses": [
+    {
+      "name": "北部発ホエールウォッチング",
+      "fare": "大人 6,500円",
+      "spots": [
+        "ザトウクジラ",
+        "伊江島沖"
+      ]
+    },
+    {
+      "name": "サンセットホエールウォッチング",
+      "fare": "大人 8,000円",
+      "spots": [
+        "ザトウクジラ"
+      ]
+    }
+  ],
+  "info": "要予約。午前・午後の出航",
+  "wikipedia": [
+    {
+      "title": "伊江島",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%B1%9F%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

@@ -1,6 +1,6 @@
 {
   "businessName": "아름다운섬나라（Wonder Fulis）",
-  "routeName": "済州（ウルジン）～馬羅",
+  "routeName": "済州（ウンジン）～馬羅",
   "portIds": [
     "KR00035",
     "KR00036"
@@ -22,5 +22,5 @@
     126.26576896223973,
     33.2092327078513
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

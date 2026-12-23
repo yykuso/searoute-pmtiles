@@ -1,0 +1,40 @@
+{
+  "businessName": "日田市観光協会",
+  "cruiseName": "水郷日田の屋形船クルーズ",
+  "portId": "JP44035",
+  "water": "river",
+  "url": "https://yakatabune.oidehita.com/",
+  "season": "7月～2月",
+  "courses": [
+    {
+      "name": "屋形船クルーズ",
+      "durationInfo": "約30分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "三隈川",
+        "亀山公園"
+      ]
+    },
+    {
+      "name": "鵜飼鑑賞付き屋形船クルーズ",
+      "durationInfo": "約30分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "三隈川の鵜飼"
+      ],
+      "season": "7月～10月"
+    }
+  ],
+  "info": "土日祝のみ、3日前までに要予約",
+  "wikipedia": [
+    {
+      "title": "三隈川",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%9A%88%E5%B7%9D"
+    },
+    {
+      "title": "日田温泉",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%B0%E6%B8%A9%E6%B3%89"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

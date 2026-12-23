@@ -1,15 +1,15 @@
 {
   "businessName": "東京都観光汽船",
-  "routeName": "HIMIKO(豊洲経由)",
+  "routeName": "アーバンランチ(浅草～豊洲)",
   "portIds": [
-    "JP13024",
-    "JP13025",
-    "JP13023"
+    "JP13023",
+    "JP13025"
   ],
   "url": "https://www.suijobus.co.jp/price/",
-  "freq": 1,
-  "shipName": "ヒミコ",
-  "durationInfo": "約50～60分",
+  "freq": 3,
+  "freqInfo": "1日4～5便（臨時便を含む）",
+  "shipName": "アーバンランチ",
+  "durationInfo": "約30分",
   "wikipedia": [
     {
       "title": "東京都観光汽船",
@@ -17,10 +17,10 @@
     }
   ],
   "bbox": [
-    139.77056764774238,
-    35.62956409147726,
+    139.78701046033,
+    35.6547882560777,
     139.79905594527418,
     35.71082757694743
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

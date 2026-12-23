@@ -6,6 +6,8 @@
     "KR00009"
   ],
   "url": "https://www.rome2rio.com/map/Gangneung-Ferry-Terminal/Ulleungdo",
+  "info": "2025年10月～休止中",
+  "note": "suspend",
   "freq": 2,
   "freqInfo": "1日1往復",
   "shipName": "씨스타5호",
@@ -20,5 +22,6 @@
     37.496383753556174,
     130.93199143302252,
     37.77267515628583
-  ]
+  ],
+  "lastChecked": "2026-12-23"
 }

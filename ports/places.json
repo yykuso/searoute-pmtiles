@@ -152,6 +152,12 @@
     "region": "30"
   },
   {
+    "placeId": "asakura-fukuoka",
+    "name": "朝倉",
+    "kind": "town",
+    "region": "40"
+  },
+  {
     "placeId": "atami-shizuoka",
     "name": "熱海",
     "kind": "town",
@@ -773,6 +779,12 @@
     "region": "42"
   },
   {
+    "placeId": "hita-oita",
+    "name": "日田",
+    "kind": "town",
+    "region": "44"
+  },
+  {
     "placeId": "hiwasa-tokushima",
     "name": "日和佐",
     "kind": "town",
@@ -1347,6 +1359,12 @@
     "region": "46"
   },
   {
+    "placeId": "kimitsu-chiba",
+    "name": "君津",
+    "kind": "town",
+    "region": "12"
+  },
+  {
     "placeId": "kinkasan-miyagi",
     "name": "金華山",
     "kind": "island",
@@ -1812,6 +1830,12 @@
     "region": "46"
   },
   {
+    "placeId": "minamisanriku-miyagi",
+    "name": "南三陸",
+    "kind": "town",
+    "region": "04"
+  },
+  {
     "placeId": "minamishimabara-nagasaki",
     "name": "南島原",
     "kind": "town",
@@ -2141,6 +2165,12 @@
     "name": "行方",
     "kind": "town",
     "region": "08"
+  },
+  {
+    "placeId": "nanao-ishikawa",
+    "name": "七尾",
+    "kind": "town",
+    "region": "17"
   },
   {
     "placeId": "nanjo-okinawa",
@@ -3007,6 +3037,12 @@
     "region": "40"
   },
   {
+    "placeId": "shikaoi-hokkaido",
+    "name": "鹿追",
+    "kind": "town",
+    "region": "01"
+  },
+  {
     "placeId": "shikinejima-tokyo",
     "name": "式根島",
     "kind": "island",
@@ -3135,6 +3171,12 @@
     "name": "獅子島",
     "kind": "island",
     "region": "46"
+  },
+  {
+    "placeId": "shizuoka-shizuoka",
+    "name": "静岡",
+    "kind": "town",
+    "region": "22"
   },
   {
     "placeId": "shodoshima-kagawa",
@@ -3412,6 +3454,12 @@
     "name": "田代島",
     "kind": "island",
     "region": "04"
+  },
+  {
+    "placeId": "tatebayashi-gunma",
+    "name": "館林",
+    "kind": "town",
+    "region": "10"
   },
   {
     "placeId": "tateyama-chiba",
@@ -4041,6 +4089,12 @@
     "region": "47"
   },
   {
+    "placeId": "yonago-tottori",
+    "name": "米子",
+    "kind": "town",
+    "region": "31"
+  },
+  {
     "placeId": "yonagunijima-okinawa",
     "name": "与那国島",
     "kind": "island",
@@ -4058,6 +4112,12 @@
     "name": "与路島",
     "kind": "island",
     "region": "46"
+  },
+  {
+    "placeId": "yoshino-nara",
+    "name": "吉野",
+    "kind": "town",
+    "region": "29"
   },
   {
     "placeId": "yugeshima-ehime",

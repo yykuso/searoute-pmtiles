@@ -1,0 +1,21 @@
+{
+  "businessName": "小樽グラスボート",
+  "cruiseName": "小樽グラスボートクルージング",
+  "portId": "JP01049",
+  "water": "sea",
+  "url": "https://otaru-gb.jp/",
+  "season": "5月～10月上旬",
+  "courses": [
+    {
+      "name": "グラスボート秘境クルーズ",
+      "durationInfo": "約60分",
+      "fare": "大人 5,500円",
+      "spots": [
+        "トド岩",
+        "青の洞窟"
+      ]
+    }
+  ],
+  "info": "予約制、青の洞窟内への進入は中止",
+  "lastChecked": "2026-12-23"
+}

@@ -7,6 +7,7 @@
   ],
   "url": "https://shikokukisen.com/routes/",
   "freq": 3,
+  "freqInfo": "1日16往復（フェリー13往復, 旅客船3往復）",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -28,5 +29,5 @@
     133.97385434490403,
     34.49245580874043
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

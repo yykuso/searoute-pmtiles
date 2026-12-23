@@ -7,8 +7,9 @@
   ],
   "url": "http://www.kingxia.com.tw/?menuid=11140&lgid=1&siteid=100527",
   "freq": 2,
-  "freqInfo": "1日2～4往復",
+  "freqInfo": "1日1～4往復（当番制）",
   "shipName": "XIN KING XIANG LOONG（新金祥龍）, KING RUEI LOONG（金瑞龍）",
+  "durationInfo": "約30分",
   "wikipedia": [
     {
       "title": "金門県",
@@ -21,5 +22,5 @@
     118.28751723480788,
     24.534038630047704
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

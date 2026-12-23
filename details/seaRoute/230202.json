@@ -4,11 +4,13 @@
   "portIds": [
     "JP23007",
     "JP23012",
+    "JP23011",
     "JP23014",
     "JP23015"
   ],
   "url": "https://www.meikaijo.co.jp/timetable",
   "freq": 3,
+  "freqInfo": "1日10往復（伊良湖へは1日2～3往復）",
   "car": 0,
   "bike": 0,
   "bicycle": 0,
@@ -34,5 +36,5 @@
     137.0219693266805,
     34.777254694644625
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

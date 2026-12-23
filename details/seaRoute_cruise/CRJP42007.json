@@ -1,0 +1,29 @@
+{
+  "businessName": "安栄丸水産ばらもん",
+  "cruiseName": "SASEBO軍港クルーズ",
+  "portId": "JP42140",
+  "water": "sea",
+  "url": "https://www.sasebo99.com/tour/100011",
+  "season": "3月～12月",
+  "courses": [
+    {
+      "name": "SASEBO軍港クルーズ",
+      "durationInfo": "約1時間",
+      "fare": "大人 2,500円",
+      "spots": [
+        "米海軍艦船",
+        "海上自衛隊艦船",
+        "佐世保重工業のドック"
+      ]
+    }
+  ],
+  "shipName": "ばらもん",
+  "info": "土日祝の11:30発のみ。券は佐世保駅の観光情報センターで当日11時まで",
+  "wikipedia": [
+    {
+      "title": "佐世保港",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B8%96%E4%BF%9D%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

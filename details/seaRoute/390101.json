@@ -7,6 +7,7 @@
   ],
   "url": "https://www.pref.kochi.lg.jp/doc/tosen1/",
   "freq": 3,
+  "freqInfo": "1日18～19便",
   "car": 0,
   "bike": 1,
   "bicycle": 1,
@@ -19,5 +20,5 @@
     133.56285545561448,
     33.505022959176465
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

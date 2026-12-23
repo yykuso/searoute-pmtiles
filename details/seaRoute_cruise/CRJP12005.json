@@ -1,0 +1,26 @@
+{
+  "businessName": "M.C.F",
+  "cruiseName": "ちょこっと海散歩",
+  "portId": "JP12005",
+  "water": "sea",
+  "url": "https://www.umisampo.com/",
+  "courses": [
+    {
+      "name": "館山湾・沖ノ島クルーズ",
+      "durationInfo": "約35分",
+      "fare": "大人 2,200円",
+      "spots": [
+        "沖ノ島"
+      ]
+    }
+  ],
+  "shipName": "スタークルーズ号",
+  "info": "天候・海況により運休あり",
+  "wikipedia": [
+    {
+      "title": "沖ノ島 (千葉県)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E3%83%8E%E5%B3%B6%20(%E5%8D%83%E8%91%89%E7%9C%8C)"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

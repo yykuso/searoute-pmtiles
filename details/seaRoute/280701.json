@@ -8,6 +8,7 @@
   ],
   "url": "https://bouzehikarikisen.moo.jp/custom.html",
   "freq": 3,
+  "freqInfo": "1日10～12往復",
   "car": 0,
   "bike": 0,
   "bicycle": 1,
@@ -26,5 +27,5 @@
     134.66354310722826,
     34.78454595844599
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

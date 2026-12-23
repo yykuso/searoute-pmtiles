@@ -7,6 +7,7 @@
   ],
   "url": "https://setonaikaikisen.co.jp/kouro/ferry/",
   "freq": 3,
+  "freqInfo": "1日12～14往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -28,5 +29,5 @@
     132.45398707151105,
     34.351967429251815
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

@@ -5,14 +5,16 @@
     "CN00015",
     "TW00003"
   ],
-  "url": "https://ticket.wujiangferry.com.tw/TKQuery/TimeSchedule",
+  "url": "https://harbor.kinmen.gov.tw/News.aspx?n=AEF80E822F444916&sms=A2C62D68901B977C",
   "freq": 2,
-  "freqInfo": "1日1～2往復",
+  "freqInfo": "1日0～3往復（当番制）",
   "shipName": "Heping Xinxing（和平新星）",
+  "durationInfo": "約30分",
   "bbox": [
     118.18906042589538,
     24.4171408333294,
     118.28826748785919,
     24.53468397281449
-  ]
+  ],
+  "lastChecked": "2026-12-23"
 }

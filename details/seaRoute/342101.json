@@ -8,6 +8,7 @@
   ],
   "url": "https://www.city.kure.lg.jp/soshiki/28/kouro-ituki.html",
   "freq": 3,
+  "freqInfo": "1日4往復",
   "car": 0,
   "bike": 1,
   "bicycle": 1,
@@ -29,5 +30,5 @@
     132.83162979670718,
     34.18798293524357
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

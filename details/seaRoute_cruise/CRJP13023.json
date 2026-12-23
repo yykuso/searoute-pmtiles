@@ -1,0 +1,20 @@
+{
+  "businessName": "あみ清",
+  "cruiseName": "浅草屋形船 あみ清 乗合船",
+  "portId": "JP13060",
+  "water": "river",
+  "url": "https://amisei.com/together/",
+  "courses": [
+    {
+      "name": "乗合コース",
+      "fare": "大人 12,000～13,000円",
+      "spots": [
+        "東京スカイツリー",
+        "お台場",
+        "レインボーブリッジ"
+      ]
+    }
+  ],
+  "info": "食事付き。予約制で最少催行人数あり（2名から申込可）",
+  "lastChecked": "2026-12-23"
+}

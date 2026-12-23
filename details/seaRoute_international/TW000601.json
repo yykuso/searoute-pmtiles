@@ -6,7 +6,7 @@
     "JP47061"
   ],
   "url": "https://yaimaline.com/map.html",
-  "info": "Yaima Line",
+  "info": "Yaima Line, 2026年10月～休止中",
   "freq": 1,
   "note": "suspend",
   "car": 0,
@@ -14,6 +14,7 @@
   "bicycle": 1,
   "freqInfo": "週1～2往復",
   "shipName": "YAIMAMARU（やいま丸）",
+  "durationInfo": "約8時間",
   "wikipedia": [
     {
       "title": "石垣島",
@@ -26,5 +27,5 @@
     124.1409395990273,
     25.211042130009535
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

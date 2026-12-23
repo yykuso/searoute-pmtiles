@@ -7,6 +7,7 @@
   ],
   "url": "https://mukujimaru.co.jp/service01",
   "freq": 3,
+  "freqInfo": "1日4往復（臨時便あり）",
   "car": 0,
   "bike": 0,
   "bicycle": 0,
@@ -25,5 +26,5 @@
     133.8266840187035,
     34.46029530001452
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

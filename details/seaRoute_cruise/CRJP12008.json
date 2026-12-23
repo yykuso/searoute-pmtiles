@@ -1,0 +1,23 @@
+{
+  "businessName": "のむらボートハウス",
+  "cruiseName": "亀山湖紅葉狩りクルーズ",
+  "portId": "JP12015",
+  "water": "lake",
+  "url": "https://www.city.kimitsu.lg.jp/site/kanko/33349.html",
+  "season": "11月中旬～12月上旬",
+  "courses": [
+    {
+      "name": "猪ノ川渓谷コース",
+      "durationInfo": "約40分",
+      "fare": "大人 1,500円"
+    }
+  ],
+  "info": "紅葉時期のみ。電話予約制",
+  "wikipedia": [
+    {
+      "title": "亀山ダム",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E5%B1%B1%E3%83%80%E3%83%A0"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

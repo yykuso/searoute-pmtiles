@@ -1,0 +1,32 @@
+{
+  "businessName": "木口汽船",
+  "cruiseName": "福江海中公園グラスボート",
+  "portId": "JP42104",
+  "water": "sea",
+  "url": "https://www.kiguchi-kisen.jp/contents/sightseeing/detail.php?id=6",
+  "courses": [
+    {
+      "name": "グラスボート45分周遊コース",
+      "durationInfo": "約45分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "福江海中公園",
+        "テーブルサンゴ",
+        "熱帯魚"
+      ]
+    }
+  ],
+  "shipName": "シーガル",
+  "info": "通常期は大人5～6名以上から（少人数は最低料金）",
+  "wikipedia": [
+    {
+      "title": "福江島",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E6%B1%9F%E5%B3%B6"
+    },
+    {
+      "title": "西海国立公園",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B5%B7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

@@ -7,6 +7,7 @@
   ],
   "url": "https://www.koku94.jp/operation",
   "freq": 3,
+  "freqInfo": "1日16往復（ドック期間は減便）",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -24,5 +25,5 @@
     132.11721541405626,
     33.390105372305285
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

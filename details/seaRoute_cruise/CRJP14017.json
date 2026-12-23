@@ -1,0 +1,23 @@
+{
+  "businessName": "屋形船すずよし",
+  "cruiseName": "屋形船すずよし 乗合船",
+  "portId": "JP14038",
+  "water": "sea",
+  "url": "https://www.suzuyoshi.jp/",
+  "courses": [
+    {
+      "name": "夜乗合",
+      "durationInfo": "約2時間",
+      "fare": "大人 11,000円",
+      "spots": [
+        "横浜ベイブリッジ"
+      ]
+    },
+    {
+      "name": "昼乗合",
+      "fare": "大人 8,000円"
+    }
+  ],
+  "info": "食事付き。予約制。人数により中止あり",
+  "lastChecked": "2026-12-23"
+}

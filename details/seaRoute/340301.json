@@ -11,6 +11,7 @@
   ],
   "url": "https://s-cruise.jp/timetable/",
   "freq": 3,
+  "freqInfo": "1日6往復",
   "car": 0,
   "bike": 1,
   "bicycle": 1,
@@ -40,5 +41,5 @@
     133.1932812636274,
     34.40309510031104
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

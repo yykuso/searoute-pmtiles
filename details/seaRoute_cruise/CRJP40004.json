@@ -1,0 +1,43 @@
+{
+  "businessName": "関門汽船",
+  "cruiseName": "北九州夜景観賞クルーズ",
+  "portId": "JP40010",
+  "water": "sea",
+  "url": "https://www.kanmon-kisen.co.jp/",
+  "season": "1月～3月, 5月～10月",
+  "courses": [
+    {
+      "name": "工場夜景クルーズ（冬・あったかクルーズ）",
+      "durationInfo": "約90分",
+      "fare": "大人 3,800円",
+      "spots": [
+        "若戸大橋",
+        "洞海湾",
+        "工場夜景"
+      ],
+      "season": "1月～3月"
+    },
+    {
+      "name": "工場夜景ビアクルーズ",
+      "durationInfo": "約90分",
+      "fare": "大人 3,900円",
+      "spots": [
+        "若戸大橋",
+        "工場夜景"
+      ],
+      "season": "5月～10月"
+    }
+  ],
+  "info": "冬は土曜、夏は金・土曜が中心。最少催行30名",
+  "wikipedia": [
+    {
+      "title": "洞海湾",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E6%B5%B7%E6%B9%BE"
+    },
+    {
+      "title": "若戸大橋",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%88%B8%E5%A4%A7%E6%A9%8B"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

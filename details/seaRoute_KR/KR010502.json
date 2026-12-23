@@ -10,6 +10,7 @@
   "note": "season",
   "freq": 2,
   "shipName": "썬라이즈호",
+  "durationInfo": "約1時間40分",
   "wikipedia": [
     {
       "title": "鬱陵島",
@@ -22,5 +23,5 @@
     131.86712970226537,
     37.465758799423746
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

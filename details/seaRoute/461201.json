@@ -7,6 +7,7 @@
   ],
   "url": "http://nankyu-ferry.com/time/",
   "freq": 3,
+  "freqInfo": "1日4～5往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -18,5 +19,5 @@
     130.762749177545,
     31.219728063934177
   ],
-  "lastChecked": "2026-12-18"
+  "lastChecked": "2026-12-23"
 }

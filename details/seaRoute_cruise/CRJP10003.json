@@ -1,0 +1,26 @@
+{
+  "businessName": "城沼観光",
+  "cruiseName": "花ハス遊覧船",
+  "portId": "JP10004",
+  "water": "lake",
+  "url": "https://www.city.tatebayashi.gunma.jp/s002/shisei/150/160/050/030/0006.pdf",
+  "season": "7月～8月",
+  "courses": [
+    {
+      "name": "花ハス遊覧船",
+      "durationInfo": "約30分",
+      "fare": "大人 1,000円",
+      "spots": [
+        "花ハス"
+      ]
+    }
+  ],
+  "info": "午前のみ随時運航",
+  "wikipedia": [
+    {
+      "title": "城沼",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E6%B2%BC"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

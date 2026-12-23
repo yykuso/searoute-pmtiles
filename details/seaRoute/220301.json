@@ -6,8 +6,8 @@
     "JP22004"
   ],
   "url": "https://chidorikanko.co.jp/",
-  "info": "季節運航",
-  "note": "season",
+  "info": "運航休止",
+  "note": "suspend",
   "freq": 2,
   "wikipedia": [
     {
@@ -21,5 +21,5 @@
     138.85688163752005,
     35.0835486456099
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

@@ -6,9 +6,10 @@
     "KR00023"
   ],
   "url": "https://www.hanilexpress.co.kr/main/main.do",
-  "freq": 2,
-  "freqInfo": "1日1.5往復",
-  "shipName": "골드스텔라（Gold Stella）, 실버클라우드（Silver Vloud）",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "골드스텔라（Gold Stella）, 실버클라우드（Silver Cloud）",
+  "durationInfo": "約2時間30分～2時間40分",
   "wikipedia": [
     {
       "title": "済州島",
@@ -21,5 +22,5 @@
     126.80421972813392,
     34.32163645063764
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

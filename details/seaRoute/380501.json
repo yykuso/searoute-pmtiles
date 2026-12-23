@@ -7,6 +7,7 @@
   ],
   "url": "https://www.city.niihama.lg.jp/soshiki/koutsu/tokaisenjikokuhyo.html",
   "freq": 3,
+  "freqInfo": "1日13往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -18,5 +19,5 @@
     133.3675284666333,
     33.99368905692559
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }
