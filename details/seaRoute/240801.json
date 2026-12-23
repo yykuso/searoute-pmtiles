@@ -6,8 +6,8 @@
     "JP24024"
   ],
   "url": "http://www.boukyomaru.or.jp/",
-  "info": "4月～11月",
-  "note": "season",
+  "info": "運航休止中（2021年8月から臨時休業）",
+  "note": "suspend",
   "freq": 3,
   "shipName": "望郷丸",
   "bbox": [
@@ -16,5 +16,5 @@
     136.19469311962143,
     34.27867566780353
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

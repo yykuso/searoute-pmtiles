@@ -9,10 +9,12 @@
   "url": "http://www.taramakaiun.com/",
   "info": "多良間島は前泊港・普天間港のどちらかに発着（主に前泊港。冬場などは普天間港）。日曜日運休",
   "freq": 2,
+  "freqInfo": "1日1往復（日曜日運休）",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
   "shipName": "フェリーたらまⅢ",
+  "durationInfo": "約2時間",
   "wikipedia": [
     {
       "title": "多良間海運",
@@ -29,5 +31,5 @@
     125.27325313898984,
     24.814484319299968
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

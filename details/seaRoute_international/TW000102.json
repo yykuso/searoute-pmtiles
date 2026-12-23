@@ -6,10 +6,11 @@
     "TW00005",
     "CN00017"
   ],
-  "url": "https://www.matsu.idv.tw/topicdetail.php?f=222&t=143131",
+  "url": "https://www.matsuebs.com/news",
   "freq": 2,
   "freqInfo": "1日1往復",
-  "shipName": "JI SHUN NO9（吉順9號）",
+  "shipName": "JI SHUN NO10（吉順10號）",
+  "durationInfo": "北竿（白沙）～黄岐 約30分",
   "wikipedia": [
     {
       "title": "南竿郷",
@@ -26,5 +27,5 @@
     119.96858949438545,
     26.319772220156068
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

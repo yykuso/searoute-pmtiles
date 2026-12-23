@@ -7,6 +7,7 @@
   ],
   "url": "https://www.himeshima.jp/access/",
   "freq": 3,
+  "freqInfo": "1日12往復（12～3月は11往復）",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -24,5 +25,5 @@
     131.64854599692626,
     33.721866131610746
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

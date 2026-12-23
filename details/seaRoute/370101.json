@@ -7,6 +7,7 @@
   ],
   "url": "https://www.shikokuferry.com/route3/",
   "freq": 3,
+  "freqInfo": "1日8往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -28,5 +29,5 @@
     134.17186360924865,
     34.60452697878646
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

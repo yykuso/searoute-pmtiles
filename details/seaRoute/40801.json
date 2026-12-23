@@ -6,7 +6,8 @@
     "JP04023"
   ],
   "url": "https://higashimatsushima-kanko.com/pleasure_boat/",
-  "info": "奥松島嵯峨渓遊覧船、日曜日運航",
+  "info": "奥松島嵯峨渓遊覧船、2026年8月現在運休中（通常は日曜日運航）",
+  "note": "suspend",
   "freq": 1,
   "shipName": "第二嵯峨, 第五嵯峨, 嵯峨みらい",
   "durationInfo": "約25～35分",
@@ -16,5 +17,5 @@
     141.14949040325777,
     38.369798215885986
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

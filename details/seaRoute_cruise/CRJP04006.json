@@ -1,0 +1,27 @@
+{
+  "businessName": "志津川湾観光船",
+  "cruiseName": "志津川湾観光船",
+  "portId": "JP04028",
+  "water": "sea",
+  "url": "https://www.mkanyo.jp/%e5%bf%97%e6%b4%a5%e5%b7%9d%e6%b9%be%e8%a6%b3%e5%85%89%e8%88%b9/",
+  "courses": [
+    {
+      "name": "志津川湾クルージング",
+      "durationInfo": "約55分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "荒島",
+        "野島",
+        "椿島"
+      ]
+    }
+  ],
+  "info": "前日18時までにホテルへ予約",
+  "wikipedia": [
+    {
+      "title": "志津川湾",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%B4%A5%E5%B7%9D%E6%B9%BE"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

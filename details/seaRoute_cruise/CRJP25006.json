@@ -1,0 +1,23 @@
+{
+  "businessName": "彦根城屋形船",
+  "cruiseName": "彦根城お堀めぐり",
+  "portId": "JP25020",
+  "water": "river",
+  "url": "https://yakatabune.info/home/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "彦根城お堀めぐり",
+      "durationInfo": "約45分",
+      "fare": "大人 1,500円"
+    }
+  ],
+  "info": "天候などで時刻変更・運休あり",
+  "wikipedia": [
+    {
+      "title": "彦根城",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

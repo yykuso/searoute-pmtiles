@@ -14,6 +14,7 @@
   ],
   "url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=3548",
   "freq": 3,
+  "freqInfo": "1日3往復（日曜・祝日・年末年始運休）",
   "car": 0,
   "bike": 0,
   "bicycle": 0,
@@ -25,5 +26,5 @@
     133.4300900857541,
     33.44394447287964
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

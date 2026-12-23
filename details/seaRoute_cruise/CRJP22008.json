@@ -1,0 +1,25 @@
+{
+  "businessName": "葵舟",
+  "cruiseName": "駿府城お堀 葵舟",
+  "portId": "JP22037",
+  "water": "river",
+  "url": "https://www.sumpu-aoibune.com/",
+  "courses": [
+    {
+      "name": "お堀めぐり",
+      "durationInfo": "約40分",
+      "fare": "大人 1,200円",
+      "spots": [
+        "駿府城跡"
+      ]
+    }
+  ],
+  "info": "総点検のため2027年1月まで運航中止。通常は土日祝の運航、冬季（12～2月）は大人800円",
+  "wikipedia": [
+    {
+      "title": "駿府城",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A7%BF%E5%BA%9C%E5%9F%8E"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

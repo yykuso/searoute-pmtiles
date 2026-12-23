@@ -1,0 +1,21 @@
+{
+  "businessName": "屋形船濱進",
+  "cruiseName": "屋形船濱進 乗合コース",
+  "portId": "JP14012",
+  "water": "sea",
+  "url": "https://www.hamashin.co.jp/course/noriai.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "横浜発 乗合コース",
+      "durationInfo": "約2時間",
+      "fare": "大人 8,800～17,380円",
+      "spots": [
+        "横浜ベイブリッジ",
+        "みなとみらい"
+      ]
+    }
+  ],
+  "info": "2名から予約。料金は飲物別。月・水曜定休",
+  "lastChecked": "2026-12-23"
+}

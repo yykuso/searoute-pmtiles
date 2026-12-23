@@ -1,0 +1,38 @@
+{
+  "businessName": "能登島マリンリゾート",
+  "cruiseName": "I LOVE DOLPHIN イルカウォッチング",
+  "portId": "JP17005",
+  "water": "sea",
+  "url": "https://i-love-dolphin.co.jp/watching/",
+  "season": "4月～11月中旬",
+  "courses": [
+    {
+      "name": "イルカウォッチング",
+      "fare": "大人 4,500円",
+      "spots": [
+        "七尾湾",
+        "能登島",
+        "イルカ"
+      ]
+    },
+    {
+      "name": "七尾湾クルージング",
+      "fare": "大人 2,300円",
+      "spots": [
+        "七尾湾"
+      ]
+    }
+  ],
+  "info": "予約制、3名未満は別料金",
+  "wikipedia": [
+    {
+      "title": "七尾湾",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%B0%BE%E6%B9%BE"
+    },
+    {
+      "title": "能登島",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E7%99%BB%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

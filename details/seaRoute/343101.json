@@ -7,6 +7,7 @@
   ],
   "url": "https://miyajima-matsudai.co.jp/schedule.html",
   "freq": 3,
+  "freqInfo": "旅客便は約15分間隔、カーフェリーは約30～60分間隔",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -28,5 +29,5 @@
     132.32170072726714,
     34.31101990033275
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

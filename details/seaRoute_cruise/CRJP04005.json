@@ -1,0 +1,30 @@
+{
+  "businessName": "東松島観光物産公社",
+  "cruiseName": "奥松島遊覧船 嵯峨渓",
+  "portId": "JP04023",
+  "water": "sea",
+  "url": "https://higashimatsushima-kanko.com/pleasure_boat/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "嵯峨渓（外海コース）",
+      "durationInfo": "約60分",
+      "fare": "大人 2,000円",
+      "spots": [
+        "嵯峨渓"
+      ]
+    }
+  ],
+  "info": "大人3名以上で運航する乗合、荒天時は45分の代替コース",
+  "wikipedia": [
+    {
+      "title": "宮戸島",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%88%B8%E5%B3%B6"
+    },
+    {
+      "title": "松島",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

@@ -6,7 +6,7 @@
     "JP26003",
     "JP26004"
   ],
-  "url": "https://www.tankai.jp/",
+  "url": "https://www.tankai.jp/trip/amaboat/",
   "freq": 3,
   "freqInfo": "1日14～21往復",
   "shipName": "KAMOME 7, かもめ12号, かもめ11号, かもめ3号",
@@ -24,5 +24,5 @@
     135.19572067030933,
     35.58053597636594
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

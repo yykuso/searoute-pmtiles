@@ -5,10 +5,12 @@
     "TW00006",
     "CN00018"
   ],
-  "url": "https://www.matsu.idv.tw/topicdetail.php?f=222&t=143131",
+  "url": "https://www.matsuebs.com/news",
+  "info": "2026年12月に運航事業者が交代予定。運航状況は要確認",
   "freq": 2,
   "freqInfo": "1日1往復",
-  "shipName": "JI SHUN NO10（吉順10號）",
+  "shipName": "JIN AN（金安輪）",
+  "durationInfo": "約1時間30分",
   "wikipedia": [
     {
       "title": "南竿郷",
@@ -21,5 +23,5 @@
     119.94327237297661,
     26.178996774704945
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

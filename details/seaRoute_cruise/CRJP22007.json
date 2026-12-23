@@ -1,0 +1,27 @@
+{
+  "businessName": "スパ・マリーナ熱海",
+  "cruiseName": "熱海遊覧船サンレモ",
+  "portId": "JP22036",
+  "water": "sea",
+  "url": "http://www.s-m-atami.co.jp/sanremo/",
+  "courses": [
+    {
+      "name": "熱海湾遊覧",
+      "durationInfo": "約25分",
+      "fare": "大人 2,000～2,100円",
+      "spots": [
+        "錦ヶ浦",
+        "初島"
+      ]
+    }
+  ],
+  "shipName": "サンレモ",
+  "info": "特定日は料金が異なる。最少2名",
+  "wikipedia": [
+    {
+      "title": "熱海港",
+      "url": "https://ja.wikipedia.org/wiki/%E7%86%B1%E6%B5%B7%E6%B8%AF"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

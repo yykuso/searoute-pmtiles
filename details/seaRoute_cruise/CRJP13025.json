@@ -1,0 +1,20 @@
+{
+  "businessName": "深川冨士見",
+  "cruiseName": "深川冨士見 乗合屋形船",
+  "portId": "JP13065",
+  "water": "sea",
+  "url": "https://www.f-fujimi.co.jp/plan.html",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "お台場プラン",
+      "durationInfo": "約2時間",
+      "fare": "大人 11,000円",
+      "spots": [
+        "お台場"
+      ]
+    }
+  ],
+  "info": "食事付き。1人から乗れる。夏は夜ほぼ毎日、他の季節は週末の夜（年末年始は運休）",
+  "lastChecked": "2026-12-23"
+}

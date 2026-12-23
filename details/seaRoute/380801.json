@@ -8,6 +8,7 @@
   ],
   "url": "https://www.city.imabari.ehime.jp/kanko/access/pdf/ship_hakata-oshima.pdf",
   "freq": 3,
+  "freqInfo": "1日6往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -19,5 +20,5 @@
     133.10355599060676,
     34.199180066191325
   ],
-  "lastChecked": "2026-11-30"
+  "lastChecked": "2026-12-23"
 }

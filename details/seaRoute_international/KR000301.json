@@ -1,20 +1,20 @@
 {
   "businessName": "Dae-A Express Shipping（大亜高速海運）",
-  "routeName": "釜山～比田勝",
+  "routeName": "釜山～比田勝～厳原",
   "portIds": [
     "KR00001",
     "JP42001",
     "JP42011"
   ],
   "url": "https://www.daea.com/info/schedule",
-  "info": "月・水・金～日曜・祝日運航",
+  "info": "比田勝は月・水・金～日曜・祝日、厳原は主に火・木曜に運航",
   "freq": 1,
   "car": 0,
   "bike": 0,
   "bicycle": 1,
   "freqInfo": "1日1～2往復",
   "shipName": "SEA FLOWER",
-  "durationInfo": "約1時間20分",
+  "durationInfo": "釜山～比田勝 約1時間20分、釜山～厳原 約2時間20分～2時間30分",
   "wikipedia": [
     {
       "title": "大亜高速海運",
@@ -26,5 +26,6 @@
     34.18924216634546,
     129.5296085945638,
     35.11666880063301
-  ]
+  ],
+  "lastChecked": "2026-12-23"
 }

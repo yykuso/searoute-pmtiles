@@ -1,0 +1,42 @@
+{
+  "businessName": "北の知床観光",
+  "cruiseName": "知床羅臼クルーズ Ohwashi",
+  "portId": "JP01043",
+  "water": "sea",
+  "url": "https://c-ohwashi.com/",
+  "season": "4月下旬～10月中旬、1月～3月",
+  "courses": [
+    {
+      "name": "シャチ・クジラクルーズ",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 9,000円",
+      "spots": [
+        "根室海峡",
+        "シャチ",
+        "クジラ",
+        "イルカ"
+      ],
+      "season": "4月下旬～10月中旬"
+    },
+    {
+      "name": "オオワシ観察撮影クルーズ",
+      "durationInfo": "約1～2時間30分",
+      "fare": "大人 9,000円",
+      "spots": [
+        "流氷",
+        "オオワシ",
+        "オジロワシ"
+      ],
+      "season": "1月～3月"
+    }
+  ],
+  "shipName": "Ohwashi",
+  "info": "最少催行5名",
+  "wikipedia": [
+    {
+      "title": "根室海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E6%B5%B7%E5%B3%A1"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

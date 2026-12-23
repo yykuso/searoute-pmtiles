@@ -7,6 +7,7 @@
   ],
   "url": "https://ushio-planning.co.jp/#cal",
   "freq": 2,
+  "freqInfo": "日曜1往復（ほかに臨時便・祭事便）",
   "car": 0,
   "bike": 0,
   "bicycle": 0,
@@ -25,5 +26,5 @@
     141.58811119398692,
     38.4430188091293
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

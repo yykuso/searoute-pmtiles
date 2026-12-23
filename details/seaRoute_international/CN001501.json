@@ -5,14 +5,16 @@
     "CN00015",
     "TW00003"
   ],
-  "url": "https://ticket.wujiangferry.com.tw/TKQuery/TimeSchedule",
+  "url": "https://harbor.kinmen.gov.tw/News.aspx?n=AEF80E822F444916&sms=A2C62D68901B977C",
   "freq": 2,
-  "freqInfo": "1日1～2往復",
+  "freqInfo": "1日0～3往復（当番制）",
   "shipName": "XIN WU YI（新武夷）",
+  "durationInfo": "約30分",
   "bbox": [
     118.18940547419739,
     24.417133598755683,
     118.28810858403601,
     24.534371111055467
-  ]
+  ],
+  "lastChecked": "2026-12-23"
 }

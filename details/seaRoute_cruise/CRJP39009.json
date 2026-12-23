@@ -1,0 +1,27 @@
+{
+  "businessName": "岡野渡船",
+  "cruiseName": "足摺岬クルーズ",
+  "portId": "JP39029",
+  "water": "sea",
+  "url": "https://hata-kochi.jp/experience.cgi?id=1427158906",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "足摺岬クルーズ",
+      "durationInfo": "約50分",
+      "fare": "大人 2,500円",
+      "spots": [
+        "足摺岬灯台",
+        "海蝕洞窟"
+      ]
+    }
+  ],
+  "info": "2名から催行の予約制。年末年始を除く",
+  "wikipedia": [
+    {
+      "title": "足摺岬",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E6%91%BA%E5%B2%AC"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

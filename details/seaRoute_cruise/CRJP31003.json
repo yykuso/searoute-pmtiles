@@ -1,0 +1,22 @@
+{
+  "businessName": "米子加茂川・中海遊覧船",
+  "cruiseName": "加茂川・中海遊覧船",
+  "portId": "JP31004",
+  "water": "river",
+  "url": "https://www.city.yonago.lg.jp/9868.htm",
+  "courses": [
+    {
+      "name": "加茂川・中海周遊",
+      "durationInfo": "約50分",
+      "fare": "大人 1,500円"
+    }
+  ],
+  "info": "完全予約制。12～3月は基本休航",
+  "wikipedia": [
+    {
+      "title": "中海",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B5%B7"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

@@ -6,7 +6,8 @@
     "JP40014"
   ],
   "url": "https://www.cityline.co.jp/route",
-  "freq": 3,
+  "freq": 2,
+  "freqInfo": "1日2往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -25,5 +26,5 @@
     135.43114457831527,
     34.63082785391747
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

@@ -7,6 +7,7 @@
   ],
   "url": "https://www.miyazakicarferry.com/schedule/",
   "freq": 2,
+  "freqInfo": "1日1往復（ドック期間は運休日あり）",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -25,5 +26,5 @@
     135.19998858422264,
     34.68281182405139
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

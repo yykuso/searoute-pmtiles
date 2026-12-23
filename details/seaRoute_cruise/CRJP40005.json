@@ -1,0 +1,27 @@
+{
+  "businessName": "中洲はかた舟",
+  "cruiseName": "中洲はかた舟（屋形船）",
+  "portId": "JP40037",
+  "water": "river",
+  "url": "https://yakatabune.co.jp/",
+  "season": "通年",
+  "courses": [
+    {
+      "name": "屋形船クルーズ（食事付き）",
+      "durationInfo": "約2時間",
+      "fare": "大人 6,600～15,400円",
+      "spots": [
+        "中洲の夜景"
+      ]
+    }
+  ],
+  "shipName": "中洲はかた舟, ラ・ベル・エポック",
+  "info": "要予約。2名から利用でき、貸切は20～30名から",
+  "wikipedia": [
+    {
+      "title": "中洲",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%B2"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

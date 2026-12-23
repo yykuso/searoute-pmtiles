@@ -7,7 +7,7 @@
   ],
   "url": "https://heartlandferry.jp/timetable/",
   "note": "season",
-  "freq": 1,
+  "freq": 2,
   "freqInfo": "6月～9月運航, 1日1往復",
   "car": 1,
   "bike": 1,
@@ -35,5 +35,5 @@
     141.13167622021294,
     45.29844724330321
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

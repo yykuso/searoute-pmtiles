@@ -7,6 +7,7 @@
   ],
   "url": "https://www.ezakikaiun.com/",
   "freq": 3,
+  "freqInfo": "平日8往復, 土日祝6往復",
   "car": 1,
   "bike": 1,
   "bicycle": 1,
@@ -28,5 +29,5 @@
     129.6381583247661,
     32.94689057742057
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

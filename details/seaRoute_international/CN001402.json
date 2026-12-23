@@ -5,14 +5,16 @@
     "CN00019",
     "TW00003"
   ],
-  "url": "https://ticket.wujiangferry.com.tw/TKQuery/TimeSchedule",
+  "url": "https://harbor.kinmen.gov.tw/News.aspx?n=AEF80E822F444916&sms=A2C62D68901B977C",
   "freq": 2,
-  "freqInfo": "1日1往復",
+  "freqInfo": "1日2往復",
   "shipName": "BA FANG（八方輪）",
+  "durationInfo": "約1時間",
   "bbox": [
     118.27828151759267,
     24.417149101413262,
     118.48393030558945,
     24.63374752266312
-  ]
+  ],
+  "lastChecked": "2026-12-23"
 }

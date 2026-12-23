@@ -1,0 +1,41 @@
+{
+  "businessName": "知床アルラン",
+  "cruiseName": "観光船アルランⅢ世",
+  "portId": "JP01043",
+  "water": "sea",
+  "url": "https://shiretoko.life/",
+  "season": "4月下旬～10月中旬、1月下旬～3月下旬",
+  "courses": [
+    {
+      "name": "ホエールウォッチング",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 8,800円",
+      "spots": [
+        "根室海峡",
+        "シャチ",
+        "マッコウクジラ"
+      ],
+      "season": "4月下旬～10月中旬"
+    },
+    {
+      "name": "流氷&バードウォッチングクルーズ",
+      "durationInfo": "約2時間30分",
+      "fare": "大人 9,900円",
+      "spots": [
+        "流氷",
+        "オオワシ",
+        "オジロワシ"
+      ],
+      "season": "1月下旬～3月下旬"
+    }
+  ],
+  "shipName": "アルランⅢ世",
+  "info": "予約制",
+  "wikipedia": [
+    {
+      "title": "根室海峡",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E6%B5%B7%E5%B3%A1"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

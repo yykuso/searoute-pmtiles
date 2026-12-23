@@ -1,0 +1,27 @@
+{
+  "businessName": "観濠クルーズSakai",
+  "cruiseName": "堺のんびりクルーズ",
+  "portId": "JP27040",
+  "water": "river",
+  "url": "https://kc-sakai.com/",
+  "season": "3月下旬～11月",
+  "courses": [
+    {
+      "name": "環濠クルーズ",
+      "durationInfo": "約50分",
+      "fare": "大人 1,500円",
+      "spots": [
+        "乙姫像",
+        "灯台"
+      ]
+    }
+  ],
+  "info": "土日運航の予約制で、潮位により欠航・コース変更あり",
+  "wikipedia": [
+    {
+      "title": "環濠都市",
+      "url": "https://ja.wikipedia.org/wiki/%E7%92%B0%E6%BF%A0%E9%83%BD%E5%B8%82"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}

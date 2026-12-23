@@ -7,7 +7,7 @@
   ],
   "url": "https://www.darong.com.tw/calendar.aspx",
   "freq": 2,
-  "freqInfo": "1日1～2往復",
+  "freqInfo": "1日0～2往復（当番制）",
   "shipName": "MARCOPOLO 1（馬可波羅1號）",
   "durationInfo": "約30分",
   "wikipedia": [
@@ -22,5 +22,5 @@
     118.287605766938,
     24.5342079683108
   ],
-  "lastChecked": "2026-11-25"
+  "lastChecked": "2026-12-23"
 }

@@ -1,0 +1,30 @@
+{
+  "businessName": "原鶴温泉旅館協同組合",
+  "cruiseName": "原鶴温泉の鵜飼屋形船",
+  "portId": "JP40039",
+  "water": "river",
+  "url": "https://www.crossroadfukuoka.jp/event/11617",
+  "season": "6月～9月",
+  "courses": [
+    {
+      "name": "鵜飼観覧乗合船",
+      "durationInfo": "約40分",
+      "fare": "大人 3,000円",
+      "spots": [
+        "筑後川の鵜飼"
+      ]
+    }
+  ],
+  "info": "乗合船は期間中の金～日曜・祝日と盆のみ。定員あり",
+  "wikipedia": [
+    {
+      "title": "原鶴温泉",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E9%B6%B4%E6%B8%A9%E6%B3%89"
+    },
+    {
+      "title": "筑後川",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%BE%8C%E5%B7%9D"
+    }
+  ],
+  "lastChecked": "2026-12-23"
+}
