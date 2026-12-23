@@ -70,10 +70,10 @@ jobs:
           tippecanoe -Z0 -z14 -o searoute.pmtiles --force \
             --drop-densest-as-needed \
             -r1 \
-            -L seaRoute:geojson/seaRoute.geojson \
-            -L seaRoute_limited:geojson/seaRoute_limited.geojson \
-            -L seaRoute_international:geojson/seaRoute_international.geojson \
-            -L seaRoute_KR:geojson/seaRoute_KR.geojson \
+            -L seaRoute:tiles/seaRoute.geojson \
+            -L seaRoute_limited:tiles/seaRoute_limited.geojson \
+            -L seaRoute_international:tiles/seaRoute_international.geojson \
+            -L seaRoute_KR:tiles/seaRoute_KR.geojson \
             -L seaRoute_cruise:tiles/seaRoute_cruise.geojson \
             -L port:tiles/port.geojson
 

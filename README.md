@@ -13,8 +13,9 @@ GeoJSON からベクタタイルを生成し、各レイヤーに対応する詳
 
 ## PMTiles の生成
 
-点（港・観光周遊船）は、先に `node scripts/build-tile-geojson.mjs` で `tiles/`（git に入れない）へタイル用の GeoJSON を作ります。地図に描くのに要る項目だけを持たせ、詳しい情報はサイトがタップ時に JSON で読みます。
+先に `node scripts/build-tile-geojson.mjs` で `tiles/`（git に入れない）へタイル用の GeoJSON を作ります。地図に描くのに要る項目だけを持たせ、詳しい情報はサイトがタップ時に JSON で読みます。
 
+- 航路: ズーム 5 までは `routeName`・`portName1`・`portName2` を除く
 - `port`: ズーム 7 は `portId` だけ、8 からは `portName` も持つ
 - `seaRoute_cruise`: ズーム 7 から。乗り場ごとに 1 点で、`portId`・`portName`・`cruiseIds`（カンマ区切り）を持つ
 
@@ -22,10 +23,10 @@ GeoJSON からベクタタイルを生成し、各レイヤーに対応する詳
 node scripts/build-tile-geojson.mjs
 
 tippecanoe -zg -o searoute.pmtiles --force \
-	-L seaRoute:geojson/seaRoute.geojson \
-	-L seaRoute_limited:geojson/seaRoute_limited.geojson \
-	-L seaRoute_international:geojson/seaRoute_international.geojson \
-	-L seaRoute_KR:geojson/seaRoute_KR.geojson \
+	-L seaRoute:tiles/seaRoute.geojson \
+	-L seaRoute_limited:tiles/seaRoute_limited.geojson \
+	-L seaRoute_international:tiles/seaRoute_international.geojson \
+	-L seaRoute_KR:tiles/seaRoute_KR.geojson \
 	-L seaRoute_cruise:tiles/seaRoute_cruise.geojson \
 	-L port:tiles/port.geojson
 
@@ -42,10 +43,10 @@ docker run --rm \
 
 ```
 tippecanoe -Z0 -z12 -o searoute.pmtiles --force \
-	-L seaRoute:geojson/seaRoute.geojson \
-	-L seaRoute_limited:geojson/seaRoute_limited.geojson \
-	-L seaRoute_international:geojson/seaRoute_international.geojson \
-	-L seaRoute_KR:geojson/seaRoute_KR.geojson \
+	-L seaRoute:tiles/seaRoute.geojson \
+	-L seaRoute_limited:tiles/seaRoute_limited.geojson \
+	-L seaRoute_international:tiles/seaRoute_international.geojson \
+	-L seaRoute_KR:tiles/seaRoute_KR.geojson \
 	-L seaRoute_cruise:tiles/seaRoute_cruise.geojson \
 	-L port:tiles/port.geojson
 ```

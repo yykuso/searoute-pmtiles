@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildCruiseTiles, buildPortTiles } from "./build-tile-geojson.mjs";
+import { buildCruiseTiles, buildPortTiles, buildRouteTiles } from "./build-tile-geojson.mjs";
 
 const port = (portId, name, coordinates) => ({ type: "Feature", properties: { portId, name, placeId: "x", source: "own" }, geometry: { type: "Point", coordinates } });
 const cruise = (cruiseId, portId) => ({ type: "Feature", properties: { cruiseId, cruiseName: "遊覧船", portId, info: "長い説明" }, geometry: { type: "Point", coordinates: [0, 0] } });
@@ -28,4 +28,13 @@ test("buildCruiseTiles: 同じ乗り場の周遊船を 1 点にまとめ、乗�
 
 test("buildCruiseTiles: 乗り場マスターにない portId は止める（黙って地図から消さない）", () => {
   assert.throws(() => buildCruiseTiles({ features: [cruise("CRJP99001", "JP99999")] }, ports), /CRJP99001.*JP99999/);
+});
+
+test("buildRouteTiles: ズーム 5 までは航路名と区間の港名を除き、6 からは元のまま。線の形は同じ", () => {
+  const geometry = { type: "LineString", coordinates: [[130, 33], [131, 34]] };
+  const properties = { routeId: 1, lineId: 2, businessName: "船社", routeName: "A～B", portName1: "A", portName2: "B", color: "#fff", freq: 3, car: 1, note: "season" };
+  assert.deepEqual(buildRouteTiles({ features: [{ type: "Feature", properties, geometry }] }), [
+    { type: "Feature", tippecanoe: { maxzoom: 5 }, properties: { routeId: 1, lineId: 2, businessName: "船社", color: "#fff", freq: 3, car: 1, note: "season" }, geometry },
+    { type: "Feature", tippecanoe: { minzoom: 6 }, properties, geometry },
+  ]);
 });
