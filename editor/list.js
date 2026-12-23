@@ -28,6 +28,7 @@ function itemsForTab(tab) {
     }));
   }
   if (tab === "route") return state.routeItems;
+  if (tab.startsWith("claude")) return claudeItems(tab);
   if (tab === "cruiseAll") return state.cruiseItems;
   if (tab === "cruiseStale") return state.cruiseItems.filter((i) => !i.reviewed);
   if (tab === "cruiseIssue") return state.cruiseItems.filter((i) => i.problems.length);
@@ -131,6 +132,7 @@ function renderTabs() {
 }
 
 function itemTitle(i) {
+  if (i.type === "claude") return [i.routeId ?? i.cruiseId ?? "", i.name].filter(Boolean).join(" ");
   if (i.type === "endpoint") return `${i.layer} ${i.routeId}（line ${i.lineId}・${i.end === 0 ? "始点" : "終点"}）${i.name}`;
   if (i.type === "route" || i.type === "routeissue") return `${i.layer} ${i.routeId} ${i.name}`;
   if (i.type === "cruise") return `${i.cruiseId} ${i.name}`;
@@ -147,7 +149,7 @@ function renderList() {
   for (const i of items.slice(0, 2000)) {
     const div = document.createElement("div");
     div.className = `item${i.key === state.selectedKey ? " selected" : ""}${i.reviewed ? " reviewed" : ""}`;
-    if (i.key === state.selectedKey) div.style.setProperty("--kind", KIND_COLORS[viewOfItem(i).kind]);
+    if (i.key === state.selectedKey) div.style.setProperty("--kind", KIND_COLORS[viewOfItem(i)?.kind] ?? CLAUDE_COLOR);
     div.innerHTML = `<div class="t">${esc(itemTitle(i))}</div><div class="r">${esc(i.reasons.join(" / "))}</div>`;
     div.onclick = () => selectItem(i);
     frag.appendChild(div);
@@ -200,6 +202,7 @@ function openView(view, { key } = {}) {
 
 /** 一覧の行が指すもの */
 function viewOfItem(i) {
+  if (i.type === "claude") return i.claude.target ? { lineIndex: null, ...i.claude.target } : null;
   if (i.type === "place" || i.type === "emptyplace" || i.type === "badplace") return { kind: "place", placeId: i.placeId };
   if (i.type === "cruise") return { kind: "cruise", cruiseId: i.cruiseId };
   if (i.layer && i.routeId != null) {
@@ -241,7 +244,7 @@ function selectItem(i) {
     const p = portById().get(i.assignedPortId);
     if (p) coords.push(p.coord);
     fitTo(coords, 15);
-  } else if (view.kind === "port" && i.coord) {
+  } else if (view?.kind === "port" && i.coord) {
     map.flyTo({ center: i.coord, zoom: 16, duration: 600 });
   } else fitView(view);
 }
@@ -292,7 +295,7 @@ function cruisesUsing(portId) {
 }
 
 function currentItem() {
-  return [...state.issues, ...state.cruiseItems, ...itemsForTab("placeIssue"), ...itemsForTab("place"), ...itemsForTab("route"), ...itemsForTab("routeIssue"), ...itemsForTab("portAll")]
+  return [...state.issues, ...state.cruiseItems, ...itemsForTab("placeIssue"), ...itemsForTab("place"), ...itemsForTab("route"), ...itemsForTab("routeIssue"), ...itemsForTab("portAll"), ...claudeItems("claudeAll")]
     .find((i) => i.key === state.selectedKey) ?? null;
 }
 

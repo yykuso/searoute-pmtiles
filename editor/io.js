@@ -40,6 +40,12 @@ async function changedOutside(dir, name) {
   return file && file.lastModified !== known ? "changed" : false;
 }
 
+/** Claude確認のフォルダ tools/review。なければ null（create なら作る） */
+async function claudeReviewDir(root, create = false) {
+  const tools = await orIfMissing(root.getDirectoryHandle("tools", { create }), null);
+  return tools && orIfMissing(tools.getDirectoryHandle("review", { create }), null);
+}
+
 /** フォルダを全部読んで { data, times } を返す。state には触らない（途中で失敗しても今の内容を壊さないため） */
 async function readFolder(root) {
   const times = new Map();
@@ -69,6 +75,10 @@ async function readFolder(root) {
   data.review = await orIfMissing(readJson(portsDir, "review-state.json"), { reviewed: {} });
   data.retired = await orIfMissing(readJson(portsDir, "retired.json"), []);
   data.places = await orIfMissing(readJson(portsDir, "places.json"), []);
+  // Claude確認の項目と返事（tools/ は git に入れないので、ない環境では 0 件）
+  const reviewDir = await claudeReviewDir(root);
+  data.claudeItems = reviewDir ? await orIfMissing(readJson(reviewDir, "items.json"), []) : [];
+  data.claudeReplies = reviewDir ? await orIfMissing(readJson(reviewDir, "replies.json"), {}) : {};
   // URL チェックの結果は表示だけに使う（書かない）ので、読めなくても続ける
   try { data.urlReport = await readJson(root, "url-health-report.json"); } catch { data.urlReport = null; }
   return { data, times };
@@ -110,6 +120,7 @@ async function load(root) {
       reviewDirty: false,
       retiredDirty: false,
       placesDirty: false,
+      claudeDirty: false,
       edit: null,
       jsonEdit: null, // 読み込む前の内容で反映しないように閉じる
       prevView: null,
@@ -144,7 +155,7 @@ function cruiseGeojsonToWrite() {
 }
 
 function dirtyCount() {
-  return state.dirtyDetails.size + state.layers.filter((l) => l.dirty).length + (state.portsDirty ? 1 : 0) + (state.reviewDirty ? 1 : 0) + (state.retiredDirty ? 1 : 0) + (state.placesDirty ? 1 : 0)
+  return state.dirtyDetails.size + state.layers.filter((l) => l.dirty).length + (state.portsDirty ? 1 : 0) + (state.reviewDirty ? 1 : 0) + (state.retiredDirty ? 1 : 0) + (state.placesDirty ? 1 : 0) + (state.claudeDirty ? 1 : 0)
     + state.cruiseDirty.size + (cruiseGeojsonToWrite() === null ? 0 : 1);
 }
 
@@ -168,6 +179,7 @@ async function filesToWrite() {
   if (state.reviewDirty) add(portsDir, "review-state.json", () => jsonText(state.review), () => (state.reviewDirty = false));
   if (state.retiredDirty) add(portsDir, "retired.json", () => jsonText(state.retired), () => (state.retiredDirty = false));
   if (state.placesDirty) add(portsDir, "places.json", () => C.serializePlaces(state.places), () => (state.placesDirty = false));
+  if (state.claudeDirty) add(await claudeReviewDir(state.root, true), "replies.json", () => jsonText(state.claudeReplies), () => (state.claudeDirty = false));
   const detailsDir = await state.root.getDirectoryHandle("details");
   for (const key of state.dirtyDetails) {
     const [layer, routeId] = key.split("/");
