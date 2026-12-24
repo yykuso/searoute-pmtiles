@@ -1,0 +1,21 @@
+{
+  "businessName": "キンシャサ～ブラザビルの渡し船（各社）",
+  "routeName": "キンシャサ～ブラザビル",
+  "portIds": [
+    "CD00001",
+    "CG00001"
+  ],
+  "url": "https://www.afro.who.int/fr/countries/democratic-republic-of-congo/news/au-beach-ngobila-de-kinshasa-la-technologie-renforce-le-bouclier-sanitaire-entre-kinshasa-et",
+  "info": "コンゴ川を渡る国境の船。両国の査証などの条件を事前に確認",
+  "freq": 3,
+  "freqInfo": "毎日運航",
+  "description": "コンゴ川を挟んで向かい合うコンゴ民主共和国の首都キンシャサと、コンゴ共和国の首都ブラザビルを結ぶ渡し船。世界で最も近い二つの首都ともいわれ、仕事や商売、家族の訪問などで日々大勢の人が川を越える。\n\nキンシャサ側の主な渡河地点は、川岸の港ビーチ・ンゴビラである。小型の高速艇も両都市の間を行き来している。\n\n国境を越える移動であり、乗り場では乗客の衛生検査も行われる。旅券や査証など両国の出入国条件は、事前に確かめておく必要がある。",
+  "memo": "便数・事業者は未確認。運航は2026年10月のWHOの記事で確認",
+  "bbox": [
+    15.2938,
+    -4.297,
+    15.3197,
+    -4.2727
+  ],
+  "lastChecked": "2026-12-24"
+}

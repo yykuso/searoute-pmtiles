@@ -340,10 +340,22 @@
     "region": "42"
   },
   {
+    "placeId": "bakel-sn",
+    "name": "バケル",
+    "kind": "town",
+    "region": "SN"
+  },
+  {
     "placeId": "baku-az",
     "name": "バクー",
     "kind": "town",
     "region": "AZ"
+  },
+  {
+    "placeId": "bangui-cf",
+    "name": "バンギ",
+    "kind": "town",
+    "region": "CF"
   },
   {
     "placeId": "bar-harbor-us",
@@ -503,6 +515,12 @@
     "region": "28"
   },
   {
+    "placeId": "brazzaville-cg",
+    "name": "ブラザビル",
+    "kind": "town",
+    "region": "CG"
+  },
+  {
     "placeId": "brindisi-it",
     "name": "ブリンディジ",
     "kind": "town",
@@ -567,6 +585,12 @@
     "name": "カンデラリア",
     "kind": "town",
     "region": "AR"
+  },
+  {
+    "placeId": "cape-town-za",
+    "name": "ケープタウン",
+    "kind": "town",
+    "region": "ZA"
   },
   {
     "placeId": "carmelo-peralta-py",
@@ -761,6 +785,12 @@
     "name": "ディエップ",
     "kind": "town",
     "region": "FR"
+  },
+  {
+    "placeId": "dikili-tr",
+    "name": "ディキリ",
+    "kind": "town",
+    "region": "TR"
   },
   {
     "placeId": "dogashima-shizuoka",
@@ -1102,6 +1132,12 @@
     "name": "ヨーテボリ",
     "kind": "town",
     "region": "SE"
+  },
+  {
+    "placeId": "gouraye-mr",
+    "name": "グライ",
+    "kind": "town",
+    "region": "MR"
   },
   {
     "placeId": "granville-fr",
@@ -1976,6 +2012,12 @@
     "region": "33"
   },
   {
+    "placeId": "kalymnos-gr",
+    "name": "カリムノス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "kameoka-kyoto",
     "name": "亀岡",
     "kind": "town",
@@ -2185,6 +2227,12 @@
     "name": "金門",
     "kind": "town",
     "region": "TW"
+  },
+  {
+    "placeId": "kinshasa-cd",
+    "name": "キンシャサ",
+    "kind": "town",
+    "region": "CD"
   },
   {
     "placeId": "kirishima-kagoshima",
@@ -2439,6 +2487,12 @@
     "region": "38"
   },
   {
+    "placeId": "kuryk-kz",
+    "name": "クリク",
+    "kind": "town",
+    "region": "KZ"
+  },
+  {
     "placeId": "kusadasi-tr",
     "name": "クシャダス",
     "kind": "town",
@@ -2481,6 +2535,12 @@
     "region": "SV"
   },
   {
+    "placeId": "labuan-my",
+    "name": "ラブアン島",
+    "kind": "island",
+    "region": "MY"
+  },
+  {
     "placeId": "langballigau-de",
     "name": "ランクバリガウ",
     "kind": "town",
@@ -2509,6 +2569,12 @@
     "name": "ラルヴィク",
     "kind": "town",
     "region": "NO"
+  },
+  {
+    "placeId": "leros-gr",
+    "name": "レロス島",
+    "kind": "island",
+    "region": "GR"
   },
   {
     "placeId": "lesbos-gr",
@@ -2982,6 +3048,18 @@
     "name": "モトリル",
     "kind": "town",
     "region": "ES"
+  },
+  {
+    "placeId": "muar-my",
+    "name": "ムアル",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "muara-bn",
+    "name": "ムアラ",
+    "kind": "town",
+    "region": "BN"
   },
   {
     "placeId": "mugi-tokushima",
@@ -3913,6 +3991,12 @@
     "region": "AR"
   },
   {
+    "placeId": "patmos-gr",
+    "name": "パトモス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "patras-gr",
     "name": "パトラ",
     "kind": "town",
@@ -4013,6 +4097,12 @@
     "name": "ポートエンジェルス",
     "kind": "town",
     "region": "US"
+  },
+  {
+    "placeId": "port-dickson-my",
+    "name": "ポート・ディクソン",
+    "kind": "town",
+    "region": "MY"
   },
   {
     "placeId": "porto-maua-br",
@@ -4195,6 +4285,18 @@
     "name": "ロスレア",
     "kind": "town",
     "region": "IE"
+  },
+  {
+    "placeId": "rosso-mr",
+    "name": "ロッソ",
+    "kind": "town",
+    "region": "MR"
+  },
+  {
+    "placeId": "rosso-sn",
+    "name": "ロッソ",
+    "kind": "town",
+    "region": "SN"
   },
   {
     "placeId": "rostock-de",
@@ -4554,6 +4656,12 @@
     "region": "12"
   },
   {
+    "placeId": "seferihisar-tr",
+    "name": "セフェリヒサール",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
     "placeId": "seki-gifu",
     "name": "関",
     "kind": "town",
@@ -4577,6 +4685,18 @@
     "kind": "town",
     "region": "04",
     "page": true
+  },
+  {
+    "placeId": "sendelingsdrift-na",
+    "name": "センデリングスドリフト",
+    "kind": "town",
+    "region": "NA"
+  },
+  {
+    "placeId": "sendelingsdrift-za",
+    "name": "センデリングスドリフト",
+    "kind": "town",
+    "region": "ZA"
   },
   {
     "placeId": "sensuijima-hiroshima",
@@ -5148,10 +5268,22 @@
     "region": "MA"
   },
   {
+    "placeId": "tanjungbalai-asahan-id",
+    "name": "タンジュンバライ・アサハン",
+    "kind": "town",
+    "region": "ID"
+  },
+  {
     "placeId": "tanohata-iwate",
     "name": "田野畑",
     "kind": "town",
     "region": "03"
+  },
+  {
+    "placeId": "tarakan-id",
+    "name": "タラカン島",
+    "kind": "island",
+    "region": "ID"
   },
   {
     "placeId": "taramajima-okinawa",
@@ -5516,6 +5648,12 @@
     "region": "IT"
   },
   {
+    "placeId": "tristan-da-cunha-sh",
+    "name": "トリスタンダクーニャ島",
+    "kind": "island",
+    "region": "SH"
+  },
+  {
     "placeId": "tsu-mie",
     "name": "津",
     "kind": "town",
@@ -5588,6 +5726,12 @@
     "name": "チュニス",
     "kind": "town",
     "region": "TN"
+  },
+  {
+    "placeId": "turgutreis-tr",
+    "name": "トゥルグトレイス",
+    "kind": "town",
+    "region": "TR"
   },
   {
     "placeId": "turkmenbashi-tm",
@@ -5780,6 +5924,12 @@
     "name": "バレンシア",
     "kind": "town",
     "region": "ES"
+  },
+  {
+    "placeId": "varna-bg",
+    "name": "ヴァルナ",
+    "kind": "town",
+    "region": "BG"
   },
   {
     "placeId": "venice-it",
@@ -6057,5 +6207,11 @@
     "name": "珠海",
     "kind": "town",
     "region": "CN"
+  },
+  {
+    "placeId": "zongo-cd",
+    "name": "ゾンゴ",
+    "kind": "town",
+    "region": "CD"
   }
 ]
