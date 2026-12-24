@@ -231,6 +231,4 @@ Secret が未設定の場合は警告を出して再ビルドをスキップし�
 
 例：航路データ: [@yy_kuso](https://x.com/yy_kuso)、[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（[ODbL](https://opendatacommons.org/licenses/odbl/1-0/)）を加工して作成
 
-ODbL に変更する前に公開した版は、引き続き CC BY 4.0 で利用できます。
-
 Copyright (c) 2026 [@yy_kuso](https://x.com/yy_kuso)

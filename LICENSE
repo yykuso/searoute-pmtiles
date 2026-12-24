@@ -7,7 +7,6 @@ This repository uses two licenses.
   Contains information from OpenStreetMap, which is made available under the ODbL.
   Any rights in individual contents of the database (such as descriptions) are
   licensed under the same terms.
-  Versions published before the change to the ODbL remain available under CC BY 4.0.
 
 - Code (scripts/, editor/, .github/ and everything else): MIT License (below)
 
