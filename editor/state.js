@@ -1,5 +1,5 @@
 const C = window.EditorCore;
-const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
+const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_overseas"];
 // 上の段は「航路」「周遊船」「港」「地名」。どれも「すべて」「問題あり」（と「確認日が古い・なし」）で、問題の細かい種類は「問題あり」の中で選ぶ
 const MAIN_TABS = [
   { id: "routes", label: "航路", filters: [{ id: "route", label: "すべて" }, { id: "routeIssue", label: "問題あり" }, { id: "routeStale", label: "確認日が古い・なし" }] },

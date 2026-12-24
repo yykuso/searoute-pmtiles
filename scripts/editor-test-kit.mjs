@@ -6,7 +6,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const editorDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "editor");
-const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
+const LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_overseas"];
 export const CRUISE_DIR = "details/seaRoute_cruise";
 export const CRUISE_GEOJSON = "geojson/seaRoute_cruise.geojson";
 export const json = (v) => `${JSON.stringify(v, null, 2)}\n`;

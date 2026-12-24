@@ -4,11 +4,12 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { LEGACY_KR_LAYER, legacyKrFeatures, OVERSEAS_LAYER } from "./legacy-kr.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = "tiles";
 
-const ROUTE_LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", "seaRoute_KR"];
+const ROUTE_LAYERS = ["seaRoute", "seaRoute_limited", "seaRoute_international", OVERSEAS_LAYER];
 /** 航路名を出し始めるズーム（サイトの text-field と同じ。事業者名はズーム 4 から出すので広域でも残す） */
 const ROUTE_NAME_MIN_ZOOM = 6;
 
@@ -72,7 +73,11 @@ async function main() {
   const ports = await readJson("ports/ports.geojson");
   const cruises = await readJson("geojson/seaRoute_cruise.geojson");
   await mkdir(path.join(repoRoot, OUT_DIR), { recursive: true });
-  for (const layer of ROUTE_LAYERS) await writeTiles(layer, buildRouteTiles(await readJson(`geojson/${layer}.geojson`)));
+  for (const layer of ROUTE_LAYERS) {
+    const features = buildRouteTiles(await readJson(`geojson/${layer}.geojson`));
+    await writeTiles(layer, features);
+    if (layer === OVERSEAS_LAYER) await writeTiles(LEGACY_KR_LAYER, legacyKrFeatures(features));
+  }
   await writeTiles("port", buildPortTiles(ports));
   await writeTiles("seaRoute_cruise", buildCruiseTiles(cruises, ports));
 }

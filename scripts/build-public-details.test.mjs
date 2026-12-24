@@ -22,3 +22,14 @@ test("buildPublicDetails: フォルダーごとに同じ名前で書き出し、
   assert.deepEqual(await readdir(path.join(out, "seaRoute")), ["1.json"]);
   assert.deepEqual(JSON.parse(await readFile(path.join(out, "seaRoute", "1.json"), "utf8")), { routeName: "A～B" });
 });
+
+test("buildPublicDetails: seaRoute_overseas の韓国だけを seaRoute_KR にも書く", async () => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), "public-details-"));
+  const [src, out] = [path.join(dir, "details"), path.join(dir, "public-details")];
+  await mkdir(path.join(src, "seaRoute_overseas"), { recursive: true });
+  for (const id of ["KR010101", "TW010101"]) await writeFile(path.join(src, "seaRoute_overseas", `${id}.json`), JSON.stringify({ routeName: id, memo: "x" }));
+  await buildPublicDetails(src, out);
+  assert.deepEqual((await readdir(path.join(out, "seaRoute_overseas"))).sort(), ["KR010101.json", "TW010101.json"]);
+  assert.deepEqual(await readdir(path.join(out, "seaRoute_KR")), ["KR010101.json"]);
+  assert.deepEqual(JSON.parse(await readFile(path.join(out, "seaRoute_KR", "KR010101.json"), "utf8")), { routeName: "KR010101" });
+});

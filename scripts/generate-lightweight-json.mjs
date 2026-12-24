@@ -1,13 +1,14 @@
 import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { LEGACY_KR_LAYER, legacyKrFeatures, OVERSEAS_LAYER, publicLayerName } from "./legacy-kr.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const repoRoot = path.resolve(__dirname, "..");
 
 // 詳細ページ用の集約 JSON に含めるレイヤー（seaRoute_limited は含めない）
-const ROUTE_PAGE_LAYERS = ["seaRoute", "seaRoute_international", "seaRoute_KR"];
+const ROUTE_PAGE_LAYERS = ["seaRoute", "seaRoute_international", OVERSEAS_LAYER];
 const ROUTE_PAGES_OUTPUT = "lightweight/routePages.json";
 const PORTS_GEOJSON = "ports/ports.geojson";
 const PORT_DATA_OUTPUT = "lightweight/portData.geojson";
@@ -36,10 +37,10 @@ const DATASETS = [
     output: "lightweight/seaRoute_international.json",
   },
   {
-    layer: "seaRoute_KR",
-    geojson: "geojson/seaRoute_KR.geojson",
-    detailsDir: "details/seaRoute_KR",
-    output: "lightweight/seaRoute_KR.json",
+    layer: OVERSEAS_LAYER,
+    geojson: "geojson/seaRoute_overseas.geojson",
+    detailsDir: "details/seaRoute_overseas",
+    output: "lightweight/seaRoute_overseas.json",
   },
 ];
 
@@ -451,13 +452,20 @@ async function generateDataset(dataset) {
   const features = Array.isArray(geojson.features) ? geojson.features : [];
   const detailsMap = await loadDetailsMap(detailsDirPath);
   const loaded = { layer: dataset.layer, features, detailsMap };
-  if (!dataset.output) return loaded;
+  if (dataset.output) await writeRouteList(dataset.layer, dataset.output, features, detailsMap);
+  if (dataset.layer === OVERSEAS_LAYER) {
+    await writeRouteList(LEGACY_KR_LAYER, `lightweight/${LEGACY_KR_LAYER}.json`, legacyKrFeatures(features), detailsMap);
+  }
+  return loaded;
+}
 
-  const outputPath = path.join(repoRoot, dataset.output);
+// 一覧と検索に使う軽量 JSON を書く
+async function writeRouteList(layer, outputFile, features, detailsMap) {
+  const outputPath = path.join(repoRoot, outputFile);
   const { records, missingDetailsCount, skippedFeaturesCount } = buildLightweightRecords(features, detailsMap);
 
   const output = {
-    layer: dataset.layer,
+    layer,
     generatedAt: new Date().toISOString(),
     totalRecords: records.length,
     totalFeatures: features.length,
@@ -470,9 +478,8 @@ async function generateDataset(dataset) {
   await writeFile(outputPath, `${JSON.stringify(output, null, 2)}\n`, "utf8");
 
   console.log(
-    `[${dataset.layer}] generated ${dataset.output} (records=${records.length}, features=${features.length}, missingDetails=${missingDetailsCount})`
+    `[${layer}] generated ${outputFile} (records=${records.length}, features=${features.length}, missingDetails=${missingDetailsCount})`
   );
-  return loaded;
 }
 
 async function generatePortData(loadedDatasets, portsGeojson, places, pagePlaceIds) {
@@ -483,8 +490,7 @@ async function generatePortData(loadedDatasets, portsGeojson, places, pagePlaceI
   console.log(`[portData] generated ${PORT_DATA_OUTPUT} (features=${output.features.length})`);
 }
 
-async function generateRoutePages(loadedDatasets, portsGeojson) {
-  const targets = loadedDatasets.filter((d) => ROUTE_PAGE_LAYERS.includes(d.layer));
+async function generateRoutePages(targets, portsGeojson) {
   const portById = parsePortMaster(portsGeojson);
   const records = buildRoutePageRecords(targets, portById);
   const output = {
@@ -499,8 +505,7 @@ async function generateRoutePages(loadedDatasets, portsGeojson) {
   console.log(`[routePages] generated ${ROUTE_PAGES_OUTPUT} (records=${records.length})`);
 }
 
-async function generatePortPages(loadedDatasets, portsGeojson) {
-  const targets = loadedDatasets.filter((d) => ROUTE_PAGE_LAYERS.includes(d.layer));
+async function generatePortPages(targets, portsGeojson) {
   const places = await readJson(path.join(repoRoot, PLACES_JSON));
   const { places: placeList, pages } = buildPortPages(targets, portsGeojson, places);
   const output = { generatedAt: new Date().toISOString(), places: placeList, pages };
@@ -518,9 +523,11 @@ async function main() {
     loaded.push(await generateDataset(dataset));
   }
   const portsGeojson = await readJson(path.join(repoRoot, PORTS_GEOJSON));
-  await generateRoutePages(loaded, portsGeojson);
-  const { places, pagePlaceIds } = await generatePortPages(loaded, portsGeojson);
-  await generatePortData(loaded, portsGeojson, places, pagePlaceIds);
+  const publicDatasets = loaded.map((dataset) => ({ ...dataset, layer: publicLayerName(dataset.layer) }));
+  const pageDatasets = publicDatasets.filter((_, index) => ROUTE_PAGE_LAYERS.includes(loaded[index].layer));
+  await generateRoutePages(pageDatasets, portsGeojson);
+  const { places, pagePlaceIds } = await generatePortPages(pageDatasets, portsGeojson);
+  await generatePortData(publicDatasets, portsGeojson, places, pagePlaceIds);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

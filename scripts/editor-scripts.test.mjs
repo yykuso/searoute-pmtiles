@@ -77,7 +77,7 @@ test("state.js: sameView と viewLabel（編集欄の切り替え・戻るの文
   assert.equal(run(`viewLabel({ kind: "place", placeId: "yokohama-kanagawa" })`), "地名「横浜」");
   // 線の選択（lineIndex）が違っても同じ航路。routeId は文字列と数値を区別しない
   assert.equal(run(`sameView({ kind: "route", layer: "seaRoute", routeId: "10", lineIndex: 1 }, { kind: "route", layer: "seaRoute", routeId: 10, lineIndex: null })`), true);
-  assert.equal(run(`sameView({ kind: "route", layer: "seaRoute", routeId: "10" }, { kind: "route", layer: "seaRoute_KR", routeId: "10" })`), false);
+  assert.equal(run(`sameView({ kind: "route", layer: "seaRoute", routeId: "10" }, { kind: "route", layer: "seaRoute_overseas", routeId: "10" })`), false);
   assert.equal(run(`sameView({ kind: "port", portId: "JP27019" }, { kind: "place", placeId: "JP27019" })`), false);
   assert.equal(run(`sameView(null, null)`), true);
   assert.equal(run(`sameView(null, { kind: "port", portId: "JP27019" })`), false);

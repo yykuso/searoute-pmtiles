@@ -21,7 +21,7 @@ const DETAILS_DIRS = [
   "details/seaRoute",
   "details/seaRoute_limited",
   "details/seaRoute_international",
-  "details/seaRoute_KR",
+  "details/seaRoute_overseas",
 ];
 
 const CONCURRENCY = 10;

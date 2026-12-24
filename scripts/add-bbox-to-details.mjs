@@ -10,7 +10,7 @@ const DATASETS = [
   { geojson: "geojson/seaRoute.geojson", detailsDir: "details/seaRoute" },
   { geojson: "geojson/seaRoute_limited.geojson", detailsDir: "details/seaRoute_limited" },
   { geojson: "geojson/seaRoute_international.geojson", detailsDir: "details/seaRoute_international" },
-  { geojson: "geojson/seaRoute_KR.geojson", detailsDir: "details/seaRoute_KR" },
+  { geojson: "geojson/seaRoute_overseas.geojson", detailsDir: "details/seaRoute_overseas" },
 ];
 
 async function readJson(jsonPath) {
