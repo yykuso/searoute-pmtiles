@@ -1,0 +1,22 @@
+{
+  "businessName": "ヌヌカン～タワウの旅客船（各社）",
+  "routeName": "ヌヌカン～タワウ",
+  "portIds": [
+    "ID00013",
+    "MY00010"
+  ],
+  "url": "https://rri.co.id/nunukan/berita-video/54933/ksop-nunukan-gelar-posko-angkutan-perairan-nataru-di-pelabuhan-tunon-taka-nunukan",
+  "freq": 3,
+  "freqInfo": "6隻が運航（2026年2月時点）",
+  "shipName": "Purnama / Bahagia No.8 / Mid East / Francis / Labuan / Malindo Express 2",
+  "durationInfo": "約1時間",
+  "description": "インドネシア北カリマンタン州のヌヌカン島と、マレーシア・サバ州の町タワウを結ぶ国際旅客船。複数の船がこの区間を走り、国境をまたぐ人の行き来を支えている。\n\nヌヌカン側の乗り場はトゥノン・タカ（Tunon Taka）港。国際港として保安管理が行われ、岸壁の区域への立ち入りは制限されている。タワウ行きの船は港湾当局の安全点検の対象で、定員超過は認められていない。\n\n国境を越えるため旅券が必要になる。",
+  "memo": "各船の事業者名は未確認",
+  "bbox": [
+    117.61789,
+    4.1454,
+    117.8844,
+    4.2728
+  ],
+  "lastChecked": "2026-12-24"
+}

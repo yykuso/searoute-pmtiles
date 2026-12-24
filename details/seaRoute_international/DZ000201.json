@@ -1,0 +1,22 @@
+{
+  "businessName": "Nouris Elbahr Ferries（ヌーリス・エルバハル）",
+  "routeName": "アリカンテ～オラン",
+  "portIds": [
+    "ES00006",
+    "DZ00004"
+  ],
+  "url": "https://web.facebook.com/NourisElbahrFerries",
+  "freq": 1,
+  "freqInfo": "週1便",
+  "car": 1,
+  "shipName": "Cracovia",
+  "description": "スペインのアリカンテと、アルジェリア西部の港町オランを結ぶNouris Elbahr Ferriesの航路。アリカンテ港の定期航路一覧に、北アフリカ向けの旅客航路として載っている。\n\nオランはアルジェに次ぐアルジェリアの大都市。アリカンテの港は市街地に溶け込んでいて、町へ出やすい。会社の公式な案内は少ないため、乗船手続きや車の扱いは予約先で確かめておきたい。",
+  "memo": "公式サイトは確認できず。便数と船名は報道による",
+  "bbox": [
+    -0.64579,
+    35.7102,
+    -0.50095,
+    38.3256
+  ],
+  "lastChecked": "2026-12-24"
+}

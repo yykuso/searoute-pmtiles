@@ -1,0 +1,20 @@
+{
+  "businessName": "Sindo Ferry（シンドフェリー）",
+  "routeName": "シンガポール（ハーバーフロント）～セクパン",
+  "portIds": [
+    "SG00001",
+    "ID00002"
+  ],
+  "url": "https://www.sindoferry.com.sg/schedules",
+  "freq": 3,
+  "freqInfo": "1日最大9往復（Batam Fast Ferry との相互乗り入れ便を含む場合あり）",
+  "durationInfo": "約40～50分",
+  "description": "バタム島のセクパンとハーバーフロントを行き来するSindo Ferryの便。BatamFastの時刻表にもSindo運航の相互乗り入れ便が載っているので、他社で予約しても乗る船がSindoになる場合がある。\n\nチェックインは5 HarbourFront AvenueにあるSindoの窓口（#01-11）で行う。搭乗券を受け取ったら、大きな荷物は出発ゲート近くの手荷物カウンターに預ける。到着の目安は出発の60分前で、出国審査は30分前に締め切られる。\n\nインドネシア入国には6か月以上有効な旅券が要る。日本国籍は到着ビザの対象。所要時間は海の状態や天候で変わることがある。",
+  "bbox": [
+    103.80552,
+    1.1249,
+    103.9247,
+    1.263
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "トラーヴェミュンデ～リエパーヤ",
+  "portIds": [
+    "DE00001",
+    "LV00002"
+  ],
+  "url": "https://stenaline.com/about-us/route-network/travemunde-liepaja/",
+  "freq": 1,
+  "freqInfo": "週6便",
+  "car": 1,
+  "shipName": "Stena Flavia / Stena Horizon",
+  "durationInfo": "約21時間30分",
+  "description": "ドイツのトラーヴェミュンデ（リューベック）とラトビアのリエパーヤを、船中泊で直接結ぶ Stena Line のフェリー。Stena Flavia と Stena Horizon が就航し、客室のほかリクライニング席も用意されている。\n\nトラーヴェミュンデの乗り場はスカンディナヴィエンカイ（Skandinavienkai）で、リューベックから路線バスで行ける。リエパーヤのターミナルは Brīvostas 通りにあり、バス停から少し歩く。館内の端末で乗船手続きをする。\n\n徒歩客も車の客も旅券が必要で、手続きの締切を過ぎると乗れない。リエパーヤはバルト海の海岸に面した街で、首都リガへは長距離バスがある。",
+  "bbox": [
+    10.8612,
+    53.9412,
+    20.9972,
+    56.528
+  ],
+  "lastChecked": "2026-12-24"
+}

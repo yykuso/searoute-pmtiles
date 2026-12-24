@@ -1,0 +1,22 @@
+{
+  "businessName": "Bornholmslinjen（ボーンホルムスリンイェン）",
+  "routeName": "ザスニッツ～レンネ（ボーンホルム島）",
+  "portIds": [
+    "DE00008",
+    "DK00009"
+  ],
+  "url": "https://www.bornholmslinjen.com/timetable",
+  "freq": 2,
+  "freqInfo": "季節により変動",
+  "car": 1,
+  "bicycle": 1,
+  "durationInfo": "約3時間20～30分",
+  "description": "ドイツ・リューゲン島のザスニッツ（ムクラン）と、デンマーク領ボーンホルム島のレンネを結ぶ Bornholmslinjen の航路。ドイツから島へ直接渡ることができ、車や自転車も乗せられる。\n\nザスニッツの乗り場は Im Fährhafen にある。旅客ターミナルは駐車場から歩いて行ける距離で、送り迎えの車が寄れる場所もある。レンネでは徒歩客は Dampskibskajen、車は Tysklandsvej と入口が分かれる。\n\n国境を越える船旅で、当局の検査もあるので旅券を忘れないようにしたい。運航の頻度は時期で変わるため、予定は早めに確かめるとよい。",
+  "bbox": [
+    13.5895,
+    54.4819,
+    14.6897,
+    55.0998
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Líneas Delta Argentino（リネアス・デルタ・アルヘンティノ）",
+  "routeName": "ティグレ～カルメロ",
+  "portIds": [
+    "AR00003",
+    "UY00001"
+  ],
+  "url": "https://anp.com.uy/en/home/ports/commercial/port-carmelo",
+  "freq": 1,
+  "freqInfo": "週4往復",
+  "shipName": "Don Roberto / Francisco C.",
+  "description": "ブエノスアイレス近郊、パラナ川デルタの町ティグレと、ウルグアイ西部のカルメロを結ぶ国際航路である。リネアス・デルタ・アルヘンティノが、小型の船Don RobertoとFrancisco C.を使って運航している。\n\nカルメロの旅客ターミナルはアロヨ・デ・ラス・バカス川沿いにあり、建物内で税関や出入国などの検査を受ける。旅券を携えて乗りたい。\n\nティグレはブエノスアイレス市街から鉄道やバスで行ける行楽地で、カルメロはワイン産地として知られる。",
+  "memo": "事業者のサイトは工事中。港湾当局のページで確認",
+  "bbox": [
+    -58.58021,
+    -34.4506,
+    -58.2882,
+    -34.0042
+  ],
+  "lastChecked": "2026-12-24"
+}

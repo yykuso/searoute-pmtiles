@@ -1,0 +1,21 @@
+{
+  "businessName": "Carmelo Peralta～Porto Murtinho の渡船",
+  "routeName": "カルメロ・ペラルタ～ポルト・ムルチーニョ",
+  "portIds": [
+    "PY00005",
+    "BR00008"
+  ],
+  "url": "https://migraciones.gov.py/migraciones-actualiza-el-estado-de-los-pasos-fronterizos-afectados-por-inundaciones-y-desbordes-hidricos/",
+  "freq": 3,
+  "freqInfo": "日中に随時",
+  "car": 1,
+  "description": "パラグアイのチャコ地方にあるカルメロ・ペラルタと、ブラジルのマット・グロッソ・ド・スル州ポルト・ムルチーニョを、パラグアイ川を渡って結ぶバルサ（はしけ型の渡し船）。車も川を渡れ、ブラジルからパラグアイのチャコへ陸路で抜ける道筋にあたる。\n\nポルト・ムルチーニョはマテ茶の積み出し港から開けた町で、パンタナル湿原の南の玄関口とされ、漁業や観光も営まれる。大西洋と太平洋を結ぶ道路構想「ビオセアニカ回廊」のブラジル側の起点でもあり、両町の間では国際橋の建設が進められてきた。",
+  "memo": "便数と事業者名は未確認",
+  "bbox": [
+    -57.89728,
+    -21.7053,
+    -57.89341,
+    -21.6912
+  ],
+  "lastChecked": "2026-12-24"
+}

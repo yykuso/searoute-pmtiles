@@ -1,0 +1,21 @@
+{
+  "businessName": "Color Line（カラーライン）",
+  "routeName": "ヒアツハルス～ラルヴィク",
+  "portIds": [
+    "DK00002",
+    "NO00003"
+  ],
+  "url": "https://colorline.com/denmark-norway/facts",
+  "freq": 2,
+  "car": 1,
+  "shipName": "SuperSpeed 2",
+  "durationInfo": "約3時間45分",
+  "description": "デンマーク北端のヒアツハルスとノルウェー南部のラルヴィクを結ぶ Color Line の高速大型フェリー。2007年建造の SuperSpeed 2 が就航し、多くの車を積める。\n\nヒアツハルスのターミナルは港の Norgeskajen にあり、バスの発着所や鉄道駅から歩ける。ラルヴィクの乗り場は Revet にあるが、鉄道駅やバスターミナルからは2.5kmほど離れているので、接続を事前に調べておくとよい。\n\n車の有無にかかわらず、乗船手続きには締切がある。身分証が必要で、ノルウェーの国境管理に備えて旅券の携行がすすめられている。",
+  "bbox": [
+    9.9672,
+    57.5932,
+    10.06999,
+    59.0415
+  ],
+  "lastChecked": "2026-12-24"
+}

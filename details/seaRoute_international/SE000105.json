@@ -1,0 +1,22 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "ヨーテボリ～キール",
+  "portIds": [
+    "SE00010",
+    "DE00003"
+  ],
+  "url": "https://stenaline.com/about-us/route-network/gothenburg-kiel/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "car": 1,
+  "shipName": "Stena Germanica / Stena Scandinavica",
+  "durationInfo": "約14時間",
+  "description": "ヨーテボリとドイツ北部のキールを夜通しで結ぶ Stena Line の国際フェリー。Stena Germanica と Stena Scandinavica が就航し、船内で食事や買い物を楽しんで一泊し、目的地に着く旅になる。\n\nヨーテボリの乗り場はドイツ行きのターミナル（Tysklandsterminalen）で、路面電車の停留所 Chapmans Torg から歩く。デンマーク行きの乗り場とは別の場所なので注意したい。キールの乗り場はシュヴェーデンカイ（Schwedenkai）にあり、中心部や中央駅から歩いて行ける。\n\n車のほか徒歩でも乗船でき、乗船手続きの締切は車と徒歩客それぞれに定められている。ヨーテボリでは街歩きや周辺の群島めぐりが楽しめる。",
+  "bbox": [
+    10.1408,
+    54.3192,
+    11.9135,
+    57.6962
+  ],
+  "lastChecked": "2026-12-24"
+}

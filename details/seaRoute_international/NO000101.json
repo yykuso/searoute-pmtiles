@@ -1,0 +1,22 @@
+{
+  "businessName": "Color Line（カラーライン）",
+  "routeName": "キール～オスロ",
+  "portIds": [
+    "DE00004",
+    "NO00001"
+  ],
+  "url": "https://www.colorline.com/kiel-oslo",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "car": 1,
+  "shipName": "Color Fantasy / Color Magic",
+  "durationInfo": "約20時間",
+  "description": "ドイツのキールとノルウェーの首都オスロを船中泊で結ぶ Color Line のフェリー。Color Fantasy と Color Magic が就航し、客室のほか、ショー、ナイトクラブ、スパ、免税店、各種のレストランがある。移動そのものを楽しむクルーズとしての性格が強い。\n\nキールの乗り場はノルヴェーゲンカイ（Norwegenkai）で、中央駅から歩いて行ける。オスロのターミナルは Filipstadveien にあり、バスターミナルからの送迎バスか、路面電車と徒歩で向かう。\n\n徒歩客と車の客で到着の締切が異なる。身分証が必要で、ノルウェーへは旅券の持参がすすめられている。16歳未満は保護者の同伴が必要だ。",
+  "bbox": [
+    10.1384,
+    54.3172,
+    11.04118,
+    59.9096
+  ],
+  "lastChecked": "2026-12-24"
+}

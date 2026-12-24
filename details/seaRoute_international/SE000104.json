@@ -1,0 +1,22 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "ヨーテボリ～フレゼリクスハウン",
+  "portIds": [
+    "SE00009",
+    "DK00001"
+  ],
+  "url": "https://stenaline.com/about-us/route-network/gothenburg-frederikshavn/",
+  "freq": 3,
+  "freqInfo": "1日最大6便",
+  "car": 1,
+  "shipName": "Stena Danica / Stena Jutlandica",
+  "durationInfo": "約3時間15分～30分",
+  "description": "スウェーデン西岸のヨーテボリと、デンマーク・ユトランド半島北部のフレゼリクスハウンを結ぶ Stena Line のフェリー。Stena Danica と Stena Jutlandica が就航し、船内のレストランやバーで海を眺めながら過ごせる。\n\nヨーテボリの乗り場はデンマーク行き専用のターミナル（Danmarksterminalen）で、中心部から路面電車で向かえる。フレゼリクスハウン側のターミナルは鉄道駅から徒歩圏にある。車だけでなく徒歩でも乗船でき、乗船手続きには締切がある。\n\n着いた先のフレゼリクスハウンからは、鉄道やバスでオールボーやスカーゲンへ足を延ばせる。ヨーテボリは港町で、周辺には群島が広がる。",
+  "bbox": [
+    10.5452,
+    57.4225,
+    11.944,
+    57.7016
+  ],
+  "lastChecked": "2026-12-24"
+}

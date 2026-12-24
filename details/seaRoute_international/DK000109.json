@@ -1,0 +1,23 @@
+{
+  "businessName": "DFDS（ディーエフディーエス）",
+  "routeName": "パルディスキ～カペルシェール",
+  "portIds": [
+    "EE00004",
+    "SE00003"
+  ],
+  "url": "https://www.dfds.com/en/passenger-ferries/ferry-crossings/ferry-to-sweden/paldiski-kapellskar",
+  "info": "車両での利用のみ（徒歩での乗船は不可）",
+  "freq": 1,
+  "freqInfo": "週約6便",
+  "car": 1,
+  "shipName": "Sirena Seaways",
+  "durationInfo": "約10～11時間",
+  "description": "エストニアのパルディスキ北港と、ストックホルムの北にあるカペルシェールを結ぶ。首都の市街を通らずにエストニアとスウェーデンを行き来でき、到着後は道路でノルウェーやデンマーク方面へも進める。\n\n徒歩では乗れず、車両を伴う旅行者だけが利用できる。パルディスキはタリンの西にある港町である。\n\n客室のほか、ビュッフェ、バー、子どもの遊び場、売店がある。朝の便には客室を取らないデッキ券もある。旅券と車の書類を持って港で手続きする。",
+  "bbox": [
+    19.069,
+    59.354,
+    24.0438,
+    59.7205
+  ],
+  "lastChecked": "2026-12-24"
+}

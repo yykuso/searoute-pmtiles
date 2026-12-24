@@ -1,0 +1,22 @@
+{
+  "businessName": "Scandlines（スキャンドラインズ）",
+  "routeName": "ロストック～ゲズサー",
+  "portIds": [
+    "DE00005",
+    "DK00006"
+  ],
+  "url": "https://www.scandlines.com/",
+  "freq": 3,
+  "freqInfo": "1日最大10便",
+  "car": 1,
+  "shipName": "Berlin / Copenhagen",
+  "durationInfo": "約2時間",
+  "description": "ドイツのロストックと、デンマーク南端のゲズサーを結ぶ Scandlines のフェリー。ドイツとデンマークの間を車で渡るときに使える。自転車や徒歩の旅客も乗船できる。\n\nロストックの乗り場は市街地から離れた海港地区（Überseehafen）にあり、中央駅などからは路線バスで停留所 Seehafen Fähre へ向かう。ゲズサーの乗り場は Jernbanevejen にある。\n\n船内には売店があり、ロストックには船着き場の近くに大型の売店 BorderShop もある。車と徒歩客では手続きの方法と締切が異なる。",
+  "bbox": [
+    11.9262,
+    54.1508,
+    12.099,
+    54.5728
+  ],
+  "lastChecked": "2026-12-24"
+}

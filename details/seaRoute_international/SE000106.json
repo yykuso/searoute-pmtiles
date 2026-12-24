@@ -1,0 +1,22 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "トレレボリ～ロストック",
+  "portIds": [
+    "SE00008",
+    "DE00005"
+  ],
+  "url": "https://www.stenaline.se/rutter/trelleborg-rostock/",
+  "freq": 3,
+  "freqInfo": "1日約3往復",
+  "car": 1,
+  "shipName": "Mecklenburg-Vorpommern / Skåne",
+  "durationInfo": "約6時間",
+  "description": "スウェーデン南端のトレレボリと、ドイツのロストックを結ぶ Stena Line のフェリー。Mecklenburg-Vorpommern と Skåne が就航し、昼の便と夜の便がある。船内にはレストラン、売店、子ども向けの遊び場がある。\n\nトレレボリの旅客ターミナルは中央駅から歩いてすぐで、鉄道と乗り継ぎやすい。ロストックの乗り場は市街地から離れた海港地区（Überseehafen）にあり、中央駅からは S バーンや路面電車と路線バスを乗り継いで向かう。ターミナルから船まで歩いて行く通路はなく、徒歩客は専用のバスで移動する。\n\nトレレボリには、ターミナルの近くに復元されたヴァイキング時代の砦がある。",
+  "bbox": [
+    12.09341,
+    54.1508,
+    13.156,
+    55.369
+  ],
+  "lastChecked": "2026-12-24"
+}

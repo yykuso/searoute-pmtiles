@@ -1,0 +1,22 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "カールスクローナ～グディニャ",
+  "portIds": [
+    "SE00011",
+    "PL00002"
+  ],
+  "url": "https://www.stenaline.se/rutter/karlskrona-gdynia/",
+  "freq": 3,
+  "freqInfo": "1日最大6便",
+  "car": 1,
+  "bicycle": 1,
+  "shipName": "Stena Ebba / Stena Estelle / Stena Spirit",
+  "description": "スウェーデン南東部のカールスクローナと、ポーランドのグディニャを結ぶ Stena Line のフェリー。Stena Ebba、Stena Estelle、Stena Spirit が就航し、昼の便と夜の便がある。\n\n船内にはレストランやバー、売店、スパ、ナイトクラブがあり、客室も選べる。往復の船中で泊まり、グディニャで一日過ごすミニクルーズとしても利用されている。\n\nカールスクローナの乗り場は市の中心から10kmほど離れたヴェルケー（Verkö）にあり、中心部からは路線バスの終点まで乗るかタクシーを使う。車のほか、徒歩や自転車でも乗船できる。乗船手続きには締切がある。",
+  "bbox": [
+    15.57815,
+    54.5342,
+    19.04529,
+    56.1655
+  ],
+  "lastChecked": "2026-12-24"
+}

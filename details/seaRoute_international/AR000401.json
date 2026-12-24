@@ -1,0 +1,22 @@
+{
+  "businessName": "San Javier～Porto Xavier の渡船",
+  "routeName": "サン・ハビエル～ポルト・シャビエル",
+  "portIds": [
+    "AR00004",
+    "BR00001"
+  ],
+  "url": "https://www.argentina.gob.ar/noticias/reabren-el-paso-internacional-san-javier-porto-xavier-tras-el-descenso-del-rio-uruguay",
+  "info": "ウルグアイ川の増水時は休止",
+  "freq": 3,
+  "freqInfo": "時間内に随時",
+  "car": 1,
+  "description": "アルゼンチン・ミシオネス州のサン・ハビエルと、ブラジルのポルト・シャビエルを、国境のウルグアイ川を渡って結ぶ渡し場である。車を運ぶ艀（バルサ）と旅客用の小型船が、国境の通過点として行き来している。\n\n川が増水すると通行が止められ、水位が下がると再開する。再開や休止はアルゼンチンの沿岸警備当局（Prefectura Naval Argentina）などが知らせる。\n\n出入国を伴うため旅券を携え、手続きのできる時間帯を事前に確かめてから向かいたい。",
+  "memo": "事業者名は未確認",
+  "bbox": [
+    -55.13837,
+    -27.8977,
+    -55.1355,
+    -27.894
+  ],
+  "lastChecked": "2026-12-24"
+}

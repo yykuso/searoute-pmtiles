@@ -1,0 +1,23 @@
+{
+  "businessName": "Go Nordic Cruiseline（ゴー・ノルディック・クルーズライン）",
+  "routeName": "コペンハーゲン～オスロ",
+  "portIds": [
+    "DK00004",
+    "NO00002"
+  ],
+  "url": "https://gonordiccruiseline.com/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "car": 1,
+  "bicycle": 1,
+  "shipName": "Nordic Pearl / Nordic Crown",
+  "durationInfo": "約17時間30分",
+  "description": "デンマークのコペンハーゲンとノルウェーのオスロを船中泊で結ぶ Go Nordic Cruiseline のクルーズフェリー。Nordic Crown と Nordic Pearl が就航し、客室、レストラン、バー、免税店がある。Nordic Pearl には屋外プールもある。\n\nコペンハーゲンのターミナルは Dampfærgevej にあり、中央駅やノーレポート駅との間に予約制の送迎バスがある。オスロの乗り場は Akershusstranda で、こちらには送迎バスがない。\n\n日本の旅行者は年齢を問わず現物の旅券が必要で、ないと手続きできない。締切に遅れると予約が取り消される。徒歩客は荷物を自分で船内へ運ぶ。",
+  "bbox": [
+    10.54464,
+    55.7012,
+    12.64946,
+    59.901
+  ],
+  "lastChecked": "2026-12-24"
+}

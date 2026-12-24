@@ -1,0 +1,24 @@
+{
+  "businessName": "Fjord Line（フィヨルドライン）",
+  "routeName": "ヒアツハルス～スタヴァンゲル～ベルゲン",
+  "portIds": [
+    "DK00003",
+    "NO00006",
+    "NO00007"
+  ],
+  "url": "https://www.fjordline.com/en/timetable",
+  "info": "一部の便はクリスチャンサン経由",
+  "freq": 2,
+  "freqInfo": "1日1便程度",
+  "car": 1,
+  "shipName": "Stavangerfjord / Bergensfjord",
+  "durationInfo": "ベルゲンまで約17時間30分",
+  "description": "デンマークのヒアツハルスから、ノルウェー西岸のスタヴァンゲルとベルゲンへ向かう Fjord Line の夜行フェリー。Stavangerfjord と Bergensfjord が通年で運航する。スタヴァンゲルとベルゲンの間は島々に守られた海岸沿いを進み、景色を楽しめる。\n\n夜を越すため、客室かリクライニング席（Airseat）の予約が必須だ。車やキャンピングカーも載せられ、ペット用の設備もある。\n\nスタヴァンゲルの乗り場は市の南西のリーサヴィカ港で、中心部と路線バスで結ばれる。ベルゲンのイェクテヴィーケン・ターミナルは中心部にあり、主な見どころへ歩いて行ける。",
+  "bbox": [
+    4.64263,
+    57.596,
+    9.9756,
+    60.58025
+  ],
+  "lastChecked": "2026-12-24"
+}

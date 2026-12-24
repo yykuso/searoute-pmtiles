@@ -1,0 +1,22 @@
+{
+  "businessName": "Tallink Silja Line（タリンク・シリヤライン）",
+  "routeName": "ヘルシンキ～マリエハムン～ストックホルム",
+  "portIds": [
+    "FI00002",
+    "FI00005",
+    "SE00001"
+  ],
+  "url": "https://www.tallink.com/travelling/one-way",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "Silja Symphony / Silja Serenade",
+  "durationInfo": "約16～17時間",
+  "description": "ヘルシンキとストックホルムを、群島の間を抜けて一晩で結ぶ。途中マリエハムンに寄る。Silja SerenadeとSilja Symphonyは、船の中央を貫くプロムナードに店やレストラン、バーが並ぶのが特徴で、ジャグジーやプールのあるスパも備える。\n\nヘルシンキの乗り場は、タリン便が使う西ターミナルとは別のオリンピア・ターミナル（トラム2・3番が直通）。ストックホルム側はヴェルタハムネンになる。\n\nオリンピア・ターミナルは現金が使えず、窓口の営業は手続きの時間帯に限られる。車での乗船にも対応している。",
+  "bbox": [
+    18.115,
+    59.33671,
+    24.96427,
+    60.1612
+  ],
+  "lastChecked": "2026-12-24"
+}

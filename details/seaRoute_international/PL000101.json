@@ -1,0 +1,25 @@
+{
+  "businessName": "Unity Line（ユニティライン）",
+  "routeName": "シフィノウイシチェ～イースタッド",
+  "portIds": [
+    "PL00001",
+    "SE00013"
+  ],
+  "url": "https://www.unityline.pl/rozklad",
+  "info": "Unity Line と Polferries の共同運航",
+  "freq": 3,
+  "freqInfo": "1日約4往復（2社の合計）",
+  "car": 1,
+  "bike": 1,
+  "bicycle": 1,
+  "shipName": "Polonia / Skania / Galileusz",
+  "durationInfo": "約7時間",
+  "description": "ポーランド北西端のシフィノウイシチェと、スウェーデン南部のイースタッドを結ぶ Unity Line の航路。Polferries との共同運航で、Unity Line は旅客設備のある Polonia と Skania、貨物主体の Galileusz などを走らせる。昼の便と夜の便があり、客室やレストランを備える。\n\nシフィノウイシチェのフェリーターミナルは鉄道駅の近くにあり、市内の渡し船を使わずに行ける。イースタッドのターミナルも駅に近い。徒歩客は旅券などの身分証が必要で、出港前の締切までに手続きする。\n\n自転車は予約の際に申し出る。車の窓口で手続きし、船へは降りて押して入る。反射ベストの携行も必要だ。",
+  "bbox": [
+    13.81107,
+    53.9002,
+    14.28105,
+    55.424
+  ],
+  "lastChecked": "2026-12-24"
+}
