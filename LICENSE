@@ -1,9 +1,13 @@
 This repository uses two licenses.
 
 - Data (geojson/, details/, ports/, and the generated lightweight JSON and searoute.pmtiles):
-  Creative Commons Attribution 4.0 International (CC BY 4.0)
-  https://creativecommons.org/licenses/by/4.0/
-  Attribution: "@yy_kuso"
+  Open Database License (ODbL) v1.0 (full text: LICENSE-ODbL.txt)
+  https://opendatacommons.org/licenses/odbl/1-0/
+  Attribution: "@yy_kuso, (c) OpenStreetMap contributors"
+  Contains information from OpenStreetMap, which is made available under the ODbL.
+  Any rights in individual contents of the database (such as descriptions) are
+  licensed under the same terms.
+  Versions published before the change to the ODbL remain available under CC BY 4.0.
 
 - Code (scripts/, editor/, .github/ and everything else): MIT License (below)
 
