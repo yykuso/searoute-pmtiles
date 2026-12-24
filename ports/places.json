@@ -54,6 +54,12 @@
     "region": "35"
   },
   {
+    "placeId": "ajaccio-fr",
+    "name": "アジャクシオ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
     "placeId": "ajishima-miyagi",
     "name": "網地島",
     "kind": "island",
@@ -102,6 +108,84 @@
     "region": "46"
   },
   {
+    "placeId": "al-hoceima-ma",
+    "name": "アル・ホセイマ",
+    "kind": "town",
+    "region": "MA"
+  },
+  {
+    "placeId": "alba-posse-ar",
+    "name": "アルバ・ポッセ",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "alberdi-py",
+    "name": "アルベルディ",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
+    "placeId": "albina-sr",
+    "name": "アルビナ",
+    "kind": "town",
+    "region": "SR"
+  },
+  {
+    "placeId": "alcoutim-pt",
+    "name": "アルコウティン",
+    "kind": "town",
+    "region": "PT"
+  },
+  {
+    "placeId": "alderney-gg",
+    "name": "オルダニー島",
+    "kind": "island",
+    "region": "GG"
+  },
+  {
+    "placeId": "algeciras-es",
+    "name": "アルヘシラス",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "algiers-dz",
+    "name": "アルジェ",
+    "kind": "town",
+    "region": "DZ"
+  },
+  {
+    "placeId": "algonac-us",
+    "name": "アルゴナック",
+    "kind": "town",
+    "region": "US"
+  },
+  {
+    "placeId": "aliaga-tr",
+    "name": "アリアー",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
+    "placeId": "alicante-es",
+    "name": "アリカンテ",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "almeria-es",
+    "name": "アルメリア",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "alvear-ar",
+    "name": "アルベアル",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
     "placeId": "amamioshima-kagoshima",
     "name": "奄美大島",
     "kind": "island",
@@ -109,10 +193,40 @@
     "page": true
   },
   {
+    "placeId": "ambergris-caye-bz",
+    "name": "アンバーグリス・キー",
+    "kind": "island",
+    "region": "BZ"
+  },
+  {
     "placeId": "anan-tokushima",
     "name": "阿南",
     "kind": "town",
     "region": "36"
+  },
+  {
+    "placeId": "ancona-it",
+    "name": "アンコーナ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "anguilla-ai",
+    "name": "アンギラ島",
+    "kind": "island",
+    "region": "AI"
+  },
+  {
+    "placeId": "anjouan-km",
+    "name": "アンジュアン島",
+    "kind": "island",
+    "region": "KM"
+  },
+  {
+    "placeId": "annaba-dz",
+    "name": "アンナバ",
+    "kind": "town",
+    "region": "DZ"
   },
   {
     "placeId": "aogashima-tokyo",
@@ -140,6 +254,12 @@
     "region": "42"
   },
   {
+    "placeId": "aqaba-jo",
+    "name": "アカバ",
+    "kind": "town",
+    "region": "JO"
+  },
+  {
     "placeId": "ariake-tokyo",
     "name": "有明",
     "kind": "town",
@@ -156,6 +276,12 @@
     "name": "朝倉",
     "kind": "town",
     "region": "40"
+  },
+  {
+    "placeId": "atafu-tk",
+    "name": "アタフ島",
+    "kind": "island",
+    "region": "TK"
   },
   {
     "placeId": "atami-shizuoka",
@@ -196,10 +322,106 @@
     "region": "22"
   },
   {
+    "placeId": "ayamonte-es",
+    "name": "アヤモンテ",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "ayvalik-tr",
+    "name": "アイワルク",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
     "placeId": "azuchioshima-nagasaki",
     "name": "的山大島",
     "kind": "island",
     "region": "42"
+  },
+  {
+    "placeId": "bakel-sn",
+    "name": "バケル",
+    "kind": "town",
+    "region": "SN"
+  },
+  {
+    "placeId": "baku-az",
+    "name": "バクー",
+    "kind": "town",
+    "region": "AZ"
+  },
+  {
+    "placeId": "bangui-cf",
+    "name": "バンギ",
+    "kind": "town",
+    "region": "CF"
+  },
+  {
+    "placeId": "bar-harbor-us",
+    "name": "バーハーバー",
+    "kind": "town",
+    "region": "US"
+  },
+  {
+    "placeId": "barcelona-es",
+    "name": "バルセロナ",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "bari-it",
+    "name": "バーリ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "barneville-carteret-fr",
+    "name": "バルヌヴィル＝カルトレ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "bastia-fr",
+    "name": "バスティア",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "batam-id",
+    "name": "バタム島",
+    "kind": "island",
+    "region": "ID"
+  },
+  {
+    "placeId": "batumi-ge",
+    "name": "バトゥミ",
+    "kind": "town",
+    "region": "GE"
+  },
+  {
+    "placeId": "bechet-ro",
+    "name": "ベケト",
+    "kind": "town",
+    "region": "RO"
+  },
+  {
+    "placeId": "bejaia-dz",
+    "name": "ベジャイア",
+    "kind": "town",
+    "region": "DZ"
+  },
+  {
+    "placeId": "bella-union-uy",
+    "name": "ベジャ・ウニオン",
+    "kind": "town",
+    "region": "UY"
+  },
+  {
+    "placeId": "bella-vista-py",
+    "name": "ベジャ・ビスタ",
+    "kind": "town",
+    "region": "PY"
   },
   {
     "placeId": "beppu-oita",
@@ -207,6 +429,12 @@
     "kind": "town",
     "region": "44",
     "page": true
+  },
+  {
+    "placeId": "bergen-no",
+    "name": "ベルゲン",
+    "kind": "town",
+    "region": "NO"
   },
   {
     "placeId": "betsukai-hokkaido",
@@ -219,6 +447,24 @@
     "name": "比珍島",
     "kind": "island",
     "region": "KR"
+  },
+  {
+    "placeId": "bilbao-es",
+    "name": "ビルバオ",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "bimini-bs",
+    "name": "ビミニ諸島",
+    "kind": "island",
+    "region": "BS"
+  },
+  {
+    "placeId": "bintan-id",
+    "name": "ビンタン島",
+    "kind": "island",
+    "region": "ID"
   },
   {
     "placeId": "biwajima-nagano",
@@ -239,16 +485,142 @@
     "region": "33"
   },
   {
+    "placeId": "blagoveshchensk-ru",
+    "name": "ブラゴベシチェンスク",
+    "kind": "town",
+    "region": "RU"
+  },
+  {
+    "placeId": "bodrum-tr",
+    "name": "ボドルム",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
+    "placeId": "bonifacio-fr",
+    "name": "ボニファシオ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "bornholm-dk",
+    "name": "ボーンホルム島",
+    "kind": "island",
+    "region": "DK"
+  },
+  {
     "placeId": "bozejima-hyogo",
     "name": "坊勢島",
     "kind": "island",
     "region": "28"
   },
   {
+    "placeId": "brazzaville-cg",
+    "name": "ブラザビル",
+    "kind": "town",
+    "region": "CG"
+  },
+  {
+    "placeId": "brindisi-it",
+    "name": "ブリンディジ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "brunsnaes-dk",
+    "name": "ブルンスネス",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
+    "placeId": "bueng-kan-th",
+    "name": "ブンカーン",
+    "kind": "town",
+    "region": "TH"
+  },
+  {
+    "placeId": "buenos-aires-ar",
+    "name": "ブエノスアイレス",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "burgas-bg",
+    "name": "ブルガス",
+    "kind": "town",
+    "region": "BG"
+  },
+  {
     "placeId": "busan-kr",
     "name": "釜山",
     "kind": "town",
     "region": "KR"
+  },
+  {
+    "placeId": "calais-fr",
+    "name": "カレー",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "calarasi-ro",
+    "name": "カララシ",
+    "kind": "town",
+    "region": "RO"
+  },
+  {
+    "placeId": "campichuelo-py",
+    "name": "カンピチュエロ",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
+    "placeId": "canakkale-tr",
+    "name": "チャナッカレ",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
+    "placeId": "candelaria-ar",
+    "name": "カンデラリア",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "cape-town-za",
+    "name": "ケープタウン",
+    "kind": "town",
+    "region": "ZA"
+  },
+  {
+    "placeId": "carmelo-peralta-py",
+    "name": "カルメロ・ペラルタ",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
+    "placeId": "carmelo-uy",
+    "name": "カルメロ",
+    "kind": "town",
+    "region": "UY"
+  },
+  {
+    "placeId": "caye-caulker-bz",
+    "name": "キー・カーカー",
+    "kind": "island",
+    "region": "BZ"
+  },
+  {
+    "placeId": "cesenatico-it",
+    "name": "チェゼナーティコ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "cesme-tr",
+    "name": "チェシュメ",
+    "kind": "town",
+    "region": "TR"
   },
   {
     "placeId": "chagwido-kr",
@@ -261,6 +633,24 @@
     "name": "北谷",
     "kind": "town",
     "region": "47"
+  },
+  {
+    "placeId": "chau-doc-vn",
+    "name": "チャウドック",
+    "kind": "town",
+    "region": "VN"
+  },
+  {
+    "placeId": "cherbourg-fr",
+    "name": "シェルブール",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "chetumal-mx",
+    "name": "チェトゥマル",
+    "kind": "town",
+    "region": "MX"
   },
   {
     "placeId": "chiba-chiba",
@@ -301,6 +691,12 @@
     "region": "25"
   },
   {
+    "placeId": "chios-gr",
+    "name": "ヒオス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "chiyoda-gunma",
     "name": "千代田",
     "kind": "town",
@@ -319,6 +715,48 @@
     "region": "01"
   },
   {
+    "placeId": "civitavecchia-it",
+    "name": "チヴィタヴェッキア",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "colonia-cano-ar",
+    "name": "コロニア・カノ",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "colonia-uy",
+    "name": "コロニア・デル・サクラメント",
+    "kind": "town",
+    "region": "UY"
+  },
+  {
+    "placeId": "copenhagen-dk",
+    "name": "コペンハーゲン",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
+    "placeId": "corfu-gr",
+    "name": "コルフ島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
+    "placeId": "cork-ie",
+    "name": "コーク",
+    "kind": "town",
+    "region": "IE"
+  },
+  {
+    "placeId": "corpus-ar",
+    "name": "コルプス",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
     "placeId": "dalian-cn",
     "name": "大連",
     "kind": "town",
@@ -329,6 +767,30 @@
     "name": "丹東",
     "kind": "town",
     "region": "CN"
+  },
+  {
+    "placeId": "desaru-my",
+    "name": "デサル",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "dielette-fr",
+    "name": "ディエレット",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "dieppe-fr",
+    "name": "ディエップ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "dikili-tr",
+    "name": "ディキリ",
+    "kind": "town",
+    "region": "TR"
   },
   {
     "placeId": "dogashima-shizuoka",
@@ -344,10 +806,76 @@
     "page": true
   },
   {
+    "placeId": "dominica-dm",
+    "name": "ドミニカ島",
+    "kind": "island",
+    "region": "DM"
+  },
+  {
+    "placeId": "dongguan-cn",
+    "name": "東莞",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
     "placeId": "donghae-kr",
     "name": "東海",
     "kind": "town",
     "region": "KR"
+  },
+  {
+    "placeId": "dover-gb",
+    "name": "ドーバー",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "dublin-ie",
+    "name": "ダブリン",
+    "kind": "town",
+    "region": "IE"
+  },
+  {
+    "placeId": "dumai-id",
+    "name": "ドゥマイ",
+    "kind": "town",
+    "region": "ID"
+  },
+  {
+    "placeId": "dunkirk-fr",
+    "name": "ダンケルク",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "durres-al",
+    "name": "ドゥラス",
+    "kind": "town",
+    "region": "AL"
+  },
+  {
+    "placeId": "eckero-fi",
+    "name": "エッケロ",
+    "kind": "town",
+    "region": "FI"
+  },
+  {
+    "placeId": "egernsund-dk",
+    "name": "エーゲルンスンド",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
+    "placeId": "el-soberbio-ar",
+    "name": "エル・ソベルビオ",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "eldorado-ar",
+    "name": "エルドラド",
+    "kind": "town",
+    "region": "AR"
   },
   {
     "placeId": "ena-gifu",
@@ -386,6 +914,48 @@
     "kind": "island",
     "region": "34",
     "page": true
+  },
+  {
+    "placeId": "fakaofo-tk",
+    "name": "ファカオフォ島",
+    "kind": "island",
+    "region": "TK"
+  },
+  {
+    "placeId": "fethiye-tr",
+    "name": "フェティエ",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
+    "placeId": "fishguard-gb",
+    "name": "フィッシュガード",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "formosa-ar",
+    "name": "フォルモサ",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "fort-lauderdale-us",
+    "name": "フォート・ローダーデール",
+    "kind": "town",
+    "region": "US"
+  },
+  {
+    "placeId": "fortune-ca",
+    "name": "フォーチュン",
+    "kind": "town",
+    "region": "CA"
+  },
+  {
+    "placeId": "frederikshavn-dk",
+    "name": "フレゼリクスハウン",
+    "kind": "town",
+    "region": "DK"
   },
   {
     "placeId": "fujikawaguchiko-yamanashi",
@@ -456,6 +1026,12 @@
     "region": "12"
   },
   {
+    "placeId": "fuyuan-cn",
+    "name": "撫遠",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
     "placeId": "fuzhou-cn",
     "name": "福州",
     "kind": "town",
@@ -486,16 +1062,46 @@
     "region": "KR"
   },
   {
+    "placeId": "gdansk-pl",
+    "name": "グダンスク",
+    "kind": "town",
+    "region": "PL"
+  },
+  {
+    "placeId": "gdynia-pl",
+    "name": "グディニャ",
+    "kind": "town",
+    "region": "PL"
+  },
+  {
+    "placeId": "gedser-dk",
+    "name": "ゲズサー",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
     "placeId": "genkaijima-fukuoka",
     "name": "玄界島",
     "kind": "island",
     "region": "40"
   },
   {
+    "placeId": "genoa-it",
+    "name": "ジェノヴァ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
     "placeId": "geoje-kr",
     "name": "巨済",
     "kind": "town",
     "region": "KR"
+  },
+  {
+    "placeId": "ghazaouet-dz",
+    "name": "ガザウェ",
+    "kind": "town",
+    "region": "DZ"
   },
   {
     "placeId": "gifu-gifu",
@@ -520,6 +1126,66 @@
     "name": "御所浦島",
     "kind": "island",
     "region": "43"
+  },
+  {
+    "placeId": "gothenburg-se",
+    "name": "ヨーテボリ",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "gouraye-mr",
+    "name": "グライ",
+    "kind": "town",
+    "region": "MR"
+  },
+  {
+    "placeId": "granville-fr",
+    "name": "グランヴィル",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "greencastle-ie",
+    "name": "グリーンカースル",
+    "kind": "town",
+    "region": "IE"
+  },
+  {
+    "placeId": "grisslehamn-se",
+    "name": "グリッスレハムン",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "guadeloupe-gp",
+    "name": "グアドループ島",
+    "kind": "island",
+    "region": "GP"
+  },
+  {
+    "placeId": "guajara-mirim-br",
+    "name": "グアジャラミリン",
+    "kind": "town",
+    "region": "BR"
+  },
+  {
+    "placeId": "guangzhou-cn",
+    "name": "広州",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
+    "placeId": "guayaramerin-bo",
+    "name": "グアヤラメリン",
+    "kind": "town",
+    "region": "BO"
+  },
+  {
+    "placeId": "guernsey-gg",
+    "name": "ガーンジー島",
+    "kind": "island",
+    "region": "GG"
   },
   {
     "placeId": "gunsan-kr",
@@ -596,6 +1262,12 @@
     "region": "42"
   },
   {
+    "placeId": "harwich-gb",
+    "name": "ハリッジ",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
     "placeId": "hashima-nagasaki",
     "name": "端島（軍艦島）",
     "kind": "island",
@@ -660,6 +1332,42 @@
     "name": "平郡島",
     "kind": "island",
     "region": "35"
+  },
+  {
+    "placeId": "heihe-cn",
+    "name": "黒河",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
+    "placeId": "helsingborg-se",
+    "name": "ヘルシンボリ",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "helsingor-dk",
+    "name": "ヘルシンゲル",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
+    "placeId": "helsinki-fi",
+    "name": "ヘルシンキ",
+    "kind": "town",
+    "region": "FI"
+  },
+  {
+    "placeId": "hendaye-fr",
+    "name": "アンダイエ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "heysham-gb",
+    "name": "ヘイシャム",
+    "kind": "town",
+    "region": "GB"
   },
   {
     "placeId": "hiburijima-ehime",
@@ -773,6 +1481,12 @@
     "region": "37"
   },
   {
+    "placeId": "hirtshals-dk",
+    "name": "ヒアツハルス",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
     "placeId": "hisakajima-nagasaki",
     "name": "久賀島",
     "kind": "island",
@@ -789,6 +1503,12 @@
     "name": "日和佐",
     "kind": "town",
     "region": "36"
+  },
+  {
+    "placeId": "hoek-van-holland-nl",
+    "name": "フーク・ファン・ホラント",
+    "kind": "town",
+    "region": "NL"
   },
   {
     "placeId": "hofu-yamaguchi",
@@ -809,6 +1529,24 @@
     "region": "38"
   },
   {
+    "placeId": "holyhead-gb",
+    "name": "ホーリーヘッド",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "hondarribia-es",
+    "name": "オンダリビア",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "hongkong-hk",
+    "name": "香港",
+    "kind": "town",
+    "region": "HK"
+  },
+  {
     "placeId": "honjima-kagawa",
     "name": "本島",
     "kind": "island",
@@ -825,6 +1563,12 @@
     "name": "保戸島",
     "kind": "island",
     "region": "44"
+  },
+  {
+    "placeId": "hull-gb",
+    "name": "ハル",
+    "kind": "town",
+    "region": "GB"
   },
   {
     "placeId": "hwado-kr",
@@ -869,6 +1613,12 @@
     "region": "28"
   },
   {
+    "placeId": "igoumenitsa-gr",
+    "name": "イグメニツァ",
+    "kind": "town",
+    "region": "GR"
+  },
+  {
     "placeId": "iheyajima-okinawa",
     "name": "伊平屋島",
     "kind": "island",
@@ -879,6 +1629,12 @@
     "name": "飯田",
     "kind": "town",
     "region": "20"
+  },
+  {
+    "placeId": "ijmuiden-nl",
+    "name": "アイマイデン",
+    "kind": "town",
+    "region": "NL"
   },
   {
     "placeId": "ikata-ehime",
@@ -1031,6 +1787,18 @@
     "region": "04"
   },
   {
+    "placeId": "isle-of-man-im",
+    "name": "マン島",
+    "kind": "island",
+    "region": "IM"
+  },
+  {
+    "placeId": "ita-enramada-py",
+    "name": "イタ・エンラマーダ",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
     "placeId": "itako-ibaraki",
     "name": "潮来",
     "kind": "town",
@@ -1041,6 +1809,12 @@
     "name": "板倉",
     "kind": "town",
     "region": "10"
+  },
+  {
+    "placeId": "itaqui-br",
+    "name": "イタキ",
+    "kind": "town",
+    "region": "BR"
   },
   {
     "placeId": "ito-shizuoka",
@@ -1141,6 +1915,12 @@
     "region": "KR"
   },
   {
+    "placeId": "jersey-je",
+    "name": "ジャージー島",
+    "kind": "island",
+    "region": "JE"
+  },
+  {
     "placeId": "jinoshima-fukuoka",
     "name": "地島",
     "kind": "island",
@@ -1163,6 +1943,18 @@
     "name": "城ヶ島",
     "kind": "island",
     "region": "14"
+  },
+  {
+    "placeId": "johor-bahru-my",
+    "name": "ジョホールバル",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "jost-van-dyke-vg",
+    "name": "ヨスト・ヴァン・ダイク島",
+    "kind": "island",
+    "region": "VG"
   },
   {
     "placeId": "jukdo-kr",
@@ -1220,6 +2012,12 @@
     "region": "33"
   },
   {
+    "placeId": "kalymnos-gr",
+    "name": "カリムノス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "kameoka-kyoto",
     "name": "亀岡",
     "kind": "town",
@@ -1256,6 +2054,12 @@
     "region": "34"
   },
   {
+    "placeId": "kankesanthurai-lk",
+    "name": "カンケサントゥライ",
+    "kind": "town",
+    "region": "LK"
+  },
+  {
     "placeId": "kanonji-kagawa",
     "name": "観音寺",
     "kind": "town",
@@ -1268,11 +2072,41 @@
     "region": "46"
   },
   {
+    "placeId": "kapellskar-se",
+    "name": "カペルシェール",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
     "placeId": "karatsu-saga",
     "name": "唐津",
     "kind": "town",
     "region": "41",
     "page": true
+  },
+  {
+    "placeId": "karimun-id",
+    "name": "カリムン島",
+    "kind": "island",
+    "region": "ID"
+  },
+  {
+    "placeId": "karlshamn-se",
+    "name": "カールスハムン",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "karlskrona-se",
+    "name": "カールスクローナ",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "kas-tr",
+    "name": "カシュ",
+    "kind": "town",
+    "region": "TR"
   },
   {
     "placeId": "kasaoka-okayama",
@@ -1323,6 +2157,12 @@
     "region": "41"
   },
   {
+    "placeId": "kastellorizo-gr",
+    "name": "カステロリゾ島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "kasumigaura-ibaraki",
     "name": "かすみがうら",
     "kind": "town",
@@ -1353,6 +2193,18 @@
     "region": "04"
   },
   {
+    "placeId": "khabarovsk-ru",
+    "name": "ハバロフスク",
+    "kind": "town",
+    "region": "RU"
+  },
+  {
+    "placeId": "kiel-de",
+    "name": "キール",
+    "kind": "town",
+    "region": "DE"
+  },
+  {
     "placeId": "kikaijima-kagoshima",
     "name": "喜界島",
     "kind": "island",
@@ -1375,6 +2227,12 @@
     "name": "金門",
     "kind": "town",
     "region": "TW"
+  },
+  {
+    "placeId": "kinshasa-cd",
+    "name": "キンシャサ",
+    "kind": "town",
+    "region": "CD"
   },
   {
     "placeId": "kirishima-kagoshima",
@@ -1400,6 +2258,18 @@
     "kind": "town",
     "region": "40",
     "page": true
+  },
+  {
+    "placeId": "klaipeda-lt",
+    "name": "クライペダ",
+    "kind": "town",
+    "region": "LT"
+  },
+  {
+    "placeId": "ko-lipe-th",
+    "name": "リペ島",
+    "kind": "island",
+    "region": "TH"
   },
   {
     "placeId": "kobe-hyogo",
@@ -1458,6 +2328,12 @@
     "region": "RU"
   },
   {
+    "placeId": "kos-gr",
+    "name": "コス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "kosagishima-hiroshima",
     "name": "小佐木島",
     "kind": "island",
@@ -1477,6 +2353,12 @@
     "page": true
   },
   {
+    "placeId": "kristiansand-no",
+    "name": "クリスチャンサン",
+    "kind": "town",
+    "region": "NO"
+  },
+  {
     "placeId": "kuchinoerabujima-kagoshima",
     "name": "口永良部島",
     "kind": "island",
@@ -1493,6 +2375,12 @@
     "name": "久高島",
     "kind": "island",
     "region": "47"
+  },
+  {
+    "placeId": "kukup-my",
+    "name": "ククップ",
+    "kind": "town",
+    "region": "MY"
   },
   {
     "placeId": "kumagaya-saitama",
@@ -1599,6 +2487,18 @@
     "region": "38"
   },
   {
+    "placeId": "kuryk-kz",
+    "name": "クリク",
+    "kind": "town",
+    "region": "KZ"
+  },
+  {
+    "placeId": "kusadasi-tr",
+    "name": "クシャダス",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
     "placeId": "kusatsu-shiga",
     "name": "草津",
     "kind": "town",
@@ -1629,6 +2529,60 @@
     "region": "26"
   },
   {
+    "placeId": "la-union-sv",
+    "name": "ラ・ウニオン",
+    "kind": "town",
+    "region": "SV"
+  },
+  {
+    "placeId": "labuan-my",
+    "name": "ラブアン島",
+    "kind": "island",
+    "region": "MY"
+  },
+  {
+    "placeId": "langballigau-de",
+    "name": "ランクバリガウ",
+    "kind": "town",
+    "region": "DE"
+  },
+  {
+    "placeId": "langkawi-my",
+    "name": "ランカウイ島",
+    "kind": "island",
+    "region": "MY"
+  },
+  {
+    "placeId": "langnas-fi",
+    "name": "ロングネース",
+    "kind": "town",
+    "region": "FI"
+  },
+  {
+    "placeId": "larne-gb",
+    "name": "ラーン",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "larvik-no",
+    "name": "ラルヴィク",
+    "kind": "town",
+    "region": "NO"
+  },
+  {
+    "placeId": "leros-gr",
+    "name": "レロス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
+    "placeId": "lesbos-gr",
+    "name": "レスボス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "lianyungang-cn",
     "name": "連雲港",
     "kind": "town",
@@ -1639,6 +2593,48 @@
     "name": "連江",
     "kind": "town",
     "region": "TW"
+  },
+  {
+    "placeId": "liepaja-lv",
+    "name": "リエパーヤ",
+    "kind": "town",
+    "region": "LV"
+  },
+  {
+    "placeId": "limassol-cy",
+    "name": "リマソール",
+    "kind": "town",
+    "region": "CY"
+  },
+  {
+    "placeId": "limnos-gr",
+    "name": "リムノス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
+    "placeId": "liverpool-gb",
+    "name": "リバプール",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "livorno-it",
+    "name": "リヴォルノ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "losinj-hr",
+    "name": "ロシニ島",
+    "kind": "island",
+    "region": "HR"
+  },
+  {
+    "placeId": "macau-mo",
+    "name": "マカオ",
+    "kind": "town",
+    "region": "MO"
   },
   {
     "placeId": "madarashima-saga",
@@ -1671,11 +2667,29 @@
     "region": "35"
   },
   {
+    "placeId": "magilligan-gb",
+    "name": "マギリガン",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
     "placeId": "maizuru-kyoto",
     "name": "舞鶴",
     "kind": "town",
     "region": "26",
     "page": true
+  },
+  {
+    "placeId": "malmo-se",
+    "name": "マルメ",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "malta-mt",
+    "name": "マルタ島",
+    "kind": "island",
+    "region": "MT"
   },
   {
     "placeId": "manabeshima-okayama",
@@ -1690,10 +2704,46 @@
     "region": "14"
   },
   {
+    "placeId": "mangareva-pf",
+    "name": "マンガレヴァ島",
+    "kind": "island",
+    "region": "PF"
+  },
+  {
     "placeId": "mara-kr",
     "name": "馬羅島",
     "kind": "island",
     "region": "KR"
+  },
+  {
+    "placeId": "mariehamn-fi",
+    "name": "マリエハムン",
+    "kind": "town",
+    "region": "FI"
+  },
+  {
+    "placeId": "marina-di-ragusa-it",
+    "name": "マリーナ・ディ・ラグーザ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "marmaris-tr",
+    "name": "マルマリス",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
+    "placeId": "marseille-fr",
+    "name": "マルセイユ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "martinique-mq",
+    "name": "マルティニーク島",
+    "kind": "island",
+    "region": "MQ"
   },
   {
     "placeId": "marugame-kagawa",
@@ -1757,10 +2807,28 @@
     "page": true
   },
   {
+    "placeId": "mayor-otano-py",
+    "name": "マヨール・オタニョ",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
+    "placeId": "mayotte-yt",
+    "name": "マヨット島",
+    "kind": "island",
+    "region": "YT"
+  },
+  {
     "placeId": "megijima-kagawa",
     "name": "女木島",
     "kind": "island",
     "region": "37"
+  },
+  {
+    "placeId": "melaka-my",
+    "name": "マラッカ",
+    "kind": "town",
+    "region": "MY"
   },
   {
     "placeId": "mihama-aichi",
@@ -1934,6 +3002,12 @@
     "region": "18"
   },
   {
+    "placeId": "moleson-creek-gy",
+    "name": "モールソン・クリーク",
+    "kind": "town",
+    "region": "GY"
+  },
+  {
     "placeId": "mombetsu-hokkaido",
     "name": "紋別",
     "kind": "town",
@@ -1946,10 +3020,46 @@
     "region": "34"
   },
   {
+    "placeId": "monte-caseros-ar",
+    "name": "モンテ・カセロス",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "montevideo-uy",
+    "name": "モンテビデオ",
+    "kind": "town",
+    "region": "UY"
+  },
+  {
+    "placeId": "mostaganem-dz",
+    "name": "モスタガネム",
+    "kind": "town",
+    "region": "DZ"
+  },
+  {
     "placeId": "motobu-okinawa",
     "name": "本部",
     "kind": "town",
     "region": "47"
+  },
+  {
+    "placeId": "motril-es",
+    "name": "モトリル",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "muar-my",
+    "name": "ムアル",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "muara-bn",
+    "name": "ムアラ",
+    "kind": "town",
+    "region": "BN"
   },
   {
     "placeId": "mugi-tokushima",
@@ -2024,16 +3134,34 @@
     "region": "35"
   },
   {
+    "placeId": "muuga-ee",
+    "name": "ムーガ",
+    "kind": "town",
+    "region": "EE"
+  },
+  {
     "placeId": "muzukijima-ehime",
     "name": "睦月島",
     "kind": "island",
     "region": "38"
   },
   {
+    "placeId": "naantali-fi",
+    "name": "ナーンタリ",
+    "kind": "town",
+    "region": "FI"
+  },
+  {
     "placeId": "nachikatsura-wakayama",
     "name": "那智勝浦",
     "kind": "town",
     "region": "30"
+  },
+  {
+    "placeId": "nador-ma",
+    "name": "ナドール",
+    "kind": "town",
+    "region": "MA"
   },
   {
     "placeId": "nagahama-shiga",
@@ -2058,6 +3186,12 @@
     "name": "長岡",
     "kind": "town",
     "region": "15"
+  },
+  {
+    "placeId": "nagapattinam-in",
+    "name": "ナーガパッティナム",
+    "kind": "town",
+    "region": "IN"
   },
   {
     "placeId": "nagasaki-nagasaki",
@@ -2155,6 +3289,12 @@
     "page": true
   },
   {
+    "placeId": "nakhon-phanom-th",
+    "name": "ナコンパノム",
+    "kind": "town",
+    "region": "TH"
+  },
+  {
     "placeId": "nakijin-okinawa",
     "name": "今帰仁",
     "kind": "town",
@@ -2222,6 +3362,12 @@
     "region": "35"
   },
   {
+    "placeId": "navarino-cl",
+    "name": "ナバリノ島",
+    "kind": "island",
+    "region": "CL"
+  },
+  {
     "placeId": "nemuro-hokkaido",
     "name": "根室",
     "kind": "town",
@@ -2232,6 +3378,12 @@
     "name": "新北",
     "kind": "town",
     "region": "TW"
+  },
+  {
+    "placeId": "newhaven-gb",
+    "name": "ニューヘイブン",
+    "kind": "town",
+    "region": "GB"
   },
   {
     "placeId": "nichinan-miyazaki",
@@ -2278,10 +3430,22 @@
     "region": "09"
   },
   {
+    "placeId": "nikopol-bg",
+    "name": "ニコポル",
+    "kind": "town",
+    "region": "BG"
+  },
+  {
     "placeId": "ninoshima-hiroshima",
     "name": "似島",
     "kind": "island",
     "region": "34"
+  },
+  {
+    "placeId": "nirup-id",
+    "name": "ニルップ島",
+    "kind": "island",
+    "region": "ID"
   },
   {
     "placeId": "nishijima-hyogo",
@@ -2301,6 +3465,12 @@
     "name": "西尾",
     "kind": "town",
     "region": "23"
+  },
+  {
+    "placeId": "nizhneleninskoye-ru",
+    "name": "ニジネレニンスコエ",
+    "kind": "town",
+    "region": "RU"
   },
   {
     "placeId": "nobeoka-miyazaki",
@@ -2333,6 +3503,12 @@
     "region": "04"
   },
   {
+    "placeId": "north-shields-gb",
+    "name": "ノースシールズ",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
     "placeId": "noshima-ehime",
     "name": "能島",
     "kind": "island",
@@ -2357,10 +3533,22 @@
     "region": "42"
   },
   {
+    "placeId": "nukunonu-tk",
+    "name": "ヌクノヌ島",
+    "kind": "island",
+    "region": "TK"
+  },
+  {
     "placeId": "numazu-shizuoka",
     "name": "沼津",
     "kind": "town",
     "region": "22"
+  },
+  {
+    "placeId": "nunukan-id",
+    "name": "ヌヌカン島",
+    "kind": "island",
+    "region": "ID"
   },
   {
     "placeId": "nushima-hyogo",
@@ -2373,6 +3561,18 @@
     "name": "怒和島",
     "kind": "island",
     "region": "38"
+  },
+  {
+    "placeId": "nuweiba-eg",
+    "name": "ヌエバ",
+    "kind": "town",
+    "region": "EG"
+  },
+  {
+    "placeId": "nynashamn-se",
+    "name": "ニーネスハムン",
+    "kind": "town",
+    "region": "SE"
   },
   {
     "placeId": "oarai-ibaraki",
@@ -2445,6 +3645,12 @@
     "name": "男木島",
     "kind": "island",
     "region": "37"
+  },
+  {
+    "placeId": "oiapoque-br",
+    "name": "オイアポケ",
+    "kind": "town",
+    "region": "BR"
   },
   {
     "placeId": "oiso-kanagawa",
@@ -2590,10 +3796,22 @@
     "region": "40"
   },
   {
+    "placeId": "oran-dz",
+    "name": "オラン",
+    "kind": "town",
+    "region": "DZ"
+  },
+  {
     "placeId": "oronoshima-fukuoka",
     "name": "小呂島",
     "kind": "island",
     "region": "40"
+  },
+  {
+    "placeId": "oryahovo-bg",
+    "name": "オリャホヴォ",
+    "kind": "town",
+    "region": "BG"
   },
   {
     "placeId": "osaka-osaka",
@@ -2682,6 +3900,12 @@
     "region": "38"
   },
   {
+    "placeId": "oslo-no",
+    "name": "オスロ",
+    "kind": "town",
+    "region": "NO"
+  },
+  {
     "placeId": "otabushima-okayama",
     "name": "大多府島",
     "kind": "island",
@@ -2719,6 +3943,12 @@
     "region": "35"
   },
   {
+    "placeId": "ouistreham-fr",
+    "name": "ウイストルアム",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
     "placeId": "oyanojima-kumamoto",
     "name": "大矢野島",
     "kind": "island",
@@ -2731,10 +3961,244 @@
     "region": "38"
   },
   {
+    "placeId": "pag-hr",
+    "name": "パグ島",
+    "kind": "island",
+    "region": "HR"
+  },
+  {
+    "placeId": "paksan-la",
+    "name": "パークサン",
+    "kind": "town",
+    "region": "LA"
+  },
+  {
+    "placeId": "paldiski-ee",
+    "name": "パルディスキ",
+    "kind": "town",
+    "region": "EE"
+  },
+  {
+    "placeId": "palermo-it",
+    "name": "パレルモ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "panambi-ar",
+    "name": "パナンビ",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "patmos-gr",
+    "name": "パトモス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
+    "placeId": "patras-gr",
+    "name": "パトラ",
+    "kind": "town",
+    "region": "GR"
+  },
+  {
+    "placeId": "pelee-ca",
+    "name": "ピーリー島",
+    "kind": "island",
+    "region": "CA"
+  },
+  {
+    "placeId": "pembroke-dock-gb",
+    "name": "ペンブローク・ドック",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "pengerang-my",
+    "name": "プンゲラン",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "pengkalan-kubor-my",
+    "name": "プンカラン・クボール",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "pesaro-it",
+    "name": "ペーザロ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "phnom-penh-kh",
+    "name": "プノンペン",
+    "kind": "town",
+    "region": "KH"
+  },
+  {
+    "placeId": "pilar-py",
+    "name": "ピラール",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
+    "placeId": "piraeus-gr",
+    "name": "ピレウス",
+    "kind": "town",
+    "region": "GR"
+  },
+  {
+    "placeId": "piran-si",
+    "name": "ピラン",
+    "kind": "town",
+    "region": "SI"
+  },
+  {
+    "placeId": "pitcairn-pn",
+    "name": "ピトケアン島",
+    "kind": "island",
+    "region": "PN"
+  },
+  {
+    "placeId": "plymouth-gb",
+    "name": "プリマス",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
     "placeId": "pohang-kr",
     "name": "浦項",
     "kind": "town",
     "region": "KR"
+  },
+  {
+    "placeId": "pokrovka-ru",
+    "name": "ポクロフカ",
+    "kind": "town",
+    "region": "RU"
+  },
+  {
+    "placeId": "poole-gb",
+    "name": "プール",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "porec-hr",
+    "name": "ポレチュ",
+    "kind": "town",
+    "region": "HR"
+  },
+  {
+    "placeId": "port-angeles-us",
+    "name": "ポートエンジェルス",
+    "kind": "town",
+    "region": "US"
+  },
+  {
+    "placeId": "port-dickson-my",
+    "name": "ポート・ディクソン",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "porto-maua-br",
+    "name": "ポルト・マウア",
+    "kind": "town",
+    "region": "BR"
+  },
+  {
+    "placeId": "porto-murtinho-br",
+    "name": "ポルト・ムルチーニョ",
+    "kind": "town",
+    "region": "BR"
+  },
+  {
+    "placeId": "porto-soberbo-br",
+    "name": "ポルト・ソベルボ",
+    "kind": "town",
+    "region": "BR"
+  },
+  {
+    "placeId": "porto-torres-it",
+    "name": "ポルト・トッレス",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "porto-vera-cruz-br",
+    "name": "ポルト・ベラ・クルス",
+    "kind": "town",
+    "region": "BR"
+  },
+  {
+    "placeId": "porto-xavier-br",
+    "name": "ポルト・シャビエル",
+    "kind": "town",
+    "region": "BR"
+  },
+  {
+    "placeId": "portsmouth-gb",
+    "name": "ポーツマス",
+    "kind": "town",
+    "region": "GB"
+  },
+  {
+    "placeId": "potosi-ni",
+    "name": "ポトシ",
+    "kind": "town",
+    "region": "NI"
+  },
+  {
+    "placeId": "pozzallo-it",
+    "name": "ポッツァッロ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "presidente-franco-py",
+    "name": "プレシデンテ・フランコ",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
+    "placeId": "puerto-iguazu-ar",
+    "name": "プエルト・イグアス",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "puerto-pilcomayo-ar",
+    "name": "プエルト・ピルコマージョ",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "puerto-rico-ar",
+    "name": "プエルト・リコ",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "puerto-triunfo-py",
+    "name": "プエルト・トリウンフォ",
+    "kind": "town",
+    "region": "PY"
+  },
+  {
+    "placeId": "pula-hr",
+    "name": "プーラ",
+    "kind": "town",
+    "region": "HR"
+  },
+  {
+    "placeId": "puttgarden-de",
+    "name": "プットガルデン",
+    "kind": "town",
+    "region": "DE"
   },
   {
     "placeId": "pyeongtaek-kr",
@@ -2761,6 +4225,12 @@
     "region": "CN"
   },
   {
+    "placeId": "raohe-cn",
+    "name": "饒河",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
     "placeId": "rausu-hokkaido",
     "name": "羅臼",
     "kind": "town",
@@ -2774,6 +4244,12 @@
     "page": true
   },
   {
+    "placeId": "rhodes-gr",
+    "name": "ロドス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
     "placeId": "rishirito-hokkaido",
     "name": "利尻島",
     "kind": "island",
@@ -2785,6 +4261,66 @@
     "name": "日照",
     "kind": "town",
     "region": "CN"
+  },
+  {
+    "placeId": "rodby-dk",
+    "name": "レズビュー",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
+    "placeId": "romo-dk",
+    "name": "レーメー島",
+    "kind": "island",
+    "region": "DK"
+  },
+  {
+    "placeId": "roscoff-fr",
+    "name": "ロスコフ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "rosslare-ie",
+    "name": "ロスレア",
+    "kind": "town",
+    "region": "IE"
+  },
+  {
+    "placeId": "rosso-mr",
+    "name": "ロッソ",
+    "kind": "town",
+    "region": "MR"
+  },
+  {
+    "placeId": "rosso-sn",
+    "name": "ロッソ",
+    "kind": "town",
+    "region": "SN"
+  },
+  {
+    "placeId": "rostock-de",
+    "name": "ロストック",
+    "kind": "town",
+    "region": "DE"
+  },
+  {
+    "placeId": "rotterdam-nl",
+    "name": "ロッテルダム",
+    "kind": "town",
+    "region": "NL"
+  },
+  {
+    "placeId": "rovinj-hr",
+    "name": "ロヴィニ",
+    "kind": "town",
+    "region": "HR"
+  },
+  {
+    "placeId": "saba-bq",
+    "name": "サバ島",
+    "kind": "island",
+    "region": "BQ"
   },
   {
     "placeId": "sabusawajima-miyagi",
@@ -2848,6 +4384,66 @@
     "region": "44"
   },
   {
+    "placeId": "saint-barthelemy-bl",
+    "name": "サン・バルテルミー島",
+    "kind": "island",
+    "region": "BL"
+  },
+  {
+    "placeId": "saint-georges-de-loyapock-gf",
+    "name": "サン・ジョルジュ",
+    "kind": "town",
+    "region": "GF"
+  },
+  {
+    "placeId": "saint-john-vi",
+    "name": "セント・ジョン島",
+    "kind": "island",
+    "region": "VI"
+  },
+  {
+    "placeId": "saint-kitts-kn",
+    "name": "セントクリストファー島",
+    "kind": "island",
+    "region": "KN"
+  },
+  {
+    "placeId": "saint-laurent-du-maroni-gf",
+    "name": "サン・ローラン・デュ・マロニ",
+    "kind": "town",
+    "region": "GF"
+  },
+  {
+    "placeId": "saint-lucia-lc",
+    "name": "セントルシア島",
+    "kind": "island",
+    "region": "LC"
+  },
+  {
+    "placeId": "saint-malo-fr",
+    "name": "サンマロ",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
+    "placeId": "saint-martin-mf",
+    "name": "サン・マルタン島",
+    "kind": "island",
+    "region": "MF"
+  },
+  {
+    "placeId": "saint-pierre-pm",
+    "name": "サンピエール島",
+    "kind": "island",
+    "region": "PM"
+  },
+  {
+    "placeId": "saint-thomas-vi",
+    "name": "セント・トーマス島",
+    "kind": "island",
+    "region": "VI"
+  },
+  {
     "placeId": "sakai-fukui",
     "name": "坂井",
     "kind": "town",
@@ -2897,16 +4493,94 @@
     "region": "23"
   },
   {
+    "placeId": "salerno-it",
+    "name": "サレルノ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "samos-gr",
+    "name": "サモス島",
+    "kind": "island",
+    "region": "GR"
+  },
+  {
+    "placeId": "san-javier-ar",
+    "name": "サン・ハビエル",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
+    "placeId": "san-juan-pr",
+    "name": "サン・フアン",
+    "kind": "town",
+    "region": "PR"
+  },
+  {
     "placeId": "sanagishima-kagawa",
     "name": "佐柳島",
     "kind": "island",
     "region": "37"
   },
   {
+    "placeId": "sandakan-my",
+    "name": "サンダカン",
+    "kind": "town",
+    "region": "MY"
+  },
+  {
+    "placeId": "sandefjord-no",
+    "name": "サンネフィヨルド",
+    "kind": "town",
+    "region": "NO"
+  },
+  {
+    "placeId": "sandusky-us",
+    "name": "サンダスキー",
+    "kind": "town",
+    "region": "US"
+  },
+  {
     "placeId": "sangnodae-do-kr",
     "name": "上老大島",
     "kind": "island",
     "region": "KR"
+  },
+  {
+    "placeId": "sanlucar-de-guadiana-es",
+    "name": "サンルーカル・デ・グアディアナ",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "santa-teresa-gallura-it",
+    "name": "サンタ・テレーザ・ガッルーラ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "santander-es",
+    "name": "サンタンデール",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "santo-domingo-do",
+    "name": "サント・ドミンゴ",
+    "kind": "town",
+    "region": "DO"
+  },
+  {
+    "placeId": "sarande-al",
+    "name": "サランダ",
+    "kind": "town",
+    "region": "AL"
+  },
+  {
+    "placeId": "sark-gg",
+    "name": "サーク島",
+    "kind": "island",
+    "region": "GG"
   },
   {
     "placeId": "sarushima-kanagawa",
@@ -2940,10 +4614,28 @@
     "region": "38"
   },
   {
+    "placeId": "sassnitz-de",
+    "name": "ザスニッツ",
+    "kind": "town",
+    "region": "DE"
+  },
+  {
     "placeId": "satsumasendai-kagoshima",
     "name": "薩摩川内",
     "kind": "town",
     "region": "46"
+  },
+  {
+    "placeId": "satun-th",
+    "name": "サトゥーン",
+    "kind": "town",
+    "region": "TH"
+  },
+  {
+    "placeId": "savona-it",
+    "name": "サヴォーナ",
+    "kind": "town",
+    "region": "IT"
   },
   {
     "placeId": "sawara-chiba",
@@ -2952,16 +4644,34 @@
     "region": "12"
   },
   {
+    "placeId": "seattle-us",
+    "name": "シアトル",
+    "kind": "town",
+    "region": "US"
+  },
+  {
     "placeId": "second-kaiho-chiba",
     "name": "第二海堡",
     "kind": "island",
     "region": "12"
   },
   {
+    "placeId": "seferihisar-tr",
+    "name": "セフェリヒサール",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
     "placeId": "seki-gifu",
     "name": "関",
     "kind": "town",
     "region": "21"
+  },
+  {
+    "placeId": "selatpanjang-id",
+    "name": "スラットパンジャン",
+    "kind": "town",
+    "region": "ID"
   },
   {
     "placeId": "senboku-akita",
@@ -2975,6 +4685,18 @@
     "kind": "town",
     "region": "04",
     "page": true
+  },
+  {
+    "placeId": "sendelingsdrift-na",
+    "name": "センデリングスドリフト",
+    "kind": "town",
+    "region": "NA"
+  },
+  {
+    "placeId": "sendelingsdrift-za",
+    "name": "センデリングスドリフト",
+    "kind": "town",
+    "region": "ZA"
   },
   {
     "placeId": "sensuijima-hiroshima",
@@ -2995,10 +4717,22 @@
     "region": "01"
   },
   {
+    "placeId": "sete-fr",
+    "name": "セート",
+    "kind": "town",
+    "region": "FR"
+  },
+  {
     "placeId": "setochi-okayama",
     "name": "瀬戸内",
     "kind": "town",
     "region": "33"
+  },
+  {
+    "placeId": "seydisfjordur-is",
+    "name": "セイジスフィヨルズル",
+    "kind": "town",
+    "region": "IS"
   },
   {
     "placeId": "shakotan-hokkaido",
@@ -3009,6 +4743,12 @@
   {
     "placeId": "shanghai-cn",
     "name": "上海",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
+    "placeId": "shenzhen-cn",
+    "name": "深圳",
     "kind": "town",
     "region": "CN"
   },
@@ -3204,10 +4944,70 @@
     "region": "35"
   },
   {
+    "placeId": "silistra-bg",
+    "name": "シリストラ",
+    "kind": "town",
+    "region": "BG"
+  },
+  {
+    "placeId": "singapore-sg",
+    "name": "シンガポール",
+    "kind": "town",
+    "region": "SG"
+  },
+  {
+    "placeId": "sint-eustatius-bq",
+    "name": "シント・ユースタティウス島",
+    "kind": "island",
+    "region": "BQ"
+  },
+  {
+    "placeId": "sint-maarten-sx",
+    "name": "シント・マールテン島",
+    "kind": "island",
+    "region": "SX"
+  },
+  {
+    "placeId": "sonderborg-dk",
+    "name": "セナボー",
+    "kind": "town",
+    "region": "DK"
+  },
+  {
     "placeId": "sotogahama-aomori",
     "name": "外ヶ浜",
     "kind": "town",
     "region": "02"
+  },
+  {
+    "placeId": "south-drain-sr",
+    "name": "サウス・ドレイン",
+    "kind": "town",
+    "region": "SR"
+  },
+  {
+    "placeId": "split-hr",
+    "name": "スプリト",
+    "kind": "town",
+    "region": "HR"
+  },
+  {
+    "placeId": "stavanger-no",
+    "name": "スタヴァンゲル",
+    "kind": "town",
+    "region": "NO"
+  },
+  {
+    "placeId": "stockholm-se",
+    "name": "ストックホルム",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "stromstad-se",
+    "name": "ストレムスタード",
+    "kind": "town",
+    "region": "SE"
   },
   {
     "placeId": "sugashima-mie",
@@ -3244,6 +5044,18 @@
     "name": "諏訪之瀬島",
     "kind": "island",
     "region": "46"
+  },
+  {
+    "placeId": "swinoujscie-pl",
+    "name": "シフィノウイシチェ",
+    "kind": "town",
+    "region": "PL"
+  },
+  {
+    "placeId": "sylt-de",
+    "name": "ジルト島",
+    "kind": "island",
+    "region": "DE"
   },
   {
     "placeId": "tabira-nagasaki",
@@ -3304,6 +5116,12 @@
     "name": "台州",
     "kind": "town",
     "region": "CN"
+  },
+  {
+    "placeId": "tak-bai-th",
+    "name": "タークバイ",
+    "kind": "town",
+    "region": "TH"
   },
   {
     "placeId": "takaikamishima-ehime",
@@ -3412,6 +5230,12 @@
     "region": "42"
   },
   {
+    "placeId": "tallinn-ee",
+    "name": "タリン",
+    "kind": "town",
+    "region": "EE"
+  },
+  {
     "placeId": "tamano-okayama",
     "name": "宇野",
     "kind": "town",
@@ -3432,16 +5256,46 @@
     "region": "28"
   },
   {
+    "placeId": "tanger-med-ma",
+    "name": "タンジェ・メッド",
+    "kind": "town",
+    "region": "MA"
+  },
+  {
+    "placeId": "tangier-ma",
+    "name": "タンジェ",
+    "kind": "town",
+    "region": "MA"
+  },
+  {
+    "placeId": "tanjungbalai-asahan-id",
+    "name": "タンジュンバライ・アサハン",
+    "kind": "town",
+    "region": "ID"
+  },
+  {
     "placeId": "tanohata-iwate",
     "name": "田野畑",
     "kind": "town",
     "region": "03"
   },
   {
+    "placeId": "tarakan-id",
+    "name": "タラカン島",
+    "kind": "island",
+    "region": "ID"
+  },
+  {
     "placeId": "taramajima-okinawa",
     "name": "多良間島",
     "kind": "island",
     "region": "47"
+  },
+  {
+    "placeId": "tarifa-es",
+    "name": "タリファ",
+    "kind": "town",
+    "region": "ES"
   },
   {
     "placeId": "tarumizu-kagoshima",
@@ -3472,6 +5326,12 @@
     "name": "辰ノ島",
     "kind": "island",
     "region": "42"
+  },
+  {
+    "placeId": "tawau-my",
+    "name": "タワウ",
+    "kind": "town",
+    "region": "MY"
   },
   {
     "placeId": "tebajima-tokushima",
@@ -3505,10 +5365,22 @@
     "region": "01"
   },
   {
+    "placeId": "thakhek-la",
+    "name": "ターケーク",
+    "kind": "town",
+    "region": "LA"
+  },
+  {
     "placeId": "thornton-kr",
     "name": "下楸子島",
     "kind": "island",
     "region": "KR"
+  },
+  {
+    "placeId": "tigre-ar",
+    "name": "ティグレ",
+    "kind": "town",
+    "region": "AR"
   },
   {
     "placeId": "toba-mie",
@@ -3643,6 +5515,12 @@
     "region": "16"
   },
   {
+    "placeId": "tongjiang-cn",
+    "name": "同江",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
     "placeId": "tongyeong-kr",
     "name": "統営",
     "kind": "town",
@@ -3653,6 +5531,18 @@
     "name": "取手",
     "kind": "town",
     "region": "08"
+  },
+  {
+    "placeId": "torshavn-fo",
+    "name": "トースハウン",
+    "kind": "town",
+    "region": "FO"
+  },
+  {
+    "placeId": "tortola-vg",
+    "name": "トルトラ島",
+    "kind": "island",
+    "region": "VG"
   },
   {
     "placeId": "tosashimizu-kochi",
@@ -3684,6 +5574,12 @@
     "name": "鳥取",
     "kind": "town",
     "region": "31"
+  },
+  {
+    "placeId": "toulon-fr",
+    "name": "トゥーロン",
+    "kind": "town",
+    "region": "FR"
   },
   {
     "placeId": "towada-aomori",
@@ -3732,6 +5628,30 @@
     "name": "戸沢",
     "kind": "town",
     "region": "06"
+  },
+  {
+    "placeId": "travemunde-de",
+    "name": "トラーヴェミュンデ",
+    "kind": "town",
+    "region": "DE"
+  },
+  {
+    "placeId": "trelleborg-se",
+    "name": "トレレボリ",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
+    "placeId": "trieste-it",
+    "name": "トリエステ",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "tristan-da-cunha-sh",
+    "name": "トリスタンダクーニャ島",
+    "kind": "island",
+    "region": "SH"
   },
   {
     "placeId": "tsu-mie",
@@ -3802,6 +5722,42 @@
     "region": "KR"
   },
   {
+    "placeId": "tunis-tn",
+    "name": "チュニス",
+    "kind": "town",
+    "region": "TN"
+  },
+  {
+    "placeId": "turgutreis-tr",
+    "name": "トゥルグトレイス",
+    "kind": "town",
+    "region": "TR"
+  },
+  {
+    "placeId": "turkmenbashi-tm",
+    "name": "トルクメンバシ",
+    "kind": "town",
+    "region": "TM"
+  },
+  {
+    "placeId": "turku-fi",
+    "name": "トゥルク",
+    "kind": "town",
+    "region": "FI"
+  },
+  {
+    "placeId": "turnu-magurele-ro",
+    "name": "トゥルヌ・マグレレ",
+    "kind": "town",
+    "region": "RO"
+  },
+  {
+    "placeId": "tutuila-as",
+    "name": "ツツイラ島",
+    "kind": "island",
+    "region": "AS"
+  },
+  {
     "placeId": "ugurushima-kochi",
     "name": "鵜来島",
     "kind": "island",
@@ -3850,6 +5806,12 @@
     "region": "KR"
   },
   {
+    "placeId": "umag-hr",
+    "name": "ウマグ",
+    "kind": "town",
+    "region": "HR"
+  },
+  {
     "placeId": "umashima-ehime",
     "name": "馬島",
     "kind": "island",
@@ -3868,6 +5830,12 @@
     "region": "35"
   },
   {
+    "placeId": "umea-se",
+    "name": "ウメオ",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
     "placeId": "unzen-nagasaki",
     "name": "雲仙",
     "kind": "town",
@@ -3884,6 +5852,12 @@
     "name": "魚島",
     "kind": "island",
     "region": "38"
+  },
+  {
+    "placeId": "upolu-ws",
+    "name": "ウポル島",
+    "kind": "island",
+    "region": "WS"
   },
   {
     "placeId": "urabandai-fukushima",
@@ -3916,6 +5890,12 @@
     "region": "35"
   },
   {
+    "placeId": "ushuaia-ar",
+    "name": "ウシュアイア",
+    "kind": "town",
+    "region": "AR"
+  },
+  {
     "placeId": "usuki-oita",
     "name": "臼杵",
     "kind": "town",
@@ -3932,6 +5912,54 @@
     "name": "宇和島",
     "kind": "town",
     "region": "38"
+  },
+  {
+    "placeId": "vaasa-fi",
+    "name": "ヴァーサ",
+    "kind": "town",
+    "region": "FI"
+  },
+  {
+    "placeId": "valencia-es",
+    "name": "バレンシア",
+    "kind": "town",
+    "region": "ES"
+  },
+  {
+    "placeId": "varna-bg",
+    "name": "ヴァルナ",
+    "kind": "town",
+    "region": "BG"
+  },
+  {
+    "placeId": "venice-it",
+    "name": "ヴェネツィア",
+    "kind": "town",
+    "region": "IT"
+  },
+  {
+    "placeId": "ventspils-lv",
+    "name": "ヴェンツピルス",
+    "kind": "town",
+    "region": "LV"
+  },
+  {
+    "placeId": "victoria-ca",
+    "name": "ビクトリア",
+    "kind": "town",
+    "region": "CA"
+  },
+  {
+    "placeId": "vila-real-de-santo-antonio-pt",
+    "name": "ヴィラ・レアル・デ・サント・アントニオ",
+    "kind": "town",
+    "region": "PT"
+  },
+  {
+    "placeId": "virgin-gorda-vg",
+    "name": "ヴァージン・ゴルダ島",
+    "kind": "island",
+    "region": "VG"
   },
   {
     "placeId": "vladivostok-ru",
@@ -3976,6 +6004,12 @@
     "kind": "town",
     "region": "01",
     "page": true
+  },
+  {
+    "placeId": "walpole-ca",
+    "name": "ウォルポール島",
+    "kind": "island",
+    "region": "CA"
   },
   {
     "placeId": "watakanojima-mie",
@@ -4031,6 +6065,12 @@
     "name": "煙台",
     "kind": "town",
     "region": "CN"
+  },
+  {
+    "placeId": "yarmouth-ca",
+    "name": "ヤーマス",
+    "kind": "town",
+    "region": "CA"
   },
   {
     "placeId": "yashima-yamaguchi",
@@ -4120,6 +6160,12 @@
     "region": "29"
   },
   {
+    "placeId": "ystad-se",
+    "name": "イースタッド",
+    "kind": "town",
+    "region": "SE"
+  },
+  {
     "placeId": "yugeshima-ehime",
     "name": "弓削島",
     "kind": "island",
@@ -4143,5 +6189,29 @@
     "kind": "island",
     "region": "47",
     "page": true
+  },
+  {
+    "placeId": "zamboanga-ph",
+    "name": "サンボアンガ",
+    "kind": "town",
+    "region": "PH"
+  },
+  {
+    "placeId": "zhongshan-cn",
+    "name": "中山",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
+    "placeId": "zhuhai-cn",
+    "name": "珠海",
+    "kind": "town",
+    "region": "CN"
+  },
+  {
+    "placeId": "zongo-cd",
+    "name": "ゾンゴ",
+    "kind": "town",
+    "region": "CD"
   }
 ]

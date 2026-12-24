@@ -1,0 +1,21 @@
+{
+  "businessName": "El Soberbio～Porto Soberbo の渡船",
+  "routeName": "エル・ソベルビオ～ポルト・ソベルボ",
+  "portIds": [
+    "AR00006",
+    "BR00003"
+  ],
+  "url": "https://radioaltouruguai.com.br/travessia-de-balsa-em-porto-soberbo-e-retomada-nesta-manha-de-quarta-feira-16/",
+  "info": "日曜は運休。川の増水や渇水で欠航することがある",
+  "freq": 3,
+  "freqInfo": "時間内に随時",
+  "description": "アルゼンチン・ミシオネス州のエル・ソベルビオと、対岸のブラジル・リオグランデドスル州ポルト・ソベルボ（チラデンテス・ド・スル市の一地区）を、ウルグアイ川を渡って結ぶ国境の渡船。人と車の両方が渡れる。\n\nエル・ソベルビオは林業やタバコ栽培のほか、香料作物から精油を採る産業で知られる町。ウルグアイ川の名瀑モコナの滝（Saltos del Moconá）へ向かう観光の拠点でもあり、町から州道が通じている。\n\n国境を越える渡し場なので旅券を用意する。川が増水すると安全のために運航が止まるほか、渇水でも欠航することがある。",
+  "memo": "事業者名は未確認",
+  "bbox": [
+    -54.19267,
+    -27.3004,
+    -54.19053,
+    -27.3001
+  ],
+  "lastChecked": "2026-12-24"
+}

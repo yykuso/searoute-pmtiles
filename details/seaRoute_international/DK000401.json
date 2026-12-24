@@ -1,0 +1,23 @@
+{
+  "businessName": "Bornholmslinjen（ボーンホルムスリンイェン）",
+  "routeName": "イースタッド～レンネ（ボーンホルム島）",
+  "portIds": [
+    "SE00014",
+    "DK00009"
+  ],
+  "url": "https://www.bornholmslinjen.com/timetable",
+  "freq": 3,
+  "freqInfo": "1日3～10便",
+  "car": 1,
+  "bicycle": 1,
+  "shipName": "Express 1 / Hammershus / Povl Anker ほか",
+  "durationInfo": "約1時間20分",
+  "description": "スウェーデン南部のイースタッドと、バルト海に浮かぶデンマーク領ボーンホルム島のレンネを結ぶ高速フェリー。Bornholmslinjen が運航し、車も自転車も乗せられる。コペンハーゲン方面からはスウェーデンを通って島へ渡る経路になる。船内にはレストランやコーヒーショップがある。\n\n徒歩客と車では乗り場の入口が違う。イースタッドの徒歩客は Hamntorget、車は Bornholmsgatan へ。レンネの徒歩客は Dampskibskajen に向かう。\n\n当局の検査があるため旅券を携帯し、締切までに手続きする。ボーンホルム島は「バルト海の真珠」とも呼ばれる観光の島だ。",
+  "bbox": [
+    13.80683,
+    55.0948,
+    14.6897,
+    55.4232
+  ],
+  "lastChecked": "2026-12-24"
+}

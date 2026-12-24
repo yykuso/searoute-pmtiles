@@ -1,0 +1,21 @@
+{
+  "businessName": "Puerto Pilcomayo～Itá Enramada の渡船",
+  "routeName": "プエルト・ピルコマージョ～イタ・エンラマーダ",
+  "portIds": [
+    "AR00008",
+    "PY00001"
+  ],
+  "url": "https://migraciones.gov.py/migraciones-informa-sobre-la-afectacion-de-pasos-fronterizos-fluviales-por-la-crecida-de-los-rios/",
+  "info": "2026年12月から川の増水で一時運休中（再開日未定）",
+  "freq": 3,
+  "freqInfo": "通常は随時",
+  "description": "アルゼンチン・フォルモサ州クロリンダの主要港プエルト・ピルコマージョと、パラグアイの首都アスンシオン南端の地区イタ・エンラマーダを、パラグアイ川を渡って結ぶ国境の渡船。平底の渡し船（バルサ）が使われ、徒歩の人のほか車も乗せる。\n\nイタ・エンラマーダはアスンシオン市内にあり、郊外の国境からそのまま首都に入れるのがこの渡しの特徴。アルゼンチン側には税関が置かれ、港の近くにはクロリンダの川沿いの浜がある。\n\n国際渡船なので旅券が必要で、両国の出入国手続きを受ける。川の増水で長く止まることがある。",
+  "memo": "便数と事業者名は未確認",
+  "bbox": [
+    -57.64949,
+    -25.3741,
+    -57.647,
+    -25.3613
+  ],
+  "lastChecked": "2026-12-24"
+}

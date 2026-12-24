@@ -1,0 +1,22 @@
+{
+  "businessName": "SGTM（エスジェーテーエム）",
+  "routeName": "ザウジ（マヨット）～ムツァムドゥ（アンジュアン島）",
+  "portIds": [
+    "YT00001",
+    "KM00001"
+  ],
+  "url": "https://www.sgtm.com/destination-mayotte/",
+  "info": "当局の措置などで運休することがある",
+  "freq": 1,
+  "freqInfo": "週3往復程度",
+  "shipName": "Maria Galanta Express / Citadelle / Gombessa",
+  "durationInfo": "夜行便は約10時間",
+  "description": "フランスの海外県マヨットのザウジ（Dzaoudzi）と、コモロのアンジュアン島の中心地ムツァムドゥを結ぶ国際航路。SGTMは高速双胴船「Maria Galanta Express」や、OCEA造船所で建造された小型高速船「Citadelle」「Gombessa」を持ち、夜通しで渡る便が運航されている。\n\n双胴船は定員400人で、売店や空調を備え、看護師も乗務する。小型の2隻は定員200人余りで、いずれも横揺れを抑える装置を付けている。\n\n券は公式サイトか代理店で予約する。乗船手続きには時間帯が指定されている。旅券は帰着予定日から6か月以上有効なものが必要で、コモロの査証も要る。アンジュアンに直接入る場合は現地の入国管理事務所で手続きし、手数料は現金払いになる。",
+  "bbox": [
+    44.39309,
+    -12.7833,
+    45.2545,
+    -12.034
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Nouris Elbahr Ferries（ヌーリス・エルバハル）",
+  "routeName": "アリカンテ～アルジェ",
+  "portIds": [
+    "ES00006",
+    "DZ00001"
+  ],
+  "url": "https://web.facebook.com/NourisElbahrFerries",
+  "freq": 1,
+  "car": 1,
+  "shipName": "Cracovia",
+  "description": "Nouris Elbahr Ferriesがアリカンテと首都アルジェの間で運ぶ旅客航路。アリカンテ港の航路一覧には、同社がオランとアルジェの両方へ向かう会社として掲載されている。\n\n発着するアリカンテの港は町の中心と一体になった立地にある。国境を越えるので旅券が必要で、査証や受付の締切などは、切符を買う際に会社や代理店へ確認しておくとよい。",
+  "memo": "公式サイトは確認できず、報道による",
+  "bbox": [
+    -0.50095,
+    36.7762,
+    3.07909,
+    38.3256
+  ],
+  "lastChecked": "2026-12-24"
+}

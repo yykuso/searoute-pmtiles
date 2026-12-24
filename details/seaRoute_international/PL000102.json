@@ -1,0 +1,23 @@
+{
+  "businessName": "Unity Line（ユニティライン）",
+  "routeName": "シフィノウイシチェ～トレレボリ",
+  "portIds": [
+    "PL00001",
+    "SE00008"
+  ],
+  "url": "https://www.unityline.pl/rozklad",
+  "info": "Jantar Unity と Epsilon は車での旅客のみ",
+  "freq": 3,
+  "freqInfo": "毎日運航",
+  "car": 1,
+  "shipName": "Jantar Unity / Gryf / Copernicus / Epsilon",
+  "durationInfo": "約7時間",
+  "description": "ポーランドのシフィノウイシチェと、スウェーデン南端のトレレボリを結ぶ Unity Line の航路。Jantar Unity、Gryf、Copernicus、Epsilon が就航し、いずれも貨物輸送の役割が大きい船だ。\n\nJantar Unity と Epsilon の旅客予約は車で乗る人に限られ、徒歩では乗れない。犬などの動物を連れて乗ることもでき、船上に散歩させる場所がある。食事は乗船料金に含まれない。車の場合も身分証を持参し、出港前に余裕を持ってターミナルに着く必要がある。\n\n着いた先のトレレボリには、復元されたヴァイキングの砦トレレボリェン（Trelleborgen）がある。",
+  "bbox": [
+    13.14731,
+    53.9002,
+    14.28063,
+    55.369
+  ],
+  "lastChecked": "2026-12-24"
+}

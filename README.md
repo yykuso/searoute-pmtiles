@@ -219,11 +219,16 @@ Secret が未設定の場合は警告を出して再ビルドをスキップし�
 
 ## ライセンス
 
-- データ（`geojson/`・`details/`・`ports/`、生成した軽量 JSON・`searoute.pmtiles`）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
+- データ（`geojson/`・`details/`・`ports/`、生成した軽量 JSON・`searoute.pmtiles`）：[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)（全文は [LICENSE-ODbL.txt](LICENSE-ODbL.txt)）
 - コード（`scripts/`・`editor/`・`.github/` など）：MIT License
 
-データを使うときは、クレジットとして「@yy_kuso」と CC BY 4.0 を表示し、改変した場合はその旨を書いてください。
+航路の線・港の位置・地名の一部は、OpenStreetMap のデータをもとに作成しています（[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)、ODbL）。紹介文など、データの中身も同じ条件で利用できます。
 
-例：航路データ: [@yy_kuso](https://x.com/yy_kuso)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)）を加工して作成
+データを使うときは、次の条件を守ってください。
+
+- クレジット「@yy_kuso」「© OpenStreetMap contributors」と、ODbL であることを表示する
+- データを改変して公開するとき、または改変したデータを使ったサービスなどを公開するときは、改変したデータも ODbL で提供する
+
+例：航路データ: [@yy_kuso](https://x.com/yy_kuso)、[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（[ODbL](https://opendatacommons.org/licenses/odbl/1-0/)）を加工して作成
 
 Copyright (c) 2026 [@yy_kuso](https://x.com/yy_kuso)

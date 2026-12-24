@@ -1,0 +1,22 @@
+{
+  "businessName": "Brittany Ferries（ブリタニー・フェリーズ）",
+  "routeName": "コーク～ロスコフ",
+  "portIds": [
+    "IE00001",
+    "FR00007"
+  ],
+  "url": "https://www.brittany-ferries.co.uk/ferry-routes/ferries-france/cork-roscoff/crossings",
+  "freq": 1,
+  "freqInfo": "週2往復",
+  "car": 1,
+  "shipName": "Pont-Aven / Armorique",
+  "durationInfo": "約14～15時間",
+  "description": "アイルランド南部コーク近郊のリンガスキディと、フランス・ブルターニュのロスコフを一晩かけて直接結ぶ航路。英国を経由せずに両国を行き来でき、ポンタヴァン号とアルモリック号が受け持つ。\n\nリンガスキディの港はコーク市街から車で30～40分ほど。港への直通バスはなく、市内からのバスはリンガスキディの村までで、そこから10～15分歩く。ロスコフに着いたら町の中心は徒歩圏で、鉄道を使う場合はバスでモルレー駅へ出る。\n\n国際航路なので旅券が必要である。ペットを連れる場合は通常より早く手続きする。",
+  "bbox": [
+    -8.3228,
+    48.7222,
+    -3.95837,
+    51.8365
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,23 @@
+{
+  "businessName": "DFDS（ディーエフディーエス）",
+  "routeName": "カールスハムン～クライペダ",
+  "portIds": [
+    "SE00007",
+    "LT00001"
+  ],
+  "url": "https://www.dfds.com/en/passenger-ferries/ferry-crossings/ferries-to-the-baltics/karlshamn-klaipeda",
+  "freq": 2,
+  "freqInfo": "1日約1往復",
+  "car": 1,
+  "bike": 1,
+  "shipName": "Luna Seaways / Optima Seaways",
+  "durationInfo": "約13時間",
+  "description": "スウェーデン南部のカールスハムンとクライペダを結び、夜の便で眠っている間にバルト海を渡れる。仕事や留学、観光の行き来に使われ、徒歩客、車、バイク、キャンピングカーが乗れる。一部の便は提携するTT-Lineが運航する。\n\n車がない場合は、カールスハムンのターミナルから送迎バスで船へ向かう。TT-Lineの便でも使うターミナルは同じである。\n\n船内にはビュッフェ、バー、客室とラウンジ席、子どもの遊び場、売店がある。旅券を携行する。",
+  "bbox": [
+    14.819,
+    55.6842,
+    21.1385,
+    56.159
+  ],
+  "lastChecked": "2026-12-24"
+}

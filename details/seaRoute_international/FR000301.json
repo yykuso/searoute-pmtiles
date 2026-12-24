@@ -1,0 +1,22 @@
+{
+  "businessName": "Corsica Linea（コルシカ・リネア）",
+  "routeName": "マルセイユ～チュニス（ラ・グレット）",
+  "portIds": [
+    "FR00012",
+    "TN00001"
+  ],
+  "url": "https://www.corsicalinea.com/traversees/traversee-marseille-tunis/",
+  "freq": 1,
+  "freqInfo": "冬季は週1往復",
+  "car": 1,
+  "shipName": "Danielle Casanova / Jean Nicoli / Méditerranée",
+  "durationInfo": "約21時間",
+  "description": "マルセイユとチュニスの玄関港ラ・グレットを結ぶCorsica Lineaのフェリー。船中で夜を過ごして地中海を縦断する。冬も運航し、車を積んで渡れる。\n\n使われるのはDanielle CasanovaやJean Nicoli、Méditerranéeといった客室を備えた大型船で、このうちMéditerranéeは夏場を中心に働く。船内では地中海料理の食事、娯楽、Wi-Fiが用意されている。\n\nマルセイユでは車と徒歩の客で港の入口が違い、変わることもあるため、乗船券の案内で確かめる必要がある。徒歩の客は旅客施設で身分証と切符を示し、保安検査の後、連絡バスで船へ向かう。締切の時刻は乗船券に記載される。ラ・グレットはチュニス中心部の東にあり、湖沿いの道やTGMの電車で市内に出られる。",
+  "bbox": [
+    5.23586,
+    36.8077,
+    10.43258,
+    43.337
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Fjord Line（フィヨルドライン）",
+  "routeName": "ヒアツハルス～クリスチャンサン",
+  "portIds": [
+    "DK00003",
+    "NO00004"
+  ],
+  "url": "https://www.fjordline.com/en/timetable",
+  "freq": 2,
+  "freqInfo": "冬季は1日1往復",
+  "car": 1,
+  "shipName": "Stavangerfjord（夏季は Fjord FSTR）",
+  "durationInfo": "約3時間55分（高速船は約2時間25分）",
+  "description": "デンマークのヒアツハルスとノルウェー南部のクリスチャンサンを結ぶ Fjord Line の航路。通年運航の大型クルーズフェリー（Stavangerfjord、Bergensfjord）と、春から秋に走る高速双胴船 Fjord FSTR があり、どちらも車を載せられる。\n\nクルーズフェリーにはレストランや広い免税店があり、客室は希望者だけが使う。FSTR はカフェ、バー、子どもの遊び場を備える。\n\nクリスチャンサンのターミナルは街の中心の港にあり、鉄道駅やバスの発着所がすぐそばだ。ヒアツハルスでは、徒歩客が FSTR に乗る際はターミナルからバスで岸壁へ移動する。徒歩客の荷物は自分で一度に運べる量までとされる。",
+  "bbox": [
+    7.98598,
+    57.596,
+    9.9756,
+    58.1435
+  ],
+  "lastChecked": "2026-12-24"
+}

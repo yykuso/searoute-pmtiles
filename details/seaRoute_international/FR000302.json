@@ -1,0 +1,22 @@
+{
+  "businessName": "Corsica Linea（コルシカ・リネア）",
+  "routeName": "マルセイユ～アルジェ",
+  "portIds": [
+    "FR00012",
+    "DZ00001"
+  ],
+  "url": "https://www.corsicalinea.com/algerie/traversee-marseille-alger/",
+  "freq": 1,
+  "freqInfo": "夏季は週3便、冬季は週1往復程度",
+  "car": 1,
+  "shipName": "Jean Nicoli / Danielle Casanova / Méditerranée",
+  "durationInfo": "約23時間",
+  "description": "南フランスのマルセイユと、アルジェリアの首都アルジェを結ぶCorsica Lineaのフェリー。両国を行き来する人の定番の海路で、車も運べる。夏は便が多く、冬は少なくなる。\n\nアルジェの旅客ターミナルは商業港の中の突堤にあり、鉄道駅に近いので、下船後に市内や地方へ移りやすい。船はJean Nicoli、Danielle Casanovaなどが当たる。\n\nアルジェリア行きは子供も含めて旅券が必要で、欧州の国籍の人をはじめ査証を求められる場合がある。日本の旅行者は渡航前に査証を確かめたい。徒歩の客は身分証と切符を持って旅客施設へ行き、連絡バスで乗船する。受付の締切は乗船券に書かれている。",
+  "bbox": [
+    3.06395,
+    36.7762,
+    5.34484,
+    43.337
+  ],
+  "lastChecked": "2026-12-24"
+}

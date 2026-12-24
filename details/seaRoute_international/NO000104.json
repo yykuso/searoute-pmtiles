@@ -1,0 +1,22 @@
+{
+  "businessName": "Color Line（カラーライン）",
+  "routeName": "ストレムスタード～サンネフィヨルド",
+  "portIds": [
+    "SE00015",
+    "NO00005"
+  ],
+  "url": "https://www.colorline.com/sandefjord-stroemstad/facts",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "car": 1,
+  "shipName": "Color Hybrid",
+  "durationInfo": "約2時間30分",
+  "description": "スウェーデンのストレムスタードと、ノルウェーのサンネフィヨルドを結ぶ Color Line の国際フェリー。就航する Color Hybrid は充電もできるハイブリッド船で、免税店やビュッフェがあり、サンデッキでは船内の料理に使う野菜を育てる温室も見られる。\n\nサンネフィヨルドのターミナルは Strandpromenaden、ストレムスタードは Torskholmen にあり、どちらも鉄道駅やバスの発着所から歩いて行ける。車両甲板へはエレベーターがある。\n\n予約と支払いを事前に済ませると手続きが早い。締切を過ぎると席が確保されない。ノルウェーへ向かう際は旅券の携行がすすめられている。",
+  "bbox": [
+    10.22602,
+    58.9292,
+    11.169,
+    59.1255
+  ],
+  "lastChecked": "2026-12-24"
+}

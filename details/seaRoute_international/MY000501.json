@@ -1,0 +1,19 @@
+{
+  "businessName": "ムアル～ドゥマイの旅客船",
+  "routeName": "ムアル～ドゥマイ",
+  "portIds": [
+    "MY00012",
+    "ID00012"
+  ],
+  "url": "https://riaupos.co/metropolis/dumai/09/07/2026/217292/pelabuhan-penumpang-dumai-resmi-jadi-kawasan-non-tunai-pembayaran-ke-malaysia-kini-bisa-pakai-qris/",
+  "freq": 1,
+  "description": "マレーシア・ジョホール州のムアルと、インドネシア・スマトラ島東岸のドゥマイを、マラッカ海峡を渡って結ぶ国際旅客航路。\n\nムアル側の船は税関の桟橋から出る。ドゥマイの旅客港は市の中心部から陸路で行きやすく、国際船の切符などは国境をまたぐQR決済（QRIS）でも支払える。国境を越えるため旅券が必要である。\n\nムアルはムアル川の河口に開けた町で、戦前からのショップハウスやスルタン・イブラヒム・モスクが残り、料理でも旅行者に知られる。",
+  "memo": "便数・事業者は未確認。運航は2026年7月・8月の報道で確認",
+  "bbox": [
+    101.4587,
+    1.6766,
+    102.5527,
+    2.0501
+  ],
+  "lastChecked": "2026-12-24"
+}

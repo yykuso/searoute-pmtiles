@@ -1,0 +1,22 @@
+{
+  "businessName": "Øresundslinjen（エーレスンド・リンイェン）",
+  "routeName": "ヘルシンボリ～ヘルシンゲル",
+  "portIds": [
+    "SE00016",
+    "DK00008"
+  ],
+  "url": "https://www.oresundslinjen.se/om-oresundslinjen/farjor-och-hamnar",
+  "freq": 3,
+  "freqInfo": "1日多数",
+  "car": 1,
+  "shipName": "Aurora / Tycho Brahe / Hamlet ほか",
+  "durationInfo": "約20分",
+  "description": "スウェーデンのヘルシンボリと、デンマークのヘルシンゲルをエーレスンド海峡越しに結ぶ Öresundslinjen の渡し。多くの便があり、通勤にも観光にも使われる。Tycho Brahe と Aurora は電池で走るように改造されている。\n\nヘルシンボリの徒歩客の乗り場は交通の拠点 Knutpunkten の中にある。車は別の受付に進む。ヘルシンゲル側の乗り場は Færgevej にある。自転車を持ち込め、犬や猫も旅客用のデッキに連れて行ける（飲食店と売店には入れない）。\n\n船内には食事の場所と売店がある。ヘルシンゲルには世界遺産のクロンボー城がある。",
+  "bbox": [
+    12.6162,
+    56.0328,
+    12.6908,
+    56.0438
+  ],
+  "lastChecked": "2026-12-24"
+}

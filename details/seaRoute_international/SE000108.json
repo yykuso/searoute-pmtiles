@@ -1,0 +1,22 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "ニーネスハムン～ヴェンツピルス",
+  "portIds": [
+    "SE00012",
+    "LV00001"
+  ],
+  "url": "https://stenaline.com/about-us/route-network/nynashamn-ventspils/",
+  "freq": 2,
+  "freqInfo": "1日最大2便",
+  "car": 1,
+  "shipName": "Stena Baltica / Stena Scandica",
+  "durationInfo": "約8時間30分",
+  "description": "ストックホルムの南にあるニーネスハムンと、ラトビア西岸のヴェンツピルスを結ぶ Stena Line のフェリー。Stena Baltica と Stena Scandica が就航する。船内には客室、レストラン、売店があり、サンデッキから海を眺められる。\n\nニーネスハムン側の乗り場はノルヴィーク（Norvik）港。ヴェンツピルスのターミナルは中心部の Dārzu iela にあり、長距離バスの停留所から歩いて行ける。車の場合は、乗ったままドライブスルー式の窓口で手続きする。\n\nヴェンツピルスは旧市街と中世の城を利用した博物館がある港町で、首都リガへは長距離バスが出ている。",
+  "bbox": [
+    17.979,
+    57.3955,
+    21.5735,
+    58.94
+  ],
+  "lastChecked": "2026-12-24"
+}

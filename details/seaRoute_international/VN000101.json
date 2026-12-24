@@ -1,0 +1,24 @@
+{
+  "businessName": "Victoria Speedboat（ビクトリア・スピードボート）",
+  "routeName": "チャウドック～プノンペン",
+  "portIds": [
+    "VN00001",
+    "KH00001"
+  ],
+  "url": "https://www.victoriahotels.asia/en/tours/victoria-chau-doc-hotel/experience-the-victoria-speedboat/",
+  "info": "最少7名で催行。ホテルの運航",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "car": 0,
+  "bike": 0,
+  "shipName": "Victoria Speedboat",
+  "durationInfo": "約5時間",
+  "description": "ベトナム南部のチャウドックとカンボジアの首都プノンペンを、メコン川の水路で結ぶ高速艇。チャウドックのヴィクトリアホテルが自社の名で案内している便で、途中は川沿いの村や水辺の暮らしを眺めながら国境を越える。船内にはトイレがあり、飲み物や果物などが出る。\n\nチャウドックのホテルはカンボジア国境に近いハウ川（バサック川）の岸に建つ。催行には最少人数の条件があるため、予約の際に運航の有無を確かめておきたい。\n\n国際航路なので旅券の用意が必要だ。カンボジアの査証にかかる費用は料金に含まれない。",
+  "bbox": [
+    104.9277,
+    10.7085,
+    105.28038,
+    11.5756
+  ],
+  "lastChecked": "2026-12-24"
+}

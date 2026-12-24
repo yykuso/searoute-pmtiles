@@ -1,0 +1,24 @@
+{
+  "businessName": "Feodora II（フェオドラII）",
+  "routeName": "ランクバリガウ～セナボー",
+  "portIds": [
+    "DE00009",
+    "DK00012"
+  ],
+  "url": "https://www.visitdenmark.com/denmark/plan-your-trip/feodora-ii-sailing-germany-sonderborg-gdk1133367",
+  "info": "5月～10月の季節運航。自転車は事前に電話で申し込む",
+  "freq": 1,
+  "freqInfo": "週1～4往復",
+  "car": 0,
+  "bicycle": 1,
+  "shipName": "Feodora II",
+  "durationInfo": "約1時間",
+  "description": "ドイツのランクバリガウと、デンマークのセナボーを、フレンスブルク・フィヨルドを渡って結ぶ小型旅客船「フェオドラII」の季節航路。ブロアー半島を回り、デュブルの丘を眺めながら進む。\n\n乗船券は出航前に船上で買う。旅券の提示が必要で、子どもも同様。自転車は積める数が限られるため、事前に電話で申し込む。セナボー側の岸壁は港湾事務所のそば（Nørrebro 1）にある。\n\n東風が強いときや荒天では運休する。片道だけ船にして、もう片道はフレンスブルク経由のバスを使う回り方もできる。",
+  "bbox": [
+    9.6541,
+    54.8233,
+    9.7812,
+    54.9082
+  ],
+  "lastChecked": "2026-12-24"
+}

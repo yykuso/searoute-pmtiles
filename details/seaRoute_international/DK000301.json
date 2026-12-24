@@ -1,0 +1,22 @@
+{
+  "businessName": "Scandlines（スキャンドラインズ）",
+  "routeName": "プットガルデン～レズビュー",
+  "portIds": [
+    "DE00006",
+    "DK00005"
+  ],
+  "url": "https://www.scandlines.com/",
+  "freq": 3,
+  "freqInfo": "1日多数",
+  "car": 1,
+  "shipName": "Deutschland / Schleswig-Holstein / Prinsesse Benedikte / Prins Richard",
+  "durationInfo": "約45分",
+  "description": "ドイツのフェーマルン島にあるプットガルデンと、デンマークのロラン島のレズビューを結ぶ Scandlines の短距離フェリー。ドイツと北欧を行き来する車の通り道で、多くの便が出る。車のほか自転車でも乗れ、徒歩客も利用できる。\n\n車はプットガルデンとレズビューのそれぞれで専用のレーンに進んで手続きする。レズビューの乗り場は高速道路 E47 の終点にある。徒歩客はタラップから乗る手続きになるので、車とは入口が異なる。\n\n船内には免税店があり、プットガルデン側には船着き場のそばに大型の売店 BorderShop もある。",
+  "bbox": [
+    11.2288,
+    54.5035,
+    11.3508,
+    54.653
+  ],
+  "lastChecked": "2026-12-24"
+}
