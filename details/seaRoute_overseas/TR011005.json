@@ -1,0 +1,19 @@
+{
+  "businessName": "İDO",
+  "routeName": "エスキヒサル～トプチュラル",
+  "portIds": [
+    "TR00067",
+    "TR00076"
+  ],
+  "url": "https://www.denizhaber.net/eskihisartopcular-feribot-seferlerine-zam-haber-123014.htm",
+  "freq": 2,
+  "freqInfo": "終日運航",
+  "durationInfo": "約30分",
+  "bbox": [
+    29.41862,
+    40.69142,
+    29.43405,
+    40.76584
+  ],
+  "lastChecked": "2026-12-24"
+}

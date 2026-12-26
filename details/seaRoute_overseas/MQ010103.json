@@ -1,0 +1,18 @@
+{
+  "businessName": "Blue Lines",
+  "routeName": "フォール・ド・フランス（ポワント・シモン）～ブール・デ・トロワジレ",
+  "portIds": [
+    "MQ00002",
+    "MQ00005"
+  ],
+  "url": "https://www.bluelines.mq/aide",
+  "freq": 2,
+  "freqInfo": "30～40分ごと（平日の目安）",
+  "bbox": [
+    -61.0709,
+    14.54058,
+    -61.0344,
+    14.60177
+  ],
+  "lastChecked": "2026-12-24"
+}

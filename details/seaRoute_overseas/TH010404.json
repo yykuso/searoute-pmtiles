@@ -1,0 +1,21 @@
+{
+  "businessName": "Songserm（ソンサーム）",
+  "routeName": "ドンサック～サムイ島（ナトン）～パンガン島（トンサラ）～タオ島",
+  "portIds": [
+    "TH00013",
+    "TH00011",
+    "TH00008",
+    "TH00007"
+  ],
+  "url": "https://songserm.com/time-table",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "durationInfo": "タオ島～ドンサック 約2時間25分",
+  "bbox": [
+    99.74401,
+    9.32916,
+    99.98349,
+    10.08481
+  ],
+  "lastChecked": "2026-12-24"
+}

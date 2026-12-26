@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "スラットパンジャン～ルパン（Repan）",
+  "portIds": [
+    "ID00011",
+    "ID00385"
+  ],
+  "url": "https://www.riautime.com/news/detail/10933/tarif-tiket-kapal-dari-selatpanjang-naik-mulai-1-februari-2026",
+  "freq": 2,
+  "bbox": [
+    102.71368,
+    0.95877,
+    102.89627,
+    1.028
+  ],
+  "lastChecked": "2026-12-24"
+}

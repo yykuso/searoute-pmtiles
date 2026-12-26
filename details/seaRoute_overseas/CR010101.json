@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Tambor",
+  "routeName": "プンタレナス～パケーラ",
+  "portIds": [
+    "CR00001",
+    "CR00002"
+  ],
+  "url": "https://navieratambor.com/horarios-y-tarifas",
+  "freq": 3,
+  "freqInfo": "1日8往復",
+  "shipName": "Tambor II／III／IV",
+  "bbox": [
+    -84.90462,
+    9.83038,
+    -84.84875,
+    9.9783
+  ],
+  "lastChecked": "2026-12-24"
+}

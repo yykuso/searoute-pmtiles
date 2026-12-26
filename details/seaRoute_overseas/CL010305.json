@@ -1,0 +1,17 @@
+{
+  "businessName": "Transportes Puelche",
+  "routeName": "サンタ・マリア島～ロタ（ジコ）",
+  "portIds": [
+    "CL00033",
+    "CL00034"
+  ],
+  "url": "https://transportespuelche.cl/santa-maria-lota/",
+  "freq": 2,
+  "bbox": [
+    -73.50983,
+    -37.10548,
+    -73.16065,
+    -37.04546
+  ],
+  "lastChecked": "2026-12-24"
+}

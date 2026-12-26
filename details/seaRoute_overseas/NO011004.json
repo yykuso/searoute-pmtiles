@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "フェストイヤ～フンダイドヴィーカ",
+  "portIds": [
+    "NO00077",
+    "NO00078"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.33011,
+    62.37165,
+    6.42421,
+    62.3778
+  ],
+  "lastChecked": "2026-12-24"
+}

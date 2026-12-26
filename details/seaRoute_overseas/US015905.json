@@ -1,0 +1,19 @@
+{
+  "businessName": "MBTA（ボストン交通局）",
+  "routeName": "クインシー（スカンタム・ポイント）～ローガン空港～シーポート～セントラル・ワーフ",
+  "portIds": [
+    "US00228",
+    "US00225",
+    "US00219",
+    "US00221"
+  ],
+  "url": "https://www.mbta.com/schedules/Boat-F7",
+  "freq": 2,
+  "bbox": [
+    -71.04857,
+    42.302,
+    -71.00348,
+    42.36019
+  ],
+  "lastChecked": "2026-12-24"
+}

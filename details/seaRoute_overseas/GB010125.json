@@ -1,0 +1,18 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "マレーグ～ロックボイスデール（サウス・ユイスト島）",
+  "portIds": [
+    "GB00057",
+    "GB00058"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/mallaigoban-lochboisdale/",
+  "info": "本土側は時期によりマレーグまたはオーバン",
+  "freq": 2,
+  "bbox": [
+    -7.305,
+    57.00658,
+    -5.8237,
+    57.15225
+  ],
+  "lastChecked": "2026-12-24"
+}

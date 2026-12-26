@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "エドモンズ～キングストン",
+  "portIds": [
+    "US00049",
+    "US00050"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.49454,
+    47.79225,
+    -122.38547,
+    47.81685
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Kintyre Express（キンタイア・エクスプレス）",
+  "routeName": "バリーキャッスル～キャンベルタウン",
+  "portIds": [
+    "GB00127",
+    "GB00198"
+  ],
+  "url": "https://kintyreexpress.com/",
+  "info": "4月初め～9月下旬の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4月初め～9月下旬",
+  "bbox": [
+    -6.23862,
+    55.20742,
+    -5.47909,
+    55.43084
+  ],
+  "lastChecked": "2026-12-24"
+}

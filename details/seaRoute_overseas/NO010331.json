@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ハンスネス～カールソイ～ヴァンノイ",
+  "portIds": [
+    "NO00395",
+    "NO00396",
+    "NO00397"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    19.62986,
+    69.9647,
+    19.88776,
+    70.05351
+  ],
+  "lastChecked": "2026-12-24"
+}

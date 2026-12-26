@@ -1,0 +1,19 @@
+{
+  "businessName": "Paositra Malagasy（マダガスカル郵便）",
+  "routeName": "アンキフィ～ノシ・ベ（郵便船）",
+  "portIds": [
+    "MG00001",
+    "MG00002"
+  ],
+  "url": "https://www.lexpress.mg/2026/03/antsiranana-un-bateau-postal-prend-la.html",
+  "freq": 1,
+  "freqInfo": "週3往復（2026年3月の就航時）",
+  "shipName": "Sambo Paositaly",
+  "bbox": [
+    48.28106,
+    -13.55802,
+    48.37131,
+    -13.40773
+  ],
+  "lastChecked": "2026-12-24"
+}

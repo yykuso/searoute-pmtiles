@@ -1,0 +1,19 @@
+{
+  "businessName": "（各社）",
+  "routeName": "カリムン島～タンジュン・ピナン（ビンタン島）",
+  "portIds": [
+    "ID00141",
+    "ID00052"
+  ],
+  "url": "https://batam.tribunnews.com/karimun/676088/jadwal-kapal-ferry-karimun-hari-ini-senin-16-februari-2026-kapal-terakhir-ke-batam-1700-wib",
+  "freq": 2,
+  "freqInfo": "1日1便（カリムン発、2026年2月16日）",
+  "shipName": "SB Kurnia Jaya",
+  "bbox": [
+    103.43357,
+    0.93236,
+    104.4384,
+    1.21949
+  ],
+  "lastChecked": "2026-12-24"
+}

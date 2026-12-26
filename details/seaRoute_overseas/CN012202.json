@@ -1,0 +1,17 @@
+{
+  "businessName": "（定海客運站）",
+  "routeName": "定海～大猫島",
+  "portIds": [
+    "CN00114",
+    "CN00116"
+  ],
+  "url": "https://www.sina.cn/weibo/detail/5379171503046967.html",
+  "freq": 2,
+  "bbox": [
+    122.05151,
+    29.95196,
+    122.10231,
+    30.00829
+  ],
+  "lastChecked": "2026-12-24"
+}

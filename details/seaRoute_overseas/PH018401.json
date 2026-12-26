@@ -1,0 +1,17 @@
+{
+  "businessName": "Rock Island Ferries",
+  "routeName": "ヘネラル・サントス～バルット島（ダバオ・オクシデンタル州）",
+  "portIds": [
+    "PH00149",
+    "PH00150"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    125.151,
+    5.41116,
+    125.44066,
+    6.09226
+  ],
+  "lastChecked": "2026-12-24"
+}

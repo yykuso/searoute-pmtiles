@@ -1,0 +1,20 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "サンボアンガ～ラミタン（バシラン島）",
+  "portIds": [
+    "PH00001",
+    "PH00147"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 3,
+  "freqInfo": "1日6往復",
+  "shipName": "Reina Justisya",
+  "durationInfo": "約1時間20分",
+  "bbox": [
+    122.07664,
+    6.67393,
+    122.1592,
+    6.90061
+  ],
+  "lastChecked": "2026-12-24"
+}

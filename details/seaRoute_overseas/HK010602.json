@@ -1,0 +1,20 @@
+{
+  "businessName": "Fortune Ferry（富裕小輪）",
+  "routeName": "北角～観塘～啓徳",
+  "portIds": [
+    "HK00045",
+    "HK00048",
+    "HK00049"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 2,
+  "freqInfo": "30分～1時間おき",
+  "durationInfo": "観塘 約12分、啓徳 約24分",
+  "bbox": [
+    114.20088,
+    22.29458,
+    114.22135,
+    22.30975
+  ],
+  "lastChecked": "2026-12-24"
+}

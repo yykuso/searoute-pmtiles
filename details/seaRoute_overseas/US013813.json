@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ポートインペリアル（ウィーホーケン）～ウォール街（ピア11）",
+  "portIds": [
+    "US00167",
+    "US00139"
+  ],
+  "url": "https://www.nywaterway.com/PortImpWee-Pier11WallStRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.02252,
+    40.69906,
+    -74.0055,
+    40.77656
+  ],
+  "lastChecked": "2026-12-24"
+}

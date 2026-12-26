@@ -1,0 +1,22 @@
+{
+  "businessName": "Ölandslinjen（Ölandsfärjan）",
+  "routeName": "オスカシュハムン～ビクセルクローク（エーランド島）",
+  "portIds": [
+    "SE00151",
+    "SE00193"
+  ],
+  "url": "https://olandslinjen.se/",
+  "info": "夏だけ運航（2026年は6/12～8/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "1日2往復（2026-06-12～08-30）",
+  "shipName": "M/S Solsund",
+  "durationInfo": "約2時間20分",
+  "bbox": [
+    16.45432,
+    57.25541,
+    17.00656,
+    57.32747
+  ],
+  "lastChecked": "2026-12-24"
+}

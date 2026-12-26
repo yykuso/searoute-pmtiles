@@ -1,0 +1,19 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "テルク・ゴソン（ラウト島）～セブク島",
+  "portIds": [
+    "ID00404",
+    "ID00405"
+  ],
+  "url": "https://kalsel.antaranews.com/berita/517719/asdp-temporarily-stops-kmp-bamega-trips-to-pulau-sebuku",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "KMP Bamega",
+  "bbox": [
+    116.26416,
+    -3.37467,
+    116.40472,
+    -3.32651
+  ],
+  "lastChecked": "2026-12-24"
+}

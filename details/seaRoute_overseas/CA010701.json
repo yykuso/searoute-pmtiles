@@ -1,0 +1,32 @@
+{
+  "businessName": "Relais Nordik（STQの委託、Bella Desgagnés）",
+  "routeName": "リムースキ～セット・イル～ポール・ムニエ（アンティコスティ島）～アーヴル・サン・ピエール～ナタシュカン～ケガスカ～ラ・ロメーヌ～ハリントン・ハーバー～テット・ア・ラ・バレーヌ～ラ・タバティエール～サントーギュスタン～ブラン・サブロン",
+  "portIds": [
+    "CA00058",
+    "CA00059",
+    "CA00060",
+    "CA00061",
+    "CA00062",
+    "CA00063",
+    "CA00064",
+    "CA00054",
+    "CA00065",
+    "CA00066",
+    "CA00067",
+    "CA00025"
+  ],
+  "url": "https://relaisnordik.com/en/get-on-board/itineraries-and-stopovers/",
+  "info": "週1便。冬は休航期間あり",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "週1便（月曜リムースキ乗船）",
+  "shipName": "Bella Desgagnés",
+  "durationInfo": "往復で通常7日（区間乗船可）",
+  "bbox": [
+    -68.52576,
+    48.47942,
+    -57.15118,
+    51.41545
+  ],
+  "lastChecked": "2026-12-24"
+}

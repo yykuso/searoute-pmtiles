@@ -1,0 +1,20 @@
+{
+  "businessName": "2GO Travel",
+  "routeName": "バタンガス～セブ",
+  "portIds": [
+    "PH00011",
+    "PH00018"
+  ],
+  "url": "https://2go.com.ph/new-route-alert-2go-travel-launches-batangas-cebu-this-july/",
+  "freq": 1,
+  "freqInfo": "週1便（火曜18:30発）",
+  "shipName": "2GO Masikap",
+  "durationInfo": "約18時間30分",
+  "bbox": [
+    121.03475,
+    10.2363,
+    124.17524,
+    13.75316
+  ],
+  "lastChecked": "2026-12-24"
+}

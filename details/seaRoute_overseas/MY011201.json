@@ -1,0 +1,17 @@
+{
+  "businessName": "メヌンボク高速船事業者組合（PPBLM）",
+  "routeName": "メヌンボク～ラブアン島（スピードボート）",
+  "portIds": [
+    "MY00028",
+    "MY00029"
+  ],
+  "url": "https://bernama.com/bm/am/news.php?id=2552338",
+  "freq": 2,
+  "bbox": [
+    115.24021,
+    5.26896,
+    115.37485,
+    5.30289
+  ],
+  "lastChecked": "2026-12-24"
+}

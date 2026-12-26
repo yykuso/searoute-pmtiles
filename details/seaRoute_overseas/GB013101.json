@@ -1,0 +1,18 @@
+{
+  "businessName": "Polruan Ferry（C. Toms & Son）",
+  "routeName": "ポルルアン～フォイ",
+  "portIds": [
+    "GB00176",
+    "GB00177"
+  ],
+  "url": "https://ctomsandson.co.uk/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -4.63472,
+    50.3295,
+    -4.63284,
+    50.33523
+  ],
+  "lastChecked": "2026-12-24"
+}

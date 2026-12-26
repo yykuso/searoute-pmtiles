@@ -1,0 +1,20 @@
+{
+  "businessName": "Sea Bridge Ferries（旧 Barbuda Express）",
+  "routeName": "セント・ジョンズ（アンティグア）～バーブーダ",
+  "portIds": [
+    "AG00001",
+    "AG00002"
+  ],
+  "url": "https://seabridgeferries.com/schedule.html",
+  "freq": 1,
+  "freqInfo": "ほぼ毎日（週の時刻表）",
+  "shipName": "Barbuda Express",
+  "durationInfo": "約90分",
+  "bbox": [
+    -61.87165,
+    17.12194,
+    -61.82109,
+    17.59095
+  ],
+  "lastChecked": "2026-12-24"
+}

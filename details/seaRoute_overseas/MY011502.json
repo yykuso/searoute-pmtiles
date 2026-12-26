@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社。Jesselton Point ターミナル）",
+  "routeName": "コタキナバル（サウス・ジェティ）～サピ島",
+  "portIds": [
+    "MY00037",
+    "MY00039"
+  ],
+  "url": "https://jesseltonpoint.com.my/schedule",
+  "freq": 2,
+  "freqInfo": "毎日、出発8:00～15:00ごろ、戻りの最終16:00",
+  "durationInfo": "約30分",
+  "bbox": [
+    116.00916,
+    5.99091,
+    116.07788,
+    6.00925
+  ],
+  "lastChecked": "2026-12-24"
+}

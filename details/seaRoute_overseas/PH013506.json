@@ -1,0 +1,19 @@
+{
+  "businessName": "Cokaliong Shipping Lines",
+  "routeName": "セブ～マアシン（レイテ島）",
+  "portIds": [
+    "PH00002",
+    "PH00085"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "Filipinas Maasin、Filipinas Cebu",
+  "durationInfo": "約5時間30分",
+  "bbox": [
+    123.91045,
+    10.11354,
+    124.8421,
+    10.35428
+  ],
+  "lastChecked": "2026-12-24"
+}

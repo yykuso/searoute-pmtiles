@@ -1,0 +1,18 @@
+{
+  "businessName": "Sierra Leone Ports and Harbours Authority（港湾公社の官営フェリー）",
+  "routeName": "フリータウン（キシー）～タグリン",
+  "portIds": [
+    "SL00003",
+    "SL00004"
+  ],
+  "url": "https://sierraloaded.sl/news/ferry-freetown-lungi-returns-normal-schedule/",
+  "freq": 2,
+  "durationInfo": "約1時間（二次資料）",
+  "bbox": [
+    -13.20284,
+    8.48516,
+    -13.1475,
+    8.51662
+  ],
+  "lastChecked": "2026-12-24"
+}

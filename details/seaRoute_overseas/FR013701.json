@@ -1,0 +1,22 @@
+{
+  "businessName": "Le Passeur des Rias（エテルの渡し）",
+  "routeName": "エテル～ル・マグエール（プルイネック）",
+  "portIds": [
+    "FR00118",
+    "FR00119"
+  ],
+  "url": "https://lepasseurdesrias.fr/",
+  "info": "4～9月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "30分ごと",
+  "shipName": "Treh Simon",
+  "durationInfo": "約5分",
+  "bbox": [
+    -3.21136,
+    47.65683,
+    -3.20749,
+    47.65983
+  ],
+  "lastChecked": "2026-12-24"
+}

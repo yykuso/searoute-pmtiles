@@ -1,0 +1,17 @@
+{
+  "businessName": "Caremar",
+  "routeName": "ナポリ～カプリ",
+  "portIds": [
+    "IT00021",
+    "IT00051"
+  ],
+  "url": "https://shop.caremar.it/it/orari/",
+  "freq": 2,
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.28227,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

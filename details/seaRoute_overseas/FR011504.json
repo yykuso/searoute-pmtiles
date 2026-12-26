@@ -1,0 +1,19 @@
+{
+  "businessName": "Finist'mer",
+  "routeName": "ル・コンケ～モレーヌ島",
+  "portIds": [
+    "FR00056",
+    "FR00057"
+  ],
+  "url": "https://www.finist-mer.fr/horaires/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -4.9565,
+    48.35694,
+    -4.78023,
+    48.41629
+  ],
+  "lastChecked": "2026-12-24"
+}

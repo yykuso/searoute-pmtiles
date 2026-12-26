@@ -1,0 +1,18 @@
+{
+  "businessName": "Bere Island Ferries（ベア島フェリー）",
+  "routeName": "キャッスルタウンベア～ベア島",
+  "portIds": [
+    "IE00027",
+    "IE00028"
+  ],
+  "url": "https://www.bereislandferries.com/",
+  "freq": 2,
+  "freqInfo": "ほぼ毎時、通年・毎日",
+  "bbox": [
+    -9.90814,
+    51.63908,
+    -9.89674,
+    51.65197
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "マンヘッレル～フォドネス",
+  "portIds": [
+    "NO00305",
+    "NO00306"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    7.33626,
+    61.14852,
+    7.38317,
+    61.16021
+  ],
+  "lastChecked": "2026-12-24"
+}

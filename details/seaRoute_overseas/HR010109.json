@@ -1,0 +1,19 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "プレコ（ウグリャン島）～ザダル",
+  "portIds": [
+    "HR00028",
+    "HR00029"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar_-_preko",
+  "freq": 2,
+  "freqInfo": "1日多数",
+  "durationInfo": "約25分",
+  "bbox": [
+    15.19443,
+    44.07644,
+    15.2269,
+    44.12032
+  ],
+  "lastChecked": "2026-12-24"
+}

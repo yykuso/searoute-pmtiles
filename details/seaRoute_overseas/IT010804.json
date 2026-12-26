@@ -1,0 +1,18 @@
+{
+  "businessName": "Toremar",
+  "routeName": "ピオンビーノ～ポルトフェッライオ",
+  "portIds": [
+    "IT00035",
+    "IT00036"
+  ],
+  "url": "https://www.toremar.it/it/tratte/tratte.html",
+  "freq": 1,
+  "freqInfo": "週数回以上",
+  "bbox": [
+    10.32344,
+    42.80941,
+    10.56661,
+    42.93497
+  ],
+  "lastChecked": "2026-12-24"
+}

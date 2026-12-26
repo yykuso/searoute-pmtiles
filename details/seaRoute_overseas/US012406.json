@@ -1,0 +1,18 @@
+{
+  "businessName": "NCDOT Ferry Division（州フェリー局）",
+  "routeName": "ベイビュー～オーロラ（パムリコ川の河口）",
+  "portIds": [
+    "US00111",
+    "US00112"
+  ],
+  "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-03-27-ferry-schedule-march-31.aspx",
+  "freq": 2,
+  "freqInfo": "通年ダイヤ",
+  "bbox": [
+    -76.74837,
+    35.37715,
+    -76.74074,
+    35.42812
+  ],
+  "lastChecked": "2026-12-24"
+}

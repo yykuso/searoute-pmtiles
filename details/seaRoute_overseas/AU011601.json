@@ -1,0 +1,18 @@
+{
+  "businessName": "Amity Trader",
+  "routeName": "ビクトリア・ポイント～クーチーマドロ島",
+  "portIds": [
+    "AU00042",
+    "AU00043"
+  ],
+  "url": "https://amitytrader.com/faqs/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    153.319,
+    -27.58198,
+    153.33226,
+    -27.5752
+  ],
+  "lastChecked": "2026-12-24"
+}

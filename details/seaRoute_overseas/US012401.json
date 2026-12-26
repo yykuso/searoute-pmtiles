@@ -1,0 +1,19 @@
+{
+  "businessName": "NCDOT Ferry Division（州フェリー局）",
+  "routeName": "ハッテラス～オクラコーク島",
+  "portIds": [
+    "US00102",
+    "US00103"
+  ],
+  "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-03-27-ferry-schedule-march-31.aspx",
+  "info": "航路の浅化で一時運休する場合あり",
+  "freq": 2,
+  "freqInfo": "春ダイヤ1日52発",
+  "bbox": [
+    -75.79397,
+    35.18972,
+    -75.70253,
+    35.23594
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア（チャタム）～ダンダスポイント",
+  "portIds": [
+    "IN00023",
+    "IN00025"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/harbour-services.html",
+  "info": "車載の船は2026年12月22日から引き揚げ中",
+  "freq": 3,
+  "freqInfo": "旅客船は1日19便",
+  "bbox": [
+    92.72202,
+    11.68843,
+    92.72712,
+    11.69559
+  ],
+  "lastChecked": "2026-12-24"
+}

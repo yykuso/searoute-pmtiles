@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ララントゥカ（フローレス島）～レウォレバ（レンバタ島）",
+  "portIds": [
+    "ID00056",
+    "ID00109"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    122.94886,
+    -8.43432,
+    123.35063,
+    -8.34533
+  ],
+  "lastChecked": "2026-12-24"
+}

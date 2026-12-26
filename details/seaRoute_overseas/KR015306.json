@@ -1,0 +1,20 @@
+{
+  "businessName": "해광운수（海光運輸）",
+  "routeName": "莞島～小茅島～大茅島（モソ・モドン）",
+  "portIds": [
+    "KR00022",
+    "KR00268",
+    "KR00269"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 3,
+  "freqInfo": "1日3便",
+  "shipName": "ソムサラン2号",
+  "bbox": [
+    126.76228,
+    34.19847,
+    126.78822,
+    34.31794
+  ],
+  "lastChecked": "2026-12-24"
+}

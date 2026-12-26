@@ -1,0 +1,20 @@
+{
+  "businessName": "SJ & G Shipping Lines",
+  "routeName": "スリガオ～ダパ（シアルガオ島）",
+  "portIds": [
+    "PH00086",
+    "PH00087"
+  ],
+  "url": "https://pamasahe.com/posts/sj-g-shipping-lines-announces-schedule-for-the-upcoming-long-weekend",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "shipName": "MV Pilar Tuna Passion",
+  "durationInfo": "約2時間",
+  "bbox": [
+    125.50148,
+    9.74266,
+    126.0499,
+    9.81978
+  ],
+  "lastChecked": "2026-12-24"
+}

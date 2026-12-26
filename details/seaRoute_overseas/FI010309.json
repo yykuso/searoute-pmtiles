@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "ハーパラ（リュマッテュラ）～パキナイネン～パハキナイネン～マイサーリ",
+  "portIds": [
+    "FI00095",
+    "FI00096",
+    "FI00097",
+    "FI00098"
+  ],
+  "url": "https://yhteysalus.fi/rymattylan-reitti/",
+  "freq": 2,
+  "bbox": [
+    21.68763,
+    60.3255,
+    21.89407,
+    60.39478
+  ],
+  "lastChecked": "2026-12-24"
+}

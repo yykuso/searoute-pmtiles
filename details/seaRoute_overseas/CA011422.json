@@ -1,0 +1,19 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ポート・ハーディ～ベラ・ベラ～クレムトゥ～プリンス・ルパート",
+  "portIds": [
+    "CA00125",
+    "CA00126",
+    "CA00127",
+    "CA00128"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -130.36505,
+    50.72541,
+    -127.4435,
+    54.29881
+  ],
+  "lastChecked": "2026-12-24"
+}

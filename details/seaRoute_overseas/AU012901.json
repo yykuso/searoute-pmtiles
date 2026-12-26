@@ -1,0 +1,19 @@
+{
+  "businessName": "Kaiwalagal Ferries",
+  "routeName": "木曜島～ホーン島",
+  "portIds": [
+    "AU00066",
+    "AU00067"
+  ],
+  "url": "https://www.tiferry.com.au/timetables.html",
+  "freq": 2,
+  "freqInfo": "毎日（平日は増便）",
+  "durationInfo": "約10分",
+  "bbox": [
+    142.21957,
+    -10.59287,
+    142.24531,
+    -10.58631
+  ],
+  "lastChecked": "2026-12-24"
+}

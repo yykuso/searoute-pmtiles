@@ -1,0 +1,18 @@
+{
+  "businessName": "Penang Port",
+  "routeName": "バターワース～ジョージタウン（ペナンフェリー）",
+  "portIds": [
+    "MY00026",
+    "MY00027"
+  ],
+  "url": "https://penangport.gov.my/en/services/service/ferry-services",
+  "freq": 3,
+  "freqInfo": "バターワース6:30～23:00発、ジョージタウン7:00～23:30発、20～30分おき",
+  "bbox": [
+    100.34398,
+    5.39487,
+    100.3633,
+    5.41329
+  ],
+  "lastChecked": "2026-12-24"
+}

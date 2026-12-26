@@ -1,0 +1,19 @@
+{
+  "businessName": "Tsokos Lines／Ferries Eretria-Oropos（複数社）",
+  "routeName": "オロポス～エレトリア",
+  "portIds": [
+    "GR00134",
+    "GR00135"
+  ],
+  "url": "https://www.ferrieseretriaoropos.gr/ferry-timetable-gr.php",
+  "freq": 2,
+  "freqInfo": "ほぼ1時間ごと",
+  "shipName": "Protoporos XVII ほか",
+  "bbox": [
+    23.79053,
+    38.32155,
+    23.79383,
+    38.39032
+  ],
+  "lastChecked": "2026-12-24"
+}

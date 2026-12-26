@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "レヴァンゲル～ホクスタ",
+  "portIds": [
+    "NO00045",
+    "NO00046"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    11.16776,
+    63.74937,
+    11.29923,
+    63.79819
+  ],
+  "lastChecked": "2026-12-24"
+}

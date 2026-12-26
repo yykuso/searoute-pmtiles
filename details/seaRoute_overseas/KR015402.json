@@ -1,0 +1,22 @@
+{
+  "businessName": "신진해운（新進海運）",
+  "routeName": "木浦～長山島（北江）～荷衣島（熊谷）～新衣島（上苔西里）",
+  "portIds": [
+    "KR00025",
+    "KR00209",
+    "KR00210",
+    "KR00211"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_14/page.wscms",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "ファーストエンジェル",
+  "durationInfo": "約1時間20分",
+  "bbox": [
+    126.03832,
+    34.60294,
+    126.38564,
+    34.78744
+  ],
+  "lastChecked": "2026-12-24"
+}

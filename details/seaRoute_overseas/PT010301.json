@@ -1,0 +1,19 @@
+{
+  "businessName": "Aveirobus",
+  "routeName": "フォルテ・ダ・バーラ～サン・ジャシント（アヴェイロ）",
+  "portIds": [
+    "PT00016",
+    "PT00017"
+  ],
+  "url": "https://www.aveirobus.pt/transporte-fluvial",
+  "freq": 3,
+  "freqInfo": "1日26便（2026年8月の市の発表、片道の数え方）",
+  "shipName": "Salicórnia",
+  "bbox": [
+    -8.73337,
+    40.6499,
+    -8.72933,
+    40.66068
+  ],
+  "lastChecked": "2026-12-24"
+}

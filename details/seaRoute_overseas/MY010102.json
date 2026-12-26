@@ -1,0 +1,17 @@
+{
+  "businessName": "Langkawi Ferry Line Ventures",
+  "routeName": "クアラ・ケダ～ランカウイ島（クア）",
+  "portIds": [
+    "MY00016",
+    "MY00003"
+  ],
+  "url": "https://www.langkawiferryline.com/",
+  "freq": 2,
+  "bbox": [
+    99.84488,
+    6.09546,
+    100.28992,
+    6.30579
+  ],
+  "lastChecked": "2026-12-24"
+}

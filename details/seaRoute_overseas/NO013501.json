@@ -1,0 +1,19 @@
+{
+  "businessName": "MF Øisang",
+  "routeName": "リーセル～オイサング",
+  "portIds": [
+    "NO00452",
+    "NO00453"
+  ],
+  "url": "https://www.oisangferga.no/",
+  "freq": 2,
+  "freqInfo": "平日（2026-08-10～2027-06-26の時刻表）",
+  "shipName": "MF Øisang",
+  "bbox": [
+    9.23595,
+    58.72016,
+    9.25944,
+    58.75116
+  ],
+  "lastChecked": "2026-12-24"
+}

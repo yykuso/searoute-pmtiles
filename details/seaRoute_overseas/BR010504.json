@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ベレン（タマンダレ）～バルカレーナ",
+  "portIds": [
+    "BR00061",
+    "BR00062"
+  ],
+  "url": "https://www.oliberal.com/para/terminal-da-tamandare-soma-900-mil-passageiros-em-um-ano-1.1191788",
+  "freq": 2,
+  "bbox": [
+    -48.62596,
+    -1.5324,
+    -48.50705,
+    -1.4596
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "PELNI（KM Binaiya）",
+  "routeName": "ブノア～ビマ～ラブアン・バジョ～マカッサル～パレパレ～ボンタン",
+  "portIds": [
+    "ID00241",
+    "ID00169",
+    "ID00035",
+    "ID00148",
+    "ID00330",
+    "ID00337"
+  ],
+  "url": "https://zonautara.com/2026/11/04/jadwal-dan-rute-kapal-pelni-km-binaiya-untuk-november-desember-2026/",
+  "freq": 2,
+  "shipName": "KM Binaiya",
+  "bbox": [
+    115.21254,
+    -8.75625,
+    119.87536,
+    0.17717
+  ],
+  "lastChecked": "2026-12-24"
+}

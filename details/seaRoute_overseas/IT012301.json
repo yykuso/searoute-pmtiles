@@ -1,0 +1,18 @@
+{
+  "businessName": "Moby",
+  "routeName": "リヴォルノ～オルビア",
+  "portIds": [
+    "IT00005",
+    "IT00067"
+  ],
+  "url": "https://www.moby.it/rotte/traghetti-sardegna/livorno-olbia-livorno/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    9.52233,
+    40.9225,
+    10.3022,
+    43.55546
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Κοινοπραξία Στύρων－Αγίας Μαρίνας",
+  "routeName": "アギア・マリナ～ネア・スティラ",
+  "portIds": [
+    "GR00136",
+    "GR00137"
+  ],
+  "url": "https://neastyraferries.gr/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約40分",
+  "bbox": [
+    24.05956,
+    38.17952,
+    24.20719,
+    38.18372
+  ],
+  "lastChecked": "2026-12-24"
+}

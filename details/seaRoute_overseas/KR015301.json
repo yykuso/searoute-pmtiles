@@ -1,0 +1,22 @@
+{
+  "businessName": "해광운수（海光運輸）",
+  "routeName": "桂馬～大石蔓島～横島～鞍馬島",
+  "portIds": [
+    "KR00194",
+    "KR00195",
+    "KR00196",
+    "KR00197"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "ソムサラン16号",
+  "durationInfo": "約2時間20分",
+  "bbox": [
+    125.98732,
+    35.33604,
+    126.40676,
+    35.3894
+  ],
+  "lastChecked": "2026-12-24"
+}

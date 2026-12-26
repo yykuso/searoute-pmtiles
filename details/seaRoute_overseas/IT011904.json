@@ -1,0 +1,18 @@
+{
+  "businessName": "Alilauro",
+  "routeName": "カステッランマーレ～ソレント～カプリ",
+  "portIds": [
+    "IT00057",
+    "IT00052",
+    "IT00051"
+  ],
+  "url": "https://www.alilauro.it/en/tratte/castellammare-capri/",
+  "freq": 2,
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.47563,
+    40.6997
+  ],
+  "lastChecked": "2026-12-24"
+}

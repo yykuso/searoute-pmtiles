@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Connections（SeaLink）",
+  "routeName": "ダーウィン（カレン・ベイ）～マンドーラ",
+  "portIds": [
+    "AU00099",
+    "AU00100"
+  ],
+  "url": "https://www.islandconnections.com.au/darwin/ferry-information/timetable/",
+  "freq": 3,
+  "freqInfo": "毎日約12往復",
+  "durationInfo": "約15分",
+  "bbox": [
+    130.76824,
+    -12.45237,
+    130.8202,
+    -12.44309
+  ],
+  "lastChecked": "2026-12-24"
+}

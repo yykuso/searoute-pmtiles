@@ -1,0 +1,18 @@
+{
+  "businessName": "Levante Ferries",
+  "routeName": "キリニ～ピサエトス（イタキ）",
+  "portIds": [
+    "GR00092",
+    "GR00095"
+  ],
+  "url": "https://www.levanteferries.com/routes/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    20.67342,
+    37.93434,
+    21.16009,
+    38.34801
+  ],
+  "lastChecked": "2026-12-24"
+}

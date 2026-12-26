@@ -1,0 +1,19 @@
+{
+  "businessName": "Alilaguna",
+  "routeName": "マルコ・ポーロ空港～グーリエ～リアルト～サンタ・マリア・デル・ジッリオ（オレンジ線）",
+  "portIds": [
+    "IT00097",
+    "IT00098",
+    "IT00072",
+    "IT00099"
+  ],
+  "url": "https://www.alilaguna.it/linee",
+  "freq": 2,
+  "bbox": [
+    12.31824,
+    45.43135,
+    12.34561,
+    45.5007
+  ],
+  "lastChecked": "2026-12-24"
+}

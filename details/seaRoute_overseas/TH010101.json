@@ -1,0 +1,19 @@
+{
+  "businessName": "Lomprayah（ロンプラヤ）",
+  "routeName": "チュンポン～タオ島～パンガン島～サムイ島",
+  "portIds": [
+    "TH00006",
+    "TH00007",
+    "TH00008",
+    "TH00009"
+  ],
+  "url": "https://lomprayah.com/time-table",
+  "freq": 2,
+  "bbox": [
+    99.26723,
+    9.58444,
+    99.98643,
+    10.35552
+  ],
+  "lastChecked": "2026-12-24"
+}

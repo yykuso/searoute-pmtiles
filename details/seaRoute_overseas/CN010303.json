@@ -1,0 +1,19 @@
+{
+  "businessName": "渤海輪渡",
+  "routeName": "旅順（旅順新港）～蓬莱（蓬莱港）",
+  "portIds": [
+    "CN00040",
+    "CN00041"
+  ],
+  "url": "https://www.bhferry.com/html/guanyuwomen/qiyejianjie/",
+  "freq": 2,
+  "shipName": "渤海翡珠",
+  "durationInfo": "約7時間",
+  "bbox": [
+    120.82965,
+    37.81497,
+    121.13485,
+    38.80834
+  ],
+  "lastChecked": "2026-12-24"
+}

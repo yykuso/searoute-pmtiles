@@ -1,0 +1,18 @@
+{
+  "businessName": "Randers Færgefart（ラナース市）",
+  "routeName": "ヴォーア～メレロプ",
+  "portIds": [
+    "DK00100",
+    "DK00101"
+  ],
+  "url": "https://www.randers.dk/om-os/organisering/udvikling-miljoe-og-teknik/plan-by-og-natur/randers-faergefart-og-flyveplads/",
+  "freq": 2,
+  "shipName": "Ragna",
+  "bbox": [
+    10.22349,
+    56.51978,
+    10.23074,
+    56.52068
+  ],
+  "lastChecked": "2026-12-24"
+}

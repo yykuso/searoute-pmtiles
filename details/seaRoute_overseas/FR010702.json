@@ -1,0 +1,18 @@
+{
+  "businessName": "TLV-TVM",
+  "routeName": "イエール港～ポール・クロ島",
+  "portIds": [
+    "FR00036",
+    "FR00037"
+  ],
+  "url": "https://www.tlv-tvm.com/horaires-tarifs-horaires-2/",
+  "freq": 2,
+  "freqInfo": "冬は火・木は欠航",
+  "bbox": [
+    6.15803,
+    43.00974,
+    6.38155,
+    43.08013
+  ],
+  "lastChecked": "2026-12-24"
+}

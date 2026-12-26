@@ -1,0 +1,18 @@
+{
+  "businessName": "Westerschelde Ferry",
+  "routeName": "フリッシンゲン～ブレスケンス",
+  "portIds": [
+    "NL00013",
+    "NL00014"
+  ],
+  "url": "https://westerscheldeferry.nl/dienstregeling/",
+  "freq": 2,
+  "freqInfo": "通年、年末年始は毎時1便",
+  "bbox": [
+    3.54867,
+    51.40171,
+    3.60203,
+    51.44413
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "한림해운（翰林海運）",
+  "routeName": "突山（新基）～金鰲島（余泉）",
+  "portIds": [
+    "KR00303",
+    "KR00304"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 3,
+  "freqInfo": "1日9往復",
+  "shipName": "翰林フェリー9号",
+  "durationInfo": "約25分",
+  "bbox": [
+    127.73946,
+    34.55056,
+    127.75289,
+    34.60067
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Stradbroke Flyer（Gold Cats）",
+  "routeName": "クリーブランド～ダンウィッチ（ノース・ストラドブローク島）",
+  "portIds": [
+    "AU00034",
+    "AU00036"
+  ],
+  "url": "https://www.flyer.com.au/timetable",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約25分",
+  "bbox": [
+    153.28465,
+    -27.54162,
+    153.40287,
+    -27.49095
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ハシュタ～ビャルコイ諸島～スクロルスヴィーク",
+  "portIds": [
+    "NO00413",
+    "NO00420",
+    "NO00421"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-hurtigbat/",
+  "freq": 2,
+  "bbox": [
+    16.53684,
+    68.80107,
+    16.81583,
+    69.06695
+  ],
+  "lastChecked": "2026-12-24"
+}

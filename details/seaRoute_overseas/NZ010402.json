@@ -1,0 +1,17 @@
+{
+  "businessName": "Black Cat Cruises（ブラック・キャット）",
+  "routeName": "リトルトン～クエイル島（オタマフア）",
+  "portIds": [
+    "NZ00007",
+    "NZ00043"
+  ],
+  "url": "https://www.blackcat.co.nz/islands/quail-island-adventures/",
+  "freq": 2,
+  "bbox": [
+    172.70042,
+    -43.63037,
+    172.72178,
+    -43.60547
+  ],
+  "lastChecked": "2026-12-24"
+}

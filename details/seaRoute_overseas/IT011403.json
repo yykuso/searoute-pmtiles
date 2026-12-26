@@ -1,0 +1,17 @@
+{
+  "businessName": "NLG（Navigazione Libera del Golfo）",
+  "routeName": "ソレント～カプリ",
+  "portIds": [
+    "IT00052",
+    "IT00051"
+  ],
+  "url": "https://www.nlg.it/tratte/linea-sorrento-capri-2/",
+  "freq": 2,
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.37438,
+    40.64092
+  ],
+  "lastChecked": "2026-12-24"
+}

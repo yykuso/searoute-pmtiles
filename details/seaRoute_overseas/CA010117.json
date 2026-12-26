@@ -1,0 +1,19 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "サウス・イースト・バイト～プティ・フォルト",
+  "portIds": [
+    "CA00038",
+    "CA00039"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/p-southeas/",
+  "freq": 2,
+  "shipName": "MV Marine Coaster III",
+  "durationInfo": "約25分",
+  "bbox": [
+    -54.66736,
+    47.38177,
+    -54.57717,
+    47.39934
+  ],
+  "lastChecked": "2026-12-24"
+}

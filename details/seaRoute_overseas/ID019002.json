@@ -1,0 +1,20 @@
+{
+  "businessName": "ジャカルタ州交通局",
+  "routeName": "ムアラ・アンケ～ウントゥン・ジャワ島～パリ島～パンガン島～プラムカ島",
+  "portIds": [
+    "ID00363",
+    "ID00364",
+    "ID00368",
+    "ID00369",
+    "ID00370"
+  ],
+  "url": "https://koran-jakarta.com/2026-01-13/dishub-dki-jakarta-operasional-kapal-cepat-ke-kepulauan-seribu-dihentikan-akibat-cuaca-buruk/amp",
+  "freq": 2,
+  "bbox": [
+    106.60041,
+    -6.10433,
+    106.77818,
+    -5.73635
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Fullers360（フラーズ）",
+  "routeName": "オークランド（ダウンタウン）～ワイヘキ島（マティアティア）",
+  "portIds": [
+    "NZ00009",
+    "NZ00015"
+  ],
+  "url": "https://www.fullers.co.nz/timetables-and-fares",
+  "freq": 2,
+  "durationInfo": "約40分",
+  "bbox": [
+    174.76692,
+    -36.84244,
+    174.99174,
+    -36.78068
+  ],
+  "lastChecked": "2026-12-24"
+}

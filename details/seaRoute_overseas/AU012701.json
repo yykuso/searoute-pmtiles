@@ -1,0 +1,19 @@
+{
+  "businessName": "Great Adventures",
+  "routeName": "ケアンズ～グリーン島",
+  "portIds": [
+    "AU00062",
+    "AU00064"
+  ],
+  "url": "https://green-island.com.au/ferry",
+  "freq": 3,
+  "freqInfo": "1日4便程度（8:30・10:30・14:30・16:30）",
+  "durationInfo": "約45分",
+  "bbox": [
+    145.78162,
+    -16.92267,
+    145.96923,
+    -16.75762
+  ],
+  "lastChecked": "2026-12-24"
+}

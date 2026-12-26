@@ -1,0 +1,19 @@
+{
+  "businessName": "Transmarko",
+  "routeName": "バルパライソ～フアン・フェルナンデス諸島（ロビンソン・クルーソー島）",
+  "portIds": [
+    "CL00042",
+    "CL00043"
+  ],
+  "url": "https://www.transmarko.cl/en/conectividad",
+  "freq": 2,
+  "freqInfo": "月2便",
+  "durationInfo": "約40～48時間",
+  "bbox": [
+    -78.82925,
+    -33.63606,
+    -71.61721,
+    -33.01075
+  ],
+  "lastChecked": "2026-12-24"
+}

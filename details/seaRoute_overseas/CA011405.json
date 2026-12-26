@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ホースシュー・ベイ～ラングデール（サンシャイン・コースト）",
+  "portIds": [
+    "CA00091",
+    "CA00092"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.47201,
+    49.38024,
+    -123.27024,
+    49.43695
+  ],
+  "lastChecked": "2026-12-24"
+}

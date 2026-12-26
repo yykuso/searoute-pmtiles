@@ -1,0 +1,18 @@
+{
+  "businessName": "Olympian Ferries",
+  "routeName": "ラフィナ～マルマリ",
+  "portIds": [
+    "GR00062",
+    "GR00123"
+  ],
+  "url": "https://www.olympianferries.gr/el/dromologia",
+  "freq": 2,
+  "freqInfo": "1日1～2便以上",
+  "bbox": [
+    24.01102,
+    38.02407,
+    24.31755,
+    38.05969
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "CV Interilhas（CVインテリリャス）",
+  "routeName": "プライア（サンティアゴ島）～サンフィリペ（フォゴ島、ヴァレ・ドス・カヴァレイロス）～フルナ（ブラヴァ島）",
+  "portIds": [
+    "CV00003",
+    "CV00005",
+    "CV00006"
+  ],
+  "url": "https://cvinterilhas.cv/rotas-e-horarios",
+  "freq": 1,
+  "freqInfo": "週3回（ソタヴェント線の表示）",
+  "bbox": [
+    -24.67812,
+    14.782,
+    -23.50063,
+    14.92017
+  ],
+  "lastChecked": "2026-12-24"
+}

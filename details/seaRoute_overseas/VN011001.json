@@ -1,0 +1,20 @@
+{
+  "businessName": "（複数社）ConCo Tourist、Chín Nghĩa",
+  "routeName": "クアヴィエト～コンコー島",
+  "portIds": [
+    "VN00027",
+    "VN00028"
+  ],
+  "url": "https://vnexpress.net/cam-nang-du-lich-dao-con-co-5074347.html",
+  "freq": 2,
+  "freqInfo": "月・火・木・土の8:00発、帰りは翌日",
+  "shipName": "ConCo Tourist（80席）、Chín Nghĩa（156席）",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    107.18835,
+    16.90355,
+    107.33431,
+    17.1539
+  ],
+  "lastChecked": "2026-12-24"
+}

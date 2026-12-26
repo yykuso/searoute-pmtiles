@@ -1,0 +1,20 @@
+{
+  "businessName": "신한해운（新韓海運）",
+  "routeName": "安興外港～賈誼島",
+  "portIds": [
+    "KR00177",
+    "KR00178"
+  ],
+  "url": "https://www.taean.go.kr/area/sub04_04.do",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "ヘラン5号",
+  "durationInfo": "約30分",
+  "bbox": [
+    126.07698,
+    36.67602,
+    126.12731,
+    36.6959
+  ],
+  "lastChecked": "2026-12-24"
+}

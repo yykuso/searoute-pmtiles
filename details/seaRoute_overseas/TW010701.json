@@ -1,0 +1,22 @@
+{
+  "businessName": "詠傑海運科技",
+  "routeName": "台南（將軍）～東吉～東嶼坪～七美",
+  "portIds": [
+    "TW00016",
+    "TW00017",
+    "TW00018",
+    "TW00013"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 1,
+  "freqInfo": "2週間で片道4便ずつ",
+  "shipName": "雙吉福氣",
+  "durationInfo": "將軍～東吉 約1時間20分～1時間30分",
+  "bbox": [
+    119.41903,
+    23.1821,
+    120.08783,
+    23.25612
+  ],
+  "lastChecked": "2026-12-24"
+}

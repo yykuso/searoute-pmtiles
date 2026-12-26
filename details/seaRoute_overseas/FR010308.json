@@ -1,0 +1,19 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "ニース～イル・ルッス",
+  "portIds": [
+    "FR00022",
+    "FR00019"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "info": "4～10月の季節運航（冬は休み）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    7.28581,
+    42.64013,
+    8.94591,
+    43.69385
+  ],
+  "lastChecked": "2026-12-24"
+}

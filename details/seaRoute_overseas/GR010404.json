@@ -1,0 +1,17 @@
+{
+  "businessName": "Blue Star Ferries（Attica）",
+  "routeName": "ロドス～カステロリゾ",
+  "portIds": [
+    "GR00006",
+    "GR00010"
+  ],
+  "url": "https://www.hellenicseaways.gr/en-gb/informations/2026/190126-040226-previous-itineraries-modifications-due-to-adverse-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    28.23133,
+    36.15044,
+    29.60503,
+    36.45286
+  ],
+  "lastChecked": "2026-12-24"
+}

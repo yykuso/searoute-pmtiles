@@ -1,0 +1,19 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "ラーウィック～アウト・スケリーズ",
+  "portIds": [
+    "GB00104",
+    "GB00103"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "info": "事前予約がある時だけ運航",
+  "freq": 2,
+  "durationInfo": "約150分",
+  "bbox": [
+    -1.15162,
+    60.15565,
+    -0.73355,
+    60.4354
+  ],
+  "lastChecked": "2026-12-24"
+}

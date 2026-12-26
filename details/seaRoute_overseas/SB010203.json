@@ -1,0 +1,19 @@
+{
+  "businessName": "Pelican Shipping",
+  "routeName": "ギゾ～タロ（チョイスル島）",
+  "portIds": [
+    "SB00003",
+    "SB00004"
+  ],
+  "url": "https://www.sima.gov.sb/wp-content/uploads/43.-2026-Domestic-Vessel-Schedule-as-of-21-Dec-to-27-Dec-2026.pdf",
+  "freq": 1,
+  "freqInfo": "週1回（土曜）",
+  "shipName": "Pelican 1",
+  "bbox": [
+    156.39916,
+    -8.10333,
+    156.8543,
+    -6.71019
+  ],
+  "lastChecked": "2026-12-24"
+}

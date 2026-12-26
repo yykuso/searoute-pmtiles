@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ボトンハムン～ブレンスホルメン",
+  "portIds": [
+    "NO00391",
+    "NO00392"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    17.90873,
+    69.50694,
+    18.03472,
+    69.61002
+  ],
+  "lastChecked": "2026-12-24"
+}

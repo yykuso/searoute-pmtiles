@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ビアク島～マノクワリ",
+  "portIds": [
+    "ID00083",
+    "ID00084"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約16時間",
+  "bbox": [
+    134.0406,
+    -1.20635,
+    136.14854,
+    -0.88234
+  ],
+  "lastChecked": "2026-12-24"
+}

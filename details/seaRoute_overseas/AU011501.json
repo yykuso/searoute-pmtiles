@@ -1,0 +1,21 @@
+{
+  "businessName": "SeaLink（南モートン湾、Translink）",
+  "routeName": "レッドランド・ベイ～カラガラ島～マクレイ島～ラム島～ラッセル島",
+  "portIds": [
+    "AU00037",
+    "AU00038",
+    "AU00039",
+    "AU00040",
+    "AU00041"
+  ],
+  "url": "https://jp.translink.com.au/plan-your-journey/timetables/ferry/t/southern-moreton-bay-island",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    153.31203,
+    -27.64551,
+    153.39275,
+    -27.6166
+  ],
+  "lastChecked": "2026-12-24"
+}

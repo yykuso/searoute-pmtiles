@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "アンパナ（スラウェシ島）～ゴロンタロ",
+  "portIds": [
+    "ID00059",
+    "ID00060"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    121.65943,
+    -0.91278,
+    123.07091,
+    0.49715
+  ],
+  "lastChecked": "2026-12-24"
+}

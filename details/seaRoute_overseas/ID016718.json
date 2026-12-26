@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～レンバル（ロンボク島）",
+  "portIds": [
+    "ID00147",
+    "ID00027"
+  ],
+  "url": "https://terupdate.net/jadwal-kapal/dlu/kirana-7.html",
+  "freq": 2,
+  "shipName": "KM Kirana 7・Dharma Kartika 5",
+  "bbox": [
+    112.65909,
+    -8.74003,
+    116.07438,
+    -6.8086
+  ],
+  "lastChecked": "2026-12-24"
+}

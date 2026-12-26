@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ローテ～アンダ",
+  "portIds": [
+    "NO00298",
+    "NO00299"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    6.07949,
+    61.84651,
+    6.08363,
+    61.86404
+  ],
+  "lastChecked": "2026-12-24"
+}

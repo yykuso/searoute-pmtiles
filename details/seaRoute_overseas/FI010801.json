@@ -1,0 +1,17 @@
+{
+  "businessName": "HSL（ヘルシンキ地域交通）",
+  "routeName": "ヘルシンキ（カウッパトリ）～スオメンリンナ",
+  "portIds": [
+    "FI00114",
+    "FI00115"
+  ],
+  "url": "https://www.hel.fi/en/culture-and-leisure/outdoor-activities-parks-and-nature-destinations/islands/vesiliikenne",
+  "freq": 2,
+  "bbox": [
+    24.95584,
+    60.14927,
+    24.98394,
+    60.16726
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Acquavias（サンパウロ州 Travessias Litorâneas）",
+  "routeName": "カナネイア～大陸側（Continente）",
+  "portIds": [
+    "BR00017",
+    "BR00018"
+  ],
+  "url": "https://acquavias.com.br/cananeia-continente/",
+  "freq": 2,
+  "bbox": [
+    -47.95121,
+    -24.99374,
+    -47.94687,
+    -24.98662
+  ],
+  "lastChecked": "2026-12-24"
+}

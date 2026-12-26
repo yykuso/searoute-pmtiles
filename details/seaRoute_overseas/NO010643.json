@@ -1,0 +1,19 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "フロー～アスクローヴァ～スタヴァング～スヴァノイ",
+  "portIds": [
+    "NO00318",
+    "NO00338",
+    "NO00339",
+    "NO00340"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    4.96743,
+    61.49749,
+    5.18041,
+    61.60273
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Seldovia Bay Ferry（セルドビア先住民村）",
+  "routeName": "ホーマー～セルドビア",
+  "portIds": [
+    "US00021",
+    "US00022"
+  ],
+  "url": "https://seldoviabayferry.com/",
+  "info": "季節運航（冬は休み）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約45分",
+  "bbox": [
+    -151.73144,
+    59.44045,
+    -151.39824,
+    59.60406
+  ],
+  "lastChecked": "2026-12-24"
+}

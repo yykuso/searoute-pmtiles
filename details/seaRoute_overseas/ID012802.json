@@ -1,0 +1,22 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 68）",
+  "routeName": "テルク・バユル（パダン）～ラブハン・バジャウ～シカバルアン～ムアラ・サイビ～シベルト（マイレペット）～トゥアペジャット",
+  "portIds": [
+    "ID00210",
+    "ID00407",
+    "ID00394",
+    "ID00408",
+    "ID00362",
+    "ID00133"
+  ],
+  "url": "https://www.sumbardaily.com/berita/3017612917/km-sabuk-nusantara-68-layani-rute-mentawai-cek-jadwal-tiap-pelabuhan",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 68",
+  "bbox": [
+    98.84709,
+    -2.03076,
+    100.36788,
+    0.09156
+  ],
+  "lastChecked": "2026-12-24"
+}

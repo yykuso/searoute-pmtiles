@@ -1,0 +1,20 @@
+{
+  "businessName": "（地元の組合）",
+  "routeName": "ムンバイ（バウチャ・ダッカ）～レワス",
+  "portIds": [
+    "IN00043",
+    "IN00044"
+  ],
+  "url": "https://curlytales.com/mumbai-to-revas-ferry-service-is-back-rides-resume-from-october-at-just/",
+  "info": "雨季の4か月は休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "雨季は休み",
+  "bbox": [
+    72.8492,
+    18.82168,
+    72.94672,
+    18.95587
+  ],
+  "lastChecked": "2026-12-24"
+}

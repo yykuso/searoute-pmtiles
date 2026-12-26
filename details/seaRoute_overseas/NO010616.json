@@ -1,0 +1,19 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "スタヴァンゲル～ユーダベルグ～サンド～サウダ",
+  "portIds": [
+    "NO00215",
+    "NO00211",
+    "NO00217",
+    "NO00218"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.97298,
+    6.35105,
+    59.64699
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "高雄市輪船",
+  "routeName": "鼓山～旗津",
+  "portIds": [
+    "TW00031",
+    "TW00032"
+  ],
+  "url": "https://kcs.kcg.gov.tw/Content_List.aspx?n=2EDF685BBC9D2857",
+  "freq": 3,
+  "freqInfo": "5～15分おき、深夜は約30分おき（5時～翌2時）",
+  "bbox": [
+    120.26976,
+    22.61392,
+    120.27689,
+    22.61974
+  ],
+  "lastChecked": "2026-12-24"
+}

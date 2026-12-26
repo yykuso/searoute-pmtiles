@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "スタヴァンゲル～イェルメラン～ネッツトランド（高速船520）",
+  "portIds": [
+    "NO00215",
+    "NO00220",
+    "NO00221"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.97298,
+    6.16443,
+    59.34492
+  ],
+  "lastChecked": "2026-12-24"
+}

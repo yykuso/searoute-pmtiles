@@ -1,0 +1,18 @@
+{
+  "businessName": "Island Express Ferry Service",
+  "routeName": "ハーカーズ島～ケープルックアウト灯台・シャクルフォード・バンクス",
+  "portIds": [
+    "US00125",
+    "US00126"
+  ],
+  "url": "https://www.nps.gov/calo/planyourvisit/conditions.htm",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -76.52663,
+    34.62489,
+    -76.51628,
+    34.68528
+  ],
+  "lastChecked": "2026-12-24"
+}

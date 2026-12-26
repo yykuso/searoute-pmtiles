@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "馬公～桶盤～虎井",
+  "portIds": [
+    "TW00009",
+    "TW00038",
+    "TW00039"
+  ],
+  "url": "https://www.penghu-nsa.gov.tw/ChiHoOneLer/transport/Traffic/IslandHoppingTraffic/IHT02.htm",
+  "freq": 2,
+  "shipName": "桶盤之星ほか",
+  "bbox": [
+    119.5141,
+    23.48807,
+    119.56446,
+    23.5685
+  ],
+  "lastChecked": "2026-12-24"
+}

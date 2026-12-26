@@ -1,0 +1,19 @@
+{
+  "businessName": "Blue Marine（El Condor）",
+  "routeName": "マハンボ～サント・マリー島",
+  "portIds": [
+    "MG00005",
+    "MG00006"
+  ],
+  "url": "https://bluemarine-madagascar.com/%f0%9f%9a%a4%e2%9c%a8-fetes-de-fin-dannee-plus-de-traversees-mahambo-sainte-marie-%e2%9c%a8%f0%9f%8c%b4/",
+  "freq": 2,
+  "freqInfo": "月・水・土（年末年始は増便）",
+  "shipName": "El Condor",
+  "bbox": [
+    49.46655,
+    -17.47794,
+    49.85149,
+    -16.99977
+  ],
+  "lastChecked": "2026-12-24"
+}

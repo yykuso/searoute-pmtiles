@@ -1,0 +1,17 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "スケネース～セーテル（ブローヴィーケン湾）",
+  "portIds": [
+    "SE00053",
+    "SE00054"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/skenasleden/",
+  "freq": 2,
+  "bbox": [
+    16.59426,
+    58.6287,
+    16.59622,
+    58.63783
+  ],
+  "lastChecked": "2026-12-24"
+}

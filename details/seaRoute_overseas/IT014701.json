@@ -1,0 +1,19 @@
+{
+  "businessName": "Servizio Marittimo del Tigullio",
+  "routeName": "ラパッロ～サンタ・マルゲリータ・リーグレ～ポルトフィーノ～サン・フルットゥオーゾ",
+  "portIds": [
+    "IT00117",
+    "IT00118",
+    "IT00119",
+    "IT00120"
+  ],
+  "url": "https://traghettiportofino.it/it/linee-gite/linea-1",
+  "freq": 2,
+  "bbox": [
+    9.17289,
+    44.29544,
+    9.23616,
+    44.3481
+  ],
+  "lastChecked": "2026-12-24"
+}

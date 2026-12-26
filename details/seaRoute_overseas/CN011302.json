@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "珠海（香洲港）～東澳島",
+  "portIds": [
+    "CN00065",
+    "CN00046"
+  ],
+  "url": "https://pub-zhtb.hizh.cn/a/202609/30/AP6abd1062e4b0814cee344b6d.html",
+  "freq": 2,
+  "durationInfo": "約40～50分",
+  "bbox": [
+    113.57843,
+    22.02333,
+    113.72109,
+    22.29183
+  ],
+  "lastChecked": "2026-12-24"
+}

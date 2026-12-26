@@ -1,0 +1,19 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "スタンダール～トランダール～セーボ～ヴァルデロイヤ",
+  "portIds": [
+    "NO00120",
+    "NO00121",
+    "NO00118",
+    "NO00122"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.04593,
+    62.21107,
+    6.50838,
+    62.49578
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Edipsos Ferries",
+  "routeName": "アルキツァ～エディプソス",
+  "portIds": [
+    "GR00117",
+    "GR00118"
+  ],
+  "url": "https://www.ferriesedipsos.gr/timetable-gr.php",
+  "freq": 2,
+  "bbox": [
+    23.0188,
+    38.75171,
+    23.04089,
+    38.85797
+  ],
+  "lastChecked": "2026-12-24"
+}

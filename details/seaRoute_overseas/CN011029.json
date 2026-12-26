@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "沈家門～登歩島",
+  "portIds": [
+    "CN00096",
+    "CN00095"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "各方向1日5～7便（春節）",
+  "bbox": [
+    122.27196,
+    29.88352,
+    122.30565,
+    29.9434
+  ],
+  "lastChecked": "2026-12-24"
+}

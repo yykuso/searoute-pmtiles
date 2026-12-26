@@ -1,0 +1,17 @@
+{
+  "businessName": "Sayville Ferry Service",
+  "routeName": "セイビル～チェリーグローブ（ファイアー島）",
+  "portIds": [
+    "US00182",
+    "US00184"
+  ],
+  "url": "https://www.sayvilleferry.com/",
+  "freq": 2,
+  "bbox": [
+    -73.09015,
+    40.66074,
+    -73.06927,
+    40.72742
+  ],
+  "lastChecked": "2026-12-24"
+}

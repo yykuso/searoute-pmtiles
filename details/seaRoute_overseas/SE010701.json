@@ -1,0 +1,20 @@
+{
+  "businessName": "Västtrafik（運航会社は要確認）",
+  "routeName": "ロンネング～オーストル島～ディレーン島",
+  "portIds": [
+    "SE00135",
+    "SE00136",
+    "SE00137"
+  ],
+  "url": "https://www.vastsverige.com/en/orust/things-to-do/boating/ferry-lines/",
+  "freq": 2,
+  "freqInfo": "毎日運航",
+  "durationInfo": "約20分",
+  "bbox": [
+    11.57538,
+    57.92414,
+    11.60204,
+    57.93553
+  ],
+  "lastChecked": "2026-12-24"
+}

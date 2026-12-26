@@ -1,0 +1,18 @@
+{
+  "businessName": "Wagenborg（ワーヘンボルフ）",
+  "routeName": "ホルウェルト～アーメラント島（ネス）",
+  "portIds": [
+    "NL00009",
+    "NL00010"
+  ],
+  "url": "https://www.wpd.nl/ameland/afvaartenoverzicht",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    5.76522,
+    53.39225,
+    5.87908,
+    53.43341
+  ],
+  "lastChecked": "2026-12-24"
+}

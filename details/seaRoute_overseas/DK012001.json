@@ -1,0 +1,20 @@
+{
+  "businessName": "Venø Færgefart（ストルーアー市）",
+  "routeName": "クレッペン～ヴェーネー島",
+  "portIds": [
+    "DK00055",
+    "DK00056"
+  ],
+  "url": "https://venoefaergefart.dk/",
+  "freq": 2,
+  "freqInfo": "5時30分～24時に20～30分ごと",
+  "shipName": "M/F Venøfærgen",
+  "durationInfo": "約2分",
+  "bbox": [
+    8.6138,
+    56.51594,
+    8.61768,
+    56.51726
+  ],
+  "lastChecked": "2026-12-24"
+}

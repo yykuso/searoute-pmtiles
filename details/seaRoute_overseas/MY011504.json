@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社。Jesselton Point ターミナル）",
+  "routeName": "コタキナバル（サウス・ジェティ）～ガヤ島（パダン・ポイント）",
+  "portIds": [
+    "MY00037",
+    "MY00041"
+  ],
+  "url": "https://jesseltonpoint.com.my/schedule",
+  "freq": 2,
+  "freqInfo": "毎日、出発8:00～15:00ごろ、戻りの最終16:00",
+  "durationInfo": "約30分",
+  "bbox": [
+    116.04802,
+    5.99091,
+    116.07834,
+    6.01938
+  ],
+  "lastChecked": "2026-12-24"
+}

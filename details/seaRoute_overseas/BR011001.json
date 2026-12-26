@@ -1,0 +1,19 @@
+{
+  "businessName": "Abaline（北部沿岸の船頭組合）",
+  "routeName": "ポンタル・ド・スル～イーリャ・ド・メル（エンカンターダス／ブラジリア）",
+  "portIds": [
+    "BR00044",
+    "BR00045"
+  ],
+  "url": "https://www.parana.pr.gov.br/aen/Noticia/Shows-do-Verao-Maior-na-Ilha-do-Mel-terao-embarques-de-ida-e-volta-em-horario-estendido",
+  "freq": 2,
+  "freqInfo": "毎日（通常は18時まで）",
+  "durationInfo": "約30分",
+  "bbox": [
+    -48.35788,
+    -25.57009,
+    -48.31647,
+    -25.56341
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "ホフレス～ガイスネス～ルンド",
+  "portIds": [
+    "NO00051",
+    "NO00052",
+    "NO00053"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    11.61264,
+    64.76833,
+    11.62634,
+    64.82745
+  ],
+  "lastChecked": "2026-12-24"
+}

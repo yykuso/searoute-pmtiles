@@ -1,0 +1,19 @@
+{
+  "businessName": "Phú Quốc Express（フーコック・エクスプレス）",
+  "routeName": "ファンティエット～フークイ島",
+  "portIds": [
+    "VN00013",
+    "VN00014"
+  ],
+  "url": "https://phuquocexpress.com/lich-tau-tuyen-phan-thiet-phu-quy",
+  "freq": 2,
+  "shipName": "Trưng Trắc",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    108.10217,
+    10.49808,
+    108.95131,
+    10.91868
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "イェクタヴィーク～ノールフグロ～ホドナネス",
+  "portIds": [
+    "NO00275",
+    "NO00276",
+    "NO00277"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.52145,
+    59.86687,
+    5.56613,
+    59.88959
+  ],
+  "lastChecked": "2026-12-24"
+}

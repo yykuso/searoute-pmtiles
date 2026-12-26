@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "リーソン島～アンビン島（リーソンの小島）",
+  "portIds": [
+    "VN00016",
+    "VN00029"
+  ],
+  "url": "https://baoxaydung.vn/song-lon-phuong-tien-van-tai-tuyen-sa-ky-ly-son-tam-dung-hoat-dong-192261110125418775.htm",
+  "freq": 2,
+  "freqInfo": "天候のよい日に小型高速艇",
+  "bbox": [
+    109.07956,
+    15.37931,
+    109.09108,
+    15.4255
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Baja Ferries",
+  "routeName": "ラパス（ピチリンゲ）～マサトラン",
+  "portIds": [
+    "MX00002",
+    "MX00004"
+  ],
+  "url": "https://www.luznoticias.mx/2026-06-25/mexico/que-dia-sale-baja-ferries-desde-mazatlan-a-la-paz-bcs/294459",
+  "freq": 1,
+  "freqInfo": "週3便",
+  "durationInfo": "約14～16時間",
+  "bbox": [
+    -110.34658,
+    23.12009,
+    -106.41694,
+    24.4016
+  ],
+  "lastChecked": "2026-12-24"
+}

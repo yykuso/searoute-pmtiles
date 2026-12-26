@@ -1,0 +1,19 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "ピリーズ島～ロング島",
+  "portIds": [
+    "CA00013",
+    "CA00014"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/f-lbisa/",
+  "freq": 2,
+  "shipName": "MV Hazel McIsaac",
+  "durationInfo": "約5分",
+  "bbox": [
+    -55.7391,
+    49.56159,
+    -55.73605,
+    49.5674
+  ],
+  "lastChecked": "2026-12-24"
+}

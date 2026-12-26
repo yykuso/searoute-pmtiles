@@ -1,0 +1,20 @@
+{
+  "businessName": "Port Phillip Ferries",
+  "routeName": "ジーロング～ポートアーリントン～ドックランズ",
+  "portIds": [
+    "AU00072",
+    "AU00070",
+    "AU00071"
+  ],
+  "url": "https://www.portphillipferries.com.au/all-timetables/",
+  "freq": 2,
+  "freqInfo": "土日",
+  "durationInfo": "約2時間10分",
+  "bbox": [
+    144.36238,
+    -38.14308,
+    144.9448,
+    -37.81713
+  ],
+  "lastChecked": "2026-12-24"
+}

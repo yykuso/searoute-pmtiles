@@ -1,0 +1,17 @@
+{
+  "businessName": "Västtrafik（Kosterbåtarna）",
+  "routeName": "ストレムスタード～コステル諸島（ノルドコステル・シドコステル）",
+  "portIds": [
+    "SE00015",
+    "SE00134"
+  ],
+  "url": "https://www.vasttrafik.se/en/info/The-Kosterbats/",
+  "freq": 2,
+  "bbox": [
+    11.01192,
+    58.89325,
+    11.16909,
+    58.93963
+  ],
+  "lastChecked": "2026-12-24"
+}

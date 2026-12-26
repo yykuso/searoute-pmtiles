@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "スタヴァンゲル～タウ～ユーダベルグ（高速船506）",
+  "portIds": [
+    "NO00215",
+    "NO00216",
+    "NO00211"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.97298,
+    5.90894,
+    59.17024
+  ],
+  "lastChecked": "2026-12-24"
+}

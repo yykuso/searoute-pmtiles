@@ -1,0 +1,18 @@
+{
+  "businessName": "台山港航経営開発",
+  "routeName": "上川島～下川島",
+  "portIds": [
+    "CN00141",
+    "CN00142"
+  ],
+  "url": "http://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423601.html",
+  "freq": 2,
+  "freqInfo": "1日1往復（下川発9:00、上川発14:00）",
+  "bbox": [
+    112.64787,
+    21.68111,
+    112.76712,
+    21.73521
+  ],
+  "lastChecked": "2026-12-24"
+}

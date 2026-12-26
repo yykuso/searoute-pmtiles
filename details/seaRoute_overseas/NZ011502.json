@@ -1,0 +1,17 @@
+{
+  "businessName": "Cougar Line（クーガー・ライン）",
+  "routeName": "ピクトン～アナキワ（グローブ・アーム）",
+  "portIds": [
+    "NZ00002",
+    "NZ00048"
+  ],
+  "url": "https://www.cougarline.co.nz/return-transfers/water-transfers/grove-arm-transfers/",
+  "freq": 2,
+  "bbox": [
+    173.92023,
+    -41.28903,
+    174.013,
+    -41.25584
+  ],
+  "lastChecked": "2026-12-24"
+}

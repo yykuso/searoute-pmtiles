@@ -1,0 +1,22 @@
+{
+  "businessName": "Golden Star Ferries",
+  "routeName": "ラフィナ～アンドロス～ティノス～ミコノス",
+  "portIds": [
+    "GR00062",
+    "GR00061",
+    "GR00025",
+    "GR00026"
+  ],
+  "url": "https://www.gtp.gr/ferries/rafinaport/tourlosport",
+  "freq": 2,
+  "freqInfo": "毎日（ラフィナ7:50発）",
+  "shipName": "Andros Queen／Andros King",
+  "durationInfo": "ラフィナ～アンドロス 約2時間10分、～ティノス 約3時間55分、～ミコノス 約4時間30分",
+  "bbox": [
+    24.01102,
+    37.46145,
+    25.32474,
+    38.02388
+  ],
+  "lastChecked": "2026-12-24"
+}

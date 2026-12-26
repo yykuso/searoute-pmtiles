@@ -1,0 +1,25 @@
+{
+  "businessName": "신한해운（新韓海運）",
+  "routeName": "鰲川～月島～陸島～虚陸島～抽島～昭島～永木～元山島（仙村）",
+  "portIds": [
+    "KR00170",
+    "KR00171",
+    "KR00172",
+    "KR00173",
+    "KR00174",
+    "KR00175",
+    "KR00176",
+    "KR00166"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 2,
+  "freqInfo": "1日2便で島を回る",
+  "shipName": "ヘラン3号",
+  "bbox": [
+    126.42795,
+    36.38349,
+    126.52156,
+    36.44038
+  ],
+  "lastChecked": "2026-12-24"
+}

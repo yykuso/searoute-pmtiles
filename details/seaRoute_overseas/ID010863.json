@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "クアラ・トゥンカル（スマトラ島）～トゥラガ・プングル（バタム島）",
+  "portIds": [
+    "ID00119",
+    "ID00036"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    103.48304,
+    -0.80319,
+    104.43834,
+    1.03609
+  ],
+  "lastChecked": "2026-12-24"
+}

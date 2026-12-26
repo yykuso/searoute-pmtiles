@@ -1,0 +1,17 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "アンカルッデン～ランドソート",
+  "portIds": [
+    "SE00111",
+    "SE00112"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    17.83512,
+    58.74457,
+    17.86454,
+    58.80123
+  ],
+  "lastChecked": "2026-12-24"
+}

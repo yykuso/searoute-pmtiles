@@ -1,0 +1,18 @@
+{
+  "businessName": "Aleson Shipping Lines",
+  "routeName": "サンボアンガ～イサベラ（バシラン島）",
+  "portIds": [
+    "PH00001",
+    "PH00146"
+  ],
+  "url": "https://newsline.ph/aleson-resumes-domestic-sailings-but-sabah-repatriation-run-still-hangs-on-maritime-clearance/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    121.97079,
+    6.70845,
+    122.0779,
+    6.90061
+  ],
+  "lastChecked": "2026-12-24"
+}

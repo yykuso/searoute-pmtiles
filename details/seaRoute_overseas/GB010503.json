@@ -1,0 +1,19 @@
+{
+  "businessName": "Orkney Ferries（オークニー・フェリーズ）",
+  "routeName": "カークウォール～エデイ島～サンデイ島～ストロンゼー島",
+  "portIds": [
+    "GB00076",
+    "GB00082",
+    "GB00083",
+    "GB00084"
+  ],
+  "url": "https://www.orkneyferries.co.uk/timetables",
+  "freq": 2,
+  "bbox": [
+    -2.96293,
+    58.98656,
+    -2.5989,
+    59.19261
+  ],
+  "lastChecked": "2026-12-24"
+}

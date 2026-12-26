@@ -1,0 +1,17 @@
+{
+  "businessName": "Liberty Lines",
+  "routeName": "メッシーナ～レッジョ・カラブリア",
+  "portIds": [
+    "IT00028",
+    "IT00032"
+  ],
+  "url": "https://www.libertylines.it/orari-tariffe/",
+  "freq": 2,
+  "bbox": [
+    15.56128,
+    38.12165,
+    15.6504,
+    38.19978
+  ],
+  "lastChecked": "2026-12-24"
+}

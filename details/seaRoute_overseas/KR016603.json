@@ -1,0 +1,20 @@
+{
+  "businessName": "완도농협（莞島農協）",
+  "routeName": "長興（老力）～金塘島（可鶴）",
+  "portIds": [
+    "KR00288",
+    "KR00289"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=353",
+  "freq": 3,
+  "freqInfo": "1日6往復",
+  "shipName": "莞農フェリー2号",
+  "durationInfo": "約20～30分",
+  "bbox": [
+    126.96562,
+    34.45402,
+    127.02268,
+    34.46773
+  ],
+  "lastChecked": "2026-12-24"
+}

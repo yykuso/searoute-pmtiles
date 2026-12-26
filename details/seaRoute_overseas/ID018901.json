@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ワアイ（アンボン島）～ウメプティ（サパルア島）",
+  "portIds": [
+    "ID00346",
+    "ID00347"
+  ],
+  "url": "https://koreri.com/2026/12/22/asdp-ambon-rilis-jadwal-kapal-penyeberangan-22-desember-2026/",
+  "freq": 2,
+  "bbox": [
+    128.32732,
+    -3.55732,
+    128.57932,
+    -3.49093
+  ],
+  "lastChecked": "2026-12-24"
+}

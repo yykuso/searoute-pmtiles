@@ -1,0 +1,17 @@
+{
+  "businessName": "（運航会社は未確認）",
+  "routeName": "厦門～浯嶼",
+  "portIds": [
+    "CN00124",
+    "CN00126"
+  ],
+  "url": "http://fjnews.fjsen.com/2026-10/21/content_32270926.htm",
+  "freq": 2,
+  "bbox": [
+    118.06603,
+    24.33637,
+    118.14111,
+    24.46046
+  ],
+  "lastChecked": "2026-12-24"
+}

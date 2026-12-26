@@ -1,0 +1,17 @@
+{
+  "businessName": "MBTA（ボストン交通局）",
+  "routeName": "ヒンガム～ボストン（ロウズ・ワーフ）",
+  "portIds": [
+    "US00222",
+    "US00223"
+  ],
+  "url": "https://www.mbta.com/schedules/Boat-F1",
+  "freq": 2,
+  "bbox": [
+    -71.04968,
+    42.25417,
+    -70.91862,
+    42.35628
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "トロムソ～フィンスネス～ハシュタ",
+  "portIds": [
+    "NO00411",
+    "NO00412",
+    "NO00413"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-hurtigbat/",
+  "freq": 2,
+  "bbox": [
+    16.54668,
+    68.79839,
+    18.95931,
+    69.6462
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ウイグ（スカイ島）～ターバート（ハリス島）",
+  "portIds": [
+    "GB00052",
+    "GB00054"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/uig-tarbert-harris/",
+  "freq": 2,
+  "bbox": [
+    -6.79931,
+    57.58099,
+    -6.37122,
+    57.89701
+  ],
+  "lastChecked": "2026-12-24"
+}

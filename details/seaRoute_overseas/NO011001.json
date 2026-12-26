@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ブレクスタ～ヴァルセット",
+  "portIds": [
+    "NO00027",
+    "NO00042"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    9.6678,
+    63.6389,
+    9.68875,
+    63.68707
+  ],
+  "lastChecked": "2026-12-24"
+}

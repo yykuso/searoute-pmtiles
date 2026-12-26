@@ -1,0 +1,19 @@
+{
+  "businessName": "Agersø Omø Færgerne（スラーエルセ市）",
+  "routeName": "スティグスネス～アガースー島",
+  "portIds": [
+    "DK00015",
+    "DK00016"
+  ],
+  "url": "https://www.slagelse.dk/da/service-og-selvbetjening/trafik-veje-og-parkering/havne-og-faerger/faerger-til-agersoe-og-omoe/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約15分",
+  "bbox": [
+    11.19797,
+    55.21177,
+    11.2446,
+    55.21247
+  ],
+  "lastChecked": "2026-12-24"
+}

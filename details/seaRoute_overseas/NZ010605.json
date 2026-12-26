@@ -1,0 +1,19 @@
+{
+  "businessName": "Explore Group（エクスプロア）",
+  "routeName": "オークランド～ロトロア島",
+  "portIds": [
+    "NZ00025",
+    "NZ00027"
+  ],
+  "url": "https://www.exploregroup.co.nz/auckland/rotoroa-island/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    174.75966,
+    -36.85313,
+    175.19407,
+    -36.81784
+  ],
+  "lastChecked": "2026-12-24"
+}

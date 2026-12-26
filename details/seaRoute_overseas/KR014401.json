@@ -1,0 +1,22 @@
+{
+  "businessName": "고려고속훼리（高麗高速フェリー）",
+  "routeName": "仁川～小青島～大青島～白翎島",
+  "portIds": [
+    "KR00130",
+    "KR00131",
+    "KR00132",
+    "KR00133"
+  ],
+  "url": "https://www.kefship.com/schedule/content2.php",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "コリアプライド・コリアプリンセス・コリアプリンス",
+  "durationInfo": "約4時間",
+  "bbox": [
+    124.71261,
+    37.35186,
+    126.59954,
+    37.95511
+  ],
+  "lastChecked": "2026-12-24"
+}

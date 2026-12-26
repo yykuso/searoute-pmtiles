@@ -1,0 +1,18 @@
+{
+  "businessName": "UBA（アルカション船頭組合）",
+  "routeName": "ル・カノン～アルカション",
+  "portIds": [
+    "FR00091",
+    "FR00088"
+  ],
+  "url": "https://bateliers-arcachon.com/navettes/le-canon-arcachon-2/",
+  "freq": 2,
+  "durationInfo": "約40分",
+  "bbox": [
+    -1.22807,
+    44.66493,
+    -1.16879,
+    44.6977
+  ],
+  "lastChecked": "2026-12-24"
+}

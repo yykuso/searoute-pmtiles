@@ -1,0 +1,18 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "ビーゴ～カンガス",
+  "portIds": [
+    "ES00050",
+    "ES00051"
+  ],
+  "url": "https://www.mardeons.es/barco-vigo-cangas/",
+  "freq": 2,
+  "freqInfo": "多数",
+  "bbox": [
+    -8.78285,
+    42.24184,
+    -8.72406,
+    42.26131
+  ],
+  "lastChecked": "2026-12-24"
+}

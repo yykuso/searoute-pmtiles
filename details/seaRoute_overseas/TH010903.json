@@ -1,0 +1,20 @@
+{
+  "businessName": "Andaman Wave Master",
+  "routeName": "プーケット～ピピ島～ランタ島",
+  "portIds": [
+    "TH00026",
+    "TH00027",
+    "TH00029"
+  ],
+  "url": "https://www.andamanwavemaster.com/ferry/",
+  "freq": 2,
+  "shipName": "Nautica Express",
+  "durationInfo": "約4時間",
+  "bbox": [
+    98.41478,
+    7.64875,
+    99.04116,
+    7.87287
+  ],
+  "lastChecked": "2026-12-24"
+}

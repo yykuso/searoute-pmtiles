@@ -1,0 +1,20 @@
+{
+  "businessName": "Østre Færge",
+  "routeName": "ハマー・バッケ～オーロー島",
+  "portIds": [
+    "DK00049",
+    "DK00050"
+  ],
+  "url": "https://ofas.dk/en/sejlplan",
+  "freq": 2,
+  "freqInfo": "昼20分ごと・夜30分ごと（毎日）",
+  "shipName": "Karen Orø ほか",
+  "durationInfo": "約6分",
+  "bbox": [
+    11.83613,
+    55.75584,
+    11.84619,
+    55.75704
+  ],
+  "lastChecked": "2026-12-24"
+}

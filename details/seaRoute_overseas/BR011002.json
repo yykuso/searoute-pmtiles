@@ -1,0 +1,18 @@
+{
+  "businessName": "Abaline（北部沿岸の船頭組合）",
+  "routeName": "パラナグア～イーリャ・ド・メル",
+  "portIds": [
+    "BR00046",
+    "BR00047"
+  ],
+  "url": "https://www.parana.pr.gov.br/aen/Noticia/Shows-do-Verao-Maior-na-Ilha-do-Mel-terao-embarques-de-ida-e-volta-em-horario-estendido",
+  "freq": 2,
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    -48.5048,
+    -25.55068,
+    -48.30546,
+    -25.51438
+  ],
+  "lastChecked": "2026-12-24"
+}

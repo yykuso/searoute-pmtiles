@@ -1,0 +1,20 @@
+{
+  "businessName": "Semaya One",
+  "routeName": "レンボンガン島～ヌサ・ペニダ～ギリ諸島～バンサル",
+  "portIds": [
+    "ID00023",
+    "ID00022",
+    "ID00017",
+    "ID00020"
+  ],
+  "url": "https://semayaone.com/schedule/",
+  "freq": 2,
+  "freqInfo": "1日1～2便",
+  "bbox": [
+    115.43699,
+    -8.67963,
+    116.09868,
+    -8.35424
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Trasmed",
+  "routeName": "パルマ（マヨルカ島）～マオー（メノルカ島）",
+  "portIds": [
+    "ES00014",
+    "ES00021"
+  ],
+  "url": "https://www.trasmed.com/rutas/ferry-mallorca-palma-menorca-mahon",
+  "freq": 2,
+  "shipName": "Ciudad de Granada",
+  "bbox": [
+    2.63397,
+    39.217,
+    4.31662,
+    39.8941
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Alilauro",
+  "routeName": "ナポリ～フォリーオ（イスキア）",
+  "portIds": [
+    "IT00021",
+    "IT00066"
+  ],
+  "url": "https://www.alilauro.it/en/tratte/napoli-beverello-forio-forio-napoli-beverello/",
+  "freq": 2,
+  "bbox": [
+    13.85641,
+    40.73893,
+    14.27793,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

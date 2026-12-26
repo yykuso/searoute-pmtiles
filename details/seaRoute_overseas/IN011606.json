@@ -1,0 +1,18 @@
+{
+  "businessName": "River Navigation Department（ゴア州）",
+  "routeName": "サンペドロ～ディワール島",
+  "portIds": [
+    "IN00070",
+    "IN00071"
+  ],
+  "url": "https://rnd.goa.gov.in/ferry-routes/",
+  "freq": 2,
+  "freqInfo": "6:30～翌0:45",
+  "bbox": [
+    73.87769,
+    15.50068,
+    73.8786,
+    15.50497
+  ],
+  "lastChecked": "2026-12-24"
+}

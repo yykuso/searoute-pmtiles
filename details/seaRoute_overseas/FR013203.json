@@ -1,0 +1,21 @@
+{
+  "businessName": "Vedettes de l'Odet",
+  "routeName": "ロクテュディ～イル・テュディ",
+  "portIds": [
+    "FR00106",
+    "FR00107"
+  ],
+  "url": "https://www.vedettes-odet.com/croisieres/ptit-bac-ile-tudy-loctudy/",
+  "info": "4～9月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4～9月",
+  "durationInfo": "約5分",
+  "bbox": [
+    -4.17504,
+    47.83768,
+    -4.17101,
+    47.84104
+  ],
+  "lastChecked": "2026-12-24"
+}

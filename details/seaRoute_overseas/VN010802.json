@@ -1,0 +1,20 @@
+{
+  "businessName": "Thạnh Thới（タインホイ）",
+  "routeName": "ラックザー～フーコック島（バイボン）",
+  "portIds": [
+    "VN00004",
+    "VN00003"
+  ],
+  "url": "https://thanhthoi.vn/",
+  "freq": 3,
+  "freqInfo": "ラックザー発は1日3便（6:45・10:45・14:45。2026年12月24日）",
+  "shipName": "Thriving 9・18",
+  "durationInfo": "約3時間",
+  "bbox": [
+    104.03874,
+    10.00529,
+    105.07657,
+    10.14575
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Destination Gotland",
+  "routeName": "ニーネスハムン～ヴィスビー",
+  "portIds": [
+    "SE00149",
+    "SE00150"
+  ],
+  "url": "https://www.destinationgotland.se/turlista/",
+  "freq": 2,
+  "bbox": [
+    17.95589,
+    57.6332,
+    18.27983,
+    58.91599
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària",
+  "routeName": "バルセロナ～アルクディア（マヨルカ島）～シウタデリャ（メノルカ島）",
+  "portIds": [
+    "ES00003",
+    "ES00019",
+    "ES00020"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "shipName": "Abel Matutes・Margarita Salas",
+  "bbox": [
+    2.17707,
+    39.82277,
+    3.82719,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

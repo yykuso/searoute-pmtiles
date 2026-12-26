@@ -1,0 +1,24 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "グース・ベイ～リゴレット～カートライト～ブラック・ティックル",
+  "portIds": [
+    "CA00015",
+    "CA00016",
+    "CA00022",
+    "CA00023"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/i-cartwright/",
+  "info": "季節運航（2026年の運航は終了）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年の運航は終了）",
+  "shipName": "MV Kamutik W",
+  "durationInfo": "カートライト～ブラック・ティックル約4時間30分",
+  "bbox": [
+    -60.40073,
+    53.34411,
+    -55.70565,
+    54.27401
+  ],
+  "lastChecked": "2026-12-24"
+}

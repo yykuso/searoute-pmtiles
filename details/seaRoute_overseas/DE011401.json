@@ -1,0 +1,17 @@
+{
+  "businessName": "ヘルゴラント町（Dünenfähre）",
+  "routeName": "ヘルゴラント本島～デューネ島",
+  "portIds": [
+    "DE00033",
+    "DE00039"
+  ],
+  "url": "https://www.helgoland.de/duene/",
+  "freq": 2,
+  "bbox": [
+    7.88988,
+    54.18245,
+    7.90245,
+    54.18461
+  ],
+  "lastChecked": "2026-12-24"
+}

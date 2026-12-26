@@ -1,0 +1,19 @@
+{
+  "businessName": "Alderney Ferry Services ／ Islands Unlimited",
+  "routeName": "ガーンジー島～オルダニー島",
+  "portIds": [
+    "GG00001",
+    "GG00002"
+  ],
+  "url": "https://islands-unlimited.com/book/alderney/",
+  "info": "夏の金・日に試行運航（通年ではない）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -2.53075,
+    49.45571,
+    -2.19231,
+    49.7481
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "カドゥキョイ～カスムパシャ～フェネル～ハスキョイ～シュトリュジェ～エユップスルタン",
+  "portIds": [
+    "TR00026",
+    "TR00092",
+    "TR00093",
+    "TR00095",
+    "TR00097",
+    "TR00098"
+  ],
+  "url": "https://www.turkiyegazetesi.com.tr/haberler/19-20-mayis-iptal-olan-vapur-seferleri-sehir-hatlari-tarafindan-duyuruldu-1791308",
+  "freq": 2,
+  "durationInfo": "約50分",
+  "bbox": [
+    28.93798,
+    40.99306,
+    29.02253,
+    41.0473
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Oakland Alameda Water Shuttle（アラメダ市）",
+  "routeName": "オークランド（ジャック・ロンドン・スクエア）～アラメダ（西アラメダ）",
+  "portIds": [
+    "US00071",
+    "US00085"
+  ],
+  "url": "https://www.alamedaca.gov/Departments/Planning-Building-and-Transportation/Transportation/Oakland-Alameda-Water-Shuttle",
+  "freq": 2,
+  "shipName": "Woodstock",
+  "bbox": [
+    -122.28019,
+    37.79213,
+    -122.2787,
+    37.79451
+  ],
+  "lastChecked": "2026-12-24"
+}

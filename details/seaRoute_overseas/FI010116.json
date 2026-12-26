@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "ペッリンキ～ペッリンキ対岸（ティルモ）",
+  "portIds": [
+    "FI00039",
+    "FI00040"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/pellinge.html",
+  "freq": 2,
+  "bbox": [
+    25.89908,
+    60.24498,
+    25.90261,
+    60.24649
+  ],
+  "lastChecked": "2026-12-24"
+}

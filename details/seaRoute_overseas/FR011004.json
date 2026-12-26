@@ -1,0 +1,19 @@
+{
+  "businessName": "Les Bateaux Verts",
+  "routeName": "レ・ジサンブル～サン・トロペ",
+  "portIds": [
+    "FR00046",
+    "FR00043"
+  ],
+  "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/navettes-les-issambres-a-saint-tropez-avec-les-bateaux-verts-roquebrune-sur-argens-fr-3041757/",
+  "info": "季節運航（2026年の毎日運航は5/1～9/26）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    6.63039,
+    43.27217,
+    6.69489,
+    43.33975
+  ],
+  "lastChecked": "2026-12-24"
+}

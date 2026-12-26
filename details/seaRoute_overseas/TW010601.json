@@ -1,0 +1,20 @@
+{
+  "businessName": "海上明珠國際開發",
+  "routeName": "赤崁～吉貝",
+  "portIds": [
+    "TW00014",
+    "TW00015"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "白沙之星2號",
+  "durationInfo": "約20分",
+  "bbox": [
+    119.60405,
+    23.66645,
+    119.61824,
+    23.73961
+  ],
+  "lastChecked": "2026-12-24"
+}

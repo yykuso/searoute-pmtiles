@@ -1,0 +1,19 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "チェンゲルキョイ～クズグンジュク～ベシクタシュ～カバタシュ",
+  "portIds": [
+    "TR00086",
+    "TR00087",
+    "TR00029",
+    "TR00030"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-sehir-hatlari-vapur-ucret-tarifesi-2026-guncel-654761",
+  "freq": 2,
+  "bbox": [
+    28.99415,
+    41.03303,
+    29.05141,
+    41.05099
+  ],
+  "lastChecked": "2026-12-24"
+}

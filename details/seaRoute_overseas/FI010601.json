@@ -1,0 +1,18 @@
+{
+  "businessName": "Kymen Saaristoliikenne（国の群島交通）",
+  "routeName": "スピュートスンド～マイホルメン～カルヴェー",
+  "portIds": [
+    "FI00101",
+    "FI00102",
+    "FI00103"
+  ],
+  "url": "https://yhteysalus.fi/porvoon-reitti/",
+  "freq": 2,
+  "bbox": [
+    25.51059,
+    60.2336,
+    25.54675,
+    60.27267
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Miatrade（Miatours）",
+  "routeName": "ジリイェ～カプリイェ～シベニク",
+  "portIds": [
+    "HR00052",
+    "HR00051",
+    "HR00049"
+  ],
+  "url": "https://www.miatours.hr/linija-9502-zirje-kaprije-sibenik/2026",
+  "freq": 2,
+  "freqInfo": "毎日（冬は1日2往復）",
+  "shipName": "Mali Princ",
+  "durationInfo": "約1時間",
+  "bbox": [
+    15.65451,
+    43.66212,
+    15.89405,
+    43.73075
+  ],
+  "lastChecked": "2026-12-24"
+}

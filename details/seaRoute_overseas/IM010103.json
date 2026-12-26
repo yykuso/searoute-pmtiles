@@ -1,0 +1,19 @@
+{
+  "businessName": "Isle of Man Steam Packet Company（マン島汽船）",
+  "routeName": "ダグラス～ラーン",
+  "portIds": [
+    "IM00001",
+    "GB00013"
+  ],
+  "url": "https://www.steam-packet.com/news/isle-of-man-steam-packet-company-reveal-enhanced-ireland-liverpool-and-heysham-schedule-for-2026-and-2027",
+  "freq": 1,
+  "freqInfo": "冬季週3便",
+  "shipName": "Ben-my-Chree",
+  "bbox": [
+    -5.79686,
+    54.14675,
+    -4.26214,
+    54.87154
+  ],
+  "lastChecked": "2026-12-24"
+}

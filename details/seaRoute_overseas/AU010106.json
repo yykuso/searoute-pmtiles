@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～モスマン・ベイ（F6）",
+  "portIds": [
+    "AU00001",
+    "AU00007"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f6/090f6",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.2111,
+    -33.86061,
+    151.23426,
+    -33.83841
+  ],
+  "lastChecked": "2026-12-24"
+}

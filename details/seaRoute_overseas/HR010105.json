@@ -1,0 +1,19 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ヴァルビスカ（クルク島）～ロパル（ラブ島）",
+  "portIds": [
+    "HR00011",
+    "HR00017"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/valbiska_krk_-_lopar_rab",
+  "freq": 2,
+  "freqInfo": "冬1日2便、夏最大4便",
+  "durationInfo": "約80分",
+  "bbox": [
+    14.49632,
+    44.83767,
+    14.72139,
+    45.02695
+  ],
+  "lastChecked": "2026-12-24"
+}

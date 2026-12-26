@@ -1,0 +1,18 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ショッタ～フォルヴィーク～ヴィステン（旅客船）",
+  "portIds": [
+    "NO00139",
+    "NO00141",
+    "NO00142"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.43054,
+    65.65135,
+    12.65213,
+    65.82191
+  ],
+  "lastChecked": "2026-12-24"
+}

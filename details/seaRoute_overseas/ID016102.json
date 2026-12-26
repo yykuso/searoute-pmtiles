@@ -1,0 +1,18 @@
+{
+  "businessName": "フェリー Cantika Lestari 77",
+  "routeName": "ジャヤプラ～セルイ",
+  "portIds": [
+    "ID00157",
+    "ID00247"
+  ],
+  "url": "https://www.antaranews.com/berita/5856459/pemprov-papua-siapkan-tarif-khusus-kapal-cepat-sebesar-rp250-ribu",
+  "freq": 2,
+  "shipName": "Cantika Lestari 77",
+  "bbox": [
+    136.24599,
+    -2.54479,
+    140.76606,
+    -1.39114
+  ],
+  "lastChecked": "2026-12-24"
+}

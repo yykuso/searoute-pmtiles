@@ -1,0 +1,18 @@
+{
+  "businessName": "Malau Shipping",
+  "routeName": "ヌクアロファ～オホヌア（エウア島）",
+  "portIds": [
+    "TO00001",
+    "TO00004"
+  ],
+  "url": "https://www.portsauthoritytonga.com/the-menu/51-domestic-ferry-schedules/383-domestic-ferry-latest-scheduled-for-wk-52-21-26-dec-2026",
+  "freq": 2,
+  "shipName": "MV Malau",
+  "bbox": [
+    -175.18887,
+    -21.33869,
+    -174.95588,
+    -21.1097
+  ],
+  "lastChecked": "2026-12-24"
+}

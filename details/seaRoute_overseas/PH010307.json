@@ -1,0 +1,19 @@
+{
+  "businessName": "2GO Travel",
+  "routeName": "マニラ～ドゥマゲテ～ディポログ～サンボアンガ",
+  "portIds": [
+    "PH00046",
+    "PH00006",
+    "PH00052",
+    "PH00001"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    120.28522,
+    6.90051,
+    123.32826,
+    14.61946
+  ],
+  "lastChecked": "2026-12-24"
+}

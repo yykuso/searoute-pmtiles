@@ -1,0 +1,20 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ウブリ（ラストヴォ島）～ヴェラ・ルカ（コルチュラ島）～フヴァル～スプリト",
+  "portIds": [
+    "HR00054",
+    "HR00055",
+    "HR00056",
+    "HR00001"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/split_-vela_luka_korcula_-_ubli_lastovo",
+  "freq": 2,
+  "durationInfo": "ヴェラ・ルカまで約3時間、ラストヴォはさらに約1時間30分",
+  "bbox": [
+    16.35965,
+    42.74535,
+    16.82463,
+    43.50343
+  ],
+  "lastChecked": "2026-12-24"
+}

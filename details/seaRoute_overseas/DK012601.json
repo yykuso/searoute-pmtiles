@@ -1,0 +1,19 @@
+{
+  "businessName": "Fanølinjen（ファーネ航路）",
+  "routeName": "エスビャウ～ノルビー（ファーネ島）",
+  "portIds": [
+    "DK00065",
+    "DK00066"
+  ],
+  "url": "https://www.fanoelinjen.dk/",
+  "freq": 2,
+  "freqInfo": "毎日（多数）",
+  "durationInfo": "約12分",
+  "bbox": [
+    8.40845,
+    55.45018,
+    8.44007,
+    55.46088
+  ],
+  "lastChecked": "2026-12-24"
+}

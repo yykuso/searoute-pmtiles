@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "フフタマル～ストーレボ～ベッキャルヴィーク（アウステヴォル諸島）",
+  "portIds": [
+    "NO00253",
+    "NO00329",
+    "NO00330"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.16737,
+    60.00781,
+    5.22074,
+    60.12349
+  ],
+  "lastChecked": "2026-12-24"
+}

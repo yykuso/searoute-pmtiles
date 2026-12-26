@@ -1,0 +1,17 @@
+{
+  "businessName": "Baleària",
+  "routeName": "アルヘシラス～セウタ",
+  "portIds": [
+    "ES00007",
+    "ES00047"
+  ],
+  "url": "https://elfarodeceuta.es/vive-ceuta/en-directo-borrasca-therese-rotaciones-linea-ceuta-algeciras/",
+  "freq": 2,
+  "bbox": [
+    -5.43827,
+    35.89408,
+    -5.30983,
+    36.14965
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Transmarítima（トランスマリティマ）",
+  "routeName": "イニャンバネ～マシシェ（イニャンバネ湾）",
+  "portIds": [
+    "MZ00003",
+    "MZ00004"
+  ],
+  "url": "https://society.sasol.com/mozambique-2/sasol-entrega-duas-embarcacoes-para-travessia-a-entre-inhambane-e-maxixe/",
+  "freq": 2,
+  "shipName": "Linga Linga II・Mucucune",
+  "bbox": [
+    35.35131,
+    -23.86768,
+    35.37672,
+    -23.85564
+  ],
+  "lastChecked": "2026-12-24"
+}

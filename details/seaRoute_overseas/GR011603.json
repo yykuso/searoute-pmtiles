@@ -1,0 +1,20 @@
+{
+  "businessName": "SAOS Ferries",
+  "routeName": "ロドス～シミ～ティロス～ニシロス～コス",
+  "portIds": [
+    "GR00006",
+    "GR00083",
+    "GR00084",
+    "GR00077",
+    "GR00007"
+  ],
+  "url": "https://saos.gr/",
+  "freq": 2,
+  "bbox": [
+    27.139,
+    36.41719,
+    28.23201,
+    36.90041
+  ],
+  "lastChecked": "2026-12-24"
+}

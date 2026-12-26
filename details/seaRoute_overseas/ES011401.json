@@ -1,0 +1,18 @@
+{
+  "businessName": "Naviera Nortour",
+  "routeName": "コラレホ（フエルテベントゥラ島）～ロボス島",
+  "portIds": [
+    "ES00028",
+    "ES00046"
+  ],
+  "url": "https://navieranortour.com/",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    -13.86408,
+    28.73661,
+    -13.82243,
+    28.74069
+  ],
+  "lastChecked": "2026-12-24"
+}

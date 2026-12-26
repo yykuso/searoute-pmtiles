@@ -1,0 +1,17 @@
+{
+  "businessName": "Regina Shipping Lines",
+  "routeName": "タバコ～サン・アンドレス（カタンドゥアネス島）",
+  "portIds": [
+    "PH00075",
+    "PH00076"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.73731,
+    13.3624,
+    124.09619,
+    13.59697
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Adler & Eils（アドラー・アイルス）",
+  "routeName": "ヴィルヘルムスハーフェン～ホークジール～ヘルゴラント",
+  "portIds": [
+    "DE00037",
+    "DE00038",
+    "DE00033"
+  ],
+  "url": "https://www.volksstimme.de/panorama/mehrere-helgoland-fahren-fallen-wegen-schlechten-wetters-aus-4313673",
+  "info": "4～10月の季節運航",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "週数便（4～10月）",
+  "shipName": "Adler Cat",
+  "bbox": [
+    7.88666,
+    53.51368,
+    8.18147,
+    54.17872
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Highland Ferries（ハイランド・フェリーズ）",
+  "routeName": "クロマーティ～ニッグ",
+  "portIds": [
+    "GB00123",
+    "GB00124"
+  ],
+  "url": "https://www.highlandferries.co.uk/cromarty-to-nigg",
+  "info": "冬季運休。2027年4/1に再開",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "日中20～30分間隔（夏季）",
+  "bbox": [
+    -4.03708,
+    57.68402,
+    -4.02074,
+    57.69221
+  ],
+  "lastChecked": "2026-12-24"
+}

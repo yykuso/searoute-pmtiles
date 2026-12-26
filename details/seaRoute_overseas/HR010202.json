@@ -1,0 +1,19 @@
+{
+  "businessName": "TP Line",
+  "routeName": "ザダル～サリ～ザグラヴ（ドゥギ島）～ブルシャニ（イジュ島）",
+  "portIds": [
+    "HR00029",
+    "HR00084",
+    "HR00085",
+    "HR00038"
+  ],
+  "url": "https://tp-line.hr/hr/plovidbeni-red/9406",
+  "freq": 2,
+  "bbox": [
+    15.14421,
+    43.93484,
+    15.26321,
+    44.11911
+  ],
+  "lastChecked": "2026-12-24"
+}

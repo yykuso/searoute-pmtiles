@@ -1,0 +1,19 @@
+{
+  "businessName": "Kapetan Luka - Krilo",
+  "routeName": "ヴィス～フヴァル～ミルナ（ブラチ島）～スプリト",
+  "portIds": [
+    "HR00053",
+    "HR00056",
+    "HR00089",
+    "HR00001"
+  ],
+  "url": "https://krilo.hr/en/?p=19455",
+  "freq": 2,
+  "bbox": [
+    16.18436,
+    43.06139,
+    16.44385,
+    43.50655
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "ラッポー～ビェルケー",
+  "portIds": [
+    "AX00009",
+    "FI00079"
+  ],
+  "url": "https://alandsradio.ax/nyheter/trubbel-pa-bjorkolinjen-och-embarsundslinjen",
+  "freq": 2,
+  "bbox": [
+    20.9962,
+    59.8943,
+    21.7376,
+    60.31756
+  ],
+  "lastChecked": "2026-12-24"
+}

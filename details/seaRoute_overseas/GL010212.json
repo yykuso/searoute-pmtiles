@@ -1,0 +1,22 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "アーシアート～イケラサールスク～アットゥ～イギンニアルフィク",
+  "portIds": [
+    "GL00010",
+    "GL00029",
+    "GL00030",
+    "GL00031"
+  ],
+  "url": "https://diskoline.gl/timetable/90",
+  "info": "夏の時期だけ運航",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "bbox": [
+    -53.81736,
+    67.94177,
+    -52.82608,
+    68.7698
+  ],
+  "lastChecked": "2026-12-24"
+}

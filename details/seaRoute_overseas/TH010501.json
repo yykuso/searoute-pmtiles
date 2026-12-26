@@ -1,0 +1,20 @@
+{
+  "businessName": "Boonsiri（ブンシリ）",
+  "routeName": "チュンポン～タオ島～パンガン島～サムイ島",
+  "portIds": [
+    "TH00006",
+    "TH00007",
+    "TH00008",
+    "TH00009"
+  ],
+  "url": "https://boonsiriferry.com/en/news/boonsiri-ferry-timetable-updated-2026-to-koh-kood-koh-mak-koh-chang-koh-tao-koh-phangan-koh-samui",
+  "freq": 2,
+  "freqInfo": "1日2便（バンコクからの連絡便）",
+  "bbox": [
+    99.26723,
+    9.58444,
+    99.98643,
+    10.35552
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "バリクパパン～パル",
+  "portIds": [
+    "ID00066",
+    "ID00260"
+  ],
+  "url": "https://sulteng.antaranews.com/berita/403175/dharma-lautan-utama-palu-optimalkan-jadwal-pelayaran-di-pelabuhan-donggala-saat-nataru",
+  "freq": 2,
+  "shipName": "KM Dharma Kencana 5",
+  "bbox": [
+    116.77679,
+    -1.39605,
+    119.78136,
+    -0.48263
+  ],
+  "lastChecked": "2026-12-24"
+}

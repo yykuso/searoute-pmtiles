@@ -1,0 +1,19 @@
+{
+  "businessName": "MBTA（ボストン交通局）",
+  "routeName": "ウィンスロップ～ローガン空港～セントラル・ワーフ～シーポート",
+  "portIds": [
+    "US00227",
+    "US00225",
+    "US00221",
+    "US00219"
+  ],
+  "url": "https://www.mbta.com/schedules/Boat-F6",
+  "freq": 2,
+  "bbox": [
+    -71.04857,
+    42.34354,
+    -70.97377,
+    42.36668
+  ],
+  "lastChecked": "2026-12-24"
+}

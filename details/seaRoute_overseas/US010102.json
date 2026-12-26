@@ -1,0 +1,20 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ジュノー～ヘインズ～スキャグウェイ",
+  "portIds": [
+    "US00011",
+    "US00012",
+    "US00013"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 1,
+  "freqInfo": "週数便（2027年1月の公式時刻表）",
+  "durationInfo": "ジュノー～ヘインズ約4時間30分、ヘインズ～スキャグウェイ約1時間",
+  "bbox": [
+    -135.46188,
+    58.34383,
+    -134.68155,
+    59.44879
+  ],
+  "lastChecked": "2026-12-24"
+}

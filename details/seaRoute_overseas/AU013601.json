@@ -1,0 +1,19 @@
+{
+  "businessName": "Spirit of Tasmania（TT-Line）",
+  "routeName": "ジーロング～デボンポート",
+  "portIds": [
+    "AU00080",
+    "AU00081"
+  ],
+  "url": "https://www.spiritoftasmania.com.au/",
+  "freq": 2,
+  "freqInfo": "毎日（夜行、時期により昼便）",
+  "shipName": "Spirit of Tasmania IV・V",
+  "bbox": [
+    144.36076,
+    -41.18558,
+    146.37845,
+    -38.07796
+  ],
+  "lastChecked": "2026-12-24"
+}

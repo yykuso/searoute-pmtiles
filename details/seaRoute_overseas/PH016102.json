@@ -1,0 +1,17 @@
+{
+  "businessName": "Asian Marine Transport（Super Shuttle）",
+  "routeName": "リロアン（ピア88、セブ島）～ポロ（カモテス諸島）",
+  "portIds": [
+    "PH00141",
+    "PH00142"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    124.0032,
+    10.4011,
+    124.41075,
+    10.6269
+  ],
+  "lastChecked": "2026-12-24"
+}

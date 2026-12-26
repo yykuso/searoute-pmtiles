@@ -1,0 +1,20 @@
+{
+  "businessName": "Terra Pequena",
+  "routeName": "サンタ・ルジア～テラ・エストレイタ海岸（タヴィラ島）",
+  "portIds": [
+    "PT00025",
+    "PT00026"
+  ],
+  "url": "https://praiadaterraestreita.pt/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航。夏は約20～30分間隔",
+  "bbox": [
+    -7.66145,
+    37.0997,
+    -7.64226,
+    37.10175
+  ],
+  "lastChecked": "2026-12-24"
+}

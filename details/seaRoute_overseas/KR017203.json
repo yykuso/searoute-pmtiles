@@ -1,0 +1,21 @@
+{
+  "businessName": "태평양해운（太平洋海運）",
+  "routeName": "狼島～沙島～楸島",
+  "portIds": [
+    "KR00310",
+    "KR00309",
+    "KR00312"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "大型カーフェリー3号",
+  "durationInfo": "約20分",
+  "bbox": [
+    127.53019,
+    34.59274,
+    127.56607,
+    34.6056
+  ],
+  "lastChecked": "2026-12-24"
+}

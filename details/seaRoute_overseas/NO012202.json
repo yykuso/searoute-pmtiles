@@ -1,0 +1,17 @@
+{
+  "businessName": "Rødne（ロドネ）",
+  "routeName": "スタヴァンゲル～ヴァッソイ",
+  "portIds": [
+    "NO00215",
+    "NO00234"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.97298,
+    5.78238,
+    58.99836
+  ],
+  "lastChecked": "2026-12-24"
+}

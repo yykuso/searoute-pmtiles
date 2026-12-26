@@ -1,0 +1,21 @@
+{
+  "businessName": "신한해운（新韓海運）",
+  "routeName": "大川～揷矢島～長古島～古代島",
+  "portIds": [
+    "KR00161",
+    "KR00162",
+    "KR00163",
+    "KR00164"
+  ],
+  "url": "http://www.shinhanhewoon.com/timer/index.jsp",
+  "freq": 2,
+  "freqInfo": "冬は1日2往復、夏は3往復",
+  "shipName": "カジャソムロ",
+  "bbox": [
+    126.34998,
+    36.32838,
+    126.51239,
+    36.39925
+  ],
+  "lastChecked": "2026-12-24"
+}

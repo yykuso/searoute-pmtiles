@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "モルデ～ヴェストネス（フルネセット）",
+  "portIds": [
+    "NO00079",
+    "NO00114"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    7.08508,
+    62.6518,
+    7.1675,
+    62.73689
+  ],
+  "lastChecked": "2026-12-24"
+}

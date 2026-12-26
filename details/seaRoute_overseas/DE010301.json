@@ -1,0 +1,18 @@
+{
+  "businessName": "Baltrum-Linie（バルトルム・リニー）",
+  "routeName": "ネスマージール～バルトルム島",
+  "portIds": [
+    "DE00015",
+    "DE00016"
+  ],
+  "url": "https://www.baltrum-linie.de/linienfahrplan/",
+  "freq": 2,
+  "freqInfo": "潮により時刻が変わる",
+  "bbox": [
+    7.34968,
+    53.68538,
+    7.36469,
+    53.72319
+  ],
+  "lastChecked": "2026-12-24"
+}

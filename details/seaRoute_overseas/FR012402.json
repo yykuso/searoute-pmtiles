@@ -1,0 +1,18 @@
+{
+  "businessName": "ジロンド県（Bacs girondins）",
+  "routeName": "ブライ～ラマルク",
+  "portIds": [
+    "FR00086",
+    "FR00087"
+  ],
+  "url": "https://www.gironde.fr/les-mobilites/les-bacs-girondins-ferries",
+  "freq": 3,
+  "freqInfo": "冬は1日6往復、夏は10往復",
+  "bbox": [
+    -0.69362,
+    45.09926,
+    -0.6654,
+    45.12398
+  ],
+  "lastChecked": "2026-12-24"
+}

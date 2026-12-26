@@ -1,0 +1,20 @@
+{
+  "businessName": "嵊泗客運服務",
+  "routeName": "沈家湾～枸杞島",
+  "portIds": [
+    "CN00056",
+    "CN00061"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 2,
+  "freqInfo": "1日1往復（車客渡）",
+  "shipName": "舟桥5",
+  "durationInfo": "約4時間（車客渡）",
+  "bbox": [
+    122.13222,
+    30.569,
+    122.75336,
+    30.71202
+  ],
+  "lastChecked": "2026-12-24"
+}

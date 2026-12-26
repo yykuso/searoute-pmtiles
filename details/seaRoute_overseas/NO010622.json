@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ユーダベルグ～イェルメラン～フォーレネセット",
+  "portIds": [
+    "NO00211",
+    "NO00220",
+    "NO00225"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.87768,
+    59.17016,
+    6.16443,
+    59.33291
+  ],
+  "lastChecked": "2026-12-24"
+}

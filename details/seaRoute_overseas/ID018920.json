@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ラブハン・ハジ～シナバン（シムルエ島）",
+  "portIds": [
+    "ID00395",
+    "ID00091"
+  ],
+  "url": "https://rri.co.id/meulaboh/arus-mudikbalik/2290019/arus-penyeberangan-labuhanhaji-sinabang-alami-fluktuasi-selama-maret-2026",
+  "freq": 2,
+  "shipName": "KMP Teluk Sinabang",
+  "bbox": [
+    96.38297,
+    2.4791,
+    96.99946,
+    3.54608
+  ],
+  "lastChecked": "2026-12-24"
+}

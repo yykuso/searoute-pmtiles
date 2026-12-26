@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ジュパラ（ジャワ島）～カリムンジャワ",
+  "portIds": [
+    "ID00040",
+    "ID00041"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約6時間",
+  "bbox": [
+    110.43958,
+    -6.59512,
+    110.64776,
+    -5.8846
+  ],
+  "lastChecked": "2026-12-24"
+}

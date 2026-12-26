@@ -1,0 +1,18 @@
+{
+  "businessName": "Isle of Sark Shipping（サーク汽船）",
+  "routeName": "セント・ピーター・ポート（ガーンジー島）～サーク島",
+  "portIds": [
+    "GG00001",
+    "GG00003"
+  ],
+  "url": "https://www.sarkshipping.gg/sailings",
+  "freq": 2,
+  "freqInfo": "通年（季節ダイヤ）",
+  "bbox": [
+    -2.53075,
+    49.43266,
+    -2.34276,
+    49.45757
+  ],
+  "lastChecked": "2026-12-24"
+}

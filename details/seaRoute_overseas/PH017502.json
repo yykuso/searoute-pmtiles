@@ -1,0 +1,19 @@
+{
+  "businessName": "Roble Shipping",
+  "routeName": "セブ～ナバル（ビリラン島）",
+  "portIds": [
+    "PH00002",
+    "PH00133"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "Theresian Star",
+  "durationInfo": "約10時間",
+  "bbox": [
+    123.90897,
+    10.29266,
+    124.38895,
+    11.56761
+  ],
+  "lastChecked": "2026-12-24"
+}

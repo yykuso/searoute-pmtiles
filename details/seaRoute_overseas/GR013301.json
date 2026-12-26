@@ -1,0 +1,18 @@
+{
+  "businessName": "Aegina Ferries",
+  "routeName": "ピレウス～エギナ",
+  "portIds": [
+    "GR00016",
+    "GR00046"
+  ],
+  "url": "https://aeginaferries.gr/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    23.41224,
+    37.74276,
+    23.64152,
+    37.94733
+  ],
+  "lastChecked": "2026-12-24"
+}

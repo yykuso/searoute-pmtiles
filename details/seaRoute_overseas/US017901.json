@@ -1,0 +1,18 @@
+{
+  "businessName": "Trust for Governors Island",
+  "routeName": "マンハッタン（バッテリー・マリタイム・ビルディング）～ガバナーズ島",
+  "portIds": [
+    "US00164",
+    "US00149"
+  ],
+  "url": "https://www.govisland.com/plan-your-visit/ferry",
+  "freq": 2,
+  "freqInfo": "30分ごと、毎日",
+  "bbox": [
+    -74.0165,
+    40.68677,
+    -74.01159,
+    40.70045
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ハンブルグスンド～ハンブルゲー島",
+  "portIds": [
+    "SE00032",
+    "SE00033"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/hamburgsundsleden/",
+  "freq": 2,
+  "durationInfo": "約3分",
+  "bbox": [
+    11.26639,
+    58.55245,
+    11.26876,
+    58.55245
+  ],
+  "lastChecked": "2026-12-24"
+}

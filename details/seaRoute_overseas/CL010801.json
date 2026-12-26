@@ -1,0 +1,20 @@
+{
+  "businessName": "Navimag",
+  "routeName": "プエルト・モント～プエルト・ナタレス",
+  "portIds": [
+    "CL00002",
+    "CL00021"
+  ],
+  "url": "https://www.navimag.com/es",
+  "freq": 1,
+  "freqInfo": "週1便前後",
+  "shipName": "Esperanza",
+  "durationInfo": "約4日（3泊）",
+  "bbox": [
+    -75.76169,
+    -52.17109,
+    -72.49945,
+    -41.47916
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "シェルヴォイ～クヴェーナンゲン～ヴォルテロイ",
+  "portIds": [
+    "NO00414",
+    "NO00422",
+    "NO00423"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-hurtigbat/",
+  "freq": 2,
+  "bbox": [
+    20.66734,
+    69.94099,
+    22.04378,
+    70.072
+  ],
+  "lastChecked": "2026-12-24"
+}

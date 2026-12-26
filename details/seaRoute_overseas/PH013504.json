@@ -1,0 +1,18 @@
+{
+  "businessName": "Cokaliong Shipping Lines",
+  "routeName": "セブ～オサミス～イリガン",
+  "portIds": [
+    "PH00002",
+    "PH00048",
+    "PH00049"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.66706,
+    8.135,
+    124.23178,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

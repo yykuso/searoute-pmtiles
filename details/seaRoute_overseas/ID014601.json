@@ -1,0 +1,22 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 96）",
+  "routeName": "マノクワリ～サウコレム～サウサポール～メガ～ソロン～ファクファク",
+  "portIds": [
+    "ID00155",
+    "ID00277",
+    "ID00278",
+    "ID00279",
+    "ID00154",
+    "ID00190"
+  ],
+  "url": "https://papuabarat.tribunnews.com/news/64900/update-jadwal-km-sabuk-nusantara-96-agustus-2026-rute-manokwari-sorong-fakfak-kaimana",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 96",
+  "bbox": [
+    130.87797,
+    -2.99576,
+    134.14433,
+    -0.316
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "バックリー・ベイ～デンマン島西",
+  "portIds": [
+    "CA00109",
+    "CA00110"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -124.84655,
+    49.52639,
+    -124.82374,
+    49.53445
+  ],
+  "lastChecked": "2026-12-24"
+}

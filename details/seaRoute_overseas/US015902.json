@@ -1,0 +1,19 @@
+{
+  "businessName": "MBTA（ボストン交通局）",
+  "routeName": "ヒンガム～ハル～ローガン空港～ボストン（ロング・ワーフ）",
+  "portIds": [
+    "US00222",
+    "US00224",
+    "US00225",
+    "US00221"
+  ],
+  "url": "https://www.mbta.com/schedules/Boat-F2H",
+  "freq": 2,
+  "bbox": [
+    -71.04996,
+    42.25417,
+    -70.91773,
+    42.36209
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "シシミウト～イティッレク～サルファンギト",
+  "portIds": [
+    "GL00009",
+    "GL00021",
+    "GL00022"
+  ],
+  "url": "https://diskoline.gl/timetable/92",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "durationInfo": "約4時間15分（一巡）",
+  "bbox": [
+    -53.71795,
+    66.57528,
+    -52.85725,
+    66.942
+  ],
+  "lastChecked": "2026-12-24"
+}

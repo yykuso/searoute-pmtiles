@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "コロノダレ～バトゥルベ",
+  "portIds": [
+    "ID00198",
+    "ID00201"
+  ],
+  "url": "https://koran-jakarta.com/2026-07-24/asdp-dorong-integrasi-wilayah-banggai-kian-prospektif",
+  "freq": 2,
+  "bbox": [
+    121.34871,
+    -1.99499,
+    121.8473,
+    -1.73222
+  ],
+  "lastChecked": "2026-12-24"
+}

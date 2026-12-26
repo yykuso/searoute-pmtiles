@@ -1,0 +1,20 @@
+{
+  "businessName": "白沙鄉公所",
+  "routeName": "岐頭～員貝",
+  "portIds": [
+    "TW00034",
+    "TW00046"
+  ],
+  "url": "https://www.penghu-nsa.gov.tw/ChiHoOneLer/transport/Traffic/IslandHoppingTraffic/IHT01.htm",
+  "freq": 2,
+  "freqInfo": "1日約2往復",
+  "shipName": "員貝號",
+  "durationInfo": "約10～15分",
+  "bbox": [
+    119.60924,
+    23.64652,
+    119.63088,
+    23.64885
+  ],
+  "lastChecked": "2026-12-24"
+}

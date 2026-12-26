@@ -1,0 +1,18 @@
+{
+  "businessName": "Superdong（スーパードン）",
+  "routeName": "ナムズー島（アンソン）～ホンガン島",
+  "portIds": [
+    "VN00005",
+    "VN00033"
+  ],
+  "url": "https://online.superdong.com.vn/",
+  "freq": 2,
+  "durationInfo": "約5分",
+  "bbox": [
+    104.3612,
+    9.66891,
+    104.39789,
+    9.69284
+  ],
+  "lastChecked": "2026-12-24"
+}

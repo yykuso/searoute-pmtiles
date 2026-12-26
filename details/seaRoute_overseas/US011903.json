@@ -1,0 +1,18 @@
+{
+  "businessName": "Catalina Express",
+  "routeName": "ダナポイント～アバロン",
+  "portIds": [
+    "US00089",
+    "US00087"
+  ],
+  "url": "https://catalinaexpress.com/schedule-fares/",
+  "freq": 2,
+  "freqInfo": "通年運航",
+  "bbox": [
+    -118.32249,
+    33.34454,
+    -117.68994,
+    33.4601
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Lite Ferries",
+  "routeName": "マンダウエ／タリサイ～ヘタフェ",
+  "portIds": [
+    "PH00122",
+    "PH00004"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.88825,
+    10.15546,
+    124.15902,
+    10.31909
+  ],
+  "lastChecked": "2026-12-24"
+}

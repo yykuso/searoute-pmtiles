@@ -1,0 +1,20 @@
+{
+  "businessName": "Ionion Pelagos",
+  "routeName": "ペサダ（ケファロニア）～アギオス・ニコラオス（ザキントス）",
+  "portIds": [
+    "GR00105",
+    "GR00106"
+  ],
+  "url": "https://ionionpelagos.com/",
+  "info": "冬季運休（2027年5月再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    20.58976,
+    37.90805,
+    20.71342,
+    38.10734
+  ],
+  "lastChecked": "2026-12-24"
+}

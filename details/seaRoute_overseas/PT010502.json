@@ -1,0 +1,21 @@
+{
+  "businessName": "Silnido",
+  "routeName": "タヴィラ中心部～タヴィラ島",
+  "portIds": [
+    "PT00024",
+    "PT00023"
+  ],
+  "url": "https://tourismattractions.net/portugal/tavira-island-ferry-schedule",
+  "info": "季節運航（3月下旬～10月ごろ）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（3月下旬～10月ごろ）",
+  "durationInfo": "約20分",
+  "bbox": [
+    -7.64634,
+    37.11554,
+    -7.62124,
+    37.12538
+  ],
+  "lastChecked": "2026-12-24"
+}

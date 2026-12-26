@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Connections（SeaLink）",
+  "routeName": "ケタリング～ロバーツ・ポイント（ブルーニー島）",
+  "portIds": [
+    "AU00082",
+    "AU00083"
+  ],
+  "url": "https://www.islandconnections.com.au/bruny-island/ferry-information/ferry-timetable/",
+  "freq": 2,
+  "freqInfo": "毎日、随時",
+  "durationInfo": "約20分",
+  "bbox": [
+    147.25719,
+    -43.14319,
+    147.28701,
+    -43.12672
+  ],
+  "lastChecked": "2026-12-24"
+}

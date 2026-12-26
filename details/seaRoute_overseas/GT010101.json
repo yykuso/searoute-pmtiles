@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数の船主）",
+  "routeName": "プエルト・バリオス～リビングストン",
+  "portIds": [
+    "GT00001",
+    "GT00002"
+  ],
+  "url": "https://www.guatemala.com/guias/pasatiempos/precios-lanchas-tours-puerto-barrios-izabal",
+  "freq": 2,
+  "freqInfo": "6時～19時、客が集まり次第",
+  "durationInfo": "約30分",
+  "bbox": [
+    -88.74878,
+    15.72977,
+    -88.60461,
+    15.82355
+  ],
+  "lastChecked": "2026-12-24"
+}

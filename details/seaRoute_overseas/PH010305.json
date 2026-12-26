@@ -1,0 +1,19 @@
+{
+  "businessName": "2GO Travel",
+  "routeName": "マニラ～セブ～カガヤン・デ・オロ",
+  "portIds": [
+    "PH00046",
+    "PH00018",
+    "PH00050"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "MV 2GO Masagana ほか",
+  "bbox": [
+    120.51174,
+    8.49818,
+    124.67098,
+    14.62062
+  ],
+  "lastChecked": "2026-12-24"
+}

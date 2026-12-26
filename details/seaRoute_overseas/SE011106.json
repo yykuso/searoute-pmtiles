@@ -1,0 +1,19 @@
+{
+  "businessName": "Blekingetrafiken",
+  "routeName": "イットレ・パルク～ステンスハムン",
+  "portIds": [
+    "SE00159",
+    "SE00158"
+  ],
+  "url": "https://www.blekingetrafiken.se/reseinformation/skargardstrafik/karlskrona-skargard/",
+  "info": "夏だけ運航（冬は運休。2027年夏に再開予定）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    15.77086,
+    56.03073,
+    15.78723,
+    56.09882
+  ],
+  "lastChecked": "2026-12-24"
+}

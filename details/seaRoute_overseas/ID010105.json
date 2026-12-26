@@ -1,0 +1,20 @@
+{
+  "businessName": "Eka Jaya",
+  "routeName": "ヌサ・ドゥア～スンギギ～ギリ・トラワンガン",
+  "portIds": [
+    "ID00024",
+    "ID00021",
+    "ID00017"
+  ],
+  "url": "https://ekajayafastferry.com/schedule.aspx",
+  "freq": 2,
+  "freqInfo": "1日1～2便",
+  "durationInfo": "約2時間15分（直行）",
+  "bbox": [
+    115.21539,
+    -8.76608,
+    116.04478,
+    -8.35463
+  ],
+  "lastChecked": "2026-12-24"
+}

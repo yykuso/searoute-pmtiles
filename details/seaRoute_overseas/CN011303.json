@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "珠海（香洲港）～外伶仃島",
+  "portIds": [
+    "CN00065",
+    "CN00045"
+  ],
+  "url": "https://pub-zhtb.hizh.cn/a/202609/30/AP6abd1062e4b0814cee344b6d.html",
+  "freq": 2,
+  "bbox": [
+    113.57869,
+    22.02314,
+    114.02311,
+    22.29201
+  ],
+  "lastChecked": "2026-12-24"
+}

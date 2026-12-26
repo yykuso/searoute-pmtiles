@@ -1,0 +1,22 @@
+{
+  "businessName": "（各社）",
+  "routeName": "コックスバザール～セント・マーチン島",
+  "portIds": [
+    "BD00001",
+    "BD00002"
+  ],
+  "url": "https://en.prothomalo.com/amp/story/bangladesh/local-news/3mxp59tocr",
+  "info": "2026年11月5日～2027年3月15日の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年11月5日～2027年3月15日）、毎日",
+  "shipName": "Baro Awlia、Karnafuly Express",
+  "durationInfo": "約6～7時間",
+  "bbox": [
+    91.9344,
+    20.63239,
+    92.332,
+    21.4812
+  ],
+  "lastChecked": "2026-12-24"
+}

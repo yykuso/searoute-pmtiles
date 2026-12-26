@@ -1,0 +1,18 @@
+{
+  "businessName": "TS Laevad",
+  "routeName": "ロフキュラ～ヘルテルマー（ヒーウマー島）",
+  "portIds": [
+    "EE00007",
+    "EE00008"
+  ],
+  "url": "https://www.praamid.ee/",
+  "freq": 2,
+  "freqInfo": "毎日（多数）",
+  "bbox": [
+    23.04801,
+    58.86634,
+    23.42282,
+    58.90849
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "San Francisco Bay Ferry（WETA）",
+  "routeName": "ハーバーベイ（アラメダ）～サンフランシスコ（フェリービル）",
+  "portIds": [
+    "US00077",
+    "US00073"
+  ],
+  "url": "https://www.sfbayferry.com/routes-schedules/harbor-bay/",
+  "freq": 2,
+  "bbox": [
+    -122.39118,
+    37.7363,
+    -122.25744,
+    37.79533
+  ],
+  "lastChecked": "2026-12-24"
+}

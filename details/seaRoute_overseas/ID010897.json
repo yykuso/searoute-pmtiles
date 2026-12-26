@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ラブアン～アモレンゴ（東南スラウェシ）",
+  "portIds": [
+    "ID00145",
+    "ID00146"
+  ],
+  "url": "https://rri.co.id/en/archipelago/2285065/asdp-operates-eastern-indonesia-ports-24-hours-daily",
+  "freq": 2,
+  "bbox": [
+    122.85188,
+    -4.47076,
+    122.90265,
+    -4.42462
+  ],
+  "lastChecked": "2026-12-24"
+}

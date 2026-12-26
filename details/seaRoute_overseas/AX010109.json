@@ -1,0 +1,17 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "エンゲースンド（ルンパルランド）～エンゲー・ブッセー",
+  "portIds": [
+    "AX00018",
+    "AX00019"
+  ],
+  "url": "https://www.vardo.ax/farjtrafik",
+  "freq": 2,
+  "bbox": [
+    20.2896,
+    60.15313,
+    20.29424,
+    60.15414
+  ],
+  "lastChecked": "2026-12-24"
+}

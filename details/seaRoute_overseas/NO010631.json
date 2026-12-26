@@ -1,0 +1,20 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "オスロ（アーケル・ブリッゲ）～ドロバク～ソン",
+  "portIds": [
+    "NO00063",
+    "NO00244",
+    "NO00245"
+  ],
+  "url": "https://ruter.no/planlegg-reise/rutetabeller-og-linjekart/baat",
+  "info": "冬は運航なし。2027年3月から（週末中心）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    10.48945,
+    59.52061,
+    10.73148,
+    59.91073
+  ],
+  "lastChecked": "2026-12-24"
+}

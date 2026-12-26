@@ -1,0 +1,23 @@
+{
+  "businessName": "고려고속훼리（高麗高速フェリー）",
+  "routeName": "仁川～文甲島～屈業島～白牙島～蔚島～池島",
+  "portIds": [
+    "KR00130",
+    "KR00140",
+    "KR00141",
+    "KR00142",
+    "KR00143",
+    "KR00144"
+  ],
+  "url": "https://www.kefship.com/schedule/content13.php",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "ヘヌリ",
+  "bbox": [
+    125.9522,
+    37.04031,
+    126.59954,
+    37.45534
+  ],
+  "lastChecked": "2026-12-24"
+}

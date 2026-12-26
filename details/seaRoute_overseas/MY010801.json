@@ -1,0 +1,19 @@
+{
+  "businessName": "Labuan Mainland Link",
+  "routeName": "メヌンボク～ラブアン島（車も乗れるフェリー）",
+  "portIds": [
+    "MY00028",
+    "MY00029"
+  ],
+  "url": "https://bernama.com/misc/rss/news.php?id=2535753",
+  "freq": 3,
+  "freqInfo": "1日5便（2026年3月）",
+  "shipName": "MV Goodwill Star、MV Putrajaya 1、MV Joy Star、MV Kimanis 1",
+  "bbox": [
+    115.24021,
+    5.26896,
+    115.37485,
+    5.30289
+  ],
+  "lastChecked": "2026-12-24"
+}

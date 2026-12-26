@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "クパン（ティモール島）～ライジュア島",
+  "portIds": [
+    "ID00055",
+    "ID00121"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    121.61771,
+    -10.60069,
+    123.51916,
+    -10.10266
+  ],
+  "lastChecked": "2026-12-24"
+}

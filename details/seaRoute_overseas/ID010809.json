@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バカラン（パンタール島）～カラバヒ（アロール島）",
+  "portIds": [
+    "ID00065",
+    "ID00054"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    124.29891,
+    -8.28373,
+    124.51232,
+    -8.22197
+  ],
+  "lastChecked": "2026-12-24"
+}

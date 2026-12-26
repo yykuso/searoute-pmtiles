@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "カクドウィープ（ロット8）～カチュベリア（サガル島）",
+  "portIds": [
+    "IN00045",
+    "IN00046"
+  ],
+  "url": "https://www.millenniumpost.in/bengal/about-45l-pilgrims-take-holy-dip-at-gangasagar-so-far-643847",
+  "freq": 2,
+  "bbox": [
+    88.14406,
+    21.86125,
+    88.16302,
+    21.88159
+  ],
+  "lastChecked": "2026-12-24"
+}

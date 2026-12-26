@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "バトゥリチン（カリマンタン）～マカッサル",
+  "portIds": [
+    "ID00077",
+    "ID00148"
+  ],
+  "url": "https://banjarmasin.tribunnews.com/kalsel/1362251/tujuan-makassar-dan-parepare-cek-jadwal-terbaru-km-dharma-ferry-3-batulicin",
+  "freq": 2,
+  "shipName": "KM Dharma Ferry 3",
+  "bbox": [
+    115.98664,
+    -5.12204,
+    119.40725,
+    -3.45174
+  ],
+  "lastChecked": "2026-12-24"
+}

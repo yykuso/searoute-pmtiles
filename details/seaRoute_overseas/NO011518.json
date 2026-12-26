@@ -1,0 +1,19 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "アンデネス～グリレフィヨルド",
+  "portIds": [
+    "NO00389",
+    "NO00390"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "info": "夏だけ運航（2027年は5月17日から）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    16.13402,
+    69.32297,
+    17.05417,
+    69.36593
+  ],
+  "lastChecked": "2026-12-24"
+}

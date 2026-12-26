@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "トゥーロン～プロプリアーノ",
+  "portIds": [
+    "FR00016",
+    "FR00020"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "freq": 2,
+  "bbox": [
+    5.92248,
+    41.665,
+    8.89889,
+    43.11702
+  ],
+  "lastChecked": "2026-12-24"
+}

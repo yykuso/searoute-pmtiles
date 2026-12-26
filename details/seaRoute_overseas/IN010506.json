@@ -1,0 +1,20 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～マヤブンダー～ディグリプール",
+  "portIds": [
+    "IN00002",
+    "IN00010",
+    "IN00011"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/citizen-charter.html",
+  "freq": 1,
+  "freqInfo": "週3往復（ポートブレア発は月・水・金）",
+  "durationInfo": "約9時間30分",
+  "bbox": [
+    92.7321,
+    11.67397,
+    93.07396,
+    13.2884
+  ],
+  "lastChecked": "2026-12-24"
+}

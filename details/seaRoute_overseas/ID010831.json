@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ビトゥン（スラウェシ島）～メロングアネ（タラウド諸島）",
+  "portIds": [
+    "ID00070",
+    "ID00088"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約22時間",
+  "bbox": [
+    125.2002,
+    1.44069,
+    126.74703,
+    3.99271
+  ],
+  "lastChecked": "2026-12-24"
+}

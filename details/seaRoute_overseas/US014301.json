@@ -1,0 +1,18 @@
+{
+  "businessName": "North Ferry",
+  "routeName": "グリーンポート～シェルター・アイランド・ハイツ",
+  "portIds": [
+    "US00191",
+    "US00192"
+  ],
+  "url": "https://www.northferry.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -72.36174,
+    41.08733,
+    -72.35812,
+    41.10023
+  ],
+  "lastChecked": "2026-12-24"
+}

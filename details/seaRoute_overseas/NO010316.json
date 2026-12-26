@@ -1,0 +1,19 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "オスロ（アーケル・ブリッゲ）～ランゴイエネ島",
+  "portIds": [
+    "NO00063",
+    "NO00242"
+  ],
+  "url": "https://ruter.no/planlegg-reise/rutetabeller-og-linjekart/baat",
+  "info": "夏が中心の運航（4月下旬から）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    10.72157,
+    59.87146,
+    10.73148,
+    59.91073
+  ],
+  "lastChecked": "2026-12-24"
+}

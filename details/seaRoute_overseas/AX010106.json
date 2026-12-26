@@ -1,0 +1,20 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "トーシュホルマ～ラッポー～アステルホルマ～（クムリンゲ）",
+  "portIds": [
+    "AX00010",
+    "AX00009",
+    "AX00013",
+    "AX00008"
+  ],
+  "url": "https://www.brando.ax/kollektivtrafiken-i-brando/",
+  "freq": 2,
+  "shipName": "M/S Bogoy",
+  "bbox": [
+    20.79015,
+    60.28467,
+    21.03822,
+    60.35658
+  ],
+  "lastChecked": "2026-12-24"
+}

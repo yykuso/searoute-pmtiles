@@ -1,0 +1,20 @@
+{
+  "businessName": "Isles of Scilly Travel（シリー諸島トラベル）",
+  "routeName": "ペンザンス～セント・メアリーズ（シリー諸島）",
+  "portIds": [
+    "GB00158",
+    "GB00159"
+  ],
+  "url": "https://www.cruiseandferry.net/articles/scillonian-iii-commences-its-final-first-voyage-of-2026",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "shipName": "Scillonian IV（2027年3月就航予定）",
+  "bbox": [
+    -6.33671,
+    49.8991,
+    -5.50391,
+    50.1182
+  ],
+  "lastChecked": "2026-12-24"
+}

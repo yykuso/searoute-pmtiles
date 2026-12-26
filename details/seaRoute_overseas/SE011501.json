@@ -1,0 +1,19 @@
+{
+  "businessName": "Ornö Sjötrafik",
+  "routeName": "ダーラレー～ヘッセルマーラ（オルネー島）",
+  "portIds": [
+    "SE00096",
+    "SE00181"
+  ],
+  "url": "https://ornosjotrafik.se/",
+  "freq": 2,
+  "freqInfo": "1日数往復（2026-09-14～2027-04-25の時刻表）",
+  "durationInfo": "約30分",
+  "bbox": [
+    18.36257,
+    59.08922,
+    18.42437,
+    59.12954
+  ],
+  "lastChecked": "2026-12-24"
+}

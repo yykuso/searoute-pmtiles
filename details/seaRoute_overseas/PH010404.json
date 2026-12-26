@@ -1,0 +1,17 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "ロハス（ミンドロ島）～カティクラン",
+  "portIds": [
+    "PH00014",
+    "PH00013"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    121.53155,
+    11.92774,
+    121.94867,
+    12.59307
+  ],
+  "lastChecked": "2026-12-24"
+}

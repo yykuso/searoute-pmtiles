@@ -1,0 +1,19 @@
+{
+  "businessName": "SeaLink（タウンズビル）",
+  "routeName": "タウンズビル（ブレイクウォーター）～ネリー・ベイ（マグネティック島）",
+  "portIds": [
+    "AU00052",
+    "AU00053"
+  ],
+  "url": "https://jp.translink.com.au/plan-your-journey/timetables/ferry/n/magnetic-island-ferry",
+  "freq": 3,
+  "freqInfo": "1日最大17便",
+  "durationInfo": "約20分",
+  "bbox": [
+    146.82638,
+    -19.25491,
+    146.85592,
+    -19.15916
+  ],
+  "lastChecked": "2026-12-24"
+}

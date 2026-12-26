@@ -1,0 +1,17 @@
+{
+  "businessName": "威海市旅游碼頭",
+  "routeName": "威海（旅游碼頭）～劉公島",
+  "portIds": [
+    "CN00091",
+    "CN00092"
+  ],
+  "url": "https://qsyxxgk.weihai.gov.cn/art/2026/4/20/art_85585_2871057.html",
+  "freq": 2,
+  "bbox": [
+    122.13549,
+    37.49497,
+    122.1776,
+    37.49815
+  ],
+  "lastChecked": "2026-12-24"
+}

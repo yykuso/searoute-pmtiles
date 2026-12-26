@@ -1,0 +1,17 @@
+{
+  "businessName": "（運航会社は未確認）",
+  "routeName": "霞浦（三沙陸島交通碼頭）～嵛山島",
+  "portIds": [
+    "CN00131",
+    "CN00130"
+  ],
+  "url": "https://www.ndwww.cn/xw/ndxw/2026/0708/327225.shtml",
+  "freq": 2,
+  "bbox": [
+    120.24196,
+    26.93953,
+    120.31968,
+    26.95926
+  ],
+  "lastChecked": "2026-12-24"
+}

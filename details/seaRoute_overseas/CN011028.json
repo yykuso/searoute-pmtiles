@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "蝦峙島（栅棚）～湖泥島",
+  "portIds": [
+    "CN00094",
+    "CN00098"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "1日5～7往復（春節）",
+  "bbox": [
+    122.17851,
+    29.7782,
+    122.2162,
+    29.79004
+  ],
+  "lastChecked": "2026-12-24"
+}

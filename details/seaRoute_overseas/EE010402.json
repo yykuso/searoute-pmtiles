@@ -1,0 +1,19 @@
+{
+  "businessName": "Saaremaa valla（サーレマー市の離島航路）",
+  "routeName": "パピサーレ～ヴィルサンディ島",
+  "portIds": [
+    "EE00019",
+    "EE00020"
+  ],
+  "url": "https://www.saaremaavald.ee/algas-suvine-laevapiletite-muuk-abrukale-ja-vilsandile",
+  "freq": 1,
+  "freqInfo": "6～8月は週5日",
+  "shipName": "Vilsandi",
+  "bbox": [
+    21.86155,
+    58.35768,
+    21.98614,
+    58.37182
+  ],
+  "lastChecked": "2026-12-24"
+}

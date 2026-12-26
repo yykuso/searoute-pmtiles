@@ -1,0 +1,18 @@
+{
+  "businessName": "Time & Tide Transport",
+  "routeName": "木曜島～ホーン島",
+  "portIds": [
+    "AU00066",
+    "AU00067"
+  ],
+  "url": "https://timeandtidetransport.com.au/timetable/",
+  "freq": 2,
+  "freqInfo": "毎日（航空便接続の限定ダイヤ）",
+  "bbox": [
+    142.21957,
+    -10.59287,
+    142.24531,
+    -10.58631
+  ],
+  "lastChecked": "2026-12-24"
+}

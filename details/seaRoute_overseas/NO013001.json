@@ -1,0 +1,18 @@
+{
+  "businessName": "Sommarøy Cruise（ソンマロイ・クルーズ）",
+  "routeName": "ソンマロイ～トゥッソイ～サンネスハムン",
+  "portIds": [
+    "NO00417",
+    "NO00418",
+    "NO00419"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-hurtigbat/",
+  "freq": 2,
+  "bbox": [
+    17.99796,
+    69.62412,
+    18.18752,
+    69.64696
+  ],
+  "lastChecked": "2026-12-24"
+}

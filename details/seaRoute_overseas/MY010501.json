@@ -1,0 +1,20 @@
+{
+  "businessName": "（各社）",
+  "routeName": "メラン～ルダン島",
+  "portIds": [
+    "MY00022",
+    "MY00023"
+  ],
+  "url": "https://www.thestar.com.my/lifestyle/travel/2026/11/04/good-for-the-soul",
+  "info": "季節風の11～2月ごろは休み",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約40分～",
+  "bbox": [
+    102.9421,
+    5.53365,
+    103.03232,
+    5.7674
+  ],
+  "lastChecked": "2026-12-24"
+}

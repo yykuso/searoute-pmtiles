@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "沈家門（半升洞）～白沙島（大沙頭・港里）",
+  "portIds": [
+    "CN00044",
+    "CN00073"
+  ],
+  "url": "https://news.qq.com/rain/a/20251226A06V7S00",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "bbox": [
+    122.31716,
+    29.93846,
+    122.4485,
+    29.9685
+  ],
+  "lastChecked": "2026-12-24"
+}

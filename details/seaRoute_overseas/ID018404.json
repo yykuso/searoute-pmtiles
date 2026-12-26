@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "テルナテ～ソフィフィ（高速艇）",
+  "portIds": [
+    "ID00152",
+    "ID00076"
+  ],
+  "url": "https://ambon.antaranews.com/berita/359759/pemprov-maluku-utara-siapkan-subsidi-transportasi-untuk-17721-pemudik",
+  "freq": 2,
+  "bbox": [
+    127.38855,
+    0.75457,
+    127.57705,
+    0.7801
+  ],
+  "lastChecked": "2026-12-24"
+}

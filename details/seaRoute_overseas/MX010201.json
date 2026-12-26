@@ -1,0 +1,19 @@
+{
+  "businessName": "Mexferry",
+  "routeName": "サンタ・ロサリア～グアイマス",
+  "portIds": [
+    "MX00005",
+    "MX00006"
+  ],
+  "url": "https://www.luznoticias.mx/2026-07-16/mexico/mexferry-el-barco-que-cruza-de-guaymas-sonora-a-santa-rosalia-en-bcs-cuanto-cuesta-viajar-en-este-ferry/297210",
+  "freq": 2,
+  "freqInfo": "通年（曜日・時刻は未確認）",
+  "durationInfo": "約8時間",
+  "bbox": [
+    -112.26297,
+    27.3366,
+    -110.85094,
+    27.92463
+  ],
+  "lastChecked": "2026-12-24"
+}

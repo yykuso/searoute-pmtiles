@@ -1,0 +1,19 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ボードー～レースト～ヴェーロイ～モスケネス",
+  "portIds": [
+    "NO00200",
+    "NO00201",
+    "NO00202",
+    "NO00203"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.04948,
+    67.27593,
+    14.39369,
+    67.89983
+  ],
+  "lastChecked": "2026-12-24"
+}

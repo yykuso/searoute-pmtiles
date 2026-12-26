@@ -1,0 +1,18 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "バーナレイ～レバラ（ハリス島）",
+  "portIds": [
+    "GB00050",
+    "GB00051"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/berneray-leverburgh/",
+  "info": "2026/27年冬は船の不具合で修正ダイヤ",
+  "freq": 2,
+  "bbox": [
+    -7.18014,
+    57.69069,
+    -7.02302,
+    57.76664
+  ],
+  "lastChecked": "2026-12-24"
+}

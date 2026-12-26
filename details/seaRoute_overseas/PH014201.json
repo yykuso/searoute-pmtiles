@@ -1,0 +1,19 @@
+{
+  "businessName": "Vicente V. Chavez（Balt Bep Journeys）",
+  "routeName": "カディス（ネグロス島）～バンタヤン島",
+  "portIds": [
+    "PH00100",
+    "PH00101"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "Balt Bep Journeys、Balt Bep Expedition",
+  "durationInfo": "約3時間",
+  "bbox": [
+    123.32267,
+    10.95868,
+    123.71407,
+    11.1807
+  ],
+  "lastChecked": "2026-12-24"
+}

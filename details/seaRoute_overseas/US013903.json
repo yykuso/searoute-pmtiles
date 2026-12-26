@@ -1,0 +1,20 @@
+{
+  "businessName": "Seastreak",
+  "routeName": "マンハッタン～サンディフック（NJ）",
+  "portIds": [
+    "US00139",
+    "US00172"
+  ],
+  "url": "https://seastreak.com/ferry-routes-and-schedules/between-new-york-city-sandy-hook-beach-nj/",
+  "info": "夏季のみ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季",
+  "bbox": [
+    -74.04457,
+    40.46443,
+    -74.00502,
+    40.70245
+  ],
+  "lastChecked": "2026-12-24"
+}

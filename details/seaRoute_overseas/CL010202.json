@@ -1,0 +1,20 @@
+{
+  "businessName": "TABSA（Transbordadora Austral Broom）",
+  "routeName": "プンタ・アレーナス～プエルト・ウィリアムス（ナバリノ島）",
+  "portIds": [
+    "CL00018",
+    "CL00020"
+  ],
+  "url": "https://www.tabsa.cl/ruta/parenas-pwilliams/itinerarios",
+  "freq": 1,
+  "freqInfo": "週1往復前後",
+  "shipName": "Kawéskar",
+  "durationInfo": "約32時間",
+  "bbox": [
+    -72.1067,
+    -54.98069,
+    -67.59406,
+    -53.12021
+  ],
+  "lastChecked": "2026-12-24"
+}

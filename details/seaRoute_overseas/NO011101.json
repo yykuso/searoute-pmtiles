@@ -1,0 +1,17 @@
+{
+  "businessName": "Bastø Fosen（バストー・フォセン）",
+  "routeName": "スヴェルヴィーク～ヴェルケット",
+  "portIds": [
+    "NO00061",
+    "NO00062"
+  ],
+  "url": "https://www.torghatten.no/our-routes/B60",
+  "freq": 2,
+  "bbox": [
+    10.41036,
+    59.61243,
+    10.41283,
+    59.61582
+  ],
+  "lastChecked": "2026-12-24"
+}

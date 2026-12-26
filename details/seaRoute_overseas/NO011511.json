@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ディーゲルムーレン～フィンヴィーク",
+  "portIds": [
+    "NO00190",
+    "NO00191"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    14.93685,
+    68.3084,
+    14.98938,
+    68.31737
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "嵊泗客運服務",
+  "routeName": "沈家湾～衢山島",
+  "portIds": [
+    "CN00056",
+    "CN00059"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 2,
+  "freqInfo": "車客渡と高速船が各2便まで",
+  "bbox": [
+    122.13222,
+    30.43649,
+    122.27921,
+    30.60079
+  ],
+  "lastChecked": "2026-12-24"
+}

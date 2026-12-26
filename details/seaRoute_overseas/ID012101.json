@@ -1,0 +1,23 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 42）",
+  "routeName": "ソロン～ビントゥニ～バボ～ココス～ファクファク～カラス～カイマナ",
+  "portIds": [
+    "ID00154",
+    "ID00187",
+    "ID00188",
+    "ID00189",
+    "ID00190",
+    "ID00191",
+    "ID00192"
+  ],
+  "url": "https://papua.tribunnews.com/news/127890/jadwal-kapal-pelni-km-sabuk-nusantara-42-terbaru-23-31-juli-2026-lewati-sorong-fakfak-kaimana",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 42",
+  "bbox": [
+    130.87899,
+    -4.1385,
+    133.75791,
+    -0.87742
+  ],
+  "lastChecked": "2026-12-24"
+}

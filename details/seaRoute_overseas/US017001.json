@@ -1,0 +1,20 @@
+{
+  "businessName": "（プリマス～プロビンスタウンの定期船）",
+  "routeName": "プリマス～プロビンスタウン",
+  "portIds": [
+    "US00264",
+    "US00220"
+  ],
+  "url": "https://www.captjohn.com/fast-ferry-ptown/",
+  "info": "夏季運航（春に再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季",
+  "bbox": [
+    -70.66217,
+    41.96004,
+    -70.16205,
+    42.04911
+  ],
+  "lastChecked": "2026-12-24"
+}

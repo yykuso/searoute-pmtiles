@@ -1,0 +1,17 @@
+{
+  "businessName": "SPM Ferries",
+  "routeName": "サン・ピエール～ミクロン",
+  "portIds": [
+    "PM00002",
+    "PM00003"
+  ],
+  "url": "https://www.spm-ferries.fr/calendriers-format-pdf/",
+  "freq": 2,
+  "bbox": [
+    -56.3756,
+    46.77887,
+    -56.1469,
+    47.11044
+  ],
+  "lastChecked": "2026-12-24"
+}

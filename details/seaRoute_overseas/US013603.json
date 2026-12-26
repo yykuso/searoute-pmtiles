@@ -1,0 +1,23 @@
+{
+  "businessName": "NYC Ferry（ニューヨーク市）",
+  "routeName": "ウォール街～ブルックリン・ネイビーヤード～東34丁目～ロングアイランドシティ～ルーズベルト島～アストリア～東90丁目（Astoria線）",
+  "portIds": [
+    "US00139",
+    "US00150",
+    "US00145",
+    "US00151",
+    "US00152",
+    "US00153",
+    "US00154"
+  ],
+  "url": "https://www.ferry.nyc/routes-and-schedules/astoria/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -74.0055,
+    40.70177,
+    -73.9358,
+    40.77773
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "アードモア（バラ島）～エリスケイ島",
+  "portIds": [
+    "GB00048",
+    "GB00049"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/ardmhor-barra-eriskay/",
+  "freq": 2,
+  "bbox": [
+    -7.40266,
+    57.00861,
+    -7.30816,
+    57.07229
+  ],
+  "lastChecked": "2026-12-24"
+}

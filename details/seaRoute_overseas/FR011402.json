@@ -1,0 +1,18 @@
+{
+  "businessName": "Penn Ar Bed（BreizhGo）",
+  "routeName": "オディエルヌ～サン島",
+  "portIds": [
+    "FR00059",
+    "FR00060"
+  ],
+  "url": "https://www.destination-paysbigouden.com/en/things-to-see-and-do/activities/compagnie-maritime-breizhgo-penn-ar-bed-audierne-en-6554918/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -4.84857,
+    47.98352,
+    -4.54348,
+    48.04375
+  ],
+  "lastChecked": "2026-12-24"
+}

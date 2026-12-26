@@ -1,0 +1,28 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 104）",
+  "routeName": "クパン～リラン～イルワキ～キサール～レティ～モア～ラコール～レラン～ウルル～テパ～マルセラ～サウムラキ",
+  "portIds": [
+    "ID00048",
+    "ID00291",
+    "ID00292",
+    "ID00293",
+    "ID00294",
+    "ID00295",
+    "ID00296",
+    "ID00297",
+    "ID00298",
+    "ID00299",
+    "ID00300",
+    "ID00301"
+  ],
+  "url": "https://www.metrotvnews.com/read/kpLCQ0Zv-jadwal-kapal-pelni-dari-pelabuhan-tenau-kupang-selama-juli-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 104",
+  "bbox": [
+    123.52102,
+    -10.19334,
+    131.29048,
+    -7.14439
+  ],
+  "lastChecked": "2026-12-24"
+}

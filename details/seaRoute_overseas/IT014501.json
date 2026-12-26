@@ -1,0 +1,20 @@
+{
+  "businessName": "Saturno・Santa Maria（TPL FVG）",
+  "routeName": "リニャーノ～グラード",
+  "portIds": [
+    "IT00104",
+    "IT00103"
+  ],
+  "url": "https://tplfvg.it/it/servizi/servizi-marittimi/tpl-laguna/",
+  "info": "5/31～9/27の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    13.143,
+    45.66776,
+    13.38432,
+    45.70414
+  ],
+  "lastChecked": "2026-12-24"
+}

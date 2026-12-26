@@ -1,0 +1,18 @@
+{
+  "businessName": "Speedy's Ferries（スピーディーズ）",
+  "routeName": "トレリス・ベイ（ビーフ島）～スパニッシュ・タウン（ヴァージン・ゴルダ島）",
+  "portIds": [
+    "VG00005",
+    "VG00003"
+  ],
+  "url": "https://speedysbvi.com/speedys-bvi-ferry-schedule",
+  "freq": 3,
+  "freqInfo": "毎日6往復（金土日は増便）",
+  "bbox": [
+    -64.53542,
+    18.44702,
+    -64.43758,
+    18.45309
+  ],
+  "lastChecked": "2026-12-24"
+}

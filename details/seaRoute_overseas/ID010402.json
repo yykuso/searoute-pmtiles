@@ -1,0 +1,20 @@
+{
+  "businessName": "D'Camel Fast Ferry",
+  "routeName": "サヌール～レンボンガン島～パダンバイ～ギリ諸島～バンサル",
+  "portIds": [
+    "ID00025",
+    "ID00023",
+    "ID00016",
+    "ID00017",
+    "ID00020"
+  ],
+  "url": "https://www.dcamelfastferry.com/",
+  "freq": 2,
+  "bbox": [
+    115.26145,
+    -8.67787,
+    116.09868,
+    -8.35424
+  ],
+  "lastChecked": "2026-12-24"
+}

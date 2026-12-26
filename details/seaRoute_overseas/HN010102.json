@@ -1,0 +1,20 @@
+{
+  "businessName": "Galaxy Wave（Roatan Ferry）",
+  "routeName": "ラ・セイバ～ロアタン島～グアナハ島",
+  "portIds": [
+    "HN00001",
+    "HN00002",
+    "HN00003"
+  ],
+  "url": "https://www.roatanferry.com/schedule-fares/",
+  "freq": 2,
+  "freqInfo": "行きは金・土、帰りは土・日",
+  "shipName": "Galaxy Wave",
+  "bbox": [
+    -86.76078,
+    15.80249,
+    -85.88815,
+    16.44069
+  ],
+  "lastChecked": "2026-12-24"
+}

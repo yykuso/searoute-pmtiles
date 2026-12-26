@@ -1,0 +1,18 @@
+{
+  "businessName": "Casco Bay Lines（カスコ湾交通局）",
+  "routeName": "ポートランド～ピークス島",
+  "portIds": [
+    "US00243",
+    "US00244"
+  ],
+  "url": "https://www.cascobaylines.com/schedules/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -70.24778,
+    43.65458,
+    -70.20005,
+    43.65806
+  ],
+  "lastChecked": "2026-12-24"
+}

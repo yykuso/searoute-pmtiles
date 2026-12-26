@@ -1,0 +1,24 @@
+{
+  "businessName": "Dodekanisos Seaways",
+  "routeName": "ロドス～コス～カリムノス～レロス～リプシ～パトモス",
+  "portIds": [
+    "GR00006",
+    "GR00007",
+    "GR00012",
+    "GR00034",
+    "GR00079",
+    "GR00014"
+  ],
+  "url": "https://www.12ne.gr/en/destinations",
+  "info": "高速船は2026年12月～2027年2月に一部欠航",
+  "freq": 2,
+  "freqInfo": "季節で変動",
+  "shipName": "Dodekanisos Express、Dodekanisos Pride",
+  "bbox": [
+    26.54469,
+    36.445,
+    28.23201,
+    37.3246
+  ],
+  "lastChecked": "2026-12-24"
+}

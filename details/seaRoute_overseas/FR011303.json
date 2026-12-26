@@ -1,0 +1,19 @@
+{
+  "businessName": "RTM（La Navette）",
+  "routeName": "ポワント・ルージュ～レ・グード",
+  "portIds": [
+    "FR00053",
+    "FR00054"
+  ],
+  "url": "https://www.rtm.fr/lanavette",
+  "info": "冬は運休（2027年春に再開）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    5.34024,
+    43.21639,
+    5.36718,
+    43.24782
+  ],
+  "lastChecked": "2026-12-24"
+}

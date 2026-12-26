@@ -1,0 +1,18 @@
+{
+  "businessName": "Baleària",
+  "routeName": "バルセロナ～イビサ",
+  "portIds": [
+    "ES00003",
+    "ES00016"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "shipName": "Kerry・Hypatia de Alejandría",
+  "bbox": [
+    1.44661,
+    38.89602,
+    2.18486,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

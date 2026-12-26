@@ -1,0 +1,17 @@
+{
+  "businessName": "Azam Marine（アザム・マリン／Kilimanjaro Fast Ferries）",
+  "routeName": "ザンジバル（ウングジャ島）～ペンバ島",
+  "portIds": [
+    "TZ00002",
+    "TZ00003"
+  ],
+  "url": "https://eweb-prod-azmc.carus.com/en/book/booking/journeySearch/",
+  "freq": 2,
+  "bbox": [
+    39.17131,
+    -6.15718,
+    39.64207,
+    -5.35909
+  ],
+  "lastChecked": "2026-12-24"
+}

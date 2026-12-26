@@ -1,0 +1,19 @@
+{
+  "businessName": "Navix",
+  "routeName": "ラ・テュルバル～ベル・イル島",
+  "portIds": [
+    "FR00080",
+    "FR00024"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Belle-ile-en-Mer-P22-25pdf.pdf",
+  "freq": 2,
+  "freqInfo": "春秋は計画による（8:15発）、7/6～8/28は日曜を除き8:20発、帰り18:30発",
+  "durationInfo": "約1時間40分～1時間55分",
+  "bbox": [
+    -3.15184,
+    47.341,
+    -2.51239,
+    47.3622
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Tuule Liinid",
+  "routeName": "ペルヌ～ルフヌ島",
+  "portIds": [
+    "EE00016",
+    "EE00015"
+  ],
+  "url": "https://tuuleliinid.ee/et",
+  "freq": 2,
+  "freqInfo": "季節・曜日で異なる",
+  "bbox": [
+    23.27041,
+    57.77765,
+    24.4913,
+    58.38774
+  ],
+  "lastChecked": "2026-12-24"
+}

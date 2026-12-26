@@ -1,0 +1,17 @@
+{
+  "businessName": "San Francisco Bay Ferry（WETA）",
+  "routeName": "バレーホ～サンフランシスコ（フェリービル）",
+  "portIds": [
+    "US00074",
+    "US00073"
+  ],
+  "url": "https://www.sfbayferry.com/routes-schedules/vallejo/",
+  "freq": 2,
+  "bbox": [
+    -122.44376,
+    37.79522,
+    -122.24349,
+    38.09996
+  ],
+  "lastChecked": "2026-12-24"
+}

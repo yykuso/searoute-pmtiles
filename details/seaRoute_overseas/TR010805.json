@@ -1,0 +1,20 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "トゥズラ～ペンディク～ビュユクアダ島",
+  "portIds": [
+    "TR00056",
+    "TR00057",
+    "TR00028"
+  ],
+  "url": "https://www.birgun.net/haber/ibb-sehir-hatlari-kis-tarifesi-tuzla-pendik-buyukada-sefer-saatleri-2026-guncel-735328",
+  "freq": 2,
+  "freqInfo": "土日祝に1往復",
+  "durationInfo": "約1時間40分",
+  "bbox": [
+    29.1253,
+    40.7979,
+    29.30167,
+    40.8786
+  ],
+  "lastChecked": "2026-12-24"
+}

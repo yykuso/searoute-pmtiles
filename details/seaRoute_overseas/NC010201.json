@@ -1,0 +1,19 @@
+{
+  "businessName": "Sudîles（Seabreeze 2）",
+  "routeName": "ヌメア（ポート・モーゼル）～クト（イル・デ・パン）",
+  "portIds": [
+    "NC00005",
+    "NC00002"
+  ],
+  "url": "https://www.betico.nc/2026/05/12/seabreeze/",
+  "freq": 2,
+  "freqInfo": "Betico 2の補完便",
+  "shipName": "Seabreeze 2",
+  "bbox": [
+    166.41764,
+    -22.6606,
+    167.43759,
+    -22.27725
+  ],
+  "lastChecked": "2026-12-24"
+}

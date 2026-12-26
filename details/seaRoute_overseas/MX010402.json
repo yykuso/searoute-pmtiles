@@ -1,0 +1,18 @@
+{
+  "businessName": "Xcaret Xailing",
+  "routeName": "プラヤ・デル・カルメン～コスメル",
+  "portIds": [
+    "MX00011",
+    "MX00012"
+  ],
+  "url": "https://www.xailing.com/en/routes-schedules/",
+  "freq": 3,
+  "freqInfo": "プラヤ発1日15便",
+  "bbox": [
+    -87.07271,
+    20.51255,
+    -86.95142,
+    20.61915
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Peng Chau Kai To（坪洲街渡）",
+  "routeName": "愉景湾～坪洲～梅窩",
+  "portIds": [
+    "HK00022",
+    "HK00009",
+    "HK00008"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 2,
+  "durationInfo": "愉景湾～梅窩 約20分",
+  "bbox": [
+    114.00245,
+    22.26152,
+    114.03773,
+    22.29324
+  ],
+  "lastChecked": "2026-12-24"
+}

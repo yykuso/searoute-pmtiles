@@ -1,0 +1,19 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "スジュラジ（シパン島）～ロプド～コロチェプ（ドニェ・チェロ）～ドゥブロヴニク",
+  "portIds": [
+    "HR00073",
+    "HR00074",
+    "HR00078",
+    "HR00075"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/dubrovnik_-_kolocep_-_lopud_-_sudjuradj_sipan",
+  "freq": 2,
+  "bbox": [
+    17.91142,
+    42.65798,
+    18.08547,
+    42.71003
+  ],
+  "lastChecked": "2026-12-24"
+}

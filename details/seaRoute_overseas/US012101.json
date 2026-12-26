@@ -1,0 +1,21 @@
+{
+  "businessName": "Long Beach Transit",
+  "routeName": "ロングビーチ中心部～アラミトス湾（AquaLink）",
+  "portIds": [
+    "US00086",
+    "US00093"
+  ],
+  "url": "https://ridelbt.com/es/watertaxis/",
+  "info": "季節運航（2027年に再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026-05-22～09-07毎日",
+  "durationInfo": "約40分",
+  "bbox": [
+    -118.19935,
+    33.7428,
+    -118.11566,
+    33.76286
+  ],
+  "lastChecked": "2026-12-24"
+}

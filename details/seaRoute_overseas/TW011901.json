@@ -1,0 +1,20 @@
+{
+  "businessName": "飛馬輪船",
+  "routeName": "鹽埔～小琉球（白沙）",
+  "portIds": [
+    "TW00027",
+    "TW00025"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "飛馬3號",
+  "durationInfo": "約30分",
+  "bbox": [
+    120.38431,
+    22.35273,
+    120.43646,
+    22.47105
+  ],
+  "lastChecked": "2026-12-24"
+}

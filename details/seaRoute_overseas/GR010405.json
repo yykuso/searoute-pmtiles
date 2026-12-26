@@ -1,0 +1,23 @@
+{
+  "businessName": "Blue Star Ferries（Attica）",
+  "routeName": "ピレウス～サントリーニ～イラクリオン～シティア～カソス～カルパトス～ハルキ～ロドス",
+  "portIds": [
+    "GR00016",
+    "GR00023",
+    "GR00018",
+    "GR00035",
+    "GR00036",
+    "GR00037",
+    "GR00038",
+    "GR00006"
+  ],
+  "url": "https://www.bluestarferries.com/en-gb/informations/2026/01-5-26-09-5-26-itineraries-modifications-due-to-bad-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    23.61041,
+    35.20905,
+    28.23201,
+    37.94355
+  ],
+  "lastChecked": "2026-12-24"
+}

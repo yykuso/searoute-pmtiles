@@ -1,0 +1,17 @@
+{
+  "businessName": "Barrun Sealines",
+  "routeName": "ブラン～サン・ハシント（ティカオ島）",
+  "portIds": [
+    "PH00070",
+    "PH00063"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.73253,
+    12.57138,
+    123.86923,
+    12.66452
+  ],
+  "lastChecked": "2026-12-24"
+}

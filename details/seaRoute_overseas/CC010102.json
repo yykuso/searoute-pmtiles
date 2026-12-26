@@ -1,0 +1,18 @@
+{
+  "businessName": "ココス諸島の公共フェリー",
+  "routeName": "ホーム島～ディレクション島",
+  "portIds": [
+    "CC00002",
+    "CC00003"
+  ],
+  "url": "https://cocoskeelingislands.com.au/what-to-know-before-you-come/ferry-timetable/",
+  "freq": 1,
+  "freqInfo": "週2回（木・土）",
+  "bbox": [
+    96.87984,
+    -12.11696,
+    96.8924,
+    -12.09046
+  ],
+  "lastChecked": "2026-12-24"
+}

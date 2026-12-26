@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "コーパルネセット～オールヴィーカ",
+  "portIds": [
+    "NO00109",
+    "NO00110"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    5.63473,
+    62.16974,
+    5.64605,
+    62.19138
+  ],
+  "lastChecked": "2026-12-24"
+}

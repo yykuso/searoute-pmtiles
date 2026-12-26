@@ -1,0 +1,17 @@
+{
+  "businessName": "G&L Ferry",
+  "routeName": "マーシュ・ハーバー～マン・オ・ウォー礁島",
+  "portIds": [
+    "BS00007",
+    "BS00009"
+  ],
+  "url": "https://gandlferry.com/",
+  "freq": 2,
+  "bbox": [
+    -77.03789,
+    26.55073,
+    -77.00309,
+    26.59391
+  ],
+  "lastChecked": "2026-12-24"
+}

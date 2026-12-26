@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "バタム島（スクパン）～スラットパンジャン",
+  "portIds": [
+    "ID00142",
+    "ID00011"
+  ],
+  "url": "https://kepripedia.com/panduan-mudik-nataru-2026-dari-batam-jadwal-kapal-rute-dan-harga-tiket/",
+  "freq": 2,
+  "bbox": [
+    102.61641,
+    0.9989,
+    103.92613,
+    1.205
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Pensacola Bay City Ferry",
+  "routeName": "ペンサコーラ～ペンサコーラ・ビーチ～フォート・ピケンズ",
+  "portIds": [
+    "US00299",
+    "US00300",
+    "US00301"
+  ],
+  "url": "https://weartv.com/news/local/pensacola-ferry-offers-30-rides-and-specialty-cruises-with-beach-drop-off-at-quietwater-pier",
+  "freq": 2,
+  "freqInfo": "ペンサコーラ・ビーチへの寄港は土曜のみ（2026年7月の報道）",
+  "bbox": [
+    -87.28879,
+    30.3303,
+    -87.14074,
+    30.40439
+  ],
+  "lastChecked": "2026-12-24"
+}

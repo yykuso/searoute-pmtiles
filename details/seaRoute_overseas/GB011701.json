@@ -1,0 +1,18 @@
+{
+  "businessName": "Falmouth–St Mawes（Fal River ／ St Mawes Ferry）",
+  "routeName": "ファルマス～セント・モーズ",
+  "portIds": [
+    "GB00143",
+    "GB00144"
+  ],
+  "url": "https://www.falriver.co.uk/ferries/st-mawes-ferry",
+  "freq": 2,
+  "freqInfo": "夏は毎時最大3便、冬は毎時1便",
+  "bbox": [
+    -5.06976,
+    50.15142,
+    -5.01381,
+    50.15832
+  ],
+  "lastChecked": "2026-12-24"
+}

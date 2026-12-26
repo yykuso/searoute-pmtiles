@@ -1,0 +1,20 @@
+{
+  "businessName": "南北海運",
+  "routeName": "南竿～北竿",
+  "portIds": [
+    "TW00006",
+    "TW00005"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 3,
+  "freqInfo": "1日最大9往復",
+  "shipName": "閩珠8號・吉順8號・金安輪",
+  "durationInfo": "約15分",
+  "bbox": [
+    119.94284,
+    26.16026,
+    119.96861,
+    26.2055
+  ],
+  "lastChecked": "2026-12-24"
+}

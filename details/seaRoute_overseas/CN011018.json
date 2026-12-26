@@ -1,0 +1,19 @@
+{
+  "businessName": "（各社）",
+  "routeName": "六横島（大岙）～湖泥島～蝦峙島（栅棚）",
+  "portIds": [
+    "CN00062",
+    "CN00098",
+    "CN00094"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "bbox": [
+    122.13342,
+    29.77141,
+    122.2162,
+    29.79004
+  ],
+  "lastChecked": "2026-12-24"
+}

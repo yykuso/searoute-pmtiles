@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "サルヴァドール～モーロ・デ・サンパウロ（チニャレー島）",
+  "portIds": [
+    "BR00032",
+    "BR00034"
+  ],
+  "url": "https://atarde.com.br/bahia/mau-tempo-suspende-travessias-de-salvador-para-mar-grande-morro-de-sp-e-boipeba-1392601",
+  "freq": 2,
+  "durationInfo": "約2時間20分（直行）",
+  "bbox": [
+    -38.9189,
+    -13.37665,
+    -38.51529,
+    -12.96746
+  ],
+  "lastChecked": "2026-12-24"
+}

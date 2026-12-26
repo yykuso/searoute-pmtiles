@@ -1,0 +1,18 @@
+{
+  "businessName": "FastCat",
+  "routeName": "マアシン～スリガオ",
+  "portIds": [
+    "PH00085",
+    "PH00086"
+  ],
+  "url": "https://pamasahe.com/posts/fastcat-launches-maasin-surigao-route",
+  "freq": 2,
+  "shipName": "M/V FastCat M17",
+  "bbox": [
+    124.84187,
+    9.78233,
+    125.50616,
+    10.13018
+  ],
+  "lastChecked": "2026-12-24"
+}

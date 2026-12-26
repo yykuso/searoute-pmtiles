@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "シェーネス～ラングフィヨルドネス（LangfjordXpressen）",
+  "portIds": [
+    "NO00377",
+    "NO00378"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    28.08096,
+    70.715,
+    28.1507,
+    70.80105
+  ],
+  "lastChecked": "2026-12-24"
+}

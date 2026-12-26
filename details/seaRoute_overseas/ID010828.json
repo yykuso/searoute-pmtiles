@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ビアク島～ナビレ",
+  "portIds": [
+    "ID00083",
+    "ID00085"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    135.39989,
+    -3.2309,
+    136.14854,
+    -1.19937
+  ],
+  "lastChecked": "2026-12-24"
+}

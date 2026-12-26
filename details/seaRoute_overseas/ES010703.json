@@ -1,0 +1,18 @@
+{
+  "businessName": "GNV",
+  "routeName": "バルセロナ～マオー（メノルカ島）",
+  "portIds": [
+    "ES00003",
+    "ES00021"
+  ],
+  "url": "https://www.gnv.it/es/destinos-ferris/baleares/barcelona-mahon-menorca",
+  "freq": 2,
+  "durationInfo": "約7～8時間",
+  "bbox": [
+    2.17707,
+    39.85514,
+    4.36236,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

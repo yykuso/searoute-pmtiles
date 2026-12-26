@@ -1,0 +1,20 @@
+{
+  "businessName": "MBTA（ボストン交通局）",
+  "routeName": "ラブジョイ・ワーフ（ノースステーション）～セントラル・ワーフ～シーポート～ローガン空港（Harbor Loop）",
+  "portIds": [
+    "US00231",
+    "US00221",
+    "US00219",
+    "US00225"
+  ],
+  "url": "https://www.mbta.com/schedules/Boat-F10",
+  "freq": 2,
+  "freqInfo": "平日",
+  "bbox": [
+    -71.06025,
+    42.35019,
+    -71.02746,
+    42.37072
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Паромная переправа（ウラジオストクの渡船会社）",
+  "routeName": "ウラジオストク～ポポフ島",
+  "portIds": [
+    "RU00001",
+    "RU00007"
+  ],
+  "url": "http://pereprava.su/information/postoyannoe-raspisanie-na-god.html",
+  "freq": 2,
+  "freqInfo": "1日1～2便",
+  "shipName": "ボスフォール・ヴォストーチヌイ、ロトス",
+  "durationInfo": "約1時間5分～2時間",
+  "bbox": [
+    131.74099,
+    42.97031,
+    131.886,
+    43.11257
+  ],
+  "lastChecked": "2026-12-24"
+}

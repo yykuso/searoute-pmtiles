@@ -1,0 +1,18 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "オーバン～コル島～タイリー島",
+  "portIds": [
+    "GB00041",
+    "GB00042",
+    "GB00043"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/oban-coll-tiree/",
+  "freq": 2,
+  "bbox": [
+    -6.79805,
+    56.236,
+    -5.47746,
+    56.61483
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Lough Swilly Ferry（Cara na nOileán）",
+  "routeName": "バンクラナ～ラスマラン",
+  "portIds": [
+    "IE00019",
+    "IE00020"
+  ],
+  "url": "https://www.swillyferry.com/",
+  "info": "夏の季節運航（2026年は9/13で終了）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -7.53015,
+    55.09514,
+    -7.46488,
+    55.12647
+  ],
+  "lastChecked": "2026-12-24"
+}

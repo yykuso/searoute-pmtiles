@@ -1,0 +1,17 @@
+{
+  "businessName": "（汝自島の渡し）",
+  "routeName": "ソムダルチョン～汝自島",
+  "portIds": [
+    "KR00318",
+    "KR00319"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 2,
+  "bbox": [
+    127.51288,
+    34.75147,
+    127.56794,
+    34.76186
+  ],
+  "lastChecked": "2026-12-24"
+}

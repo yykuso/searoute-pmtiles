@@ -1,0 +1,21 @@
+{
+  "businessName": "Boonsiri（ブンシリ）",
+  "routeName": "ドンサック～サムイ島（ナトン）～パンガン島（トンサラ）～タオ島",
+  "portIds": [
+    "TH00013",
+    "TH00011",
+    "TH00008",
+    "TH00007"
+  ],
+  "url": "https://boonsiriferry.com/en/timetable",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "タオ島～ドンサック 約3時間40分",
+  "bbox": [
+    99.74401,
+    9.32916,
+    99.98349,
+    10.08481
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "ピアース郡フェリー",
+  "routeName": "スティラクーム～ケトロン島",
+  "portIds": [
+    "US00064",
+    "US00066"
+  ],
+  "url": "https://www.fox13seattle.com/news/pierce-county-ferry-service-restored-anderson-island",
+  "freq": 2,
+  "bbox": [
+    -122.6292,
+    47.16217,
+    -122.6031,
+    47.17522
+  ],
+  "lastChecked": "2026-12-24"
+}

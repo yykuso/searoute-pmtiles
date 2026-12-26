@@ -1,0 +1,17 @@
+{
+  "businessName": "Acquavias（サンパウロ州 Travessias Litorâneas）",
+  "routeName": "カナネイア～アリリ",
+  "portIds": [
+    "BR00019",
+    "BR00021"
+  ],
+  "url": "https://acquavias.com.br/cananeia-ariri/",
+  "freq": 2,
+  "bbox": [
+    -48.04001,
+    -25.22998,
+    -47.91747,
+    -25.01585
+  ],
+  "lastChecked": "2026-12-24"
+}

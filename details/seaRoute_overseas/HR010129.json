@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "スマルティン（ブラチ島）～マカルスカ",
+  "portIds": [
+    "HR00069",
+    "HR00070"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/sumartin_brac_-_makarska",
+  "freq": 2,
+  "durationInfo": "約60分",
+  "bbox": [
+    16.87022,
+    43.27825,
+    17.01783,
+    43.29477
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Bay State Cruise Company",
+  "routeName": "ボストン～プロビンスタウン",
+  "portIds": [
+    "US00219",
+    "US00220"
+  ],
+  "url": "https://baystatecruisecompany.com/",
+  "info": "夏季運航（2027年は5月16日開始予定）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026年夏の運航（2027年は5/16開始予定）",
+  "bbox": [
+    -71.04046,
+    42.01726,
+    -70.16263,
+    42.3539
+  ],
+  "lastChecked": "2026-12-24"
+}

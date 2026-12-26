@@ -1,0 +1,21 @@
+{
+  "businessName": "Adler & Eils（アドラー・アイルス）",
+  "routeName": "ビュースム～ヘルゴラント",
+  "portIds": [
+    "DE00036",
+    "DE00033"
+  ],
+  "url": "https://www.helgoland.de/anreise-2/",
+  "info": "夏季の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季",
+  "shipName": "MS Funny Girl",
+  "bbox": [
+    7.89387,
+    54.09831,
+    8.8598,
+    54.17462
+  ],
+  "lastChecked": "2026-12-24"
+}

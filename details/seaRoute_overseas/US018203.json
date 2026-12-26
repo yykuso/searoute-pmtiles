@@ -1,0 +1,18 @@
+{
+  "businessName": "Harbor Connector（ボルチモア市の無料水上バス）",
+  "routeName": "ピア5～フェデラル・ヒル（HC3）",
+  "portIds": [
+    "US00293",
+    "US00294"
+  ],
+  "url": "https://www.baltimorecity.gov/transportation/harbor-connector",
+  "freq": 2,
+  "freqInfo": "平日7～20時、15分ごと",
+  "bbox": [
+    -76.60697,
+    39.28182,
+    -76.60493,
+    39.28395
+  ],
+  "lastChecked": "2026-12-24"
+}

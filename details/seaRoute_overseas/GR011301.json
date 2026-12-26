@@ -1,0 +1,20 @@
+{
+  "businessName": "Triton Ferries",
+  "routeName": "ラヴリオ～ケア",
+  "portIds": [
+    "GR00058",
+    "GR00059"
+  ],
+  "url": "https://tritonferries.gr/dromologia/dromologia-f-b-ionis/",
+  "freq": 2,
+  "freqInfo": "ほぼ毎日",
+  "shipName": "Ionis",
+  "durationInfo": "約1～1.5時間",
+  "bbox": [
+    24.06282,
+    37.63479,
+    24.31561,
+    37.71209
+  ],
+  "lastChecked": "2026-12-24"
+}

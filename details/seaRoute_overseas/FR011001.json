@@ -1,0 +1,18 @@
+{
+  "businessName": "Les Bateaux Verts",
+  "routeName": "サント・マクシム～サン・トロペ",
+  "portIds": [
+    "FR00042",
+    "FR00043"
+  ],
+  "url": "https://www.bateauxverts.com/horaires-tarifs/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    6.63007,
+    43.27217,
+    6.63894,
+    43.30639
+  ],
+  "lastChecked": "2026-12-24"
+}

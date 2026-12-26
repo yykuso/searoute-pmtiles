@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ハンメルフェスト～ハスヴィーク～ベルグスフィヨルド（LoppaXpressen）",
+  "portIds": [
+    "NO00373",
+    "NO00363",
+    "NO00365"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    21.76661,
+    70.25185,
+    23.68304,
+    70.66405
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Beachcomber Cruises（ビーチコマー）",
+  "routeName": "ピクトン～シップ・コーブ",
+  "portIds": [
+    "NZ00002",
+    "NZ00047"
+  ],
+  "url": "https://www.beachcombercruises.co.nz/",
+  "freq": 3,
+  "freqInfo": "1日3便の定期出発",
+  "bbox": [
+    174.00595,
+    -41.28575,
+    174.25117,
+    -41.09398
+  ],
+  "lastChecked": "2026-12-24"
+}

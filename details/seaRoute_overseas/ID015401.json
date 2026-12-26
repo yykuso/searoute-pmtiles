@@ -1,0 +1,27 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 110）",
+  "routeName": "キジャン（ビンタン島）～タンベラン～ポンティアナック～スラサン～スビ～スラット・ランパ（ナトゥナ）～ラウト島（ナトゥナ）～スダナウ～ミダイ～タレンパ～クアラ・マラス～キジャン（ビンタン島）",
+  "portIds": [
+    "ID00309",
+    "ID00137",
+    "ID00093",
+    "ID00179",
+    "ID00180",
+    "ID00193",
+    "ID00182",
+    "ID00183",
+    "ID00184",
+    "ID00185",
+    "ID00126"
+  ],
+  "url": "https://batam.tribunnews.com/natuna/700862/jadwal-kapal-km-sabuk-nusantara-110-lintasi-natuna-periode-22-november-hingga-3-desember-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 110",
+  "bbox": [
+    104.60466,
+    -0.01969,
+    109.33794,
+    4.66254
+  ],
+  "lastChecked": "2026-12-24"
+}

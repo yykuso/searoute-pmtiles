@@ -1,0 +1,19 @@
+{
+  "businessName": "SeaCat（Grand Ferries）",
+  "routeName": "セブ～ヒロンゴス（レイテ島）",
+  "portIds": [
+    "PH00002",
+    "PH00130"
+  ],
+  "url": "https://pamasahe.com/posts/seacat-by-grand-ferries-announces-resumption-of-cebu-naval-calbayog-and-hilongos-routes",
+  "freq": 1,
+  "freqInfo": "週4往復",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    123.91167,
+    10.2964,
+    124.74077,
+    10.3685
+  ],
+  "lastChecked": "2026-12-24"
+}

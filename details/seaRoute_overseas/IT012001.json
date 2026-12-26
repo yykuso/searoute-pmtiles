@@ -1,0 +1,22 @@
+{
+  "businessName": "Alicost",
+  "routeName": "サレルノ～アマルフィ～ポジターノ～カプリ",
+  "portIds": [
+    "IT00065",
+    "IT00058",
+    "IT00059",
+    "IT00051"
+  ],
+  "url": "https://www.alilauro.it/en/tratte/amalfi-positano-positano-amalfi/",
+  "info": "季節運航。冬は区間により2027年まで休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.76681,
+    40.67279
+  ],
+  "lastChecked": "2026-12-24"
+}

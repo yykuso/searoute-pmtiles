@@ -1,0 +1,19 @@
+{
+  "businessName": "Ærøfærgerne（エーロ市）",
+  "routeName": "スヴェンボー～エーロスクービング（エーロ島）",
+  "portIds": [
+    "DK00033",
+    "DK00057"
+  ],
+  "url": "https://www.aeroe-ferry.dk/en/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Ærøskøbing ほか",
+  "bbox": [
+    10.41272,
+    54.89153,
+    10.61622,
+    55.05777
+  ],
+  "lastChecked": "2026-12-24"
+}

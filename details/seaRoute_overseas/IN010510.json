@@ -1,0 +1,22 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～リトルアンダマン島～カーニコバル島",
+  "portIds": [
+    "IN00002",
+    "IN00012",
+    "IN00013"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/citizen-charter.html",
+  "info": "ニコバルは許可が必要。外国人は行けない",
+  "freq": 2,
+  "freqInfo": "月4～5往復",
+  "shipName": "MV Bharat Seema、MV Sentinel",
+  "durationInfo": "約23～24時間",
+  "bbox": [
+    92.55968,
+    9.17889,
+    92.82793,
+    11.68119
+  ],
+  "lastChecked": "2026-12-24"
+}

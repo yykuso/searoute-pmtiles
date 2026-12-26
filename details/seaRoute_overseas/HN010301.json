@@ -1,0 +1,18 @@
+{
+  "businessName": "（渡し船）",
+  "routeName": "コヨリート～アマパラ（ティグレ島）",
+  "portIds": [
+    "HN00005",
+    "HN00006"
+  ],
+  "url": "https://www.televicentro.com/ruta-del-sol-5-destinos-imperdibles-en-el-sur-de-honduras-para-este-2026-03-25",
+  "freq": 2,
+  "durationInfo": "約15分",
+  "bbox": [
+    -87.65256,
+    13.2956,
+    -87.62785,
+    13.30995
+  ],
+  "lastChecked": "2026-12-24"
+}

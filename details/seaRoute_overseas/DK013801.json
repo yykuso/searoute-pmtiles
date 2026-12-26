@@ -1,0 +1,18 @@
+{
+  "businessName": "Hals-Egense Færgen（オールボー市）",
+  "routeName": "ハルス～エーエンセ",
+  "portIds": [
+    "DK00088",
+    "DK00089"
+  ],
+  "url": "https://www.aalborg.dk/mit-liv/trafik-og-parkering/trafik-og-veje/faerger-og-broer/hals-egense-faergen",
+  "freq": 2,
+  "freqInfo": "6時30分～24時",
+  "bbox": [
+    10.30294,
+    56.98607,
+    10.30467,
+    56.99101
+  ],
+  "lastChecked": "2026-12-24"
+}

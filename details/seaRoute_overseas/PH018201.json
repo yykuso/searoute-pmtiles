@@ -1,0 +1,18 @@
+{
+  "businessName": "Metro Ferry",
+  "routeName": "セブ～ラプラプ（マクタン島、オスメーニャ桟橋）",
+  "portIds": [
+    "PH00002",
+    "PH00145"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "freqInfo": "1日に多数",
+  "bbox": [
+    123.91026,
+    10.29407,
+    123.94791,
+    10.31395
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "プルパンダン（ネグロス島）～シブナグ（ギマラス島）",
+  "portIds": [
+    "PH00094",
+    "PH00095"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    122.6751,
+    10.49682,
+    122.79931,
+    10.52664
+  ],
+  "lastChecked": "2026-12-24"
+}

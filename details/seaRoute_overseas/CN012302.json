@@ -1,0 +1,17 @@
+{
+  "businessName": "（運航会社は未確認）",
+  "routeName": "湛江（東頭山島）～東参村",
+  "portIds": [
+    "CN00120",
+    "CN00121"
+  ],
+  "url": "https://www.gdzjdaily.com.cn/p/2947053.html",
+  "freq": 2,
+  "bbox": [
+    110.39688,
+    21.09568,
+    110.40108,
+    21.10104
+  ],
+  "lastChecked": "2026-12-24"
+}

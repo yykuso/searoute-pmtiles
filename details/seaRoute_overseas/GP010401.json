@@ -1,0 +1,19 @@
+{
+  "businessName": "COMADILE",
+  "routeName": "サン・フランソワ～サン・ルイ（マリー・ガラント）",
+  "portIds": [
+    "GP00007",
+    "GP00006"
+  ],
+  "url": "https://www.comadile.fr/",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "durationInfo": "約55分",
+  "bbox": [
+    -61.3402,
+    15.95392,
+    -61.27321,
+    16.25012
+  ],
+  "lastChecked": "2026-12-24"
+}

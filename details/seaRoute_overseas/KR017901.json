@@ -1,0 +1,20 @@
+{
+  "businessName": "장도사랑호（獐島サラン号）",
+  "routeName": "筏橋（上津）～獐島",
+  "portIds": [
+    "KR00326",
+    "KR00327"
+  ],
+  "url": "https://www.boseong.go.kr/tour/tourguide/traffic/ship",
+  "freq": 2,
+  "freqInfo": "1日2便（潮で変わる）",
+  "shipName": "獐島サラン号",
+  "durationInfo": "約30分",
+  "bbox": [
+    127.4118,
+    34.79497,
+    127.47871,
+    34.81719
+  ],
+  "lastChecked": "2026-12-24"
+}

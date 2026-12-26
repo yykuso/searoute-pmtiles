@@ -1,0 +1,19 @@
+{
+  "businessName": "Black Cat Cruises（ブラック・キャット）",
+  "routeName": "リトルトン～ダイアモンド・ハーバー",
+  "portIds": [
+    "NZ00007",
+    "NZ00008"
+  ],
+  "url": "https://www.blackcat.co.nz/diamond-harbour-ferry/",
+  "freq": 2,
+  "shipName": "Black Diamond、Black Pearl",
+  "durationInfo": "約10分",
+  "bbox": [
+    172.71614,
+    -43.6235,
+    172.73676,
+    -43.60547
+  ],
+  "lastChecked": "2026-12-24"
+}

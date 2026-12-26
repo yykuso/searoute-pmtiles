@@ -1,0 +1,19 @@
+{
+  "businessName": "Mavi Marmara",
+  "routeName": "ボスタンジュ～クナルアダ島～ブルガズアダ島",
+  "portIds": [
+    "TR00033",
+    "TR00034",
+    "TR00035"
+  ],
+  "url": "https://mavimarmara.net/tarifeler/bostanci-burgazada",
+  "freq": 3,
+  "freqInfo": "1日11便（ボスタンジュ発）",
+  "bbox": [
+    29.05584,
+    40.88108,
+    29.09456,
+    40.9516
+  ],
+  "lastChecked": "2026-12-24"
+}

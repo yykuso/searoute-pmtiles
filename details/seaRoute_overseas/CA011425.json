@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "スキディゲート～アリフォード・ベイ",
+  "portIds": [
+    "CA00132",
+    "CA00133"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -132.00966,
+    53.21135,
+    -131.98876,
+    53.24627
+  ],
+  "lastChecked": "2026-12-24"
+}

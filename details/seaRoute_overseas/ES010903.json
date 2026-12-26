@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "コラレホ（フエルテベントゥラ島）～プラヤ・ブランカ（ランサローテ島）",
+  "portIds": [
+    "ES00028",
+    "ES00029"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Bocayna Express・Buganvilla",
+  "durationInfo": "約25～35分",
+  "bbox": [
+    -13.86247,
+    28.73975,
+    -13.82897,
+    28.85851
+  ],
+  "lastChecked": "2026-12-24"
+}

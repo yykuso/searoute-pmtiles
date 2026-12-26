@@ -1,0 +1,20 @@
+{
+  "businessName": "İZDENİZ",
+  "routeName": "ボスタンル～カルシュヤカ～アルサンジャク～パサポルト",
+  "portIds": [
+    "TR00036",
+    "TR00040",
+    "TR00042",
+    "TR00043"
+  ],
+  "url": "https://www.izdeniz.com.tr/sefer-sonuclari?type=1&day=Per%C5%9Fembe&departure=Bostanl%C4%B1&arrival=Alsancak",
+  "freq": 3,
+  "freqInfo": "1日40便（木曜・ボスタンル発）",
+  "bbox": [
+    27.0979,
+    38.42876,
+    27.14071,
+    38.45524
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Grimaldi",
+  "routeName": "チヴィタヴェッキア～ポルト・トッレス",
+  "portIds": [
+    "IT00002",
+    "IT00004"
+  ],
+  "url": "https://www.civonline.it/news/porto/1259772/grimaldi-lines-e-trenitalia-una-partnership-per-unire-trasporto-marittimo-e-ferroviario.html",
+  "freq": 2,
+  "bbox": [
+    8.39303,
+    40.84138,
+    11.78254,
+    42.105
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Highland Ferries（ハイランド・フェリーズ）",
+  "routeName": "カムスナガウル～フォート・ウィリアム",
+  "portIds": [
+    "GB00121",
+    "GB00122"
+  ],
+  "url": "https://www.highland.gov.uk/news/article/17391/mv-corran-service-outage-friday-31-july-2026",
+  "freq": 2,
+  "bbox": [
+    -5.1237,
+    56.81681,
+    -5.11465,
+    56.82849
+  ],
+  "lastChecked": "2026-12-24"
+}

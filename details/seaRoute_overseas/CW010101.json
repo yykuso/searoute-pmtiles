@@ -1,0 +1,19 @@
+{
+  "businessName": "Curaçao Ports Authority（港湾局）",
+  "routeName": "プンダ～オトロバンダ（セント・アンナ湾）",
+  "portIds": [
+    "CW00001",
+    "CW00002"
+  ],
+  "url": "https://www.curacaochronicle.com/post/local/emmabrug-closed-through-september-ferries-to-operate-247",
+  "info": "エンマ橋が通れない間などの歩行者の渡し",
+  "freq": 2,
+  "freqInfo": "橋が使えない間に運航（2026年8～9月は24時間の告知）",
+  "bbox": [
+    -68.93482,
+    12.1064,
+    -68.93404,
+    12.1076
+  ],
+  "lastChecked": "2026-12-24"
+}

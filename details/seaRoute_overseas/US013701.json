@@ -1,0 +1,19 @@
+{
+  "businessName": "NYC DOT（市交通局）",
+  "routeName": "ホワイトホール（マンハッタン）～セントジョージ（スタテン島）",
+  "portIds": [
+    "US00164",
+    "US00162"
+  ],
+  "url": "https://www.nyc.gov/html/dot/html/ferrybus/staten-island-ferry.shtml",
+  "freq": 2,
+  "freqInfo": "24時間運航",
+  "durationInfo": "約25分",
+  "bbox": [
+    -74.07183,
+    40.64411,
+    -74.01283,
+    40.70055
+  ],
+  "lastChecked": "2026-12-24"
+}

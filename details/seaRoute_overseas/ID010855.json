@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "カラバヒ（アロール島）～ナイクリウ（ティモール島）",
+  "portIds": [
+    "ID00054",
+    "ID00110"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    123.81381,
+    -9.49748,
+    124.51176,
+    -8.22218
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Salem Ferry（セイラム市の港湾局、Boston Harbor City Cruises 運航）",
+  "routeName": "セイラム～ボストン（ロング・ワーフ）",
+  "portIds": [
+    "US00263",
+    "US00221"
+  ],
+  "url": "https://citycruises.com/tickets/salem/bostons-salem-ferry",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "shipName": "Nathaniel Bowditch",
+  "bbox": [
+    -71.04996,
+    42.33664,
+    -70.81248,
+    42.52316
+  ],
+  "lastChecked": "2026-12-24"
+}

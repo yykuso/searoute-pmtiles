@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "アラスヴィーカ～ヘンセット",
+  "portIds": [
+    "NO00101",
+    "NO00102"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    8.4342,
+    63.1366,
+    8.44054,
+    63.16547
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 110）",
+  "routeName": "キジャン（ビンタン島）～スンガイ・グントゥン～テンビラハン",
+  "portIds": [
+    "ID00309",
+    "ID00310",
+    "ID00311"
+  ],
+  "url": "https://batam.tribunnews.com/natuna/700862/jadwal-kapal-km-sabuk-nusantara-110-lintasi-natuna-periode-22-november-hingga-3-desember-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 110",
+  "bbox": [
+    103.16041,
+    -0.36858,
+    104.61299,
+    0.85874
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "パレンバン～ムントック（バンカ島）",
+  "portIds": [
+    "ID00044",
+    "ID00045"
+  ],
+  "url": "https://expressbahari.com/",
+  "freq": 1,
+  "freqInfo": "週3往復（月・水・金）",
+  "durationInfo": "約3時間",
+  "bbox": [
+    104.77687,
+    -2.9896,
+    105.13356,
+    -2.08494
+  ],
+  "lastChecked": "2026-12-24"
+}

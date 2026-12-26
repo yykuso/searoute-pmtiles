@@ -1,0 +1,21 @@
+{
+  "businessName": "Compagnie Corsaire",
+  "routeName": "サン・マロ～セザンブル島",
+  "portIds": [
+    "FR00066",
+    "FR00125"
+  ],
+  "url": "https://compagniecorsaire.com/destination/ile-cezembre/",
+  "info": "4～9月の季節運航（夏以外は週末）",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "4～6月と9月は週末、7月5日～8月31日は毎日",
+  "durationInfo": "約20分",
+  "bbox": [
+    -2.0713,
+    48.64148,
+    -2.02695,
+    48.67525
+  ],
+  "lastChecked": "2026-12-24"
+}

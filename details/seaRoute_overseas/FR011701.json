@@ -1,0 +1,21 @@
+{
+  "businessName": "Compagnie Corsaire",
+  "routeName": "サン・マロ～ディナール",
+  "portIds": [
+    "FR00066",
+    "FR00067"
+  ],
+  "url": "https://compagniecorsaire.com/destination/bus-de-mer-traversee-saint-malo-dinard/",
+  "info": "3/28～11/1と11月の一部（冬は休み）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "毎日（3/28～11/1と11月の一部）",
+  "durationInfo": "約10分",
+  "bbox": [
+    -2.0464,
+    48.63577,
+    -2.02695,
+    48.64551
+  ],
+  "lastChecked": "2026-12-24"
+}

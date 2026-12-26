@@ -1,0 +1,22 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ザダル（ガジェニツァ）～リヴァニ～セストルニ～ズヴェリナツ～モラト～イスト",
+  "portIds": [
+    "HR00023",
+    "HR00033",
+    "HR00034",
+    "HR00035",
+    "HR00036",
+    "HR00024"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar__gazenica_–_rivanj_–_sestrunj_–_zverinac_–_molat_–_ist",
+  "freq": 2,
+  "durationInfo": "約3時間",
+  "bbox": [
+    14.73348,
+    44.09085,
+    15.25574,
+    44.28284
+  ],
+  "lastChecked": "2026-12-24"
+}

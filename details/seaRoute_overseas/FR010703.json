@@ -1,0 +1,17 @@
+{
+  "businessName": "TLV-TVM",
+  "routeName": "イエール港～ルヴァン島",
+  "portIds": [
+    "FR00036",
+    "FR00038"
+  ],
+  "url": "https://www.tlv-tvm.com/horaires-tarifs-horaires-2/",
+  "freq": 2,
+  "bbox": [
+    6.15803,
+    43.00952,
+    6.43419,
+    43.08013
+  ],
+  "lastChecked": "2026-12-24"
+}

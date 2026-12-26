@@ -1,0 +1,19 @@
+{
+  "businessName": "Rathlin Island Ferry（ラスリン・アイランド・フェリー）",
+  "routeName": "バリーキャッスル～ラスリン島",
+  "portIds": [
+    "GB00127",
+    "GB00128"
+  ],
+  "url": "https://rathlin-ferry.com/timetable",
+  "freq": 2,
+  "shipName": "Spirit of Rathlin、Kintra II",
+  "durationInfo": "車載船約40分／旅客船約30分",
+  "bbox": [
+    -6.23862,
+    55.20744,
+    -6.19491,
+    55.29218
+  ],
+  "lastChecked": "2026-12-24"
+}

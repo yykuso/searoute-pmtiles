@@ -1,0 +1,18 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "オーヴァ～ユルモ（ブレンドー）",
+  "portIds": [
+    "AX00011",
+    "AX00012"
+  ],
+  "url": "https://www.brando.ax/kollektivtrafiken-i-brando/",
+  "freq": 2,
+  "shipName": "M/S Doppingen",
+  "bbox": [
+    21.05683,
+    60.50328,
+    21.07502,
+    60.51597
+  ],
+  "lastChecked": "2026-12-24"
+}

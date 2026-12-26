@@ -1,0 +1,25 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 55）",
+  "routeName": "クパン～ウランドニ～メナンガ～マウメレ～マウロレ～マラポコット～レオ～ラブアン・バジョ～ビマ",
+  "portIds": [
+    "ID00048",
+    "ID00206",
+    "ID00207",
+    "ID00172",
+    "ID00208",
+    "ID00164",
+    "ID00197",
+    "ID00035",
+    "ID00169"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/986950/jadwal-kapal-tol-laut-sabuk-nusantara-55-periode-13-19-november-2026-sore-ini-ke-maurole",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 55",
+  "bbox": [
+    118.69503,
+    -10.19334,
+    123.52688,
+    -8.05456
+  ],
+  "lastChecked": "2026-12-24"
+}

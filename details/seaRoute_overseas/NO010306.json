@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "オーレスン～ハムンスンド",
+  "portIds": [
+    "NO00123",
+    "NO00125"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/hurtigbat/",
+  "freq": 2,
+  "bbox": [
+    6.15419,
+    62.47455,
+    6.26682,
+    62.5349
+  ],
+  "lastChecked": "2026-12-24"
+}

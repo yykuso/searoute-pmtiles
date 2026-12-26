@@ -1,0 +1,20 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "マニートソック～ナパソック～アタンミク",
+  "portIds": [
+    "GL00007",
+    "GL00024",
+    "GL00025"
+  ],
+  "url": "https://diskoline.gl/timetable/92",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "durationInfo": "約2時間10分",
+  "bbox": [
+    -52.89977,
+    64.7935,
+    -52.17755,
+    65.41154
+  ],
+  "lastChecked": "2026-12-24"
+}

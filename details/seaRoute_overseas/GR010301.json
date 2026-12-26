@@ -1,0 +1,18 @@
+{
+  "businessName": "Hellenic Seaways（Attica）",
+  "routeName": "ピレウス～ミロス～ハニア",
+  "portIds": [
+    "GR00016",
+    "GR00019",
+    "GR00017"
+  ],
+  "url": "https://www.hellenicseaways.gr/en-gb/informations/2026/300926-011026-itineraries-modifications-due-to-bad-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    23.60973,
+    35.4806,
+    24.44575,
+    37.94362
+  ],
+  "lastChecked": "2026-12-24"
+}

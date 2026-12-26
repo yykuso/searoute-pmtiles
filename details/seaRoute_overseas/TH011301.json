@@ -1,0 +1,22 @@
+{
+  "businessName": "Ao Nang Travel & Tour（アオナン・プリンセス）",
+  "routeName": "アオナン～ライレイ～ピピ島",
+  "portIds": [
+    "TH00030",
+    "TH00037",
+    "TH00027"
+  ],
+  "url": "https://www.aonangtravel.co.th/en",
+  "info": "雨季は毎日運航ではない",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "Ao Nang Princess",
+  "durationInfo": "約2時間",
+  "bbox": [
+    98.74893,
+    7.73741,
+    98.83773,
+    8.04758
+  ],
+  "lastChecked": "2026-12-24"
+}

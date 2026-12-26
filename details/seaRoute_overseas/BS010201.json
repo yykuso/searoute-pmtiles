@@ -1,0 +1,19 @@
+{
+  "businessName": "Pinders Ferry（ピンダーズ・フェリー）",
+  "routeName": "クラウン・ヘイヴン（アバコ）～マクリーンズ・タウン（グランド・バハマ）",
+  "portIds": [
+    "BS00005",
+    "BS00006"
+  ],
+  "url": "https://pindersferry.com/",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "durationInfo": "約45分",
+  "bbox": [
+    -77.95057,
+    26.6413,
+    -77.80793,
+    26.91132
+  ],
+  "lastChecked": "2026-12-24"
+}

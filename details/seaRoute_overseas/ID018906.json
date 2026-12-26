@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ソロン～ワイサイ（ラジャアンパット）",
+  "portIds": [
+    "ID00154",
+    "ID00352"
+  ],
+  "url": "https://koran-jakarta.com/2026-02-06/gebrakan-baru-di-sorong-asdp-buka-jalur-foley-waigama-traveling-ke-raja-ampat-kini-tak-lagi-mahal/amp",
+  "freq": 2,
+  "bbox": [
+    130.84507,
+    -0.88168,
+    131.25128,
+    -0.4102
+  ],
+  "lastChecked": "2026-12-24"
+}

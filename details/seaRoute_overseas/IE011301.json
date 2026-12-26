@@ -1,0 +1,19 @@
+{
+  "businessName": "Whiddy Island Ferry Services（ウィディ島フェリー）",
+  "routeName": "バントリー～ウィディ島",
+  "portIds": [
+    "IE00029",
+    "IE00030"
+  ],
+  "url": "https://www.discoverireland.ie/cork/whiddy-island-ferry",
+  "freq": 3,
+  "freqInfo": "冬は1日4往復ほど",
+  "durationInfo": "約10～15分",
+  "bbox": [
+    -9.49007,
+    51.68074,
+    -9.46241,
+    51.68827
+  ],
+  "lastChecked": "2026-12-24"
+}

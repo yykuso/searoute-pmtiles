@@ -1,0 +1,20 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ザダル（ガジェニツァ）～ブルシャニ（イジュ島）～ラヴァ～マラ・ラヴァ",
+  "portIds": [
+    "HR00023",
+    "HR00038",
+    "HR00039",
+    "HR00040"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar__gazenica_–_brsanj_iz_–_rava_–_mala_rava",
+  "freq": 2,
+  "durationInfo": "約1時間25分",
+  "bbox": [
+    15.04926,
+    43.99265,
+    15.26287,
+    44.09497
+  ],
+  "lastChecked": "2026-12-24"
+}

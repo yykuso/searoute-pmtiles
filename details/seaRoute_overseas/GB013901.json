@@ -1,0 +1,19 @@
+{
+  "businessName": "Glenelg–Skye Ferry（グレネルグ・スカイ・フェリー）",
+  "routeName": "グレネルグ～カイルレア（スカイ島）",
+  "portIds": [
+    "GB00192",
+    "GB00193"
+  ],
+  "url": "https://skyeferry.co.uk/",
+  "info": "季節運航。冬季は運休",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -5.66488,
+    57.22776,
+    -5.65555,
+    57.22973
+  ],
+  "lastChecked": "2026-12-24"
+}

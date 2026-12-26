@@ -1,0 +1,17 @@
+{
+  "businessName": "Alilauro",
+  "routeName": "ナポリ～ソレント",
+  "portIds": [
+    "IT00021",
+    "IT00052"
+  ],
+  "url": "https://www.alilauro.it/en/tratte/napoli-beverello-sorrento-sorrento-napoli-beverello/",
+  "freq": 2,
+  "bbox": [
+    14.25475,
+    40.62996,
+    14.37452,
+    40.83735
+  ],
+  "lastChecked": "2026-12-24"
+}

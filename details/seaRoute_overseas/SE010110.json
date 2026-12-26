@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ストリンニンゲン～ヘムセー島",
+  "portIds": [
+    "SE00034",
+    "SE00035"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/hemsoleden/",
+  "freq": 2,
+  "durationInfo": "約4分",
+  "bbox": [
+    17.98582,
+    62.69039,
+    17.99638,
+    62.6911
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "SNAV",
+  "routeName": "ナポリ～プローチダ",
+  "portIds": [
+    "IT00021",
+    "IT00055"
+  ],
+  "url": "https://www.snav.it/en/orari-e-tratte",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    14.02639,
+    40.76593,
+    14.2784,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

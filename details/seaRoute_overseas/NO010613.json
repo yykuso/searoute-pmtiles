@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "フォグン～ユーダベルグ～ヘルゴイ",
+  "portIds": [
+    "NO00210",
+    "NO00211",
+    "NO00212"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.8541,
+    59.13735,
+    5.90033,
+    59.22864
+  ],
+  "lastChecked": "2026-12-24"
+}

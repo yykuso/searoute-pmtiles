@@ -1,0 +1,20 @@
+{
+  "businessName": "Thạnh Thới（タインホイ）",
+  "routeName": "ハーティエン～フーコック島（バイボン）",
+  "portIds": [
+    "VN00002",
+    "VN00003"
+  ],
+  "url": "https://thanhthoi.vn/",
+  "freq": 3,
+  "freqInfo": "1日11往復（2026年12月24日。3:45～18:00発）",
+  "shipName": "Thriving 3・4・7・8・17・20",
+  "durationInfo": "約2時間30分～3時間10分",
+  "bbox": [
+    104.03874,
+    10.14575,
+    104.4886,
+    10.37853
+  ],
+  "lastChecked": "2026-12-24"
+}

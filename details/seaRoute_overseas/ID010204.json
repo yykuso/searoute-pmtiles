@@ -1,0 +1,18 @@
+{
+  "businessName": "Semaya One",
+  "routeName": "パダンバイ～ヌサ・ペニダ（クタンピ）",
+  "portIds": [
+    "ID00016",
+    "ID00026"
+  ],
+  "url": "https://semayaone.com/schedule/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "bbox": [
+    115.50976,
+    -8.6745,
+    115.54637,
+    -8.53156
+  ],
+  "lastChecked": "2026-12-24"
+}

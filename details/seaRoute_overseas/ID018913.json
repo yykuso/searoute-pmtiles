@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "デリ（アドナラ島）～バラヌサ（パンタール島）",
+  "portIds": [
+    "ID00053",
+    "ID00068"
+  ],
+  "url": "https://www.metrotvnews.com/read/NA0CroZx-asdp-buka-lagi-layanan-penyeberangan-perintis-di-ntt-mulai-hari-ini",
+  "freq": 2,
+  "bbox": [
+    123.3046,
+    -8.36361,
+    124.10004,
+    -8.16207
+  ],
+  "lastChecked": "2026-12-24"
+}

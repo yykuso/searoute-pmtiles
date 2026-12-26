@@ -1,0 +1,20 @@
+{
+  "businessName": "Cape Clear Ferries（ケープ・クリア・フェリーズ）",
+  "routeName": "スカル～ケープ・クリア島",
+  "portIds": [
+    "IE00023",
+    "IE00022"
+  ],
+  "url": "https://www.capeclearferries.com/",
+  "info": "夏季の運航（6月から）。冬は運休",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季",
+  "bbox": [
+    -9.54296,
+    51.4407,
+    -9.49682,
+    51.52514
+  ],
+  "lastChecked": "2026-12-24"
+}

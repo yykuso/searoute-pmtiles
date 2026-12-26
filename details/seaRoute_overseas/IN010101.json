@@ -1,0 +1,20 @@
+{
+  "businessName": "Nautika",
+  "routeName": "ポートブレア～ハブロック島",
+  "portIds": [
+    "IN00002",
+    "IN00003"
+  ],
+  "url": "https://www.gonautika.com/",
+  "freq": 3,
+  "freqInfo": "1日4便（ポートブレア発）",
+  "shipName": "Nautika",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    92.7321,
+    11.67397,
+    92.98324,
+    12.05333
+  ],
+  "lastChecked": "2026-12-24"
+}

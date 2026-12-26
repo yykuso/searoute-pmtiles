@@ -1,0 +1,18 @@
+{
+  "businessName": "Vidar Hop（ヴィダル・ホップ）",
+  "routeName": "ハルドバッケ～コルグロヴ～ウートヴァール",
+  "portIds": [
+    "NO00348",
+    "NO00351",
+    "NO00352"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    4.51243,
+    60.9748,
+    4.8368,
+    61.07418
+  ],
+  "lastChecked": "2026-12-24"
+}

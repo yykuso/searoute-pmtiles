@@ -1,0 +1,17 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "シンプネース／エステルシェー～アルホルマ",
+  "portIds": [
+    "SE00113",
+    "SE00114"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    19.07692,
+    59.85121,
+    19.10749,
+    59.86986
+  ],
+  "lastChecked": "2026-12-24"
+}

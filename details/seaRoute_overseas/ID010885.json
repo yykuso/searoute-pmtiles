@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "レンバル（ロンボク島）～タンジュン・ワンギ（ジャワ島）",
+  "portIds": [
+    "ID00134",
+    "ID00135"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    114.40026,
+    -8.7415,
+    116.06131,
+    -8.008
+  ],
+  "lastChecked": "2026-12-24"
+}

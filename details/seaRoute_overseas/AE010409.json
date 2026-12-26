@@ -1,0 +1,19 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "アル・ジャダフ～ドバイ・フェスティバル・シティ（BM2）",
+  "portIds": [
+    "AE00016",
+    "AE00014"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/jeddaf-abra",
+  "freq": 2,
+  "freqInfo": "毎日7:30～23時台または24時",
+  "durationInfo": "約6分",
+  "bbox": [
+    55.34123,
+    25.21583,
+    55.349,
+    25.22207
+  ],
+  "lastChecked": "2026-12-24"
+}

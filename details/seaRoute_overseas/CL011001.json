@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0005）",
+  "routeName": "ポヨ～ピチコロ",
+  "portIds": [
+    "CL00044",
+    "CL00016"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -72.68829,
+    -42.22228,
+    -72.59594,
+    -42.00652
+  ],
+  "lastChecked": "2026-12-24"
+}

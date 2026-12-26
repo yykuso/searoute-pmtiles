@@ -1,0 +1,20 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "コディアック～ウジンキー～ポートライオンズ～ホーマー",
+  "portIds": [
+    "US00023",
+    "US00024",
+    "US00025",
+    "US00021"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 1,
+  "freqInfo": "週数便（2027年1月の公式時刻表）",
+  "bbox": [
+    -152.86114,
+    57.78719,
+    -151.39863,
+    59.6039
+  ],
+  "lastChecked": "2026-12-24"
+}

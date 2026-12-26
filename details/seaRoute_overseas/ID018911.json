@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "フォレイ～ワイガマ（ミソール島）",
+  "portIds": [
+    "ID00360",
+    "ID00361"
+  ],
+  "url": "https://koran-jakarta.com/2026-02-06/gebrakan-baru-di-sorong-asdp-buka-jalur-foley-waigama-traveling-ke-raja-ampat-kini-tak-lagi-mahal/amp",
+  "freq": 2,
+  "bbox": [
+    129.846,
+    -1.82645,
+    130.40078,
+    -1.55
+  ],
+  "lastChecked": "2026-12-24"
+}

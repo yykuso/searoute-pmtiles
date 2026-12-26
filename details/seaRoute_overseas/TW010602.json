@@ -1,0 +1,21 @@
+{
+  "businessName": "海上明珠國際開發",
+  "routeName": "馬公～將軍～望安",
+  "portIds": [
+    "TW00011",
+    "TW00029",
+    "TW00012"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "金八達10號",
+  "durationInfo": "馬公～將軍 約30～35分、將軍～望安 約10分",
+  "bbox": [
+    119.50294,
+    23.36094,
+    119.57364,
+    23.56677
+  ],
+  "lastChecked": "2026-12-24"
+}

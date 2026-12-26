@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ハンシシ（セマウ島）～ロテ島",
+  "portIds": [
+    "ID00102",
+    "ID00103"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    123.19981,
+    -10.60512,
+    123.51912,
+    -10.18396
+  ],
+  "lastChecked": "2026-12-24"
+}

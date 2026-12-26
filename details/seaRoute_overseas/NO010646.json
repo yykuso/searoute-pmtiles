@@ -1,0 +1,20 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "フロー～バタルデン～ファノイ～ログナルツヴォーグ～キン（合同便）",
+  "portIds": [
+    "NO00318",
+    "NO00344",
+    "NO00345",
+    "NO00341",
+    "NO00342"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    4.76607,
+    61.56167,
+    5.02946,
+    61.6528
+  ],
+  "lastChecked": "2026-12-24"
+}

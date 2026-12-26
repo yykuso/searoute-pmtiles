@@ -1,0 +1,20 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "イロイロ～クヨ島～プエルト・プリンセサ",
+  "portIds": [
+    "PH00010",
+    "PH00058",
+    "PH00054"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 1,
+  "freqInfo": "月に数往復（2026年9月まで告知あり）",
+  "shipName": "MV Maria Isabel",
+  "bbox": [
+    118.72017,
+    9.70607,
+    122.58535,
+    10.85208
+  ],
+  "lastChecked": "2026-12-24"
+}

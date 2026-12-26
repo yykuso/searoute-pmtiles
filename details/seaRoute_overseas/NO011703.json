@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "ブロンノイスン～ヴェガ（ロロイ）",
+  "portIds": [
+    "NO00133",
+    "NO00134"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.01626,
+    65.47487,
+    12.2121,
+    65.65568
+  ],
+  "lastChecked": "2026-12-24"
+}

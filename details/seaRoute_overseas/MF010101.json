@@ -1,0 +1,19 @@
+{
+  "businessName": "（渡船）",
+  "routeName": "キュル・ド・サック～ピネル島",
+  "portIds": [
+    "MF00002",
+    "MF00003"
+  ],
+  "url": "https://www.caribjournal.com/2026/11/08/st-maarten-caribbean-ferries/",
+  "freq": 2,
+  "freqInfo": "随時",
+  "durationInfo": "約10分",
+  "bbox": [
+    -63.02485,
+    18.10503,
+    -63.01615,
+    18.10543
+  ],
+  "lastChecked": "2026-12-24"
+}

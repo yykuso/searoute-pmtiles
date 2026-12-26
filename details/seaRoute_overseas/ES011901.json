@@ -1,0 +1,21 @@
+{
+  "businessName": "Excursiones Marítimas（La Barca del Puntal）",
+  "routeName": "ラレド（エル・プンタル）～サントーニャ",
+  "portIds": [
+    "ES00061",
+    "ES00062"
+  ],
+  "url": "https://excursionesmaritimas.com/la-barca-del-puntal/",
+  "info": "冬は休止（2027年3月に再開）",
+  "note": "season",
+  "freq": 3,
+  "freqInfo": "約10分おき",
+  "durationInfo": "約10分",
+  "bbox": [
+    -3.45501,
+    43.43407,
+    -3.4528,
+    43.43899
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Hjortøboen（スヴェンボー市）",
+  "routeName": "スヴェンボー～ヨルトー島",
+  "portIds": [
+    "DK00033",
+    "DK00036"
+  ],
+  "url": "https://www.svendborghavn.dk/da/faerger/hjortoeboen/",
+  "freq": 2,
+  "freqInfo": "夏以外は予約制",
+  "shipName": "Hjortøboen",
+  "bbox": [
+    10.48083,
+    54.96663,
+    10.61641,
+    55.05777
+  ],
+  "lastChecked": "2026-12-24"
+}

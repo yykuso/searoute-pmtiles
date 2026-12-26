@@ -1,0 +1,19 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "パンカル・バラム（パンカル・ピナン）～タンジュン・ル（ブリトゥン島）",
+  "portIds": [
+    "ID00046",
+    "ID00402"
+  ],
+  "url": "https://www.antaranews.com/berita/5929211/dishub-babel-antisipasi-lonjakan-penumpang-libur-akhir-tahun",
+  "info": "サダイ港の可動橋崩落による代替航路。復旧後は戻る可能性あり",
+  "freq": 2,
+  "shipName": "KMP Menumbing Raya、KMP Kuala Bate II",
+  "bbox": [
+    106.12977,
+    -2.93671,
+    107.5297,
+    -2.0835
+  ],
+  "lastChecked": "2026-12-24"
+}

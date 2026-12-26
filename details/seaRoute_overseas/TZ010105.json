@@ -1,0 +1,18 @@
+{
+  "businessName": "Azam Marine（アザム・マリン／Kilimanjaro Fast Ferries）",
+  "routeName": "マゴゴニ～キガンボニ（シータクシー）",
+  "portIds": [
+    "TZ00005",
+    "TZ00006"
+  ],
+  "url": "https://www.thecitizen.co.tz/tanzania/news/national/azam-launches-faster-more-efficient-kigamboni-ferries-4900448",
+  "freq": 2,
+  "shipName": "Sea Tax 1・2",
+  "bbox": [
+    39.29652,
+    -6.82149,
+    39.30135,
+    -6.81953
+  ],
+  "lastChecked": "2026-12-24"
+}

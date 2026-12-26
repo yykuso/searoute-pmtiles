@@ -1,0 +1,17 @@
+{
+  "businessName": "Archipelago Philippine Ferries（FastCat）",
+  "routeName": "ブララカオ（ミンドロ島）～カティクラン",
+  "portIds": [
+    "PH00026",
+    "PH00013"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    121.34189,
+    11.92774,
+    121.94867,
+    12.31355
+  ],
+  "lastChecked": "2026-12-24"
+}

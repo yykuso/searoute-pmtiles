@@ -1,0 +1,18 @@
+{
+  "businessName": "Captain Russell's Ferry",
+  "routeName": "プロビデンシアレス（ヒービング・ダウン・ロック）～コックバーン・ハーバー（サウス・カイコス）",
+  "portIds": [
+    "TC00001",
+    "TC00003"
+  ],
+  "url": "https://www.visittci.com/south-caicos/getting-here/south-caicos-ferry",
+  "freq": 2,
+  "durationInfo": "約1時間30分～3時間",
+  "bbox": [
+    -72.14007,
+    21.4887,
+    -71.53047,
+    21.81527
+  ],
+  "lastChecked": "2026-12-24"
+}

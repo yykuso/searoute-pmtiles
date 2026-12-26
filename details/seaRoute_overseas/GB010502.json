@@ -1,0 +1,19 @@
+{
+  "businessName": "Orkney Ferries（オークニー・フェリーズ）",
+  "routeName": "ティングウォール～ラウゼイ島～エギルセイ島～ワイア島",
+  "portIds": [
+    "GB00078",
+    "GB00079",
+    "GB00080",
+    "GB00081"
+  ],
+  "url": "https://www.orkneyferries.co.uk/timetables",
+  "freq": 2,
+  "bbox": [
+    -3.04312,
+    59.08924,
+    -2.94458,
+    59.15495
+  ],
+  "lastChecked": "2026-12-24"
+}

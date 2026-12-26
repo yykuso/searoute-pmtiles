@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry（ほかの事業者も運航）",
+  "routeName": "クタパン～ギリマヌク（バリ島）",
+  "portIds": [
+    "ID00030",
+    "ID00031"
+  ],
+  "url": "https://www.asdp.id/",
+  "freq": 2,
+  "bbox": [
+    114.40147,
+    -8.16167,
+    114.43622,
+    -8.14312
+  ],
+  "lastChecked": "2026-12-24"
+}

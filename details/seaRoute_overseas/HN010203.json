@@ -1,0 +1,20 @@
+{
+  "businessName": "Dream Ferries",
+  "routeName": "ロアタン島～ウティラ島",
+  "portIds": [
+    "HN00002",
+    "HN00004"
+  ],
+  "url": "https://hondurasferry.com/en/horarios-y-precios-en/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "Utila Dream",
+  "durationInfo": "約1時間～1時間20分",
+  "bbox": [
+    -86.90027,
+    16.08137,
+    -86.49975,
+    16.32811
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Seatran Ferry（シートラン）",
+  "routeName": "ドンサック～パンガン島（トンサラ）",
+  "portIds": [
+    "TH00013",
+    "TH00008"
+  ],
+  "url": "https://www.seatranferry.com/",
+  "freq": 2,
+  "bbox": [
+    99.74331,
+    9.32916,
+    99.98411,
+    9.70883
+  ],
+  "lastChecked": "2026-12-24"
+}

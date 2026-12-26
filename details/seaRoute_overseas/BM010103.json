@@ -1,0 +1,19 @@
+{
+  "businessName": "Department of Marine and Ports（バミューダ政府）",
+  "routeName": "ハミルトン～パジェット～ウォリック（ピンク航路）",
+  "portIds": [
+    "BM00001",
+    "BM00004",
+    "BM00005"
+  ],
+  "url": "https://www.gov.bm/news/department-of-marine-and-ports-announces-2026-winter-ferry-schedule",
+  "freq": 2,
+  "durationInfo": "全区間約40分",
+  "bbox": [
+    -64.80088,
+    32.27774,
+    -64.78096,
+    32.29112
+  ],
+  "lastChecked": "2026-12-24"
+}

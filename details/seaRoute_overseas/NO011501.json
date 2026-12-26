@@ -1,0 +1,19 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "スモーゲ～フィンノイヤ～サンドイヤ～オーナ",
+  "portIds": [
+    "NO00081",
+    "NO00082",
+    "NO00083",
+    "NO00084"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.50892,
+    62.78632,
+    6.76726,
+    62.86437
+  ],
+  "lastChecked": "2026-12-24"
+}

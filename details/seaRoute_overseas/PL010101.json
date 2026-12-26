@@ -1,0 +1,21 @@
+{
+  "businessName": "Żegluga Gdańska",
+  "routeName": "グディニャ～ヘル",
+  "portIds": [
+    "PL00004",
+    "PL00005"
+  ],
+  "url": "https://www.zegluga.pl/rejsy/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約1時間",
+  "bbox": [
+    18.55452,
+    54.51583,
+    18.79998,
+    54.59991
+  ],
+  "lastChecked": "2026-12-24"
+}

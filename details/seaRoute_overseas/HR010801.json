@@ -1,0 +1,19 @@
+{
+  "businessName": "R.P.Z. Vrgada（ヴルガダ漁業協同組合）",
+  "routeName": "ヴルガダ～パコシュタネ～ビオグラード",
+  "portIds": [
+    "HR00093",
+    "HR00094",
+    "HR00032"
+  ],
+  "url": "https://vrgada-rpz.hr/en/vrgada-pakostane-biograd/",
+  "freq": 2,
+  "freqInfo": "月～土は1日数便、日祝は減便",
+  "bbox": [
+    15.43821,
+    43.85755,
+    15.50989,
+    43.93927
+  ],
+  "lastChecked": "2026-12-24"
+}

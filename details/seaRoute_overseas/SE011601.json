@@ -1,0 +1,17 @@
+{
+  "businessName": "SL（ストックホルム交通局、84番線）",
+  "routeName": "ストックホルム（ストレムカイエン）～オールステーケット",
+  "portIds": [
+    "SE00065",
+    "SE00069"
+  ],
+  "url": "https://transport.integration.sl.se/v1/sites/129/departures",
+  "freq": 2,
+  "bbox": [
+    18.07464,
+    59.31581,
+    18.4668,
+    59.36828
+  ],
+  "lastChecked": "2026-12-24"
+}

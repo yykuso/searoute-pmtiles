@@ -1,0 +1,18 @@
+{
+  "businessName": "Barcas Rio",
+  "routeName": "アングラ・ドス・レイス～アブラアン（イーリャ・グランデ）",
+  "portIds": [
+    "BR00029",
+    "BR00028"
+  ],
+  "url": "https://rjcostaverde.com.br/2026/04/30/barcas-ampliam-horarios-e-reforcam-viagens-para-ilha-grande-no-feriado/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -44.31525,
+    -23.13895,
+    -44.16582,
+    -23.00888
+  ],
+  "lastChecked": "2026-12-24"
+}

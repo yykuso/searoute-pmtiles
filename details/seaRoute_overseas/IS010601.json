@@ -1,0 +1,18 @@
+{
+  "businessName": "Elding（ヴィズエイ島フェリー）",
+  "routeName": "レイキャヴィーク（スカルファバッキ）～ヴィズエイ島",
+  "portIds": [
+    "IS00013",
+    "IS00014"
+  ],
+  "url": "https://elding.is/videy-ferry-schedule-prices",
+  "freq": 3,
+  "freqInfo": "夏は毎日8便以上、冬は土日",
+  "bbox": [
+    -21.86668,
+    64.15643,
+    -21.85515,
+    64.16106
+  ],
+  "lastChecked": "2026-12-24"
+}

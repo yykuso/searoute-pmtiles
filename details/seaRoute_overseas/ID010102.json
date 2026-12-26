@@ -1,0 +1,19 @@
+{
+  "businessName": "Eka Jaya",
+  "routeName": "パダンバイ～スンギギ（ロンボク島）",
+  "portIds": [
+    "ID00016",
+    "ID00021"
+  ],
+  "url": "https://ekajayafastferry.com/schedule.aspx",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    115.50976,
+    -8.5372,
+    116.04478,
+    -8.49864
+  ],
+  "lastChecked": "2026-12-24"
+}

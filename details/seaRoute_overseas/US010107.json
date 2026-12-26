@@ -1,0 +1,17 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ジュノー～ペリカン",
+  "portIds": [
+    "US00011",
+    "US00019"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 2,
+  "bbox": [
+    -136.47718,
+    57.95731,
+    -134.67979,
+    58.43555
+  ],
+  "lastChecked": "2026-12-24"
+}

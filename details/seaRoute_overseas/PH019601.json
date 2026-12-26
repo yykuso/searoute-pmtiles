@@ -1,0 +1,20 @@
+{
+  "businessName": "Edgel Ferry Express",
+  "routeName": "マクタン島～ヘタフェ（ボホール島）",
+  "portIds": [
+    "PH00140",
+    "PH00004"
+  ],
+  "url": "https://pamasahe.com/posts/edgel-ferry-express-cancels-two-mactan-getafe-ferry-trips-on-december-15",
+  "freq": 3,
+  "freqInfo": "1日約6往復",
+  "shipName": "M/V Edgel Ferry Express V",
+  "durationInfo": "約1時間20分",
+  "bbox": [
+    124.01901,
+    10.15556,
+    124.15874,
+    10.30173
+  ],
+  "lastChecked": "2026-12-24"
+}

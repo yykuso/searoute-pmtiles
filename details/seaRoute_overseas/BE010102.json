@@ -1,0 +1,20 @@
+{
+  "businessName": "MDK／VLOOT（フランデレン海事沿岸サービス庁）",
+  "routeName": "ニーウポールト市街～自然保護区側",
+  "portIds": [
+    "BE00003",
+    "BE00004"
+  ],
+  "url": "https://www.agentschapmdk.be/nl/veerdiensten/veerdienst-nieuwpoort",
+  "info": "運休の表示が出ている",
+  "note": "suspend",
+  "freq": 2,
+  "freqInfo": "時期により運航",
+  "bbox": [
+    2.72707,
+    51.14973,
+    2.72827,
+    51.15112
+  ],
+  "lastChecked": "2026-12-24"
+}

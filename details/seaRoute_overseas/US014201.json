@@ -1,0 +1,17 @@
+{
+  "businessName": "Davis Park Ferry",
+  "routeName": "パッチョーグ～デイビスパーク（ファイアー島）",
+  "portIds": [
+    "US00187",
+    "US00188"
+  ],
+  "url": "https://www.davisparkferry.com/dp-schedule",
+  "freq": 2,
+  "bbox": [
+    -73.01707,
+    40.68595,
+    -73.00452,
+    40.74949
+  ],
+  "lastChecked": "2026-12-24"
+}

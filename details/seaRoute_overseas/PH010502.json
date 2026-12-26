@@ -1,0 +1,17 @@
+{
+  "businessName": "Archipelago Philippine Ferries（FastCat）",
+  "routeName": "バタンガス～カティクラン",
+  "portIds": [
+    "PH00011",
+    "PH00013"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    121.03066,
+    11.92774,
+    121.94867,
+    13.75379
+  ],
+  "lastChecked": "2026-12-24"
+}

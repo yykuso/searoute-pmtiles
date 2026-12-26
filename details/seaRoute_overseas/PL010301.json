@@ -1,0 +1,21 @@
+{
+  "businessName": "プツク湾の電動水上トラム",
+  "routeName": "プツク～ハウピ",
+  "portIds": [
+    "PL00012",
+    "PL00013"
+  ],
+  "url": "https://www.poland.travel/en/electric-water-tram-bay-of-puck-summer-experience-2026/",
+  "info": "夏季の運航",
+  "note": "season",
+  "freq": 3,
+  "freqInfo": "夏季 毎日4往復（2026年6月13日からの時刻表）",
+  "durationInfo": "片道60分",
+  "bbox": [
+    18.40623,
+    54.72305,
+    18.51616,
+    54.7601
+  ],
+  "lastChecked": "2026-12-24"
+}

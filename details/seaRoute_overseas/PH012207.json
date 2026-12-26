@@ -1,0 +1,17 @@
+{
+  "businessName": "Kho Shipping Lines",
+  "routeName": "サン・アンドレス（ケソン州）～マスバテ",
+  "portIds": [
+    "PH00072",
+    "PH00045"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    122.68117,
+    12.3685,
+    123.61597,
+    13.32156
+  ],
+  "lastChecked": "2026-12-24"
+}

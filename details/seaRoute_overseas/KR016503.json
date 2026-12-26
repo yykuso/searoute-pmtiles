@@ -1,0 +1,21 @@
+{
+  "businessName": "노화농협（蘆花農協）",
+  "routeName": "蘆花島（山陽）～横看島～黒日島～タンクッ（葛頭）",
+  "portIds": [
+    "KR00275",
+    "KR00278",
+    "KR00279",
+    "KR00274"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=355",
+  "freq": 2,
+  "freqInfo": "1日2便",
+  "shipName": "蘆花カーフェリー7号",
+  "bbox": [
+    126.53044,
+    34.22679,
+    126.61086,
+    34.29826
+  ],
+  "lastChecked": "2026-12-24"
+}

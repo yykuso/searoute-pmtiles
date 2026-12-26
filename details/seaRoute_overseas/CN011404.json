@@ -1,0 +1,17 @@
+{
+  "businessName": "厦門輪渡",
+  "routeName": "厦門（第一碼頭）～厦門（嵩嶼客運碼頭）",
+  "portIds": [
+    "CN00134",
+    "CN00136"
+  ],
+  "url": "https://www.xmferry.com/xwzx/zxgg/32792.htm",
+  "freq": 2,
+  "bbox": [
+    118.04254,
+    24.45726,
+    118.0649,
+    24.46432
+  ],
+  "lastChecked": "2026-12-24"
+}

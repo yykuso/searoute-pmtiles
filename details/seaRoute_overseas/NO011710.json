@@ -1,0 +1,19 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "サンネスショーエン～ネスナ～ロヴンド～トレーナ",
+  "portIds": [
+    "NO00140",
+    "NO00150",
+    "NO00151",
+    "NO00152"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.10249,
+    66.02285,
+    13.00816,
+    66.50756
+  ],
+  "lastChecked": "2026-12-24"
+}

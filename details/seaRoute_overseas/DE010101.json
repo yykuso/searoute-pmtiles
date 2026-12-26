@@ -1,0 +1,18 @@
+{
+  "businessName": "AG Reederei Norden-Frisia（フリージア海運）",
+  "routeName": "ノルトダイヒ～ノルダーナイ島",
+  "portIds": [
+    "DE00010",
+    "DE00011"
+  ],
+  "url": "https://www.reederei-frisia.de/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    7.12592,
+    53.62583,
+    7.16471,
+    53.69993
+  ],
+  "lastChecked": "2026-12-24"
+}

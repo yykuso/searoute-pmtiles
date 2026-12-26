@@ -1,0 +1,19 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "クパン～ロテ島",
+  "portIds": [
+    "ID00048",
+    "ID00049"
+  ],
+  "url": "https://expressbahari.com/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約2時間15分",
+  "bbox": [
+    123.04241,
+    -10.72252,
+    123.52688,
+    -10.19334
+  ],
+  "lastChecked": "2026-12-24"
+}

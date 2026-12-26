@@ -1,0 +1,18 @@
+{
+  "businessName": "Suvarnadurga Shipping & Marine Services",
+  "routeName": "ヴァサイ～バヤンダル",
+  "portIds": [
+    "IN00040",
+    "IN00041"
+  ],
+  "url": "https://carferry.in/vasai-bhayander-ferry-service-2/",
+  "freq": 3,
+  "freqInfo": "1日約15便（各方向）",
+  "bbox": [
+    72.81964,
+    19.31931,
+    72.85057,
+    19.3291
+  ],
+  "lastChecked": "2026-12-24"
+}

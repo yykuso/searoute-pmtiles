@@ -1,0 +1,19 @@
+{
+  "businessName": "Manta Ray",
+  "routeName": "インスキップ・ポイント～フック・ポイント（クガリ）",
+  "portIds": [
+    "AU00050",
+    "AU00051"
+  ],
+  "url": "https://parks.qld.gov.au/park-alerts/26370",
+  "freq": 2,
+  "freqInfo": "日中随時",
+  "durationInfo": "約10分",
+  "bbox": [
+    153.0442,
+    -25.80783,
+    153.0489,
+    -25.7961
+  ],
+  "lastChecked": "2026-12-24"
+}

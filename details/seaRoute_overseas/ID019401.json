@@ -1,0 +1,24 @@
+{
+  "businessName": "PELNI（KM Bukit Siguntang）",
+  "routeName": "ヌヌカン～タラカン～バリクパパン～パレパレ～マカッサル～マウメレ～レウォレバ～クパン",
+  "portIds": [
+    "ID00013",
+    "ID00014",
+    "ID00066",
+    "ID00330",
+    "ID00148",
+    "ID00172",
+    "ID00109",
+    "ID00048"
+  ],
+  "url": "https://zonautara.com/2026/12/06/jadwal-dan-rute-kapal-pelni-km-bukit-siguntang-untuk-januari-2027/",
+  "freq": 2,
+  "shipName": "KM Bukit Siguntang",
+  "bbox": [
+    116.77679,
+    -10.19334,
+    123.52688,
+    4.14846
+  ],
+  "lastChecked": "2026-12-24"
+}

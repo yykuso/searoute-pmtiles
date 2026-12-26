@@ -1,0 +1,18 @@
+{
+  "businessName": "FRS Weiße Flotte（ヴァイセ・フロッテ）",
+  "routeName": "ヴァルネミュンデ～ホーエ・デューネ",
+  "portIds": [
+    "DE00051",
+    "DE00052"
+  ],
+  "url": "https://www.frs-weisse-flotte.de/fahrplan/warnow-faehre",
+  "freq": 2,
+  "freqInfo": "約20分ごと（通年）",
+  "bbox": [
+    12.09275,
+    54.17669,
+    12.09752,
+    54.17726
+  ],
+  "lastChecked": "2026-12-24"
+}

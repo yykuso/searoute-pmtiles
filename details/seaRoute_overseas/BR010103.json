@@ -1,0 +1,17 @@
+{
+  "businessName": "Acquavias（サンパウロ州 Travessias Litorâneas）",
+  "routeName": "サントス～ヴィセンテ・デ・カルヴァーリョ（グアルジャ）",
+  "portIds": [
+    "BR00013",
+    "BR00014"
+  ],
+  "url": "https://acquavias.com.br/santos-vicente-de-carvalho/",
+  "freq": 2,
+  "bbox": [
+    -46.32451,
+    -23.94001,
+    -46.30827,
+    -23.93068
+  ],
+  "lastChecked": "2026-12-24"
+}

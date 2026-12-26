@@ -1,0 +1,18 @@
+{
+  "businessName": "Charter i Nord（チャーター・イ・ノール）",
+  "routeName": "レイネ～ヒルケフィヨルド～ヴィンスタ（レイネフィヨルド）",
+  "portIds": [
+    "NO00197",
+    "NO00198",
+    "NO00199"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    13.00534,
+    67.93547,
+    13.1062,
+    67.9923
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Shipping、Asian Marine Transport（Super Shuttle）",
+  "routeName": "ハグナヤ（セブ島）～サンタフェ（バンタヤン島）",
+  "portIds": [
+    "PH00068",
+    "PH00102"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "freqInfo": "1日に多数",
+  "durationInfo": "約1時間",
+  "bbox": [
+    123.808,
+    11.09355,
+    123.94597,
+    11.16784
+  ],
+  "lastChecked": "2026-12-24"
+}

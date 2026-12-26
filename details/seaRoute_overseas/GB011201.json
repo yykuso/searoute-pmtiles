@@ -1,0 +1,19 @@
+{
+  "businessName": "Department for Infrastructure（北アイルランド・インフラ省）",
+  "routeName": "ストラングフォード～ポータフェリー",
+  "portIds": [
+    "GB00129",
+    "GB00130"
+  ],
+  "url": "https://www.nidirect.gov.uk/articles/strangford-ferry-timetable",
+  "freq": 2,
+  "freqInfo": "30分間隔",
+  "durationInfo": "約8分",
+  "bbox": [
+    -5.55449,
+    54.37154,
+    -5.55034,
+    54.38042
+  ],
+  "lastChecked": "2026-12-24"
+}

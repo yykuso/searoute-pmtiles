@@ -1,0 +1,20 @@
+{
+  "businessName": "Northumberland Ferries",
+  "routeName": "ウッド・アイランズ～カリブー",
+  "portIds": [
+    "CA00071",
+    "CA00072"
+  ],
+  "url": "https://www.ferries.ca/ns-pei-ferry",
+  "info": "冬は休航（2027年に再開予定）",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約75分",
+  "bbox": [
+    -62.75199,
+    45.73901,
+    -62.66118,
+    45.95414
+  ],
+  "lastChecked": "2026-12-24"
+}

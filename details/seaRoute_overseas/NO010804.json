@@ -1,0 +1,17 @@
+{
+  "businessName": "Vidar Hop（ヴィダル・ホップ）",
+  "routeName": "バルメン～バルムスンド",
+  "portIds": [
+    "NO00286",
+    "NO00287"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.28715,
+    61.98399,
+    5.28999,
+    61.99787
+  ],
+  "lastChecked": "2026-12-24"
+}

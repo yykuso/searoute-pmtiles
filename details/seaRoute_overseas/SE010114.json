@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "リューレステン～リュール島",
+  "portIds": [
+    "SE00041",
+    "SE00042"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/lyrleden/",
+  "freq": 2,
+  "durationInfo": "約3分",
+  "bbox": [
+    11.52771,
+    58.09041,
+    11.52876,
+    58.09183
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "コリントレイブ～ルバボダック（ビュート島）",
+  "portIds": [
+    "GB00022",
+    "GB00023"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/colintraive-rhubodach/",
+  "freq": 2,
+  "bbox": [
+    -5.15869,
+    55.92118,
+    -5.15306,
+    55.92336
+  ],
+  "lastChecked": "2026-12-24"
+}

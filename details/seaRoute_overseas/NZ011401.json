@@ -1,0 +1,21 @@
+{
+  "businessName": "Port to Port（ポート・トゥ・ポート）",
+  "routeName": "ポート・チャルマーズ～クアランティン島～ポートベロー",
+  "portIds": [
+    "NZ00044",
+    "NZ00045",
+    "NZ00046"
+  ],
+  "url": "https://www.porttoport.co.nz/",
+  "freq": 2,
+  "freqInfo": "毎日（需要に応じても運航）",
+  "shipName": "Sootychaser",
+  "durationInfo": "約10分",
+  "bbox": [
+    170.6264,
+    -45.83742,
+    170.64589,
+    -45.81814
+  ],
+  "lastChecked": "2026-12-24"
+}

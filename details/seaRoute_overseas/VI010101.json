@@ -1,0 +1,19 @@
+{
+  "businessName": "Transportation Services／Varlack Ventures（複数社）",
+  "routeName": "レッド・フック（セント・トーマス島）～クルーズ・ベイ（セント・ジョン島）",
+  "portIds": [
+    "VI00002",
+    "VI00003"
+  ],
+  "url": "https://dpw.vi.gov/ferries/",
+  "freq": 2,
+  "freqInfo": "毎時（5:30～22:00）",
+  "durationInfo": "約15～20分",
+  "bbox": [
+    -64.84957,
+    18.32579,
+    -64.79589,
+    18.33395
+  ],
+  "lastChecked": "2026-12-24"
+}

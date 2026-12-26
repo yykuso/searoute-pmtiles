@@ -1,0 +1,18 @@
+{
+  "businessName": "ANENDYK",
+  "routeName": "パレオホラ～スギア～アギア・ルメリ",
+  "portIds": [
+    "GR00090",
+    "GR00091",
+    "GR00088"
+  ],
+  "url": "https://anendyk.gr/routes/",
+  "freq": 2,
+  "bbox": [
+    23.68408,
+    35.2161,
+    23.96044,
+    35.24595
+  ],
+  "lastChecked": "2026-12-24"
+}

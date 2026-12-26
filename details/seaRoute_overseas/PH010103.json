@@ -1,0 +1,18 @@
+{
+  "businessName": "OceanJet（オーシャンジェット）",
+  "routeName": "タグビララン～シキホール島",
+  "portIds": [
+    "PH00003",
+    "PH00005"
+  ],
+  "url": "https://oceanjet.net/news-and-updates/oceanjet-daily-schedule-month-of-february-2026",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "bbox": [
+    123.50774,
+    9.21891,
+    123.84668,
+    9.65662
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Manias NE",
+  "routeName": "カリムノス～プセリモス",
+  "portIds": [
+    "GR00012",
+    "GR00078"
+  ],
+  "url": "https://www.dimokratiki.gr/11-08-2026/aktoploikes-syndesis-nees-katakyrosis-agonon-grammon/",
+  "freq": 1,
+  "freqInfo": "週3往復（夏は週5）",
+  "bbox": [
+    26.98726,
+    36.92884,
+    27.13331,
+    36.94872
+  ],
+  "lastChecked": "2026-12-24"
+}

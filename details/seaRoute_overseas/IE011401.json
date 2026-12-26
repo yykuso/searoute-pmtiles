@@ -1,0 +1,18 @@
+{
+  "businessName": "Shannon Ferries（シャノン・フェリーズ）",
+  "routeName": "キリマー～ターバート",
+  "portIds": [
+    "IE00031",
+    "IE00032"
+  ],
+  "url": "https://www.shannonferries.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -9.38027,
+    52.58619,
+    -9.35632,
+    52.61439
+  ],
+  "lastChecked": "2026-12-24"
+}

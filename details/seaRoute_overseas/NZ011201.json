@@ -1,0 +1,19 @@
+{
+  "businessName": "RealNZ（リアルNZ）",
+  "routeName": "ブラフ～オーバン（スチュアート島）",
+  "portIds": [
+    "NZ00039",
+    "NZ00040"
+  ],
+  "url": "https://www.realnz.com/en/experiences/transport/stewart-island-ferry-services/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約1時間",
+  "bbox": [
+    168.1304,
+    -46.89733,
+    168.36372,
+    -46.59822
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Sailcoop（帆船）",
+  "routeName": "サン・ラファエル～カルヴィ",
+  "portIds": [
+    "FR00127",
+    "FR00128"
+  ],
+  "url": "https://www.sailcoop.fr/",
+  "info": "夏季の運航（2026年は5/30から）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季（2026/5/30～）",
+  "bbox": [
+    6.7608,
+    42.56521,
+    8.77162,
+    43.42337
+  ],
+  "lastChecked": "2026-12-24"
+}

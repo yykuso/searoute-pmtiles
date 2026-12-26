@@ -1,0 +1,19 @@
+{
+  "businessName": "HKKF（港九小輪）",
+  "routeName": "中環～索罟湾（南丫島）",
+  "portIds": [
+    "HK00004",
+    "HK00012"
+  ],
+  "url": "https://hkkf.com.hk/",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "約30～40分",
+  "bbox": [
+    114.10741,
+    22.20643,
+    114.15833,
+    22.29353
+  ],
+  "lastChecked": "2026-12-24"
+}

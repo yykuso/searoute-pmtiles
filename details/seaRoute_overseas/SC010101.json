@@ -1,0 +1,19 @@
+{
+  "businessName": "Cat Cocos（キャット・ココス、Inter Island Boats）",
+  "routeName": "ビクトリア（マヘ島）～ベ・サント・アンヌ（プララン島）",
+  "portIds": [
+    "SC00001",
+    "SC00002"
+  ],
+  "url": "https://catcocos.com/schedule/",
+  "freq": 2,
+  "freqInfo": "毎日複数便",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    55.45896,
+    -4.6203,
+    55.77782,
+    -4.34706
+  ],
+  "lastChecked": "2026-12-24"
+}

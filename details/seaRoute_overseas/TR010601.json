@@ -1,0 +1,18 @@
+{
+  "businessName": "Bodrum Feribot",
+  "routeName": "ボドルム～ダッチャ",
+  "portIds": [
+    "TR00038",
+    "TR00039"
+  ],
+  "url": "https://www.yeniasir.com.tr/ege/mugla/2026/12/23/bodrumda-feribot-seferleri-2-gun-iptal-edildi",
+  "freq": 2,
+  "durationInfo": "約1時間45分",
+  "bbox": [
+    27.42356,
+    36.77139,
+    27.61917,
+    37.03609
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Starhorse Shipping Lines",
+  "routeName": "ルセナ～カウィット（マリンドゥケ島）",
+  "portIds": [
+    "PH00040",
+    "PH00042"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "MV Virgen de Peñafrancia",
+  "bbox": [
+    121.62675,
+    13.38172,
+    121.82124,
+    13.90525
+  ],
+  "lastChecked": "2026-12-24"
+}

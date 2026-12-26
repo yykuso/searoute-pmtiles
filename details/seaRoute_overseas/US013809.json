@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "リンカーン・ハーバー（ウィーホーケン）～ミッドタウン（西39丁目）",
+  "portIds": [
+    "US00282",
+    "US00160"
+  ],
+  "url": "https://www.nywaterway.com/LincolnHarborWeehawkenRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.02266,
+    40.75756,
+    -74.0039,
+    40.76303
+  ],
+  "lastChecked": "2026-12-24"
+}

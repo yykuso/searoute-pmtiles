@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "アナドル・カヴァウ～ウスキュダル",
+  "portIds": [
+    "TR00083",
+    "TR00027"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-da-sis-etkisi-bazi-vapur-seferleri-iptal-edildi-710631",
+  "freq": 2,
+  "bbox": [
+    29.01385,
+    41.0277,
+    29.08774,
+    41.17333
+  ],
+  "lastChecked": "2026-12-24"
+}

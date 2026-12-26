@@ -1,0 +1,26 @@
+{
+  "businessName": "Seajets",
+  "routeName": "ピレウス～シロス～ティノス～ミコノス～パロス～ナクソス～サントリーニ～イラクリオン",
+  "portIds": [
+    "GR00016",
+    "GR00024",
+    "GR00025",
+    "GR00026",
+    "GR00020",
+    "GR00021",
+    "GR00023",
+    "GR00018"
+  ],
+  "url": "https://www.airnews.gr/2026/04/17/%CE%BE%CE%B5%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B1%CE%BD-%CF%84%CE%B1-%CE%B4%CF%81%CE%BF%CE%BC%CE%BF%CE%BB%CF%8C%CE%B3%CE%B9%CE%B1-%CF%84%CF%89%CE%BD-%CF%84%CE%B1%CF%87%CF%8D%CF%80%CE%BB%CE%BF%CF%89/",
+  "info": "夏季の運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季",
+  "bbox": [
+    23.61075,
+    35.342,
+    25.42932,
+    37.9427
+  ],
+  "lastChecked": "2026-12-24"
+}

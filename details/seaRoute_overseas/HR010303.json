@@ -1,0 +1,18 @@
+{
+  "businessName": "G&V Line Iadera",
+  "routeName": "オレビッチ～コルチュラ",
+  "portIds": [
+    "HR00066",
+    "HR00086"
+  ],
+  "url": "https://www.gv-zadar.com/linija/drzavna-brodska-linija-br-614-orebic-peljesac-korcula-i-obratno/",
+  "freq": 2,
+  "shipName": "Zvijezda Kvarnera",
+  "bbox": [
+    17.13324,
+    42.96146,
+    17.17397,
+    42.97432
+  ],
+  "lastChecked": "2026-12-24"
+}

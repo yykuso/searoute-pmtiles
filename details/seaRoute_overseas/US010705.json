@@ -1,0 +1,20 @@
+{
+  "businessName": "Kitsap Transit",
+  "routeName": "アナポリス～ブレマートン",
+  "portIds": [
+    "US00060",
+    "US00053"
+  ],
+  "url": "https://www.kitsaptransit.com/service/foot-ferry",
+  "info": "船の故障で当面欠航（2026年12月）",
+  "note": "suspend",
+  "freq": 2,
+  "freqInfo": "平日",
+  "bbox": [
+    -122.62247,
+    47.54958,
+    -122.61641,
+    47.5613
+  ],
+  "lastChecked": "2026-12-24"
+}

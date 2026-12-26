@@ -1,0 +1,18 @@
+{
+  "businessName": "Argyll and Bute Council（アーガイル・アンド・ビュート州）",
+  "routeName": "ポート・アピン～ポイント（リズモア島）",
+  "portIds": [
+    "GB00116",
+    "GB00117"
+  ],
+  "url": "https://www.argyll-bute.gov.uk/roads-and-travel/public-transport/port-appin-point-lismore-ferry-timetable",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "bbox": [
+    -5.42656,
+    56.55369,
+    -5.41507,
+    56.56065
+  ],
+  "lastChecked": "2026-12-24"
+}

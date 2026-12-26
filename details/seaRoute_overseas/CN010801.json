@@ -1,0 +1,20 @@
+{
+  "businessName": "北海新繹游船",
+  "routeName": "北海～涠洲島",
+  "portIds": [
+    "CN00035",
+    "CN00050"
+  ],
+  "url": "https://www.mot.gov.cn/xinwen/tupianxinwen/202602/t20260210_4200019.html",
+  "freq": 3,
+  "freqInfo": "1日4往復（2026年12月23日の計画。夏は多い）",
+  "shipName": "北游12・16・26・36、北游15・25",
+  "durationInfo": "快船 約80分、普通船 約110分",
+  "bbox": [
+    109.07173,
+    21.05699,
+    109.1252,
+    21.42041
+  ],
+  "lastChecked": "2026-12-24"
+}

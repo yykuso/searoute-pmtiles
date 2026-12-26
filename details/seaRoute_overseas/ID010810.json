@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バリクパパン～マムジュ（スラウェシ島）",
+  "portIds": [
+    "ID00066",
+    "ID00067"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    116.79578,
+    -2.67458,
+    118.86871,
+    -1.20089
+  ],
+  "lastChecked": "2026-12-24"
+}

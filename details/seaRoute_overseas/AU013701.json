@@ -1,0 +1,20 @@
+{
+  "businessName": "Encounter Maria Island",
+  "routeName": "トライアバンナ～マライア島",
+  "portIds": [
+    "AU00084",
+    "AU00085"
+  ],
+  "url": "https://encountermaria.com.au/timetable-pricing-luggage-check/",
+  "freq": 3,
+  "freqInfo": "夏は1日4往復、冬は週5日3往復",
+  "shipName": "Osprey V",
+  "durationInfo": "約30分",
+  "bbox": [
+    147.9126,
+    -42.57869,
+    148.06298,
+    -42.50983
+  ],
+  "lastChecked": "2026-12-24"
+}

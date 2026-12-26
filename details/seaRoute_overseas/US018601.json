@@ -1,0 +1,18 @@
+{
+  "businessName": "Clearwater Ferry",
+  "routeName": "クリアウォーター～クリアウォーター・ビーチ～ダニーディン",
+  "portIds": [
+    "US00302",
+    "US00303",
+    "US00304"
+  ],
+  "url": "https://psta.net/services/clearwater-ferry/",
+  "freq": 2,
+  "bbox": [
+    -82.8245,
+    27.96592,
+    -82.79355,
+    28.01279
+  ],
+  "lastChecked": "2026-12-24"
+}

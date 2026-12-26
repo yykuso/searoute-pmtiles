@@ -1,0 +1,18 @@
+{
+  "businessName": "Styrsöbolaget（Västtrafik委託）",
+  "routeName": "サルトホルメン～アスペレー島～ブレンネー（レードステン）",
+  "portIds": [
+    "SE00125",
+    "SE00130",
+    "SE00131"
+  ],
+  "url": "https://styrsobolaget.se/kollektivtrafik-till-sjoss-med-vasttrafik/",
+  "freq": 2,
+  "bbox": [
+    11.78545,
+    57.64855,
+    11.84238,
+    57.66297
+  ],
+  "lastChecked": "2026-12-24"
+}

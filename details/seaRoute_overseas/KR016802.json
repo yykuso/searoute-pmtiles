@@ -1,0 +1,22 @@
+{
+  "businessName": "평화해운（平和海運）",
+  "routeName": "鹿洞～金塘島～金日島（日亭）～薬山島（堂木）",
+  "portIds": [
+    "KR00020",
+    "KR00291",
+    "KR00286",
+    "KR00285"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=354",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "恩海フェリー",
+  "durationInfo": "約2時間",
+  "bbox": [
+    126.93912,
+    34.36949,
+    127.14363,
+    34.5229
+  ],
+  "lastChecked": "2026-12-24"
+}

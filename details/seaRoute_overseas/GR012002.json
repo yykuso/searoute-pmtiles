@@ -1,0 +1,17 @@
+{
+  "businessName": "Kerkyra Lines",
+  "routeName": "コルフ～パクシ",
+  "portIds": [
+    "GR00003",
+    "GR00099"
+  ],
+  "url": "https://kerkyralines.com/route/",
+  "freq": 2,
+  "bbox": [
+    19.91101,
+    39.20329,
+    20.19784,
+    39.63227
+  ],
+  "lastChecked": "2026-12-24"
+}

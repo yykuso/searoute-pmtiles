@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "サウスアンボイ～ウォール街（ピア11）",
+  "portIds": [
+    "US00285",
+    "US00139"
+  ],
+  "url": "https://www.nywaterway.com/SouthAmboyPier11Route.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.27437,
+    40.48957,
+    -74.0055,
+    40.70245
+  ],
+  "lastChecked": "2026-12-24"
+}

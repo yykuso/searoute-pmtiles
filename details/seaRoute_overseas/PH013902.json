@@ -1,0 +1,19 @@
+{
+  "businessName": "Goldenbridge Shipping",
+  "routeName": "タブエラン（セブ島）～サガイ（ネグロス島）",
+  "portIds": [
+    "PH00096",
+    "PH00093"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "LCT Golden Lotus",
+  "durationInfo": "約3時間",
+  "bbox": [
+    123.42711,
+    10.83197,
+    123.87004,
+    10.94769
+  ],
+  "lastChecked": "2026-12-24"
+}

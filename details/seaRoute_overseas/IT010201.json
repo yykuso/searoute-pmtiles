@@ -1,0 +1,18 @@
+{
+  "businessName": "Caronte & Tourist（Cartour）",
+  "routeName": "メッシーナ～サレルノ",
+  "portIds": [
+    "IT00028",
+    "IT00012"
+  ],
+  "url": "https://www.carontetourist.it/it/messina-salerno",
+  "freq": 2,
+  "freqInfo": "毎日（メッシーナ発の夜行は火～日）",
+  "bbox": [
+    14.74046,
+    38.19076,
+    15.689,
+    40.67027
+  ],
+  "lastChecked": "2026-12-24"
+}

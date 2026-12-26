@@ -1,0 +1,19 @@
+{
+  "businessName": "Brittany Ferries（ブリタニー・フェリーズ）",
+  "routeName": "セント・ピーター・ポート（ガーンジー島）～セント・ヘリア（ジャージー島）",
+  "portIds": [
+    "GG00001",
+    "JE00001"
+  ],
+  "url": "https://guernseypress.com/news/2026/08/05/brittany-ferries-sticks-with-tried-and-tested-formula-for-2027",
+  "freq": 1,
+  "freqInfo": "週1便",
+  "shipName": "Voyager",
+  "bbox": [
+    -2.52903,
+    49.1595,
+    -2.11604,
+    49.45735
+  ],
+  "lastChecked": "2026-12-24"
+}

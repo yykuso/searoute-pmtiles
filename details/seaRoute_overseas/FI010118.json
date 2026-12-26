@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "スカーゲン～対岸",
+  "portIds": [
+    "FI00043",
+    "FI00044"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/skagen.html",
+  "freq": 2,
+  "bbox": [
+    21.36854,
+    60.40604,
+    21.36994,
+    60.41155
+  ],
+  "lastChecked": "2026-12-24"
+}

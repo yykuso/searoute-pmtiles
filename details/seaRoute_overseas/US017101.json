@@ -1,0 +1,18 @@
+{
+  "businessName": "Key West Express",
+  "routeName": "フォートマイヤーズビーチ～キーウェスト",
+  "portIds": [
+    "US00265",
+    "US00266"
+  ],
+  "url": "https://www.keywestexpress.net/",
+  "freq": 2,
+  "durationInfo": "約3時間30分",
+  "bbox": [
+    -81.98616,
+    24.56329,
+    -81.7995,
+    26.46899
+  ],
+  "lastChecked": "2026-12-24"
+}

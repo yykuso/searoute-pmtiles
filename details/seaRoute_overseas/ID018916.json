@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "テルク・グリタ～マリタイン（アロール島）",
+  "portIds": [
+    "ID00113",
+    "ID00289"
+  ],
+  "url": "https://www.metrotvnews.com/read/NA0CroZx-asdp-buka-lagi-layanan-penyeberangan-perintis-di-ntt-mulai-hari-ini",
+  "freq": 2,
+  "bbox": [
+    124.80768,
+    -9.01054,
+    125.14475,
+    -8.2855
+  ],
+  "lastChecked": "2026-12-24"
+}

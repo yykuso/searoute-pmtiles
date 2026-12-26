@@ -1,0 +1,19 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～ラブアン・バジョ～マウメレ",
+  "portIds": [
+    "ID00147",
+    "ID00035",
+    "ID00172"
+  ],
+  "url": "https://terupdate.net/jadwal-kapal/dlu/dharma-rucitra-7.html",
+  "freq": 2,
+  "shipName": "KM Dharma Rucitra 7",
+  "bbox": [
+    112.73307,
+    -8.61461,
+    122.22089,
+    -7.1893
+  ],
+  "lastChecked": "2026-12-24"
+}

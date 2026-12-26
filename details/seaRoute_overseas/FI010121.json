@@ -1,0 +1,16 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "ヴォーノ渡し（島側）～ヴォーノ渡し（本土側）",
+  "portIds": [
+    "FI00049"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/vano.html",
+  "freq": 2,
+  "bbox": [
+    22.30399,
+    60.2153,
+    22.30654,
+    60.21681
+  ],
+  "lastChecked": "2026-12-24"
+}

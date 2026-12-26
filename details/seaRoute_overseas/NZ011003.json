@@ -1,0 +1,20 @@
+{
+  "businessName": "Northland Ferries（ノースランド・フェリーズ）",
+  "routeName": "ラウェネ～ナロウズ（コフコフ、ホキアンガ湾）",
+  "portIds": [
+    "NZ00034",
+    "NZ00035"
+  ],
+  "url": "https://northlandferries.co.nz/hokianga-ferry/",
+  "freq": 3,
+  "freqInfo": "毎日約15往復",
+  "shipName": "Kohu Ra Tuarua",
+  "durationInfo": "約15分",
+  "bbox": [
+    173.50533,
+    -35.3922,
+    173.5274,
+    -35.38584
+  ],
+  "lastChecked": "2026-12-24"
+}

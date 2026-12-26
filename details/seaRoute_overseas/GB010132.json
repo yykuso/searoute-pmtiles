@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "マレーグ～スモール諸島（エッグ・マック・ラム・カンナ）",
+  "portIds": [
+    "GB00057",
+    "GB00066"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/mallaig-small-isles/",
+  "freq": 2,
+  "bbox": [
+    -6.12679,
+    56.87975,
+    -5.8243,
+    57.01557
+  ],
+  "lastChecked": "2026-12-24"
+}

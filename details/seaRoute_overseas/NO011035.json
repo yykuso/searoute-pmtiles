@@ -1,0 +1,18 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "モーロイ～フーセヴォーゴイ～オルダイデ",
+  "portIds": [
+    "NO00290",
+    "NO00291",
+    "NO00292"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.0775,
+    61.87932,
+    5.12912,
+    61.93805
+  ],
+  "lastChecked": "2026-12-24"
+}

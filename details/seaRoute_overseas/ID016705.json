@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～マカッサル",
+  "portIds": [
+    "ID00147",
+    "ID00148"
+  ],
+  "url": "https://terupdate.net/jadwal-kapal/dlu/dharma-rucitra-5.html",
+  "freq": 2,
+  "shipName": "KM Dharma Rucitra 5・Dharma Ferry 7・Dharma Kencana 7",
+  "bbox": [
+    112.66897,
+    -7.19641,
+    119.40745,
+    -5.11675
+  ],
+  "lastChecked": "2026-12-24"
+}

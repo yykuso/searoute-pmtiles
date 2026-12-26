@@ -1,0 +1,18 @@
+{
+  "businessName": "Maine State Ferry Service（州フェリー局）",
+  "routeName": "ロックランド～ノースヘイヴン",
+  "portIds": [
+    "US00234",
+    "US00236"
+  ],
+  "url": "https://www.maine.gov/dot/programs-services/ferry/north-haven-ferry",
+  "freq": 2,
+  "durationInfo": "約1時間10分",
+  "bbox": [
+    -69.10701,
+    44.09891,
+    -68.87316,
+    44.12663
+  ],
+  "lastChecked": "2026-12-24"
+}

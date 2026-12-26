@@ -1,0 +1,17 @@
+{
+  "businessName": "Les Vedettes des Îles d'Or",
+  "routeName": "ル・ラヴァンドゥー～ルヴァン島",
+  "portIds": [
+    "FR00039",
+    "FR00038"
+  ],
+  "url": "https://www.vedettesilesdor.fr/excursions/ile-du-levant/",
+  "freq": 2,
+  "bbox": [
+    6.37017,
+    43.01516,
+    6.43419,
+    43.13676
+  ],
+  "lastChecked": "2026-12-24"
+}

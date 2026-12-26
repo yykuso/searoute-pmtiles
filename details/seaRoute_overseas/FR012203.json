@@ -1,0 +1,21 @@
+{
+  "businessName": "Navix",
+  "routeName": "ロクマリアケール～ポール・ナヴァロ～ベル・イル島",
+  "portIds": [
+    "FR00078",
+    "FR00077",
+    "FR00024"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Belle-ile-en-Mer-P22-25pdf.pdf",
+  "info": "季節運航（2026年は4/4～10/2）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4/4～7/5・8/29～10/2は曜日限定、7/6～8/28が夏ダイヤ。春秋は火・土・日9:00発、夏は8:30発（ポール・ナヴァロで乗り換え）",
+  "bbox": [
+    -3.15186,
+    47.34673,
+    -2.91613,
+    47.56936
+  ],
+  "lastChecked": "2026-12-24"
+}

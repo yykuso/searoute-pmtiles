@@ -1,0 +1,20 @@
+{
+  "businessName": "Boston Harbor City Cruises（港内の島の公共フェリー）",
+  "routeName": "ボストン～スペクタクル島",
+  "portIds": [
+    "US00221",
+    "US00233"
+  ],
+  "url": "https://www.mass.gov/news/dcr-nps-boston-harbor-now-and-boston-harbor-city-cruises-announce-the-return-of-ferry-service-to-spectacle-island",
+  "info": "夏季運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季運航",
+  "bbox": [
+    -71.04996,
+    42.32067,
+    -70.98802,
+    42.36134
+  ],
+  "lastChecked": "2026-12-24"
+}

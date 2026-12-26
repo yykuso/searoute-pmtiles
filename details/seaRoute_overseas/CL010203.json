@@ -1,0 +1,22 @@
+{
+  "businessName": "TABSA（Transbordadora Austral Broom）",
+  "routeName": "プエルト・ナタレス～プエルト・エデン～カレタ・トルテル～プエルト・ユンガイ",
+  "portIds": [
+    "CL00021",
+    "CL00022",
+    "CL00023",
+    "CL00024"
+  ],
+  "url": "https://www.tabsa.cl/ruta/pyungay-pnatales/itinerarios",
+  "freq": 1,
+  "freqInfo": "週1往復前後（12月の時刻表）",
+  "shipName": "Crux Australis",
+  "durationInfo": "約41時間",
+  "bbox": [
+    -74.88416,
+    -52.17109,
+    -72.49945,
+    -47.79765
+  ],
+  "lastChecked": "2026-12-24"
+}

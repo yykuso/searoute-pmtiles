@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "イェクトヴィーク～キルボーグハムン",
+  "portIds": [
+    "NO00164",
+    "NO00166"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    13.1723,
+    66.4889,
+    13.28515,
+    66.62754
+  ],
+  "lastChecked": "2026-12-24"
+}

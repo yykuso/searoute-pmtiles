@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ストールハイム～イーサーネ",
+  "portIds": [
+    "NO00288",
+    "NO00289"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.71477,
+    61.88117,
+    5.72437,
+    61.91394
+  ],
+  "lastChecked": "2026-12-24"
+}

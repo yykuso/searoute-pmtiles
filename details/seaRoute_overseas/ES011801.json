@@ -1,0 +1,20 @@
+{
+  "businessName": "Los Reginas",
+  "routeName": "サンタンデール～ペドレーニャ～ソモ",
+  "portIds": [
+    "ES00002",
+    "ES00059",
+    "ES00060"
+  ],
+  "url": "https://www.losreginas.com/paseos-en-barco-por-la-bahia-de-santander-con-escala-en-pedrena-y-somo/horarios-y-tarifas-viaje-pedrena-somo/",
+  "info": "12/23～28は水深不足でペドレーニャ止まりの便あり",
+  "freq": 1,
+  "freqInfo": "毎日（平日・週末で別時刻）",
+  "bbox": [
+    -3.80164,
+    43.44737,
+    -3.74614,
+    43.46151
+  ],
+  "lastChecked": "2026-12-24"
+}

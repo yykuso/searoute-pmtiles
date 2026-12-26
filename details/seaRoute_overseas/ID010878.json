@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "レトゥン（アナンバス諸島）～タンジュン・ウバン（ビンタン島）",
+  "portIds": [
+    "ID00126",
+    "ID00037"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    104.20613,
+    1.06061,
+    105.82764,
+    2.90449
+  ],
+  "lastChecked": "2026-12-24"
+}

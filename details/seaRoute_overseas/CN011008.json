@@ -1,0 +1,17 @@
+{
+  "businessName": "（各社）",
+  "routeName": "椒江（台州）～大陳島",
+  "portIds": [
+    "CN00076",
+    "CN00077"
+  ],
+  "url": "https://m.thepaper.cn/newsDetail_forward_31060305",
+  "freq": 2,
+  "bbox": [
+    121.44488,
+    28.45492,
+    121.89519,
+    28.68694
+  ],
+  "lastChecked": "2026-12-24"
+}

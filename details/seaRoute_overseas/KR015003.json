@@ -1,0 +1,20 @@
+{
+  "businessName": "대원종합선기（大元総合船機）",
+  "routeName": "群山～開也島",
+  "portIds": [
+    "KR00005",
+    "KR00185"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "開也カーフェリー",
+  "durationInfo": "約1時間",
+  "bbox": [
+    126.51509,
+    35.9787,
+    126.62853,
+    36.03216
+  ],
+  "lastChecked": "2026-12-24"
+}

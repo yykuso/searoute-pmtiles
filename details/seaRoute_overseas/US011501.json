@@ -1,0 +1,17 @@
+{
+  "businessName": "Blue & Gold Fleet",
+  "routeName": "サンフランシスコ（ピア41）～サウサリート",
+  "portIds": [
+    "US00083",
+    "US00080"
+  ],
+  "url": "https://www.blueandgoldfleet.com/",
+  "freq": 2,
+  "bbox": [
+    -122.47758,
+    37.80933,
+    -122.41247,
+    37.85611
+  ],
+  "lastChecked": "2026-12-24"
+}

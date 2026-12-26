@@ -1,0 +1,17 @@
+{
+  "businessName": "Caremar",
+  "routeName": "ナポリ～プローチダ",
+  "portIds": [
+    "IT00021",
+    "IT00055"
+  ],
+  "url": "https://shop.caremar.it/it/orari/",
+  "freq": 2,
+  "bbox": [
+    14.02639,
+    40.76593,
+    14.2784,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

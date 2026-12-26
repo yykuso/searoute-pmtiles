@@ -1,0 +1,20 @@
+{
+  "businessName": "Songserm（ソンサーム）",
+  "routeName": "サムイ島（バンラック）～パンガン島（トンサラ）～タオ島",
+  "portIds": [
+    "TH00015",
+    "TH00008",
+    "TH00007"
+  ],
+  "url": "https://songserm.com/time-table",
+  "freq": 3,
+  "freqInfo": "サムイ島～パンガン島 1日5便、タオ島まで1日3便",
+  "durationInfo": "約1時間25分～2時間15分",
+  "bbox": [
+    99.81244,
+    9.5652,
+    100.06048,
+    10.08481
+  ],
+  "lastChecked": "2026-12-24"
+}

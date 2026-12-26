@@ -1,0 +1,18 @@
+{
+  "businessName": "Moby",
+  "routeName": "ピオンビーノ～ポルトフェッライオ",
+  "portIds": [
+    "IT00035",
+    "IT00036"
+  ],
+  "url": "https://www.moby.it/rotte/traghetti-elba/piombino-portoferraio-piombino/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    10.32344,
+    42.80941,
+    10.56661,
+    42.93497
+  ],
+  "lastChecked": "2026-12-24"
+}

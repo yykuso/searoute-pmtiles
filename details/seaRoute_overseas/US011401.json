@@ -1,0 +1,17 @@
+{
+  "businessName": "Golden Gate Ferry（ゴールデンゲート橋・道路・交通局）",
+  "routeName": "ラークスパー～サンフランシスコ",
+  "portIds": [
+    "US00079",
+    "US00073"
+  ],
+  "url": "https://www.goldengate.org/ferry/schedules-maps/",
+  "freq": 2,
+  "bbox": [
+    -122.5084,
+    37.79658,
+    -122.38843,
+    37.9448
+  ],
+  "lastChecked": "2026-12-24"
+}

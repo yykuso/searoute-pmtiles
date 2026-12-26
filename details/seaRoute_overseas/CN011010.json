@@ -1,0 +1,20 @@
+{
+  "businessName": "（各社）",
+  "routeName": "岱山島（燕窝山）～枸杞島",
+  "portIds": [
+    "CN00081",
+    "CN00061"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "仙洲12",
+  "durationInfo": "約2時間",
+  "bbox": [
+    122.17054,
+    30.34545,
+    122.75336,
+    30.71202
+  ],
+  "lastChecked": "2026-12-24"
+}

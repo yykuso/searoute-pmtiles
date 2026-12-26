@@ -1,0 +1,20 @@
+{
+  "businessName": "Tsui Wah Ferry（翠華船務）",
+  "routeName": "西貢～滘西村～糧船湾（ハイアイランド）",
+  "portIds": [
+    "HK00037",
+    "HK00038",
+    "HK00039"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/kaito_services_map/service_details/index.html",
+  "freq": 3,
+  "freqInfo": "土日祝 1日4往復",
+  "durationInfo": "約1時間",
+  "bbox": [
+    114.27583,
+    22.34233,
+    114.35292,
+    22.38115
+  ],
+  "lastChecked": "2026-12-24"
+}

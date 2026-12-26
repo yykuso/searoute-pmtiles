@@ -1,0 +1,22 @@
+{
+  "businessName": "Sunlines",
+  "routeName": "タリン（リンナハル港）～アエグナ島",
+  "portIds": [
+    "EE00023",
+    "EE00024"
+  ],
+  "url": "https://sunlines.ee/graafikud-ja-hinnad/aegna-liin/",
+  "info": "夏季の運航（9～10月は減便）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季。9～10月は減便",
+  "shipName": "Vegtind",
+  "durationInfo": "約30分",
+  "bbox": [
+    24.75157,
+    59.4477,
+    24.7683,
+    59.57131
+  ],
+  "lastChecked": "2026-12-24"
+}

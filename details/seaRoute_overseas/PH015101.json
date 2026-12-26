@@ -1,0 +1,17 @@
+{
+  "businessName": "Analyn H. Casane",
+  "routeName": "オスロブ（セブ島）～タグビララン",
+  "portIds": [
+    "PH00111",
+    "PH00003"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.35995,
+    9.4313,
+    123.84658,
+    9.6518
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,23 @@
+{
+  "businessName": "大有海運",
+  "routeName": "馬公～望安～將軍～東嶼坪～東吉",
+  "portIds": [
+    "TW00009",
+    "TW00012",
+    "TW00029",
+    "TW00018",
+    "TW00017"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "望安之星",
+  "durationInfo": "馬公～望安・潭門 約60～70分、將軍～東嶼坪 約30分、東嶼坪～東吉 約40～55分",
+  "bbox": [
+    119.50444,
+    23.2519,
+    119.66751,
+    23.56226
+  ],
+  "lastChecked": "2026-12-24"
+}

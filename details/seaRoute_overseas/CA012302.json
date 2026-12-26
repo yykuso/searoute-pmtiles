@@ -1,0 +1,21 @@
+{
+  "businessName": "Get West Adventure Cruises（MV Uchuck III）",
+  "routeName": "ゴールド・リバー～フレンドリー・コーブ（ユクオット）",
+  "portIds": [
+    "CA00150",
+    "CA00161"
+  ],
+  "url": "https://www.getwest.ca/transportation/one-way-fares/",
+  "info": "水曜の便は季節運航。ほかに土曜の便",
+  "freq": 2,
+  "freqInfo": "水曜（季節運航）と土曜。10:00発、帰り14:00発",
+  "shipName": "Uchuck III",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    -126.61652,
+    49.59334,
+    -126.11679,
+    49.71112
+  ],
+  "lastChecked": "2026-12-24"
+}

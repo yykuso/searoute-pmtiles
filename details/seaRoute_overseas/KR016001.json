@@ -1,0 +1,23 @@
+{
+  "businessName": "신안군（新安郡）",
+  "routeName": "佳龍～古耳島～新月～蟬島～馬山島",
+  "portIds": [
+    "KR00230",
+    "KR00231",
+    "KR00232",
+    "KR00233",
+    "KR00234"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_15/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日4便",
+  "shipName": "スローシティ6号",
+  "durationInfo": "約1時間50分で一周",
+  "bbox": [
+    126.24974,
+    34.90691,
+    126.29672,
+    34.97563
+  ],
+  "lastChecked": "2026-12-24"
+}

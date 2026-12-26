@@ -1,0 +1,17 @@
+{
+  "businessName": "Dentur Avrasya",
+  "routeName": "ウスキュダル～ベシクタシュ",
+  "portIds": [
+    "TR00027",
+    "TR00029"
+  ],
+  "url": "https://www.denturavrasya.com/tr-TR/hatlarimiz/uskudar-besiktas",
+  "freq": 2,
+  "bbox": [
+    29.00778,
+    41.02816,
+    29.01593,
+    41.04131
+  ],
+  "lastChecked": "2026-12-24"
+}

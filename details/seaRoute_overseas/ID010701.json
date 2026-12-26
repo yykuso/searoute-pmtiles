@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "バタム～タンジュン・ピナン（ビンタン島）",
+  "portIds": [
+    "ID00036",
+    "ID00052"
+  ],
+  "url": "https://kepripedia.com/panduan-mudik-nataru-2026-dari-batam-jadwal-kapal-rute-dan-harga-tiket/",
+  "freq": 3,
+  "freqInfo": "約30分おき（7:30～17:30）",
+  "bbox": [
+    104.12683,
+    0.93203,
+    104.43829,
+    1.03337
+  ],
+  "lastChecked": "2026-12-24"
+}

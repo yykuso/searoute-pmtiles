@@ -1,0 +1,18 @@
+{
+  "businessName": "Compagnie Océane（BreizhGo）",
+  "routeName": "ロリアン～ポール・チュディ（グロワ島）",
+  "portIds": [
+    "FR00028",
+    "FR00029"
+  ],
+  "url": "https://oceane.breizhgo.bzh/line/destination-ile-de-groix-au-depart-de-lorient/",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    -3.44678,
+    47.64425,
+    -3.34878,
+    47.74095
+  ],
+  "lastChecked": "2026-12-24"
+}

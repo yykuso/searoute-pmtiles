@@ -1,0 +1,20 @@
+{
+  "businessName": "Alpha Lines",
+  "routeName": "ピレウス～ポロス～イドラ～スペツェス",
+  "portIds": [
+    "GR00016",
+    "GR00048",
+    "GR00049",
+    "GR00051"
+  ],
+  "url": "https://alphalines.gr/",
+  "freq": 2,
+  "shipName": "Speedcat I",
+  "bbox": [
+    23.15673,
+    37.26794,
+    23.64263,
+    37.94474
+  ],
+  "lastChecked": "2026-12-24"
+}

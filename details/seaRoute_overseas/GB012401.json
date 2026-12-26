@@ -1,0 +1,18 @@
+{
+  "businessName": "South Hams District Council（ダートマス・ロウアー・フェリー）",
+  "routeName": "ダートマス～キングスウェア（ロウアー・フェリー）",
+  "portIds": [
+    "GB00160",
+    "GB00161"
+  ],
+  "url": "https://www.southhams-today.co.uk/news/dartmouth-lower-ferry-gears-up-for-christmas-services-855238",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "bbox": [
+    -3.57753,
+    50.34838,
+    -3.57317,
+    50.34894
+  ],
+  "lastChecked": "2026-12-24"
+}

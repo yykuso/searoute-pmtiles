@@ -1,0 +1,17 @@
+{
+  "businessName": "Dodekanisos Seaways",
+  "routeName": "ロドス～ハルキ",
+  "portIds": [
+    "GR00006",
+    "GR00038"
+  ],
+  "url": "https://www.12ne.gr/en/destinations",
+  "freq": 2,
+  "bbox": [
+    27.61286,
+    36.22202,
+    28.23201,
+    36.46192
+  ],
+  "lastChecked": "2026-12-24"
+}

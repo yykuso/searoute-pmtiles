@@ -1,0 +1,19 @@
+{
+  "businessName": "Gosport Ferry（ゴスポート・フェリー）",
+  "routeName": "ゴスポート～ポーツマス・ハーバー",
+  "portIds": [
+    "GB00142",
+    "GB00133"
+  ],
+  "url": "https://gosportferry.co.uk/ferry-service/timetables/",
+  "freq": 2,
+  "freqInfo": "15分間隔",
+  "durationInfo": "約4分",
+  "bbox": [
+    -1.116,
+    50.79495,
+    -1.10931,
+    50.79701
+  ],
+  "lastChecked": "2026-12-24"
+}

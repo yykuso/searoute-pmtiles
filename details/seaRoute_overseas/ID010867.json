@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "クパン（ティモール島）～ンダオ島",
+  "portIds": [
+    "ID00055",
+    "ID00120"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    122.6709,
+    -10.81083,
+    123.51909,
+    -10.21198
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Samsø Rederi（サムス海運）",
+  "routeName": "オーフス～セルヴィグ（サムス島）",
+  "portIds": [
+    "DK00061",
+    "DK00060"
+  ],
+  "url": "https://www.tilsamsoe.dk/en/ferry-to-samso/",
+  "freq": 2,
+  "bbox": [
+    10.21542,
+    55.86536,
+    10.54934,
+    56.1615
+  ],
+  "lastChecked": "2026-12-24"
+}

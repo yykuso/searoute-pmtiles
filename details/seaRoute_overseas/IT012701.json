@@ -1,0 +1,19 @@
+{
+  "businessName": "ACTV（1番）",
+  "routeName": "ローマ広場～リアルト～サン・マルコ～リド（大運河）",
+  "portIds": [
+    "IT00071",
+    "IT00072",
+    "IT00073",
+    "IT00074"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.31906,
+    45.41737,
+    12.36751,
+    45.44243
+  ],
+  "lastChecked": "2026-12-24"
+}

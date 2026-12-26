@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "ビーゴ～オンス島",
+  "portIds": [
+    "ES00050",
+    "ES00057"
+  ],
+  "url": "https://www.mardeons.es/precios-y-horarios/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.92951,
+    42.24204,
+    -8.72548,
+    42.37689
+  ],
+  "lastChecked": "2026-12-24"
+}

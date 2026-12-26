@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～サンピット",
+  "portIds": [
+    "ID00147",
+    "ID00331"
+  ],
+  "url": "https://kalteng.antaranews.com/berita/816338/tercatat-5483-orang-sudah-mudik-melalui-pelabuhan-sampit",
+  "freq": 2,
+  "shipName": "KM Dharma Rucitra 6・Dharma Ferry 6",
+  "bbox": [
+    112.66417,
+    -7.19641,
+    113.142,
+    -2.53942
+  ],
+  "lastChecked": "2026-12-24"
+}

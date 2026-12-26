@@ -1,0 +1,17 @@
+{
+  "businessName": "Vireak Buntham Speed Ferry",
+  "routeName": "シアヌークビル～ロンサンレム島",
+  "portIds": [
+    "KH00002",
+    "KH00004"
+  ],
+  "url": "https://vireakbunthamspeedferry.com/list-schedule/sihanouk-ville-to-koh-rong-sanloem/",
+  "freq": 2,
+  "bbox": [
+    103.30779,
+    10.58229,
+    103.50117,
+    10.64401
+  ],
+  "lastChecked": "2026-12-24"
+}

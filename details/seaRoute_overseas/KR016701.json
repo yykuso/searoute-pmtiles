@@ -1,0 +1,20 @@
+{
+  "businessName": "풍진해운（豊進海運）",
+  "routeName": "薬山島（堂木）～金日島（日亭）",
+  "portIds": [
+    "KR00285",
+    "KR00286"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 3,
+  "freqInfo": "1日10往復",
+  "shipName": "豊進メイソン",
+  "durationInfo": "約20～30分",
+  "bbox": [
+    126.93912,
+    34.36949,
+    127.01044,
+    34.38264
+  ],
+  "lastChecked": "2026-12-24"
+}

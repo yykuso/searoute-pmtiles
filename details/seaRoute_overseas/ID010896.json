@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "シンキル～グヌンシトリ（ニアス島）",
+  "portIds": [
+    "ID00143",
+    "ID00100"
+  ],
+  "url": "https://rri.co.id/aceh-singkil/ekonomi/bisnis",
+  "freq": 2,
+  "bbox": [
+    97.60948,
+    1.30363,
+    97.81261,
+    2.26811
+  ],
+  "lastChecked": "2026-12-24"
+}

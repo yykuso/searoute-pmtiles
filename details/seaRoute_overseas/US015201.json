@@ -1,0 +1,18 @@
+{
+  "businessName": "Steamship Authority（ウッズホール・マーサズヴィニヤード・ナンタケット汽船公社）",
+  "routeName": "ウッズホール～ヴィニヤードヘイブン（マーサズ・ヴィニヤード島）",
+  "portIds": [
+    "US00209",
+    "US00210"
+  ],
+  "url": "https://www.steamshipauthority.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -70.67294,
+    41.45546,
+    -70.58711,
+    41.52296
+  ],
+  "lastChecked": "2026-12-24"
+}

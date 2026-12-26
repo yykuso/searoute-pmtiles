@@ -1,0 +1,23 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 97）",
+  "routeName": "クワンダン～パレレ～レオク～トリトリ～タラカン～ヌヌカン～セバティック島",
+  "portIds": [
+    "ID00280",
+    "ID00281",
+    "ID00282",
+    "ID00140",
+    "ID00014",
+    "ID00013",
+    "ID00283"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/969088/jadwal-tol-laut-km-sabuk-nusantara-97-mulai-23-juli-2026-tolitoli-tarakan-nunukan-sebatik",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 97",
+  "bbox": [
+    117.59304,
+    0.85411,
+    122.90249,
+    4.16195
+  ],
+  "lastChecked": "2026-12-24"
+}

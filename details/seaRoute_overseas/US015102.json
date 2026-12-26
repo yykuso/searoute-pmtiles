@@ -1,0 +1,20 @@
+{
+  "businessName": "Viking Fleet",
+  "routeName": "モントーク～ニューロンドン",
+  "portIds": [
+    "US00207",
+    "US00196"
+  ],
+  "url": "https://vikingfleet.com/ferry-service/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年はモントーク18:30発・ニューロンドン20:00発）",
+  "bbox": [
+    -72.09203,
+    41.07294,
+    -71.93665,
+    41.35509
+  ],
+  "lastChecked": "2026-12-24"
+}

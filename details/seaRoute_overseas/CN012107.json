@@ -1,0 +1,18 @@
+{
+  "businessName": "上海市客運輪船",
+  "routeName": "新河（崇明島）～石洞口（宝山）",
+  "portIds": [
+    "CN00109",
+    "CN00112"
+  ],
+  "url": "https://www.shanghai.gov.cn/nw17239/20260807/d5fa9fe6587149eca7b41aa90e72ec33.html",
+  "freq": 3,
+  "freqInfo": "1日12往復",
+  "bbox": [
+    121.41607,
+    31.46876,
+    121.50412,
+    31.57012
+  ],
+  "lastChecked": "2026-12-24"
+}

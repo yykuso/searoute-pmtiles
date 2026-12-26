@@ -1,0 +1,17 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "フィンホルマ～ユッドー",
+  "portIds": [
+    "AX00022",
+    "AX00023"
+  ],
+  "url": "https://alandsradio.ax/nyheter/trubbel-pa-bjorkolinjen-och-embarsundslinjen",
+  "freq": 2,
+  "bbox": [
+    20.52675,
+    60.07451,
+    20.52715,
+    60.0764
+  ],
+  "lastChecked": "2026-12-24"
+}

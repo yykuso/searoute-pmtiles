@@ -1,0 +1,18 @@
+{
+  "businessName": "Valletta Ferry Services",
+  "routeName": "ヴァレッタ～コスピクワ（スリー・シティーズ）",
+  "portIds": [
+    "MT00004",
+    "MT00008"
+  ],
+  "url": "https://www.vallettaferryservices.com/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    14.51355,
+    35.88383,
+    14.5202,
+    35.89419
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Östern（国の群島交通）",
+  "routeName": "ナウヴォ～セイリ島～ハンカ（小環状航路）",
+  "portIds": [
+    "FI00092",
+    "FI00093",
+    "FI00094"
+  ],
+  "url": "https://yhteysalus.fi/pieni-rengastie-nauvo-seili-hanka/",
+  "info": "夏だけ運航（2026年は5/8～9/13）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "1日3回（夏季）",
+  "shipName": "m/s Östern",
+  "bbox": [
+    21.92715,
+    60.22509,
+    21.96885,
+    60.28573
+  ],
+  "lastChecked": "2026-12-24"
+}

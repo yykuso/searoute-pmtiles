@@ -1,0 +1,20 @@
+{
+  "businessName": "Dream Ferries",
+  "routeName": "ラ・セイバ～ロアタン島",
+  "portIds": [
+    "HN00001",
+    "HN00002"
+  ],
+  "url": "https://hondurasferry.com/en/horarios-y-precios-en/",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "Roatán Dream",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    -86.76078,
+    15.80249,
+    -86.49886,
+    16.32852
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord Shuttle（フィヨルド・シャトル）",
+  "routeName": "コングスハウン～ランドイヤーネ",
+  "portIds": [
+    "NO00018",
+    "NO00019"
+  ],
+  "url": "https://www.akt.no/planlegg-reisen/rutetabeller-agder/",
+  "freq": 2,
+  "bbox": [
+    8.11124,
+    58.10541,
+    8.11349,
+    58.11585
+  ],
+  "lastChecked": "2026-12-24"
+}

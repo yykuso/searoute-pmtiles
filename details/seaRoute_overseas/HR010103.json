@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ブレストヴァ（イストリア）～ポロジナ（ツレス島）",
+  "portIds": [
+    "HR00013",
+    "HR00014"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/brestova_-_porozina_cres",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    14.22373,
+    45.13032,
+    14.28536,
+    45.14456
+  ],
+  "lastChecked": "2026-12-24"
+}

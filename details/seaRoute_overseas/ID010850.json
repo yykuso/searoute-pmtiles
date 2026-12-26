@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ジャンカル（ジャワ島）～ラアス島",
+  "portIds": [
+    "ID00107",
+    "ID00108"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    114.21084,
+    -7.71447,
+    114.49567,
+    -7.134
+  ],
+  "lastChecked": "2026-12-24"
+}

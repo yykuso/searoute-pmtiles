@@ -1,0 +1,19 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ジュノー～フーナ～ガスタバス",
+  "portIds": [
+    "US00011",
+    "US00014",
+    "US00015"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 2,
+  "durationInfo": "ジュノー～フーナ約3時間30分",
+  "bbox": [
+    -135.74913,
+    58.11487,
+    -134.67979,
+    58.43555
+  ],
+  "lastChecked": "2026-12-24"
+}

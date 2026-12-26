@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "スラーターニー市街～タオ島（夜行船）",
+  "portIds": [
+    "TH00048",
+    "TH00007"
+  ],
+  "url": "https://mgronline.com/south/detail/9690000120686",
+  "freq": 2,
+  "durationInfo": "約8～9時間",
+  "bbox": [
+    99.32263,
+    9.14345,
+    99.82372,
+    10.08623
+  ],
+  "lastChecked": "2026-12-24"
+}

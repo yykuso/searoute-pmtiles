@@ -1,0 +1,17 @@
+{
+  "businessName": "CTMA（STQの委託）",
+  "routeName": "カップ・オー・ムール～イル・ダントレ",
+  "portIds": [
+    "CA00055",
+    "CA00056"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-ile-dentree-cap-aux-meules/horaire",
+  "freq": 2,
+  "bbox": [
+    -61.85429,
+    47.27716,
+    -61.71848,
+    47.37875
+  ],
+  "lastChecked": "2026-12-24"
+}

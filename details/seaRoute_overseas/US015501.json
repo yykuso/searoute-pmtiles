@@ -1,0 +1,21 @@
+{
+  "businessName": "Freedom Cruise Line",
+  "routeName": "ハーウィッチポート～ナンタケット島",
+  "portIds": [
+    "US00216",
+    "US00213"
+  ],
+  "url": "https://www.freedomferry.com/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航、毎日",
+  "durationInfo": "80分未満",
+  "bbox": [
+    -70.10084,
+    41.28511,
+    -70.05805,
+    41.66924
+  ],
+  "lastChecked": "2026-12-24"
+}

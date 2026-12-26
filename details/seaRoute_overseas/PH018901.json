@@ -1,0 +1,17 @@
+{
+  "businessName": "Bamosa Marine Transport",
+  "routeName": "イロイロ～ブエナビスタ（ギマラス島）",
+  "portIds": [
+    "PH00010",
+    "PH00155"
+  ],
+  "url": "https://www.gmanetwork.com/regionaltv/news/115054/limited-trips-cause-long-queues-between-guimaras-and-iloilo/story/",
+  "freq": 2,
+  "bbox": [
+    122.57407,
+    10.68886,
+    122.61244,
+    10.6999
+  ],
+  "lastChecked": "2026-12-24"
+}

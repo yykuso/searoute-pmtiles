@@ -1,0 +1,17 @@
+{
+  "businessName": "Fullers360（フラーズ）",
+  "routeName": "オークランド（ダウンタウン）～ビーチ・ヘブン",
+  "portIds": [
+    "NZ00009",
+    "NZ00012"
+  ],
+  "url": "https://www.fullers.co.nz/timetables-and-fares",
+  "freq": 2,
+  "bbox": [
+    174.67238,
+    -36.84047,
+    174.7679,
+    -36.78767
+  ],
+  "lastChecked": "2026-12-24"
+}

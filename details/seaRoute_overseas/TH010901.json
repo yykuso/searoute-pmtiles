@@ -1,0 +1,19 @@
+{
+  "businessName": "Andaman Wave Master",
+  "routeName": "プーケット（ラサダ）～ピピ島（トンサイ）",
+  "portIds": [
+    "TH00026",
+    "TH00027"
+  ],
+  "url": "https://www.andamanwavemaster.com/ferry/",
+  "freq": 2,
+  "shipName": "Royal Jet Cruiser",
+  "durationInfo": "約2～3時間",
+  "bbox": [
+    98.41478,
+    7.71271,
+    98.77478,
+    7.87287
+  ],
+  "lastChecked": "2026-12-24"
+}

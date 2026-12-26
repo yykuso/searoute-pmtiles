@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ベルヴィーク～ヴェングソイ",
+  "portIds": [
+    "NO00393",
+    "NO00394"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    18.58746,
+    69.78673,
+    18.76308,
+    69.837
+  ],
+  "lastChecked": "2026-12-24"
+}

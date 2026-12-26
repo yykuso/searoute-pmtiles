@@ -1,0 +1,17 @@
+{
+  "businessName": "Golden Gate Ferry（ゴールデンゲート橋・道路・交通局）",
+  "routeName": "ティブロン～サンフランシスコ",
+  "portIds": [
+    "US00081",
+    "US00073"
+  ],
+  "url": "https://www.goldengate.org/ferry/schedules-maps/",
+  "freq": 2,
+  "bbox": [
+    -122.45551,
+    37.79669,
+    -122.38857,
+    37.87274
+  ],
+  "lastChecked": "2026-12-24"
+}

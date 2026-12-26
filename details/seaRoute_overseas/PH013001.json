@@ -1,0 +1,19 @@
+{
+  "businessName": "Montenegro、Archipelago（FastCat）、Peñafrancia、Santa Clara、Starlite ほか",
+  "routeName": "マトノグ～アレン（ルソン島～サマール島）",
+  "portIds": [
+    "PH00080",
+    "PH00081"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "freqInfo": "1日に多数（夜も運航）",
+  "durationInfo": "約1時間～1時間30分",
+  "bbox": [
+    124.0878,
+    12.50431,
+    124.28343,
+    12.58417
+  ],
+  "lastChecked": "2026-12-24"
+}

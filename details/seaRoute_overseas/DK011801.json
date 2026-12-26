@@ -1,0 +1,20 @@
+{
+  "businessName": "Strynøfærgen（ランゲラン市）",
+  "routeName": "ルドケービング～ストリュネー島",
+  "portIds": [
+    "DK00051",
+    "DK00052"
+  ],
+  "url": "http://www.strynoe.dk/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Strynø",
+  "durationInfo": "約30分",
+  "bbox": [
+    10.62939,
+    54.90382,
+    10.70313,
+    54.93901
+  ],
+  "lastChecked": "2026-12-24"
+}

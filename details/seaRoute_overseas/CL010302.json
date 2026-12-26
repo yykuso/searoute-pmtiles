@@ -1,0 +1,18 @@
+{
+  "businessName": "Transportes Puelche",
+  "routeName": "カルブコ～プルキ島",
+  "portIds": [
+    "CL00027",
+    "CL00028"
+  ],
+  "url": "https://transportespuelche.cl/calbuco-islapuluqui/",
+  "freq": 2,
+  "freqInfo": "毎日複数便",
+  "bbox": [
+    -73.12981,
+    -41.7822,
+    -73.07101,
+    -41.7682
+  ],
+  "lastChecked": "2026-12-24"
+}

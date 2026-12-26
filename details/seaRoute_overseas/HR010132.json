@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ソブラ（ムリェト島）～プラプラトノ（ペリェシャツ半島）",
+  "portIds": [
+    "HR00076",
+    "HR00077"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/prapratno_peljesac_-_sobra_mljet",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    17.61845,
+    42.73918,
+    17.67858,
+    42.81151
+  ],
+  "lastChecked": "2026-12-24"
+}

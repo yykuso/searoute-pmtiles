@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "コッキラ渡し（アンゲルニエミ）～コッキラ渡し（コッキラ）",
+  "portIds": [
+    "FI00026",
+    "FI00027"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/kokkila.html",
+  "freq": 2,
+  "bbox": [
+    22.94341,
+    60.31286,
+    22.94394,
+    60.31807
+  ],
+  "lastChecked": "2026-12-24"
+}

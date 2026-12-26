@@ -1,0 +1,19 @@
+{
+  "businessName": "KM Marina Bay 1",
+  "routeName": "マナド～タグランダン～シアウ島",
+  "portIds": [
+    "ID00344",
+    "ID00223",
+    "ID00318"
+  ],
+  "url": "https://manado.tribunnews.com/manado/1883913/jadwal-kapal-yang-akan-berangkat-dari-pelabuhan-manado-hari-ini-senin-13-juli-2026-total-ada-10?page=all",
+  "freq": 2,
+  "shipName": "KM Marina Bay 1",
+  "bbox": [
+    124.79874,
+    1.49643,
+    125.45226,
+    2.73274
+  ],
+  "lastChecked": "2026-12-24"
+}

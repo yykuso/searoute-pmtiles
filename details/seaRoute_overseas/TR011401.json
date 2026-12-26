@@ -1,0 +1,21 @@
+{
+  "businessName": "Cunda Vapuru",
+  "routeName": "アイワルク～クンダ島（ジュンダ島）",
+  "portIds": [
+    "TR00073",
+    "TR00074"
+  ],
+  "url": "https://www.cundavapuru.com/sefer-saatleri",
+  "info": "6月15日～9月15日だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（毎日）",
+  "shipName": "KAAN HAKAN",
+  "bbox": [
+    26.65725,
+    39.31887,
+    26.69005,
+    39.33143
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ブルビニ（ドゥギ島）～ザダル（ガジェニツァ）",
+  "portIds": [
+    "HR00037",
+    "HR00023"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar_gazenica_-_brbinj_dugi_otok",
+  "freq": 2,
+  "durationInfo": "約1時間40分",
+  "bbox": [
+    14.99291,
+    44.08412,
+    15.25621,
+    44.16106
+  ],
+  "lastChecked": "2026-12-24"
+}

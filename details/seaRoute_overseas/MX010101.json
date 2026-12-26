@@ -1,0 +1,20 @@
+{
+  "businessName": "Baja Ferries",
+  "routeName": "ラパス（ピチリンゲ）～トポロバンポ",
+  "portIds": [
+    "MX00002",
+    "MX00003"
+  ],
+  "url": "https://www.luznoticias.mx/2026-06-24/sinaloa/que-dia-sale-el-baja-ferries-desde-sinaloa-horarios-fechas-y-precios/294263",
+  "freq": 1,
+  "freqInfo": "週6日（2026年10月時点の案内）",
+  "shipName": "California Star",
+  "durationInfo": "約7～9時間",
+  "bbox": [
+    -110.35071,
+    24.25285,
+    -109.05402,
+    25.59093
+  ],
+  "lastChecked": "2026-12-24"
+}

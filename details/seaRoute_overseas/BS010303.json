@@ -1,0 +1,17 @@
+{
+  "businessName": "G&L Ferry",
+  "routeName": "マーシュ・ハーバー～グレート・グアナ礁島",
+  "portIds": [
+    "BS00007",
+    "BS00010"
+  ],
+  "url": "https://gandlferry.com/",
+  "freq": 2,
+  "bbox": [
+    -77.11157,
+    26.55082,
+    -77.03789,
+    26.66642
+  ],
+  "lastChecked": "2026-12-24"
+}

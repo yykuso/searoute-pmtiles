@@ -1,0 +1,19 @@
+{
+  "businessName": "Lefkimmi Lines",
+  "routeName": "イグメニツァ～レフキミ（コルフ）",
+  "portIds": [
+    "GR00098",
+    "GR00103"
+  ],
+  "url": "https://lefkimmilines.gr/en/home/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Agia Triada、Ioannis Kapodistrias",
+  "bbox": [
+    20.09723,
+    39.41393,
+    20.263,
+    39.49911
+  ],
+  "lastChecked": "2026-12-24"
+}

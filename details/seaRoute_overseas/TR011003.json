@@ -1,0 +1,19 @@
+{
+  "businessName": "İDO",
+  "routeName": "カドゥキョイ～イェニカプ～アルムトル～ブルサ",
+  "portIds": [
+    "TR00026",
+    "TR00061",
+    "TR00063",
+    "TR00064"
+  ],
+  "url": "https://www.ahaber.com.tr/gundem/2026/12/01/olumsuz-hava-deniz-ulasimini-vurdu-istanbulda-seferler-iptal",
+  "freq": 2,
+  "bbox": [
+    28.76957,
+    40.357,
+    29.01826,
+    41.00199
+  ],
+  "lastChecked": "2026-12-24"
+}

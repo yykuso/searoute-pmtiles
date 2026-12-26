@@ -1,0 +1,20 @@
+{
+  "businessName": "嵊泗客運服務",
+  "routeName": "沈家湾～大洋島",
+  "portIds": [
+    "CN00056",
+    "CN00080"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 3,
+  "freqInfo": "車客渡1日5～6往復と常規客船1往復",
+  "shipName": "洋盛6・7",
+  "durationInfo": "約20分",
+  "bbox": [
+    122.08785,
+    30.59462,
+    122.13222,
+    30.60079
+  ],
+  "lastChecked": "2026-12-24"
+}

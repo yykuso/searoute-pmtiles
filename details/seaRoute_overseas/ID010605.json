@@ -1,0 +1,19 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "パンカル・ピナン（バンカ島）～ブリトゥン島",
+  "portIds": [
+    "ID00046",
+    "ID00047"
+  ],
+  "url": "https://expressbahari.com/",
+  "freq": 1,
+  "freqInfo": "週4往復（月・水・金・日）",
+  "durationInfo": "約4時間30分",
+  "bbox": [
+    106.12967,
+    -2.74819,
+    107.62848,
+    -2.08253
+  ],
+  "lastChecked": "2026-12-24"
+}

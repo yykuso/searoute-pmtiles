@@ -1,0 +1,20 @@
+{
+  "businessName": "Seatran Discovery",
+  "routeName": "サムイ島（バンラック）～パンガン島～タオ島",
+  "portIds": [
+    "TH00015",
+    "TH00008",
+    "TH00007"
+  ],
+  "url": "https://www.seatrandiscovery.com/koh-samui-bangrak-pier-to-koh-tao-catamaran-ferry-daily-schedule-&-travel-guide",
+  "freq": 2,
+  "freqInfo": "サムイ発 1日2便（8:00・12:30）",
+  "durationInfo": "約1時間30分～2時間",
+  "bbox": [
+    99.81244,
+    9.5652,
+    100.06048,
+    10.08481
+  ],
+  "lastChecked": "2026-12-24"
+}

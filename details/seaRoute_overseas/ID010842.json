@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "グヌンシトリ（ニアス島）～シボルガ（スマトラ島）",
+  "portIds": [
+    "ID00100",
+    "ID00101"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約10時間",
+  "bbox": [
+    97.60948,
+    1.30091,
+    98.7864,
+    1.77401
+  ],
+  "lastChecked": "2026-12-24"
+}

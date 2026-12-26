@@ -1,0 +1,22 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "カコトック～エカルガーシュイト～サールロク～アルルイツプ・パー～アンマッシヴィク",
+  "portIds": [
+    "GL00002",
+    "GL00013",
+    "GL00014",
+    "GL00015",
+    "GL00016"
+  ],
+  "url": "https://diskoline.gl/timetable/91",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "durationInfo": "約4時間（折返し点まで約2時間）",
+  "bbox": [
+    -46.22384,
+    60.4373,
+    -45.38549,
+    60.71737
+  ],
+  "lastChecked": "2026-12-24"
+}

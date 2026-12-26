@@ -1,0 +1,18 @@
+{
+  "businessName": "W.D.R.（ヴィーク・ディークレーダーライ）",
+  "routeName": "シュリュットジール～ホーゲ～ランゲネス",
+  "portIds": [
+    "DE00026",
+    "DE00027",
+    "DE00028"
+  ],
+  "url": "https://www.faehre.de/faehrverkehr/preise/stueckgut-hallig-linie",
+  "freq": 2,
+  "bbox": [
+    8.51712,
+    54.57884,
+    8.75398,
+    54.6817
+  ],
+  "lastChecked": "2026-12-24"
+}

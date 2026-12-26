@@ -1,0 +1,21 @@
+{
+  "businessName": "Naviera Austral",
+  "routeName": "プエルト・モント～アヤカラ～チャイテン",
+  "portIds": [
+    "CL00002",
+    "CL00003",
+    "CL00004"
+  ],
+  "url": "https://www.navieraustral.cl/puertomontt-chaiten/",
+  "freq": 1,
+  "freqInfo": "片道週6便（うち補助航路でアヤカラ寄港の便が週3～4便）",
+  "shipName": "Agios",
+  "durationInfo": "約9時間（直行便）",
+  "bbox": [
+    -72.95957,
+    -42.90846,
+    -72.72012,
+    -41.47796
+  ],
+  "lastChecked": "2026-12-24"
+}

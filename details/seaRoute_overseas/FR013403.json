@@ -1,0 +1,18 @@
+{
+  "businessName": "IZILO（ロリアン都市圏の船バス）",
+  "routeName": "ポール・ルイ～ガーヴル",
+  "portIds": [
+    "FR00114",
+    "FR00115"
+  ],
+  "url": "https://www.lorientbretagnesudtourisme.fr/fr/immanquables/port-louis/informations/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -3.35133,
+    47.70057,
+    -3.34625,
+    47.70503
+  ],
+  "lastChecked": "2026-12-24"
+}

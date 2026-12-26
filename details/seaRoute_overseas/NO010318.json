@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "シンサルヴィーク～ウトネ",
+  "portIds": [
+    "NO00258",
+    "NO00256"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    6.6216,
+    60.37606,
+    6.71948,
+    60.42618
+  ],
+  "lastChecked": "2026-12-24"
+}

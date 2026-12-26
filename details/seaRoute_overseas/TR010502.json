@@ -1,0 +1,18 @@
+{
+  "businessName": "İZDENİZ",
+  "routeName": "カルシュヤカ～コナック",
+  "portIds": [
+    "TR00040",
+    "TR00041"
+  ],
+  "url": "https://www.izdeniz.com.tr/sefer-sonuclari?type=1&day=Per%C5%9Fembe&departure=Kar%C5%9F%C4%B1yaka&arrival=Konak",
+  "freq": 3,
+  "freqInfo": "1日41便（木曜・カルシュヤカ発）",
+  "bbox": [
+    27.12016,
+    38.41878,
+    27.12513,
+    38.45524
+  ],
+  "lastChecked": "2026-12-24"
+}

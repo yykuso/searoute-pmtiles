@@ -1,0 +1,22 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 113）",
+  "routeName": "ティラムタ～ブアレモ～バンガイ～ラハ～バタウガ～マカッサル",
+  "portIds": [
+    "ID00312",
+    "ID00313",
+    "ID00150",
+    "ID00158",
+    "ID00175",
+    "ID00148"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/969498/jadwal-tol-laut-km-sabuk-nusantara-113-juni-2026-besok-pagi-tiba-di-raha",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 113",
+  "bbox": [
+    119.32336,
+    -5.75011,
+    123.57984,
+    0.50755
+  ],
+  "lastChecked": "2026-12-24"
+}

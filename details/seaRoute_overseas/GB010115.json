@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "フィオンフォート（マル島）～アイオナ島",
+  "portIds": [
+    "GB00039",
+    "GB00040"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/fionnphort-iona/",
+  "freq": 2,
+  "bbox": [
+    -6.39124,
+    56.32599,
+    -6.37036,
+    56.3305
+  ],
+  "lastChecked": "2026-12-24"
+}

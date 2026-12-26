@@ -1,0 +1,18 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ロング島～イェレッタ",
+  "portIds": [
+    "IN00007",
+    "IN00028"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/harbour-services.html",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "bbox": [
+    92.88558,
+    12.36916,
+    92.91753,
+    12.44974
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Silnido",
+  "routeName": "クアトロ・アグアス～タヴィラ島",
+  "portIds": [
+    "PT00022",
+    "PT00023"
+  ],
+  "url": "https://tourismattractions.net/portugal/tavira-island-ferry-schedule",
+  "freq": 3,
+  "freqInfo": "通年（冬は1日3～4便とする記事あり）",
+  "durationInfo": "約10分",
+  "bbox": [
+    -7.62875,
+    37.11554,
+    -7.62124,
+    37.11622
+  ],
+  "lastChecked": "2026-12-24"
+}

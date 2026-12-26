@@ -1,0 +1,21 @@
+{
+  "businessName": "Adler-Schiffe Polska",
+  "routeName": "シフィノウイシチェ～トシェビェシ～ノヴェ・ヴァルプノ",
+  "portIds": [
+    "PL00018",
+    "PL00019",
+    "PL00020"
+  ],
+  "url": "https://wiadomosci.szczecin.eu/artykul/nad-woda/tramwaj-wodny-szczecin-cennik-rejsow-2026-ile-kosztuja-bilety",
+  "info": "夏の週末のみ（2026年は6/27～8/30）",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "夏の週末（2026年6月27日～8月30日）",
+  "bbox": [
+    14.24765,
+    53.66005,
+    14.52008,
+    53.9068
+  ],
+  "lastChecked": "2026-12-24"
+}

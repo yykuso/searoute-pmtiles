@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ポートインペリアル（ウィーホーケン）～ミッドタウン（西39丁目）",
+  "portIds": [
+    "US00167",
+    "US00160"
+  ],
+  "url": "https://www.nywaterway.com/PortImperialWeehawkenRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.01042,
+    40.76059,
+    -74.0039,
+    40.77656
+  ],
+  "lastChecked": "2026-12-24"
+}

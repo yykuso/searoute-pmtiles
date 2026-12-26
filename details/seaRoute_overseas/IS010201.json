@@ -1,0 +1,21 @@
+{
+  "businessName": "Ferjuleiðir（ブレイザフィヨルズルのフェリー）",
+  "routeName": "スティッキスホールムル～フラテイ島～ブリャウンスライキュル",
+  "portIds": [
+    "IS00004",
+    "IS00005",
+    "IS00006"
+  ],
+  "url": "https://www.ferja.is/en/our-ferries/baldur/sailing-schedule",
+  "info": "冬のフラテイ島寄港は週3日",
+  "freq": 2,
+  "shipName": "Baldur",
+  "durationInfo": "約2時間10分",
+  "bbox": [
+    -23.1898,
+    65.07954,
+    -22.72566,
+    65.52981
+  ],
+  "lastChecked": "2026-12-24"
+}

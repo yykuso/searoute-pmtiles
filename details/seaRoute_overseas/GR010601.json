@@ -1,0 +1,21 @@
+{
+  "businessName": "Fast Ferries",
+  "routeName": "ラフィナ～アンドロス～ティノス～ミコノス",
+  "portIds": [
+    "GR00062",
+    "GR00061",
+    "GR00025",
+    "GR00026"
+  ],
+  "url": "https://fastferries.com.gr/dromologia/",
+  "freq": 2,
+  "freqInfo": "毎日1～2往復（夏は2～3往復）",
+  "shipName": "Theologos P、Fast Ferries Andros",
+  "bbox": [
+    24.01102,
+    37.46145,
+    25.32474,
+    38.02388
+  ],
+  "lastChecked": "2026-12-24"
+}

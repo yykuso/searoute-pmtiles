@@ -1,0 +1,20 @@
+{
+  "businessName": "SNAV",
+  "routeName": "ソレント～カプリ",
+  "portIds": [
+    "IT00052",
+    "IT00051"
+  ],
+  "url": "https://www.snav.it/en/orari-e-tratte",
+  "info": "4/1～11/3の季節運航。冬は休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.37438,
+    40.64092
+  ],
+  "lastChecked": "2026-12-24"
+}

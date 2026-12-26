@@ -1,0 +1,21 @@
+{
+  "businessName": "South Sands Ferry",
+  "routeName": "サルコム～サウス・サンズ",
+  "portIds": [
+    "GB00199",
+    "GB00200"
+  ],
+  "url": "https://southsandsferry.co.uk/schedule/",
+  "info": "3月下旬～10月末の運航。2027年は3/26から",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "日中30分ごと（3月下旬～10月末）",
+  "durationInfo": "約15分",
+  "bbox": [
+    -3.78436,
+    50.22519,
+    -3.76501,
+    50.23797
+  ],
+  "lastChecked": "2026-12-24"
+}

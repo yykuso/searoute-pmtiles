@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ウエストビュー（パウエル・リバー）～ブラバー・ベイ（テキサダ島）",
+  "portIds": [
+    "CA00121",
+    "CA00122"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -124.62007,
+    49.79482,
+    -124.53074,
+    49.83524
+  ],
+  "lastChecked": "2026-12-24"
+}

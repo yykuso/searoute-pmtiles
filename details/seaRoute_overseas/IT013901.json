@@ -1,0 +1,17 @@
+{
+  "businessName": "ACTV（15番）",
+  "routeName": "サン・ザッカリーア～プンタ・サッビオーニ",
+  "portIds": [
+    "IT00075",
+    "IT00089"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.34495,
+    45.42182,
+    12.42466,
+    45.44822
+  ],
+  "lastChecked": "2026-12-24"
+}

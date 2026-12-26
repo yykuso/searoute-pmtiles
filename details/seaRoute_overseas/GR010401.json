@@ -1,0 +1,23 @@
+{
+  "businessName": "Blue Star Ferries（Attica）",
+  "routeName": "ピレウス～シロス～パロス～ナクソス～イラクリア～スヒヌサ～クフォニシ～カタポラ（アモルゴス）",
+  "portIds": [
+    "GR00016",
+    "GR00024",
+    "GR00020",
+    "GR00021",
+    "GR00027",
+    "GR00028",
+    "GR00029",
+    "GR00030"
+  ],
+  "url": "https://www.bluestarferries.com/en-gb/informations/2026/01-5-26-09-5-26-itineraries-modifications-due-to-bad-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    23.61075,
+    36.82745,
+    25.86273,
+    37.9427
+  ],
+  "lastChecked": "2026-12-24"
+}

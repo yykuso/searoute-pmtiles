@@ -1,0 +1,21 @@
+{
+  "businessName": "（事業者名は未確認）",
+  "routeName": "メラン～ランテンガ島",
+  "portIds": [
+    "MY00022",
+    "MY00034"
+  ],
+  "url": "https://www.merangjetty.com/fares-and-schedules",
+  "info": "モンスーン期は乗合便が運休",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "1日1往復（モンスーン期は運休）",
+  "durationInfo": "45分",
+  "bbox": [
+    102.89048,
+    5.53353,
+    102.94654,
+    5.79459
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "全港通航業",
+  "routeName": "基隆～南竿・東引",
+  "portIds": [
+    "TW00007",
+    "TW00006"
+  ],
+  "url": "https://matsuebs.com/",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "shipName": "新臺馬",
+  "durationInfo": "約8時間",
+  "bbox": [
+    119.94284,
+    25.13265,
+    121.75549,
+    26.1765
+  ],
+  "lastChecked": "2026-12-24"
+}

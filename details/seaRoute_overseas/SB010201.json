@@ -1,0 +1,19 @@
+{
+  "businessName": "Pelican Shipping",
+  "routeName": "ホニアラ（ガダルカナル島）～アウキ（マライタ島）",
+  "portIds": [
+    "SB00001",
+    "SB00002"
+  ],
+  "url": "https://www.sima.gov.sb/wp-content/uploads/43.-2026-Domestic-Vessel-Schedule-as-of-21-Dec-to-27-Dec-2026.pdf",
+  "freq": 2,
+  "freqInfo": "ほぼ毎日",
+  "shipName": "Pelican 3",
+  "bbox": [
+    159.95552,
+    -9.42889,
+    160.696,
+    -8.77423
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "カドゥキョイ～ウスキュダル～オルタキョイ",
+  "portIds": [
+    "TR00026",
+    "TR00027",
+    "TR00085"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-da-bazi-vapur-seferleri-iptal-edildi-747415",
+  "freq": 2,
+  "bbox": [
+    28.99793,
+    40.9926,
+    29.02566,
+    41.04721
+  ],
+  "lastChecked": "2026-12-24"
+}

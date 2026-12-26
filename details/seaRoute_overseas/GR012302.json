@@ -1,0 +1,18 @@
+{
+  "businessName": "Ionion Pelagos",
+  "routeName": "ピサエトス（イタキ）～アスタコス",
+  "portIds": [
+    "GR00095",
+    "GR00104"
+  ],
+  "url": "https://ionionpelagos.com/",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "bbox": [
+    20.67369,
+    38.29558,
+    21.08409,
+    38.53423
+  ],
+  "lastChecked": "2026-12-24"
+}

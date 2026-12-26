@@ -1,0 +1,17 @@
+{
+  "businessName": "Liberty Lines",
+  "routeName": "トラーパニ～エガーディ諸島（ファヴィニャーナ・レヴァンゾ・マレッティモ）",
+  "portIds": [
+    "IT00022",
+    "IT00023"
+  ],
+  "url": "https://www.libertylines.it/orari-tariffe/",
+  "freq": 2,
+  "bbox": [
+    12.32389,
+    37.9333,
+    12.51188,
+    38.01316
+  ],
+  "lastChecked": "2026-12-24"
+}

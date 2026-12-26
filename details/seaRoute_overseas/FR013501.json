@@ -1,0 +1,21 @@
+{
+  "businessName": "Tatihou III（マンシュ県）",
+  "routeName": "サン・ヴァースト・ラ・ウーグ～タティウー島",
+  "portIds": [
+    "FR00116",
+    "FR00117"
+  ],
+  "url": "https://tatihou.manche.fr/infos-pratiques/venir/",
+  "info": "島の開園期のみの季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（島の開園期）",
+  "durationInfo": "5～15分",
+  "bbox": [
+    -1.2618,
+    49.5863,
+    -1.24915,
+    49.58913
+  ],
+  "lastChecked": "2026-12-24"
+}

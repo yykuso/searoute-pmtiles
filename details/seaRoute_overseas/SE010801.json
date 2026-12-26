@@ -1,0 +1,19 @@
+{
+  "businessName": "クンゲルヴ市",
+  "routeName": "コーエーン島～マーストランドセーン（マーストランド渡船）",
+  "portIds": [
+    "SE00145",
+    "SE00146"
+  ],
+  "url": "https://www.vastsverige.com/en/orust/things-to-do/boating/ferry-lines/",
+  "freq": 2,
+  "freqInfo": "終日運航",
+  "durationInfo": "約2分",
+  "bbox": [
+    11.58516,
+    57.8857,
+    11.58823,
+    57.88671
+  ],
+  "lastChecked": "2026-12-24"
+}

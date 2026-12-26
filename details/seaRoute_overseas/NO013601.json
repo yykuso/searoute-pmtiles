@@ -1,0 +1,20 @@
+{
+  "businessName": "Jutøya（M/F Jutøya）",
+  "routeName": "テンヴィーク～ヴェイエルラン島～エンゲー",
+  "portIds": [
+    "NO00454",
+    "NO00455",
+    "NO00456"
+  ],
+  "url": "https://www.visitvestfold.com/en/transport/m-f-jutoya-veierland",
+  "info": "2026年10～12月は整備でテンヴィーク～ヴェストゴーデンの代船のみ",
+  "freq": 2,
+  "shipName": "M/F Jutøya",
+  "bbox": [
+    10.31835,
+    59.14748,
+    10.3649,
+    59.17445
+  ],
+  "lastChecked": "2026-12-24"
+}

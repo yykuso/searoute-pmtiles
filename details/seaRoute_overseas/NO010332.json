@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ストールスタイン～ニッケビー～ラウクスンドスカーレ",
+  "portIds": [
+    "NO00405",
+    "NO00406",
+    "NO00407"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    20.77703,
+    70.0318,
+    20.85382,
+    70.07881
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ナムレア～マサレテ（ブル島周辺）",
+  "portIds": [
+    "ID00097",
+    "ID00351"
+  ],
+  "url": "https://koreri.com/2026/12/22/asdp-ambon-rilis-jadwal-kapal-penyeberangan-22-desember-2026/",
+  "freq": 2,
+  "bbox": [
+    127.08712,
+    -3.38108,
+    127.12518,
+    -3.26963
+  ],
+  "lastChecked": "2026-12-24"
+}

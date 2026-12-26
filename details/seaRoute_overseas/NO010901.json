@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosenlinjen（フォーセンリンイェン）",
+  "routeName": "デュプフェスト～タルヴァ",
+  "portIds": [
+    "NO00036",
+    "NO00037"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    9.42779,
+    63.78084,
+    9.57846,
+    63.79646
+  ],
+  "lastChecked": "2026-12-24"
+}

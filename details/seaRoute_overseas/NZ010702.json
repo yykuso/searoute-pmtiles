@@ -1,0 +1,17 @@
+{
+  "businessName": "SeaLink（シーリンク）",
+  "routeName": "オークランド～グレート・バリア島（車両フェリー）",
+  "portIds": [
+    "NZ00023",
+    "NZ00024"
+  ],
+  "url": "https://at.govt.nz/bus-train-ferry/ferry-services/ferry-operators",
+  "freq": 2,
+  "bbox": [
+    174.75535,
+    -36.83815,
+    175.48604,
+    -36.31549
+  ],
+  "lastChecked": "2026-12-24"
+}

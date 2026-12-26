@@ -1,0 +1,19 @@
+{
+  "businessName": "Daima Shipping",
+  "routeName": "ムカス～オサミス（パンギル湾）",
+  "portIds": [
+    "PH00120",
+    "PH00048"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "freqInfo": "1日に多数",
+  "durationInfo": "約20～30分",
+  "bbox": [
+    123.84092,
+    8.10418,
+    123.84453,
+    8.13915
+  ],
+  "lastChecked": "2026-12-24"
+}

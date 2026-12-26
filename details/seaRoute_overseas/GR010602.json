@@ -1,0 +1,23 @@
+{
+  "businessName": "Fast Ferries",
+  "routeName": "ラフィナ～ティノス～ミコノス～ナクソス～パロス",
+  "portIds": [
+    "GR00062",
+    "GR00025",
+    "GR00026",
+    "GR00021",
+    "GR00020"
+  ],
+  "url": "https://fastferries.com.gr/dromologia/",
+  "info": "夏季の運航（2026年は5/25～9/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏は毎日",
+  "bbox": [
+    24.01099,
+    37.08606,
+    25.37144,
+    38.02357
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Strandfaraskip Landsins（フェロー公共交通公社）",
+  "routeName": "トースハウン～クランバタンギ（スヴロイ島）",
+  "portIds": [
+    "FO00001",
+    "FO00002"
+  ],
+  "url": "https://www.ssl.fo/en/timetable/ferry/7-suduroy-torshavn",
+  "freq": 3,
+  "freqInfo": "1日2～3往復程度（曜日で異なる）",
+  "shipName": "Smyril",
+  "bbox": [
+    -6.8197,
+    61.53232,
+    -6.58886,
+    62.0079
+  ],
+  "lastChecked": "2026-12-24"
+}

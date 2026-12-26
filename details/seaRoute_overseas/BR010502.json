@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ラゴア・ダ・コンセイソン中心部～コスタ・ダ・ラゴア",
+  "portIds": [
+    "BR00058",
+    "BR00059"
+  ],
+  "url": "https://www.nsctotal.com.br/cotidiano/como-e-e-quanto-custa-o-transporte-de-barco-para-a-costa-da-lagoa-em-florianopolis",
+  "freq": 2,
+  "freqInfo": "毎日運航（平日ラゴア発7:10～23:30）",
+  "bbox": [
+    -48.46435,
+    -27.6057,
+    -48.45647,
+    -27.5413
+  ],
+  "lastChecked": "2026-12-24"
+}

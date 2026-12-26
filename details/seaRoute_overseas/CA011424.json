@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "プリンス・ルパート～スキディゲート（ハイダグワイ）",
+  "portIds": [
+    "CA00128",
+    "CA00132"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -132.01063,
+    53.24034,
+    -130.3497,
+    54.2989
+  ],
+  "lastChecked": "2026-12-24"
+}

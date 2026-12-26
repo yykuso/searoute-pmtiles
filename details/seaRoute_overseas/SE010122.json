@@ -1,0 +1,17 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ラグネー（ヴェルムデー）～ティンニンゲー島",
+  "portIds": [
+    "SE00059",
+    "SE00060"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/tynningoleden/",
+  "freq": 2,
+  "bbox": [
+    18.41155,
+    59.3554,
+    18.42053,
+    59.36312
+  ],
+  "lastChecked": "2026-12-24"
+}

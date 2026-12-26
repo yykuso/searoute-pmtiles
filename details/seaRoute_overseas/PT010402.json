@@ -1,0 +1,17 @@
+{
+  "businessName": "Guerreiro & Guadiana",
+  "routeName": "オリャン～クラトラ島（クラトラ）",
+  "portIds": [
+    "PT00018",
+    "PT00020"
+  ],
+  "url": "https://echoboomer.pt/ligacao-fluvial-olhao-ilhas-cobra-animas-carrinhos/",
+  "freq": 2,
+  "bbox": [
+    -7.86041,
+    36.99647,
+    -7.83714,
+    37.02242
+  ],
+  "lastChecked": "2026-12-24"
+}

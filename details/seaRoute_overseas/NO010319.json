@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "スコーネヴィーク～マトレ～ウトーケル",
+  "portIds": [
+    "NO00270",
+    "NO00271",
+    "NO00272"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.90443,
+    59.73342,
+    5.96287,
+    59.79572
+  ],
+  "lastChecked": "2026-12-24"
+}

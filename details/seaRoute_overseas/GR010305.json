@@ -1,0 +1,21 @@
+{
+  "businessName": "Hellenic Seaways（Attica）",
+  "routeName": "ピレウス～ポロス～イドラ～エルミオニ～スペツェス～ポルトヘリ",
+  "portIds": [
+    "GR00016",
+    "GR00048",
+    "GR00049",
+    "GR00050",
+    "GR00051",
+    "GR00052"
+  ],
+  "url": "https://www.hellenicseaways.gr/en-gb/cqs-content/strike-on-30-10-2026-itineraries-modifications",
+  "freq": 2,
+  "bbox": [
+    23.12667,
+    37.26797,
+    23.64263,
+    37.94474
+  ],
+  "lastChecked": "2026-12-24"
+}

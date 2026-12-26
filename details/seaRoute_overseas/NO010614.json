@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "スタヴァンゲル～クヴィッツォイ（高速船）",
+  "portIds": [
+    "NO00215",
+    "NO00209"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.41767,
+    58.97298,
+    5.7402,
+    59.05766
+  ],
+  "lastChecked": "2026-12-24"
+}

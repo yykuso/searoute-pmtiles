@@ -1,0 +1,21 @@
+{
+  "businessName": "Navix",
+  "routeName": "ラ・トリニテ・シュル・メール～ポール・ナヴァロ～ベル・イル島",
+  "portIds": [
+    "FR00079",
+    "FR00077",
+    "FR00024"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Belle-ile-en-Mer-P22-25pdf.pdf",
+  "info": "夏だけの運航（2026年は7/6～8/28）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "7/6～8/28のみ。8:25発（ポール・ナヴァロで乗り換え）",
+  "bbox": [
+    -3.15186,
+    47.34673,
+    -2.91634,
+    47.58631
+  ],
+  "lastChecked": "2026-12-24"
+}

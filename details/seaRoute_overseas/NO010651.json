@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ブライヴィークエイデ～スヴェンスビー",
+  "portIds": [
+    "NO00403",
+    "NO00404"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    19.65118,
+    69.66279,
+    19.80893,
+    69.66992
+  ],
+  "lastChecked": "2026-12-24"
+}

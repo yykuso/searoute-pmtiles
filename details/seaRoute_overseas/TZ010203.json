@@ -1,0 +1,17 @@
+{
+  "businessName": "Zan Fast Ferries（ザン・ファスト・フェリーズ）",
+  "routeName": "ダルエスサラーム～ムコアニ（ペンバ島）",
+  "portIds": [
+    "TZ00001",
+    "TZ00003"
+  ],
+  "url": "https://zanfastferries.co.tz/routes",
+  "freq": 2,
+  "bbox": [
+    39.28887,
+    -6.82078,
+    39.64207,
+    -5.35909
+  ],
+  "lastChecked": "2026-12-24"
+}

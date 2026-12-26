@@ -1,0 +1,18 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ターバート（ロッホ・ファイン）～ロックランザ（アラン島）",
+  "portIds": [
+    "GB00021",
+    "GB00020"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/claonaig-tarbert-loch-fyne-lochranza/",
+  "info": "時期で本土側の港が替わる（クロネイグ／ターバート）",
+  "freq": 2,
+  "bbox": [
+    -5.40339,
+    55.7079,
+    -5.30102,
+    55.86789
+  ],
+  "lastChecked": "2026-12-24"
+}

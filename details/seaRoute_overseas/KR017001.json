@@ -1,0 +1,22 @@
+{
+  "businessName": "신아해운（新亜海運）",
+  "routeName": "麗水～諸島～蓋島～金鰲島（松高・咸九味）",
+  "portIds": [
+    "KR00296",
+    "KR00299",
+    "KR00300",
+    "KR00301"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 2,
+  "freqInfo": "平日2往復、土日3往復",
+  "shipName": "閑麗フェリー9号",
+  "durationInfo": "約1時間35分",
+  "bbox": [
+    127.65625,
+    34.53766,
+    127.74831,
+    34.73826
+  ],
+  "lastChecked": "2026-12-24"
+}

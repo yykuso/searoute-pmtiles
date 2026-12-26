@@ -1,0 +1,22 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ザダル（ガジェニツァ）～イスト～オリブ～シルバ～プレムダ～マリ・ロシニ",
+  "portIds": [
+    "HR00023",
+    "HR00024",
+    "HR00025",
+    "HR00026",
+    "HR00027",
+    "HR00004"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar_gazenica_-_ist_-_olib_-_silba_-_premuda_-_mali_losinj",
+  "freq": 2,
+  "durationInfo": "約7時間（全区間）",
+  "bbox": [
+    14.41642,
+    44.0913,
+    15.25574,
+    44.5609
+  ],
+  "lastChecked": "2026-12-24"
+}

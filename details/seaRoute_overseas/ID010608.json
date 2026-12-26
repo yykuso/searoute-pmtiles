@@ -1,0 +1,21 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "マナド～ビアロ～タグランダン～シアウ島～タフナ",
+  "portIds": [
+    "ID00344",
+    "ID00316",
+    "ID00223",
+    "ID00318",
+    "ID00221"
+  ],
+  "url": "https://manado.tribunnews.com/manado/1883913/jadwal-kapal-yang-akan-berangkat-dari-pelabuhan-manado-hari-ini-senin-13-juli-2026-total-ada-10?page=all",
+  "freq": 2,
+  "shipName": "KM Express Bahari 2E",
+  "bbox": [
+    124.79944,
+    1.49643,
+    125.50089,
+    3.60231
+  ],
+  "lastChecked": "2026-12-24"
+}

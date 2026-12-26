@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "スカールベルゲット～ボグネス",
+  "portIds": [
+    "NO00185",
+    "NO00186"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    16.07595,
+    68.22497,
+    16.24015,
+    68.24163
+  ],
+  "lastChecked": "2026-12-24"
+}

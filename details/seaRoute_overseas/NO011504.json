@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ネスナ～レヴァング",
+  "portIds": [
+    "NO00150",
+    "NO00157"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.99902,
+    66.153,
+    13.0786,
+    66.20115
+  ],
+  "lastChecked": "2026-12-24"
+}

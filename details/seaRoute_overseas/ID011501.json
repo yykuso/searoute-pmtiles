@@ -1,0 +1,18 @@
+{
+  "businessName": "Express Bahari、Cantika",
+  "routeName": "クンダリ～ラハ～バウバウ（高速船）",
+  "portIds": [
+    "ID00117",
+    "ID00158",
+    "ID00149"
+  ],
+  "url": "https://ekonomi.republika.co.id/berita/tbf9zv423/kemenhub-siapkan-6-ribu-tiket-mudik-gratis-kendari%E2%80%93raha%E2%80%93baubau",
+  "freq": 2,
+  "bbox": [
+    122.57925,
+    -5.45368,
+    122.91026,
+    -3.97266
+  ],
+  "lastChecked": "2026-12-24"
+}

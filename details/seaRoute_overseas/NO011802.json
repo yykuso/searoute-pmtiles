@@ -1,0 +1,17 @@
+{
+  "businessName": "Lovundskyss（ロヴンドシュス）",
+  "routeName": "トレーナ～セルヴァール（トレーナ島内）",
+  "portIds": [
+    "NO00152",
+    "NO00154"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.10249,
+    66.50139,
+    12.22394,
+    66.58489
+  ],
+  "lastChecked": "2026-12-24"
+}

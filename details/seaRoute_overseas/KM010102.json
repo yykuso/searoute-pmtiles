@@ -1,0 +1,18 @@
+{
+  "businessName": "Yameela（Noatum Maritime）",
+  "routeName": "グランドコモロ島～モヘリ島",
+  "portIds": [
+    "KM00002",
+    "KM00004"
+  ],
+  "url": "https://www.habarizacomores.com/2026/08/transport-maritime-pour-la-premiere.html",
+  "freq": 2,
+  "shipName": "Yameela",
+  "bbox": [
+    43.21959,
+    -12.28892,
+    43.7661,
+    -11.70166
+  ],
+  "lastChecked": "2026-12-24"
+}

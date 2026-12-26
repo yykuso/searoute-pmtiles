@@ -1,0 +1,19 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 50）",
+  "routeName": "コロノダレ～ブンク～メヌイ",
+  "portIds": [
+    "ID00198",
+    "ID00199",
+    "ID00200"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/963831/jadwal-tol-laut-km-sabuk-nusantara-50-besok-19-mei-lintasi-rute-menui-bungku",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 50",
+  "bbox": [
+    121.34872,
+    -3.56304,
+    123.13272,
+    -1.8957
+  ],
+  "lastChecked": "2026-12-24"
+}

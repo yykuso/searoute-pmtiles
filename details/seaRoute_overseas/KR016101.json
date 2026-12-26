@@ -1,0 +1,20 @@
+{
+  "businessName": "서진도농협（西珍島農協）",
+  "routeName": "珍島港（彭木）～下鳥島（倉柔）",
+  "portIds": [
+    "KR00027",
+    "KR00252"
+  ],
+  "url": "https://www.jindo.go.kr/tour/sub.cs?m=81",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "shipName": "セソムドゥレ",
+  "durationInfo": "約30～40分",
+  "bbox": [
+    126.05332,
+    34.30629,
+    126.13423,
+    34.37501
+  ],
+  "lastChecked": "2026-12-24"
+}

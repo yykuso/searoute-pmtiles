@@ -1,0 +1,17 @@
+{
+  "businessName": "Actieselskabet Kolbjørn（コルビョルン社）",
+  "routeName": "アーレンダール（ティホルメン）～コルビョルンスヴィーク（市内渡船）",
+  "portIds": [
+    "NO00008",
+    "NO00009"
+  ],
+  "url": "https://www.akt.no/planlegg-reisen/rutetabeller-agder/",
+  "freq": 2,
+  "bbox": [
+    8.76747,
+    58.45246,
+    8.76882,
+    58.45757
+  ],
+  "lastChecked": "2026-12-24"
+}

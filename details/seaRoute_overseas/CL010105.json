@@ -1,0 +1,28 @@
+{
+  "businessName": "Naviera Austral",
+  "routeName": "ケジョン～メリンカ～ラウル・マリン・バルマセダ～サント・ドミンゴ～メリモユ～プエルト・ガラ（トト島）～プエルト・シスネス～プエルト・ガビオタ～プエルト・アギーレ～プエルト・チャカブコ",
+  "portIds": [
+    "CL00006",
+    "CL00007",
+    "CL00009",
+    "CL00010",
+    "CL00011",
+    "CL00012",
+    "CL00008",
+    "CL00013",
+    "CL00014",
+    "CL00015"
+  ],
+  "url": "https://www.navieraustral.cl/ruta-cordillera/",
+  "freq": 1,
+  "freqInfo": "週2往復",
+  "shipName": "Queulat",
+  "durationInfo": "約28時間",
+  "bbox": [
+    -73.74912,
+    -45.4672,
+    -72.67829,
+    -43.12221
+  ],
+  "lastChecked": "2026-12-24"
+}

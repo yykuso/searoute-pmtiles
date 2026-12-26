@@ -1,0 +1,17 @@
+{
+  "businessName": "Gulf Islands Ferry（マナティー郡）",
+  "routeName": "ブレイデントン～アンナマリア島",
+  "portIds": [
+    "US00268",
+    "US00269"
+  ],
+  "url": "https://www.gulfislandsferry.com/",
+  "freq": 2,
+  "bbox": [
+    -82.69827,
+    27.46568,
+    -82.56868,
+    27.53028
+  ],
+  "lastChecked": "2026-12-24"
+}

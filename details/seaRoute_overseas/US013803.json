@@ -1,0 +1,18 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ホーボーケン（NJトランジット・ターミナル）～ミッドタウン（西39丁目）",
+  "portIds": [
+    "US00166",
+    "US00160"
+  ],
+  "url": "https://www.nywaterway.com/Hoboken-NJTT-MidtownRoute.aspx",
+  "freq": 2,
+  "freqInfo": "平日の通勤時間帯",
+  "bbox": [
+    -74.02656,
+    40.73504,
+    -74.0039,
+    40.7619
+  ],
+  "lastChecked": "2026-12-24"
+}

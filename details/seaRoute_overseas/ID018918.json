@@ -1,0 +1,19 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "パダン（ブングス）～シカカップ（北パガイ島）",
+  "portIds": [
+    "ID00132",
+    "ID00211"
+  ],
+  "url": "https://www.kliksaja.id/nasional/98316807441/info-mentawai-jadwal-kapal-kmp-gambolo-dan-kmp-ambu-ambu-bulan-maret-2026-rute-padang-tua-pejat-siberut-sikakap",
+  "freq": 1,
+  "freqInfo": "週1～2往復",
+  "shipName": "KMP Gambolo、KMP Ambu-Ambu",
+  "bbox": [
+    100.185,
+    -2.77738,
+    100.39881,
+    -1.03089
+  ],
+  "lastChecked": "2026-12-24"
+}

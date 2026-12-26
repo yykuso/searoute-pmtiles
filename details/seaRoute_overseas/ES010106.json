@@ -1,0 +1,21 @@
+{
+  "businessName": "Baleària",
+  "routeName": "デニア～フォルメンテーラ（ラ・サビナ）～イビサ",
+  "portIds": [
+    "ES00017",
+    "ES00018",
+    "ES00016"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "info": "夏の運航（12月は寄港なし）",
+  "note": "season",
+  "freq": 2,
+  "shipName": "Ramon Llull",
+  "bbox": [
+    0.11408,
+    38.73437,
+    1.45146,
+    38.90758
+  ],
+  "lastChecked": "2026-12-24"
+}

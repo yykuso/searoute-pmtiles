@@ -1,0 +1,19 @@
+{
+  "businessName": "Eua Sea Transport（'Onemato）",
+  "routeName": "ヌクアロファ～エウア島",
+  "portIds": [
+    "TO00001",
+    "TO00004"
+  ],
+  "url": "https://www.portsauthoritytonga.com/the-menu/51-domestic-ferry-schedules/383-domestic-ferry-latest-scheduled-for-wk-52-21-26-dec-2026",
+  "freq": 1,
+  "freqInfo": "火・木・土に1往復（2026年12月の週間表）",
+  "shipName": "MV 'Onemato",
+  "bbox": [
+    -175.18887,
+    -21.33869,
+    -174.95588,
+    -21.1097
+  ],
+  "lastChecked": "2026-12-24"
+}

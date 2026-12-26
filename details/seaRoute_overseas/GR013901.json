@@ -1,0 +1,19 @@
+{
+  "businessName": "Osia Methodia",
+  "routeName": "ポロニア（ミロス）～キモロス",
+  "portIds": [
+    "GR00127",
+    "GR00055"
+  ],
+  "url": "https://kimolos-link.gr/en/dromologia-osia-methodia/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Osia Methodia",
+  "bbox": [
+    24.52696,
+    36.76444,
+    24.58152,
+    36.78576
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Ocean Fast Ferries（OceanJet）",
+  "routeName": "マンダウエ～ポロ（カモテス諸島）",
+  "portIds": [
+    "PH00122",
+    "PH00142"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "OceanJet 11",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    123.90897,
+    10.29189,
+    124.41405,
+    10.6269
+  ],
+  "lastChecked": "2026-12-24"
+}

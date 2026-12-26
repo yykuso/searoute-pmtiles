@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "エンデ（フローレス島）～ワインガプ（スンバ島）",
+  "portIds": [
+    "ID00095",
+    "ID00058"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約13時間",
+  "bbox": [
+    120.24732,
+    -9.63667,
+    121.64181,
+    -8.84536
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,23 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 31）",
+  "routeName": "マウメレ～プマナ～バトゥアタス～バタウガ～パサルワジョ～ワンチ～クンダリ",
+  "portIds": [
+    "ID00172",
+    "ID00173",
+    "ID00174",
+    "ID00175",
+    "ID00176",
+    "ID00177",
+    "ID00159"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/986821/jadwal-kapal-tol-laut-sabuk-nusantara-31-periode-12-17-november-2026-sore-ini-batauga-pasar-wajo",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 31",
+  "bbox": [
+    122.21935,
+    -8.6174,
+    123.53354,
+    -3.96588
+  ],
+  "lastChecked": "2026-12-24"
+}

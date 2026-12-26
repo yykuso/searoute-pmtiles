@@ -1,0 +1,18 @@
+{
+  "businessName": "渤海輪渡",
+  "routeName": "大連～威海",
+  "portIds": [
+    "CN00001",
+    "CN00039"
+  ],
+  "url": "https://www.bhferry.com/html/guanyuwomen/qiyejianjie/",
+  "freq": 2,
+  "durationInfo": "約7時間",
+  "bbox": [
+    121.65689,
+    37.43493,
+    122.19568,
+    38.9356
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Compagnie Océane（BreizhGo）",
+  "routeName": "キブロン～ル・パレ（ベル・イル島）",
+  "portIds": [
+    "FR00023",
+    "FR00024"
+  ],
+  "url": "https://oceane.breizhgo.bzh/line/belle-ile-en-mer/",
+  "freq": 2,
+  "durationInfo": "約50分",
+  "bbox": [
+    -3.15364,
+    47.34702,
+    -3.11986,
+    47.47697
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0035）",
+  "routeName": "アラオ島～アチャオ／チェキアン",
+  "portIds": [
+    "CL00052",
+    "CL00046"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.49004,
+    -42.6128,
+    -73.29856,
+    -42.4616
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ボードー～ギルデスコール（ソールアルノイ・インドゥール）",
+  "portIds": [
+    "NO00177",
+    "NO00178"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    14.0007,
+    67.0331,
+    14.37232,
+    67.28511
+  ],
+  "lastChecked": "2026-12-24"
+}

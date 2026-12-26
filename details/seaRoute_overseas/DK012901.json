@@ -1,0 +1,20 @@
+{
+  "businessName": "Nordalsfærgen Bitten（ハーデスホイ・バレブロー渡船）",
+  "routeName": "バレブロー～ハーデスホイ（アルス島）",
+  "portIds": [
+    "DK00070",
+    "DK00071"
+  ],
+  "url": "https://faergen-bitten.dk/",
+  "freq": 2,
+  "freqInfo": "30分ごと",
+  "shipName": "Bitten",
+  "durationInfo": "約10分",
+  "bbox": [
+    9.67077,
+    54.99901,
+    9.69286,
+    55.00794
+  ],
+  "lastChecked": "2026-12-24"
+}

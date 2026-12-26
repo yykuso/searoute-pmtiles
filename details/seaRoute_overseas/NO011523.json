@@ -1,0 +1,18 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ロットスンド～ハヴネス～ウロイブクト",
+  "portIds": [
+    "NO00408",
+    "NO00409",
+    "NO00410"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    20.59168,
+    69.78474,
+    20.74221,
+    69.85565
+  ],
+  "lastChecked": "2026-12-24"
+}

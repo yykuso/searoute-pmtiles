@@ -1,0 +1,17 @@
+{
+  "businessName": "Cokaliong Shipping Lines",
+  "routeName": "セブ～ラレナ（シキホール島）",
+  "portIds": [
+    "PH00002",
+    "PH00109"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.57868,
+    9.25129,
+    123.9097,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

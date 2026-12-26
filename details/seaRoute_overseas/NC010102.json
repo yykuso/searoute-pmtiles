@@ -1,0 +1,20 @@
+{
+  "businessName": "Betico",
+  "routeName": "ヌメア～リフー島～マレ島",
+  "portIds": [
+    "NC00001",
+    "NC00003",
+    "NC00004"
+  ],
+  "url": "https://www.betico.nc/",
+  "freq": 2,
+  "shipName": "Betico 2",
+  "durationInfo": "ヌメア～リフー約5時間、ヌメア～マレ約4時間、マレ～リフー約2時間",
+  "bbox": [
+    166.42141,
+    -22.502,
+    167.87686,
+    -20.9074
+  ],
+  "lastChecked": "2026-12-24"
+}

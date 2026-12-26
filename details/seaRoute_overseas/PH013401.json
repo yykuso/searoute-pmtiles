@@ -1,0 +1,17 @@
+{
+  "businessName": "Water Multi-Purpose Cooperative（協同組合）",
+  "routeName": "スリガオ～バシリサ（ディナガット諸島）",
+  "portIds": [
+    "PH00086",
+    "PH00089"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    125.48134,
+    9.78233,
+    125.51134,
+    9.99793
+  ],
+  "lastChecked": "2026-12-24"
+}

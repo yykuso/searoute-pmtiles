@@ -1,0 +1,19 @@
+{
+  "businessName": "運輸総局（TGA）",
+  "routeName": "ジザン～ファラサン島",
+  "portIds": [
+    "SA00001",
+    "SA00002"
+  ],
+  "url": "https://spa.gov.sa/en/N2489208",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "durationInfo": "約1時間",
+  "bbox": [
+    42.18409,
+    16.70993,
+    42.53418,
+    16.89322
+  ],
+  "lastChecked": "2026-12-24"
+}

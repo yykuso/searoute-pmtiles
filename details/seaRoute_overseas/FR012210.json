@@ -1,0 +1,21 @@
+{
+  "businessName": "Navix",
+  "routeName": "ポール・ナヴァロ～オエディック島",
+  "portIds": [
+    "FR00077",
+    "FR00027"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Houat-Hoedic-P26-31.pdf",
+  "info": "季節運航（2026年は4/4～9/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "7/6～8/28が夏ダイヤ、4/4～7/5・8/29～9/30は計画による。夏は9:10発、帰り16:10発",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    -2.95782,
+    47.34347,
+    -2.87406,
+    47.55037
+  ],
+  "lastChecked": "2026-12-24"
+}

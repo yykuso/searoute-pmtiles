@@ -1,0 +1,30 @@
+{
+  "businessName": "PELNI（KM Labobar）",
+  "routeName": "ジャカルタ～スラバヤ～マカッサル～バウバウ～ナムレア～アンボン～バンダ～トゥアル～ドボ～カイマナ～ファクファク～ソロン～マノクワリ～ナビレ",
+  "portIds": [
+    "ID00335",
+    "ID00147",
+    "ID00148",
+    "ID00149",
+    "ID00097",
+    "ID00242",
+    "ID00302",
+    "ID00303",
+    "ID00336",
+    "ID00192",
+    "ID00190",
+    "ID00154",
+    "ID00155",
+    "ID00085"
+  ],
+  "url": "https://zonautara.com/2026/12/06/jadwal-dan-rute-kapal-pelni-km-labobar-untuk-29-desember-2026-hingga-15-januari-2027/",
+  "freq": 2,
+  "shipName": "KM Labobar",
+  "bbox": [
+    106.88239,
+    -7.19641,
+    135.58143,
+    -0.31296
+  ],
+  "lastChecked": "2026-12-24"
+}

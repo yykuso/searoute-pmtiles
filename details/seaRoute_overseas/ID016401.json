@@ -1,0 +1,20 @@
+{
+  "businessName": "フェリー KMP Masirei",
+  "routeName": "ビアク～セルイ～ワレン～ナビレ",
+  "portIds": [
+    "ID00083",
+    "ID00324",
+    "ID00248",
+    "ID00085"
+  ],
+  "url": "https://papuabarat.tribunnews.com/news/63611/jadwal-kmp-masirei-juni-2026-lengkap-rute-biak-serui-waren-hingga-nabire",
+  "freq": 2,
+  "shipName": "KMP Masirei",
+  "bbox": [
+    135.56627,
+    -3.2309,
+    136.91339,
+    -1.19937
+  ],
+  "lastChecked": "2026-12-24"
+}

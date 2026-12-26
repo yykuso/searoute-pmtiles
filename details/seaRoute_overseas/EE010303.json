@@ -1,0 +1,18 @@
+{
+  "businessName": "Tuule Liinid",
+  "routeName": "ロームサーレ（サーレマー島）～ルフヌ島",
+  "portIds": [
+    "EE00017",
+    "EE00015"
+  ],
+  "url": "https://tuuleliinid.ee/et",
+  "freq": 2,
+  "freqInfo": "季節・曜日で異なる",
+  "bbox": [
+    22.50472,
+    57.77771,
+    23.29175,
+    58.21749
+  ],
+  "lastChecked": "2026-12-24"
+}

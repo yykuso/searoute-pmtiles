@@ -1,0 +1,20 @@
+{
+  "businessName": "（ほかの事業者）",
+  "routeName": "サーキー～リーソン島",
+  "portIds": [
+    "VN00015",
+    "VN00016"
+  ],
+  "url": "https://baoxaydung.vn/yeu-cau-phu-quoc-express-bao-cao-ly-do-dung-khai-thac-tuyen-sa-ky-ly-son-192261104160250701.htm",
+  "freq": 2,
+  "freqInfo": "天候による。2026年11月は5隻（計795席）",
+  "shipName": "An Vĩnh Express、Super Biển Đông、Super 2 Biển Đông など",
+  "durationInfo": "約30～45分",
+  "bbox": [
+    108.91404,
+    15.2084,
+    109.09108,
+    15.37931
+  ],
+  "lastChecked": "2026-12-24"
+}

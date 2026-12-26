@@ -1,0 +1,19 @@
+{
+  "businessName": "Port Phillip Ferries",
+  "routeName": "ポートアーリントン～メルボルン（ドックランズ）",
+  "portIds": [
+    "AU00070",
+    "AU00071"
+  ],
+  "url": "https://www.portphillipferries.com.au/all-timetables/",
+  "freq": 1,
+  "freqInfo": "平日は朝夕ほか、週末も運航",
+  "durationInfo": "約1時間10分",
+  "bbox": [
+    144.65242,
+    -38.1123,
+    144.9448,
+    -37.81713
+  ],
+  "lastChecked": "2026-12-24"
+}

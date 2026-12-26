@@ -1,0 +1,17 @@
+{
+  "businessName": "Lovundskyss（ロヴンドシュス）",
+  "routeName": "ストックヴォーゲン～ロヴンド（ルーロイ地区）",
+  "portIds": [
+    "NO00153",
+    "NO00151"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.37053,
+    66.33938,
+    13.00239,
+    66.41273
+  ],
+  "lastChecked": "2026-12-24"
+}

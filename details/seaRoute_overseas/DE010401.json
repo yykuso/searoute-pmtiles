@@ -1,0 +1,18 @@
+{
+  "businessName": "Schiffahrt Langeoog（ランゲオーク船舶）",
+  "routeName": "ベンザージール～ランゲオーク島",
+  "portIds": [
+    "DE00017",
+    "DE00018"
+  ],
+  "url": "https://www.langeoog.de/faehre-buchen",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    7.49596,
+    53.67798,
+    7.57378,
+    53.72547
+  ],
+  "lastChecked": "2026-12-24"
+}

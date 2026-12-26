@@ -1,0 +1,21 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 91）",
+  "routeName": "タンジュン・ワンギ～サプケン～パゲルンガン～サプケン～カンゲアン～カリアンゲット",
+  "portIds": [
+    "ID00135",
+    "ID00205",
+    "ID00267",
+    "ID00051",
+    "ID00050"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/966419/jadwal-tol-laut-km-sabuk-nusantara-91-mulai-5-juni-2026-bertolak-dari-sapeken-6-kali",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 91",
+  "bbox": [
+    113.94532,
+    -8.12898,
+    115.92751,
+    -6.82016
+  ],
+  "lastChecked": "2026-12-24"
+}

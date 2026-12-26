@@ -1,0 +1,17 @@
+{
+  "businessName": "Marine Atlantic",
+  "routeName": "ポート・オー・バスク～ノース・シドニー",
+  "portIds": [
+    "CA00068",
+    "CA00069"
+  ],
+  "url": "https://www.marineatlantic.ca/",
+  "freq": 2,
+  "bbox": [
+    -60.24562,
+    46.20765,
+    -59.11362,
+    47.57933
+  ],
+  "lastChecked": "2026-12-24"
+}

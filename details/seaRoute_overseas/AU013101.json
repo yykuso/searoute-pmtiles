@@ -1,0 +1,18 @@
+{
+  "businessName": "Searoad Ferries",
+  "routeName": "ソレント～クイーンズクリフ（車両フェリー）",
+  "portIds": [
+    "AU00068",
+    "AU00069"
+  ],
+  "url": "https://www.searoad.com.au/ferry/timetable",
+  "freq": 2,
+  "freqInfo": "毎日（365日）",
+  "bbox": [
+    144.6725,
+    -38.33619,
+    144.7478,
+    -38.26561
+  ],
+  "lastChecked": "2026-12-24"
+}

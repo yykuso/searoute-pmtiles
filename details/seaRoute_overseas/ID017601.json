@@ -1,0 +1,26 @@
+{
+  "businessName": "PELNI（KM Lambelu）",
+  "routeName": "ヌヌカン～タラカン～パントロアン～バリクパパン～パレパレ～マカッサル～バウバウ～マウメレ～ララントゥカ～クパン",
+  "portIds": [
+    "ID00013",
+    "ID00014",
+    "ID00341",
+    "ID00066",
+    "ID00330",
+    "ID00148",
+    "ID00149",
+    "ID00172",
+    "ID00287",
+    "ID00048"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/986847/jadwal-kapal-pelni-km-lambelu-hingga-9-desember-2026-nunukan-balikpapan-makassar-larantuka-pp",
+  "freq": 2,
+  "shipName": "KM Lambelu",
+  "bbox": [
+    116.77679,
+    -10.19334,
+    123.52688,
+    4.14846
+  ],
+  "lastChecked": "2026-12-24"
+}

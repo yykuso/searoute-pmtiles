@@ -1,0 +1,19 @@
+{
+  "businessName": "Grimaldi",
+  "routeName": "ナポリ～カリアリ～パレルモ",
+  "portIds": [
+    "IT00021",
+    "IT00070",
+    "IT00003"
+  ],
+  "url": "https://www.ansa.it/sardegna/notizie/2026/09/22/a-grimaldi-due-tratte-in-continuita-marittima-tra-sardegna-e-penisola_138fff2a-8792-4375-9f7a-0d5584748941.html",
+  "freq": 1,
+  "freqInfo": "週3便",
+  "bbox": [
+    9.10658,
+    38.12142,
+    14.27972,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

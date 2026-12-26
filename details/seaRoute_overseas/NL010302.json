@@ -1,0 +1,18 @@
+{
+  "businessName": "Wagenborg（ワーヘンボルフ）",
+  "routeName": "ラウエルスオーフ～スヒールモニコーフ島",
+  "portIds": [
+    "NL00011",
+    "NL00012"
+  ],
+  "url": "https://www.wpd.nl/schiermonnikoog/afvaartenoverzicht",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    6.14044,
+    53.4106,
+    6.20393,
+    53.46871
+  ],
+  "lastChecked": "2026-12-24"
+}

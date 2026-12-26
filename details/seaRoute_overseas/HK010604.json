@@ -1,0 +1,19 @@
+{
+  "businessName": "Fortune Ferry（富裕小輪）",
+  "routeName": "尖沙咀東～湾仔～中環～西九龍（水上的士）",
+  "portIds": [
+    "HK00050",
+    "HK00006",
+    "HK00004",
+    "HK00051"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 2,
+  "bbox": [
+    114.15881,
+    22.28469,
+    114.17814,
+    22.2996
+  ],
+  "lastChecked": "2026-12-24"
+}

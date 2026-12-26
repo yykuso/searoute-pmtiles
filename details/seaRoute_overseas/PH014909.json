@@ -1,0 +1,19 @@
+{
+  "businessName": "Lite Ferries",
+  "routeName": "マトノグ～マヤ（セブ島）",
+  "portIds": [
+    "PH00080",
+    "PH00069"
+  ],
+  "url": "https://pamasahe.com/posts/lite-ferries-releases-christmas-and-new-year-2026-2027-holiday-sailing-schedules",
+  "freq": 2,
+  "freqInfo": "1日複数便（貨物量で変動）",
+  "durationInfo": "約9時間",
+  "bbox": [
+    124.06513,
+    11.28201,
+    124.18416,
+    12.58392
+  ],
+  "lastChecked": "2026-12-24"
+}

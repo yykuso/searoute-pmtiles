@@ -1,0 +1,19 @@
+{
+  "businessName": "Harbor Connector（ボルチモア市の無料水上バス）",
+  "routeName": "カントン・ウォーターフロント・パーク～ローカスト・ポイント～マリタイム・パーク（HC2）",
+  "portIds": [
+    "US00292",
+    "US00291",
+    "US00290"
+  ],
+  "url": "https://www.baltimorecity.gov/transportation/harbor-connector",
+  "freq": 2,
+  "freqInfo": "平日の朝と夕方、45分ごと",
+  "bbox": [
+    -76.59587,
+    39.27319,
+    -76.57407,
+    39.27904
+  ],
+  "lastChecked": "2026-12-24"
+}

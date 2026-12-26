@@ -1,0 +1,17 @@
+{
+  "businessName": "Høgsfjordferja（ホグスフィヨルドフェリー）",
+  "routeName": "ラウヴヴィーク～オーアネス",
+  "portIds": [
+    "NO00126",
+    "NO00127"
+  ],
+  "url": "https://www.hogsfjordferja.no/en/",
+  "freq": 2,
+  "bbox": [
+    6.05552,
+    58.89426,
+    6.07806,
+    58.90589
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "OceanJet（オーシャンジェット）",
+  "routeName": "セブ～パロンポン（レイテ島）",
+  "portIds": [
+    "PH00002",
+    "PH00008"
+  ],
+  "url": "https://oceanjet.net/news-and-updates/oceanjet-daily-schedule-month-of-february-2026",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "bbox": [
+    123.90897,
+    10.29266,
+    124.38198,
+    11.05511
+  ],
+  "lastChecked": "2026-12-24"
+}

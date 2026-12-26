@@ -1,0 +1,19 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "フールスンド～エステルネース～セーデレーラ～レードレーガ",
+  "portIds": [
+    "SE00025",
+    "SE00108",
+    "SE00109",
+    "SE00110"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.92547,
+    59.59429,
+    19.17212,
+    59.70227
+  ],
+  "lastChecked": "2026-12-24"
+}

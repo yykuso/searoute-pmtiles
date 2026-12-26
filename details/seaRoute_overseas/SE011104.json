@@ -1,0 +1,20 @@
+{
+  "businessName": "Blekingetrafiken",
+  "routeName": "カールスクルーナ（フィスクトリエット）～カステレット～チュルケー",
+  "portIds": [
+    "SE00155",
+    "SE00156",
+    "SE00157"
+  ],
+  "url": "https://www.blekingetrafiken.se/reseinformation/skargardstrafik/karlskrona-skargard/",
+  "info": "夏だけ運航（冬は運休。2027年夏に再開予定）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    15.56543,
+    56.1029,
+    15.59444,
+    56.16291
+  ],
+  "lastChecked": "2026-12-24"
+}

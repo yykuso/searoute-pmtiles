@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "テールサロ～パルヴァ",
+  "portIds": [
+    "FI00035",
+    "FI00036"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/palva.html",
+  "freq": 2,
+  "bbox": [
+    21.67558,
+    60.46742,
+    21.69379,
+    60.46788
+  ],
+  "lastChecked": "2026-12-24"
+}

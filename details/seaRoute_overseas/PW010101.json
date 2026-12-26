@@ -1,0 +1,18 @@
+{
+  "businessName": "カヤンゲル州",
+  "routeName": "コロール（Tドック）～カヤンゲル",
+  "portIds": [
+    "PW00001",
+    "PW00002"
+  ],
+  "url": "https://pristineparadisepalau.com/states/kayangel/by-state-boat/",
+  "freq": 1,
+  "freqInfo": "隔週（給料日の週末）。金曜に往復、日曜にカヤンゲル発",
+  "bbox": [
+    134.43183,
+    7.33348,
+    134.71663,
+    8.08279
+  ],
+  "lastChecked": "2026-12-24"
+}

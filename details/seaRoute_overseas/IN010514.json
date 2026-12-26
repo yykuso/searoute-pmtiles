@@ -1,0 +1,20 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～ヴィシャーカパトナム",
+  "portIds": [
+    "IN00019",
+    "IN00021"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/online-enquiry.html",
+  "freq": 2,
+  "freqInfo": "月1～2便",
+  "shipName": "MV Swaraj Dweep、MV Campbell Bay",
+  "durationInfo": "約3日",
+  "bbox": [
+    83.29973,
+    11.172,
+    92.84454,
+    17.68971
+  ],
+  "lastChecked": "2026-12-24"
+}

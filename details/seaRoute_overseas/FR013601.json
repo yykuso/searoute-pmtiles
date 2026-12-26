@@ -1,0 +1,21 @@
+{
+  "businessName": "Le Passeur des Îles（Pass'Avel）",
+  "routeName": "ロクマリアケール～ポール・ナヴァロ",
+  "portIds": [
+    "FR00078",
+    "FR00077"
+  ],
+  "url": "https://morbihan.com/offres/le-passeur-des-iles-arzon-fr-4407716/",
+  "info": "季節運航（渡しは7・8月）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "7・8月",
+  "shipName": "Pass'Avel",
+  "bbox": [
+    -2.93664,
+    47.54947,
+    -2.91613,
+    47.56936
+  ],
+  "lastChecked": "2026-12-24"
+}

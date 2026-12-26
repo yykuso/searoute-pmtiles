@@ -1,0 +1,20 @@
+{
+  "businessName": "TEMESA（タンザニア電気機械サービス庁）",
+  "routeName": "ニャミサティ～キリンドニ（マフィア島）",
+  "portIds": [
+    "TZ00007",
+    "TZ00008"
+  ],
+  "url": "https://www.temesa.go.tz/vivuko",
+  "info": "2026年5月から故障で欠航との情報。再開は要確認",
+  "freq": 2,
+  "shipName": "MV Kilindoni",
+  "durationInfo": "約5時間（2026年5月の報道）",
+  "bbox": [
+    39.27734,
+    -7.90777,
+    39.65064,
+    -7.71746
+  ],
+  "lastChecked": "2026-12-24"
+}

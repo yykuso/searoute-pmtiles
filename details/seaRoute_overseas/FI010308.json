@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "グランヴィーク（パライネン）～ヘイサラ～ステンホルム～ペンサル",
+  "portIds": [
+    "FI00088",
+    "FI00089",
+    "FI00090",
+    "FI00091"
+  ],
+  "url": "https://yhteysalus.fi/paraisten-reitti/",
+  "freq": 2,
+  "bbox": [
+    22.13723,
+    60.14806,
+    22.26545,
+    60.19653
+  ],
+  "lastChecked": "2026-12-24"
+}

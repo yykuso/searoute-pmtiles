@@ -1,0 +1,21 @@
+{
+  "businessName": "Izenah Croisières",
+  "routeName": "ポール・ブラン（バダン）～アルズ島",
+  "portIds": [
+    "FR00069",
+    "FR00071"
+  ],
+  "url": "https://www.izenah-croisieres.com/liaisons-regulieres/traversee-ile-darz-au-depart-de-baden",
+  "info": "4～9月と諸聖人の休暇に運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "1日2便（4～9月と諸聖人の休暇）",
+  "durationInfo": "約20分",
+  "bbox": [
+    -2.85979,
+    47.60302,
+    -2.79259,
+    47.6097
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "HKKF（港九小輪）",
+  "routeName": "中環～坪洲",
+  "portIds": [
+    "HK00004",
+    "HK00009"
+  ],
+  "url": "https://hkkf.com.hk/",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "約25～30分",
+  "bbox": [
+    114.03643,
+    22.27226,
+    114.16023,
+    22.29408
+  ],
+  "lastChecked": "2026-12-24"
+}

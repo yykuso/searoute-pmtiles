@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ホーボーケン（14丁目）～ブルックフィールド・プレイス",
+  "portIds": [
+    "US00281",
+    "US00161"
+  ],
+  "url": "https://www.nywaterway.com/Hoboken14th-WFCRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.02252,
+    40.71516,
+    -74.01456,
+    40.75294
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Caremar",
+  "routeName": "ソレント～カプリ",
+  "portIds": [
+    "IT00052",
+    "IT00051"
+  ],
+  "url": "https://shop.caremar.it/it/orari/",
+  "freq": 2,
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.37438,
+    40.64092
+  ],
+  "lastChecked": "2026-12-24"
+}

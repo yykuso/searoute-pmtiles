@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "プエルト・アヨラ（サンタ・クルス島）～プエルト・ビジャミル（イサベラ島）",
+  "portIds": [
+    "EC00001",
+    "EC00002"
+  ],
+  "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/accidente-maritimo-galapagos-fibra-pesca-queen-arlette-puerto-villamil-126045/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -90.96949,
+    -0.98518,
+    -90.29887,
+    -0.74795
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Brittany Ferries（ブリタニー・フェリーズ）",
+  "routeName": "ポーツマス～セント・ピーター・ポート（ガーンジー島）",
+  "portIds": [
+    "GB00167",
+    "GG00001"
+  ],
+  "url": "https://www.bairdmaritime.com/passenger/ferry/guernsey-portsmouth-daily-ferry-cherbourg-service",
+  "freq": 2,
+  "freqInfo": "2026-11-01から毎日",
+  "shipName": "Islander",
+  "bbox": [
+    -2.53019,
+    49.45576,
+    -1.03547,
+    50.81119
+  ],
+  "lastChecked": "2026-12-24"
+}

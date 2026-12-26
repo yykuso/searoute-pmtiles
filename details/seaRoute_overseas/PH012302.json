@@ -1,0 +1,17 @@
+{
+  "businessName": "Island Shipping",
+  "routeName": "カタインガン（マスバテ島）～マヤ（セブ島）",
+  "portIds": [
+    "PH00065",
+    "PH00069"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    124.00395,
+    11.28201,
+    124.15193,
+    12.00262
+  ],
+  "lastChecked": "2026-12-24"
+}

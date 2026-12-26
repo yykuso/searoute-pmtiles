@@ -1,0 +1,19 @@
+{
+  "businessName": "嵊泗県島盛渡口客運",
+  "routeName": "泗礁島（五龍）～黄龍島",
+  "portIds": [
+    "CN00082",
+    "CN00083"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 3,
+  "freqInfo": "1日6往復",
+  "durationInfo": "約25分",
+  "bbox": [
+    122.52043,
+    30.66737,
+    122.54719,
+    30.70245
+  ],
+  "lastChecked": "2026-12-24"
+}

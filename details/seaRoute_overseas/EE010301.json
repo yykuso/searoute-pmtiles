@@ -1,0 +1,18 @@
+{
+  "businessName": "Tuule Liinid",
+  "routeName": "ムナライウ～ルフヌ島",
+  "portIds": [
+    "EE00012",
+    "EE00015"
+  ],
+  "url": "https://tuuleliinid.ee/et",
+  "freq": 2,
+  "freqInfo": "季節・曜日で異なる",
+  "bbox": [
+    23.27079,
+    57.78063,
+    24.11829,
+    58.229
+  ],
+  "lastChecked": "2026-12-24"
+}

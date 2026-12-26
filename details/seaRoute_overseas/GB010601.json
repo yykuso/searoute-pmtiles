@@ -1,0 +1,18 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "トフト（本島）～ウルスタ（イェル島）",
+  "portIds": [
+    "GB00095",
+    "GB00096"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    -1.20661,
+    60.46583,
+    -1.15651,
+    60.4963
+  ],
+  "lastChecked": "2026-12-24"
+}

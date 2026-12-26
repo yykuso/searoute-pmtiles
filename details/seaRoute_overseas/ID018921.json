@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "トゥルク・ダラム（ニアス島）～プラウ・テロ",
+  "portIds": [
+    "ID00396",
+    "ID00397"
+  ],
+  "url": "https://www.logistiknews.id/2026/05/13/long-weekend-asdp-perkuat-akses-wisata-danau-toba/",
+  "freq": 2,
+  "shipName": "KMP Simeulue",
+  "bbox": [
+    97.82153,
+    -0.05009,
+    98.28597,
+    0.55512
+  ],
+  "lastChecked": "2026-12-24"
+}

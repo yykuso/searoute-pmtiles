@@ -1,0 +1,23 @@
+{
+  "businessName": "평화해운（平和海運）",
+  "routeName": "鹿洞～居金島（牛頭）～金塘島～忠島～金日島（東松）",
+  "portIds": [
+    "KR00020",
+    "KR00290",
+    "KR00291",
+    "KR00292",
+    "KR00293"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=354",
+  "freq": 3,
+  "freqInfo": "1日5往復前後",
+  "shipName": "平和フェリー9号",
+  "durationInfo": "約1時間20分",
+  "bbox": [
+    127.04924,
+    34.35794,
+    127.14445,
+    34.52223
+  ],
+  "lastChecked": "2026-12-24"
+}

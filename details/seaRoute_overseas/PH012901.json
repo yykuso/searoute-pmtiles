@@ -1,0 +1,17 @@
+{
+  "businessName": "RMLC Ocean Route",
+  "routeName": "レガスピ～ラプラプ島（バタン島を経由）",
+  "portIds": [
+    "PH00078",
+    "PH00079"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.75664,
+    13.14526,
+    124.12259,
+    13.18546
+  ],
+  "lastChecked": "2026-12-24"
+}

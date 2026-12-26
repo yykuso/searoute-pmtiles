@@ -1,0 +1,18 @@
+{
+  "businessName": "Yameela（Noatum Maritime）",
+  "routeName": "モロニ（グランドコモロ島）～ムツァムドゥ（アンジュアン島）",
+  "portIds": [
+    "KM00002",
+    "KM00003"
+  ],
+  "url": "https://alwatwan.net/societe/transports-inter-%C3%AEles-i-les-hautes-autorit%C3%A9s-%C3%A0-l%E2%80%99inauguration-du-bateau-yameela.html",
+  "freq": 2,
+  "shipName": "Yameela",
+  "bbox": [
+    43.21959,
+    -12.28892,
+    44.39026,
+    -11.70166
+  ],
+  "lastChecked": "2026-12-24"
+}

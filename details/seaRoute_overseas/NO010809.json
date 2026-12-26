@@ -1,0 +1,19 @@
+{
+  "businessName": "Vidar Hop（ヴィダル・ホップ）",
+  "routeName": "アイヴィンドヴィーク～ミョームナ～マストレヴィーク～ノーラ",
+  "portIds": [
+    "NO00357",
+    "NO00350",
+    "NO00358",
+    "NO00349"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    4.69265,
+    60.7306,
+    5.0777,
+    61.01905
+  ],
+  "lastChecked": "2026-12-24"
+}

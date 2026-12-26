@@ -1,0 +1,21 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "パルネース～ベルグハム～ネートー～アスペー～ユルモ～ウート",
+  "portIds": [
+    "FI00031",
+    "FI00057",
+    "FI00058",
+    "FI00059",
+    "FI00060",
+    "FI00061"
+  ],
+  "url": "https://yhteysalus.fi/uton-reitti/",
+  "freq": 2,
+  "bbox": [
+    21.36139,
+    59.7868,
+    21.82158,
+    60.16443
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "ACTV（3番）",
+  "routeName": "ローマ広場～鉄道駅～ムラーノ",
+  "portIds": [
+    "IT00071",
+    "IT00078",
+    "IT00079"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.3181,
+    45.43883,
+    12.3489,
+    45.45109
+  ],
+  "lastChecked": "2026-12-24"
+}

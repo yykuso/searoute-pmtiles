@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "プラ島～テルク・グリタ（ティモール島）",
+  "portIds": [
+    "ID00111",
+    "ID00113"
+  ],
+  "url": "https://www.metrotvnews.com/read/NA0CroZx-asdp-buka-lagi-layanan-penyeberangan-perintis-di-ntt-mulai-hari-ini",
+  "freq": 2,
+  "bbox": [
+    124.31133,
+    -9.01054,
+    124.81002,
+    -8.28262
+  ],
+  "lastChecked": "2026-12-24"
+}

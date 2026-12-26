@@ -1,0 +1,17 @@
+{
+  "businessName": "Montenegro Shipping Lines、Theresian Stars Shipping Lines",
+  "routeName": "サンボアンガ～ホロ（スールー諸島）",
+  "portIds": [
+    "PH00001",
+    "PH00148"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    120.9976,
+    6.05708,
+    122.07762,
+    6.90061
+  ],
+  "lastChecked": "2026-12-24"
+}

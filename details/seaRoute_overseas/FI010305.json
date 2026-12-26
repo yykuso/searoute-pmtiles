@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "シルヤイス～ビェルケー～ロークホルム～ボールストー（ナウヴォ南）",
+  "portIds": [
+    "FI00078",
+    "FI00079",
+    "FI00080",
+    "FI00081"
+  ],
+  "url": "https://yhteysalus.fi/nauvo-etelainen-reitti/",
+  "freq": 2,
+  "bbox": [
+    21.70245,
+    59.86196,
+    22.01859,
+    60.12139
+  ],
+  "lastChecked": "2026-12-24"
+}

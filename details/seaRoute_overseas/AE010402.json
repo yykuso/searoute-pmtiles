@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "アル・サブカ～アル・ファヒディ（CR4）",
+  "portIds": [
+    "AE00009",
+    "AE00010"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/dubai-creek-abra",
+  "freq": 2,
+  "freqInfo": "月～土8:00～23:45、日9:30～23:35",
+  "bbox": [
+    55.30077,
+    25.26558,
+    55.30316,
+    25.26726
+  ],
+  "lastChecked": "2026-12-24"
+}

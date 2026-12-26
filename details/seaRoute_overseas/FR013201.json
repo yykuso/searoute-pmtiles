@@ -1,0 +1,20 @@
+{
+  "businessName": "Vedettes de l'Odet",
+  "routeName": "ベグ・メイユ～コンカルノー",
+  "portIds": [
+    "FR00102",
+    "FR00103"
+  ],
+  "url": "https://www.vedettes-odet.com/croisieres/beg-meil-concarneau/",
+  "info": "夏だけの運航（7～9月上旬）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "7～9月上旬",
+  "bbox": [
+    -3.98125,
+    47.86155,
+    -3.91095,
+    47.87437
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Island Queen",
+  "routeName": "ファルマス～オークブラフス",
+  "portIds": [
+    "US00215",
+    "US00211"
+  ],
+  "url": "https://islandqueen.com/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "shipName": "Island Queen",
+  "durationInfo": "約35分",
+  "bbox": [
+    -70.60793,
+    41.46005,
+    -70.55442,
+    41.55076
+  ],
+  "lastChecked": "2026-12-24"
+}

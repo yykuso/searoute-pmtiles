@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry（ほかの事業者も運航）",
+  "routeName": "カヤンガン（ロンボク島）～ポト・タノ（スンバワ島）",
+  "portIds": [
+    "ID00032",
+    "ID00033"
+  ],
+  "url": "https://www.asdp.id/",
+  "freq": 2,
+  "bbox": [
+    116.67396,
+    -8.52155,
+    116.83558,
+    -8.47502
+  ],
+  "lastChecked": "2026-12-24"
+}

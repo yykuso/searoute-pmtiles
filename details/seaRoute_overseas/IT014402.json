@@ -1,0 +1,21 @@
+{
+  "businessName": "Delfino Verde（TPL FVG）",
+  "routeName": "トリエステ～グラード～リニャーノ",
+  "portIds": [
+    "IT00101",
+    "IT00103",
+    "IT00104"
+  ],
+  "url": "https://tplfvg.it/it/servizi/servizi-marittimi/delfinoverde/",
+  "info": "4/25～10/4の季節運航（月曜除く）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    13.143,
+    45.6484,
+    13.76707,
+    45.70414
+  ],
+  "lastChecked": "2026-12-24"
+}

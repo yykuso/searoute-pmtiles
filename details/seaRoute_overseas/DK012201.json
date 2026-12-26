@@ -1,0 +1,19 @@
+{
+  "businessName": "ÆrøXpressen（エーロエクスプレッセン）",
+  "routeName": "ルドケービング（ランゲラン島）～マースタル（エーロ島）",
+  "portIds": [
+    "DK00051",
+    "DK00031"
+  ],
+  "url": "https://aeroexpressen.dk/sejlplan/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約50分（燃料節約で一時55分）",
+  "bbox": [
+    10.52153,
+    54.85641,
+    10.70341,
+    54.93855
+  ],
+  "lastChecked": "2026-12-24"
+}

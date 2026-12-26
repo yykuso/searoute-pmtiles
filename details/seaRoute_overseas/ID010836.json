@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ポンティアナック～パティンバン（ジャワ島）",
+  "portIds": [
+    "ID00093",
+    "ID00094"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    107.90445,
+    -6.22539,
+    109.33776,
+    0.0552
+  ],
+  "lastChecked": "2026-12-24"
+}

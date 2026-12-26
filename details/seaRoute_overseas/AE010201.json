@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（ドバイ・フェリー FR5）",
+  "routeName": "アル・グバイバ（ドバイ）～シャルジャ水族館",
+  "portIds": [
+    "AE00003",
+    "AE00004"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/journey-through-waterways",
+  "freq": 3,
+  "freqInfo": "月～木は1日5往復、金～日は4往復",
+  "bbox": [
+    55.27491,
+    25.26543,
+    55.35949,
+    25.362
+  ],
+  "lastChecked": "2026-12-24"
+}

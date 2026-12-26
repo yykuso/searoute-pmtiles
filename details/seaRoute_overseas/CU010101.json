@@ -1,0 +1,19 @@
+{
+  "businessName": "Viamar／Empresa Viajero",
+  "routeName": "バタバノ（スルヒデロ）～ヌエバ・ヘロナ（青年の島）",
+  "portIds": [
+    "CU00001",
+    "CU00002"
+  ],
+  "url": "https://www.directoriocubano.info/acontecer/anuncian-salida-extra-del-catamaran-entre-la-habana-y-la-isla-de-la-juventud-tras-suspension-del-servicio/",
+  "freq": 1,
+  "freqInfo": "週1～2便（不定）",
+  "shipName": "V2V Empress／Perseverancia",
+  "bbox": [
+    -82.80205,
+    21.88755,
+    -82.277,
+    22.678
+  ],
+  "lastChecked": "2026-12-24"
+}

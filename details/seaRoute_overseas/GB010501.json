@@ -1,0 +1,17 @@
+{
+  "businessName": "Orkney Ferries（オークニー・フェリーズ）",
+  "routeName": "カークウォール～シャピンセイ島",
+  "portIds": [
+    "GB00076",
+    "GB00077"
+  ],
+  "url": "https://www.orkneyferries.co.uk/timetables",
+  "freq": 2,
+  "bbox": [
+    -2.96339,
+    58.98513,
+    -2.90711,
+    59.03151
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Baleària",
+  "routeName": "バレンシア～パルマ（マヨルカ島）",
+  "portIds": [
+    "ES00015",
+    "ES00014"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "shipName": "Hedy Lamarr・Hypatia de Alejandría",
+  "bbox": [
+    -0.32563,
+    39.42342,
+    2.64551,
+    39.55598
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "ハイフォン水運と Bayview Cat Ba の共同",
+  "routeName": "ドンバイ～カイビエン（カットバ島）",
+  "portIds": [
+    "VN00017",
+    "VN00018"
+  ],
+  "url": "https://moc.gov.vn/vn/tin-tuc/1184/93210/hai-phong-yeu-cau-trien-khai-dong-bo-cac-giai-phap-bao-dam-an-toan-tuyen-pha-dong-bai---cai-vieng.aspx",
+  "freq": 2,
+  "bbox": [
+    106.89485,
+    20.81391,
+    106.91343,
+    20.81854
+  ],
+  "lastChecked": "2026-12-24"
+}

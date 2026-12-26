@@ -1,0 +1,18 @@
+{
+  "businessName": "Aran Island Ferries（アラン・アイランド・フェリーズ）",
+  "routeName": "ロス・ア・ヴィール～イニシュモア島",
+  "portIds": [
+    "IE00005",
+    "IE00006"
+  ],
+  "url": "https://www.aranislandferries.com/aran-islands-ferry-sailing-times",
+  "freq": 2,
+  "durationInfo": "約40分",
+  "bbox": [
+    -9.66772,
+    53.11601,
+    -9.55796,
+    53.26981
+  ],
+  "lastChecked": "2026-12-24"
+}

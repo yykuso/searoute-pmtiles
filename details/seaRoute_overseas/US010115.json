@@ -1,0 +1,21 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ジュノー～ヤクタット～ウィッティア（アラスカ湾横断）",
+  "portIds": [
+    "US00011",
+    "US00036",
+    "US00034"
+  ],
+  "url": "https://www.petersburgpilot.com/story/2026/04/02/news/petersburg-will-go-without-ferry-service-17-days-starting-april-15/15690.html",
+  "info": "季節運航（冬2026/27は便なし）",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "季節運航（2026年は4月中旬から約2週間の横断便を予告。冬2026/27は便なし）",
+  "bbox": [
+    -148.6831,
+    58.15301,
+    -134.68037,
+    60.81501
+  ],
+  "lastChecked": "2026-12-24"
+}

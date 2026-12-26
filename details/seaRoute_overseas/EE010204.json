@@ -1,0 +1,17 @@
+{
+  "businessName": "Kihnu Veeteed",
+  "routeName": "ムナライウ～マニライウ島",
+  "portIds": [
+    "EE00012",
+    "EE00014"
+  ],
+  "url": "https://www.veeteed.com/",
+  "freq": 2,
+  "bbox": [
+    24.11772,
+    58.22236,
+    24.12504,
+    58.2291
+  ],
+  "lastChecked": "2026-12-24"
+}

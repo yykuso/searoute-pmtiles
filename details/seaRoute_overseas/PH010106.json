@@ -1,0 +1,18 @@
+{
+  "businessName": "OceanJet（オーシャンジェット）",
+  "routeName": "セブ～オルモック（レイテ島）",
+  "portIds": [
+    "PH00002",
+    "PH00007"
+  ],
+  "url": "https://oceanjet.net/news-and-updates/oceanjet-daily-schedule-month-of-february-2026",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "bbox": [
+    123.90897,
+    10.29266,
+    124.60608,
+    11.00109
+  ],
+  "lastChecked": "2026-12-24"
+}

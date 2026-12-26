@@ -1,0 +1,18 @@
+{
+  "businessName": "Bundhaya Speed Boat（ブンダヤ）",
+  "routeName": "アオナン～ピピ島",
+  "portIds": [
+    "TH00030",
+    "TH00027"
+  ],
+  "url": "https://www.bundhayaspeedboat.com/routes",
+  "freq": 2,
+  "durationInfo": "約50分～1時間",
+  "bbox": [
+    98.74976,
+    7.73741,
+    98.79908,
+    8.04758
+  ],
+  "lastChecked": "2026-12-24"
+}

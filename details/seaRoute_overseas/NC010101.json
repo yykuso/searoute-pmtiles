@@ -1,0 +1,20 @@
+{
+  "businessName": "Betico",
+  "routeName": "ヌメア～クト（イル・デ・パン）",
+  "portIds": [
+    "NC00001",
+    "NC00002"
+  ],
+  "url": "https://www.betico.nc/2026/11/03/ile-des-pins-2027/",
+  "freq": 2,
+  "freqInfo": "2027年は2月7日まで土曜発・日曜戻り",
+  "shipName": "Betico 2",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    166.42041,
+    -22.661,
+    167.43759,
+    -22.26858
+  ],
+  "lastChecked": "2026-12-24"
+}

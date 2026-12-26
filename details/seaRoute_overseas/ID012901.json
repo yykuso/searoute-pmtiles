@@ -1,0 +1,22 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 69）",
+  "routeName": "リルン～ダパラン～カコロタン～マランピット～カラトゥン～ミアンガス",
+  "portIds": [
+    "ID00214",
+    "ID00215",
+    "ID00216",
+    "ID00217",
+    "ID00218",
+    "ID00219"
+  ],
+  "url": "https://zonautara.com/2026/12/15/jadwal-dan-rute-kapal-pelni-km-sabuk-nusantara-69-untuk-desember-2026/",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 69",
+  "bbox": [
+    126.58253,
+    3.9401,
+    127.15394,
+    5.54917
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Dartmouth–Kingswear Floating Bridge（ダートマス・ハイヤー・フェリー）",
+  "routeName": "ダートマス～キングスウェア（ハイヤー・フェリー）",
+  "portIds": [
+    "GB00154",
+    "GB00155"
+  ],
+  "url": "https://dkfb.co.uk/",
+  "freq": 2,
+  "freqInfo": "随時運航（通年）",
+  "durationInfo": "約3分",
+  "bbox": [
+    -3.57653,
+    50.35677,
+    -3.57348,
+    50.35963
+  ],
+  "lastChecked": "2026-12-24"
+}

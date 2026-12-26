@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry（ほかの事業者も運航）",
+  "routeName": "トゥラガ・プングル（バタム島）～タンジュン・ウバン（ビンタン島）",
+  "portIds": [
+    "ID00036",
+    "ID00037"
+  ],
+  "url": "https://www.asdp.id/",
+  "freq": 2,
+  "bbox": [
+    104.13207,
+    1.03337,
+    104.21934,
+    1.08308
+  ],
+  "lastChecked": "2026-12-24"
+}

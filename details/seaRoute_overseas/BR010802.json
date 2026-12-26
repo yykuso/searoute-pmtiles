@@ -1,0 +1,18 @@
+{
+  "businessName": "Sistema Aquaviário（Ceturb-ES）",
+  "routeName": "プラサ・ド・パパ（ヴィトーリア）～プライーニャ（ヴィラ・ヴェーリャ）",
+  "portIds": [
+    "BR00040",
+    "BR00041"
+  ],
+  "url": "https://www.es.gov.br/linha-402-do-sistema-aquaviario-tera-viagens-extras-no-feriado-do-dia-da-consciencia-negra-e-no-fim-de-semana",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -40.29423,
+    -20.32717,
+    -40.29103,
+    -20.31846
+  ],
+  "lastChecked": "2026-12-24"
+}

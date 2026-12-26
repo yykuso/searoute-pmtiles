@@ -1,0 +1,18 @@
+{
+  "businessName": "GDU（GESTAŞ）",
+  "routeName": "エルデク～アヴシャ島・マルマラ島・パシャリマヌ島・エキンリク島",
+  "portIds": [
+    "TR00017",
+    "TR00018"
+  ],
+  "url": "https://gdu.com.tr/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    27.47231,
+    40.39537,
+    27.79065,
+    40.51038
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Rutebåten Utsira（ウトシーラ航路会社）",
+  "routeName": "ハウゲスン地区（ガルパシャール）～ウトシーラ",
+  "portIds": [
+    "NO00213",
+    "NO00214"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    4.88444,
+    59.31199,
+    5.25569,
+    59.42178
+  ],
+  "lastChecked": "2026-12-24"
+}

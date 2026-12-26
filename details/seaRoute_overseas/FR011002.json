@@ -1,0 +1,17 @@
+{
+  "businessName": "Les Bateaux Verts",
+  "routeName": "ポール・グリモー～サン・トロペ",
+  "portIds": [
+    "FR00044",
+    "FR00043"
+  ],
+  "url": "https://provence-alpes-cotedazur.com/que-faire/activites/navette-saint-tropez-port-grimaud-marines-cogolin-sainte-maxime-fr-5806409/",
+  "freq": 2,
+  "bbox": [
+    6.58459,
+    43.27113,
+    6.63823,
+    43.27303
+  ],
+  "lastChecked": "2026-12-24"
+}

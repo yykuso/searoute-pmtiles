@@ -1,0 +1,19 @@
+{
+  "businessName": "Transportes Austral",
+  "routeName": "カレタ・ラ・アレナ～カレタ・プエルチェ（レロンカビ入り江）",
+  "portIds": [
+    "CL00040",
+    "CL00041"
+  ],
+  "url": "https://testuario.cl/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約30分",
+  "bbox": [
+    -72.65437,
+    -41.73897,
+    -72.64209,
+    -41.69109
+  ],
+  "lastChecked": "2026-12-24"
+}

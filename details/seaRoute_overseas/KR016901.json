@@ -1,0 +1,23 @@
+{
+  "businessName": "케이티마린（KTマリン）",
+  "routeName": "麗水～羅老島～巽竹島～草島～巨文島",
+  "portIds": [
+    "KR00296",
+    "KR00297",
+    "KR00298",
+    "KR00294",
+    "KR00295"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "ハメル",
+  "durationInfo": "約2時間",
+  "bbox": [
+    127.21062,
+    34.02772,
+    127.7347,
+    34.73816
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Inter-Island Ferry Authority",
+  "routeName": "ケチカン～ホリス（プリンス・オブ・ウェールズ島）",
+  "portIds": [
+    "US00008",
+    "US00037"
+  ],
+  "url": "https://interislandferry.com/schedule/",
+  "freq": 2,
+  "freqInfo": "毎日運航",
+  "durationInfo": "約3時間",
+  "bbox": [
+    -132.62294,
+    55.35274,
+    -131.69228,
+    55.52741
+  ],
+  "lastChecked": "2026-12-24"
+}

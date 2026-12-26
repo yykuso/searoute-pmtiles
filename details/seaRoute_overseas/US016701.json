@@ -1,0 +1,21 @@
+{
+  "businessName": "Downeast Windjammer",
+  "routeName": "ウィンターハーバー～バーハーバー",
+  "portIds": [
+    "US00260",
+    "US00261"
+  ],
+  "url": "https://downeastwindjammer.com/2026/02/10/our-ferry-crossings/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約45分",
+  "bbox": [
+    -68.20264,
+    44.36813,
+    -68.08158,
+    44.39514
+  ],
+  "lastChecked": "2026-12-24"
+}

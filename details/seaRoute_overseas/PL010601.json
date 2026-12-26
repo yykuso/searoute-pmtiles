@@ -1,0 +1,23 @@
+{
+  "businessName": "Tramwaj Wodny（Secco）",
+  "routeName": "シュチェチン～ステプニツァ～トシェビェシ～シフィノウイシチェ",
+  "portIds": [
+    "PL00021",
+    "PL00022",
+    "PL00019",
+    "PL00023"
+  ],
+  "url": "https://wiadomosci.szczecin.eu/artykul/nad-woda/tramwaj-wodny-szczecin-cennik-rejsow-2026-ile-kosztuja-bilety",
+  "info": "夏の週末の運航（2026年は8/1から）",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "2026年8月1日からの週末",
+  "durationInfo": "約4時間45分",
+  "bbox": [
+    14.25512,
+    53.43261,
+    14.63454,
+    53.90856
+  ],
+  "lastChecked": "2026-12-24"
+}

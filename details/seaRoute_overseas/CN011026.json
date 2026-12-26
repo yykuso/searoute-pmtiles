@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "沈家門～蝦峙島（栅棚）",
+  "portIds": [
+    "CN00096",
+    "CN00094"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "各方向1日5～6便（春節）",
+  "bbox": [
+    122.21118,
+    29.7782,
+    122.27737,
+    29.9434
+  ],
+  "lastChecked": "2026-12-24"
+}

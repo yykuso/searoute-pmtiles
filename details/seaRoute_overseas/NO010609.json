@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ソーヴィーク～ヘロイ",
+  "portIds": [
+    "NO00143",
+    "NO00144"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.28666,
+    65.92688,
+    12.43508,
+    65.96952
+  ],
+  "lastChecked": "2026-12-24"
+}

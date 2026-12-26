@@ -1,0 +1,22 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 79）",
+  "routeName": "ワインガプ～ワイケロ～ラブアン・バジョ～ビマ～ラブハン・ロンボク～ブノア（バリ島）",
+  "portIds": [
+    "ID00058",
+    "ID00136",
+    "ID00035",
+    "ID00169",
+    "ID00203",
+    "ID00241"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987047/jadwal-kapal-tol-laut-sabuk-nusantara-79-periode-14-20-november-2026-malam-ini-labuan-bajo-bima",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 79",
+  "bbox": [
+    115.21274,
+    -9.63659,
+    120.24732,
+    -8.05408
+  ],
+  "lastChecked": "2026-12-24"
+}

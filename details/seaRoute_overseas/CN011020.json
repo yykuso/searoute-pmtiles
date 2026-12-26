@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "佛渡島～六横島（沙岙）",
+  "portIds": [
+    "CN00100",
+    "CN00101"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "1日8往復",
+  "bbox": [
+    122.03688,
+    29.75754,
+    122.06831,
+    29.7682
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Lustrabaatane（ルストラボートネ）",
+  "routeName": "ソルヴォルン～オルネス",
+  "portIds": [
+    "NO00307",
+    "NO00308"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    7.24871,
+    61.29918,
+    7.31257,
+    61.30135
+  ],
+  "lastChecked": "2026-12-24"
+}

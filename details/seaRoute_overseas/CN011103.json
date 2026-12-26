@@ -1,0 +1,19 @@
+{
+  "businessName": "嵊泗客運服務",
+  "routeName": "泗礁島～枸杞島・嵊山島・花鳥島",
+  "portIds": [
+    "CN00060",
+    "CN00061"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 2,
+  "freqInfo": "高速船・車客渡・常規客船が各1～2便",
+  "durationInfo": "枸杞まで高速船 約1時間、車客渡 約2時間",
+  "bbox": [
+    122.46124,
+    30.71202,
+    122.75336,
+    30.73176
+  ],
+  "lastChecked": "2026-12-24"
+}

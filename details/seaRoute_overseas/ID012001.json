@@ -1,0 +1,27 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 36）",
+  "routeName": "シンテテ～スラサン～スビ～プナギ（ナトゥナ）～ラウト島（ナトゥナ）～スダナウ～ミダイ～タレンパ～レトゥン～タンジュン・ピナン～タンベラン～シンテテ",
+  "portIds": [
+    "ID00178",
+    "ID00179",
+    "ID00180",
+    "ID00181",
+    "ID00182",
+    "ID00183",
+    "ID00184",
+    "ID00185",
+    "ID00186",
+    "ID00052",
+    "ID00137"
+  ],
+  "url": "https://batam.tribunnews.com/travel/674033/jadwal-kapal-km-sabuk-nusantara-36-singgahi-natuna-periode-29-januari-7-februari-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 36",
+  "bbox": [
+    104.40945,
+    0.62968,
+    109.05452,
+    4.66254
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Millennium Shipping",
+  "routeName": "イロイロ～バコロド",
+  "portIds": [
+    "PH00010",
+    "PH00009"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    122.57387,
+    10.67662,
+    122.9406,
+    10.75803
+  ],
+  "lastChecked": "2026-12-24"
+}

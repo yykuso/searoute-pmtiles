@@ -1,0 +1,20 @@
+{
+  "businessName": "QE IV Ferry Service",
+  "routeName": "ギャロウズ・ベイ（セント・クロイ島）～シャーロット・アマリー（セント・トーマス島）",
+  "portIds": [
+    "VI00006",
+    "VI00001"
+  ],
+  "url": "https://qe4ferry.com/",
+  "freq": 2,
+  "freqInfo": "火曜を除き1日1往復",
+  "shipName": "QE IV",
+  "durationInfo": "約2時間10分",
+  "bbox": [
+    -64.93875,
+    17.74763,
+    -64.69537,
+    18.33866
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "San Francisco Bay Ferry（WETA）",
+  "routeName": "アラメダ（シープレーン・ラグーン）～サンフランシスコ（フェリービル）",
+  "portIds": [
+    "US00075",
+    "US00073"
+  ],
+  "url": "https://www.sfbayferry.com/routes-schedules/alameda-seaplane/",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    -122.39118,
+    37.77387,
+    -122.29923,
+    37.7958
+  ],
+  "lastChecked": "2026-12-24"
+}

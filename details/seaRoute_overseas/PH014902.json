@@ -1,0 +1,19 @@
+{
+  "businessName": "Lite Ferries",
+  "routeName": "ラレナ（シキホール島）～プラリデル（ミンダナオ島）",
+  "portIds": [
+    "PH00109",
+    "PH00110"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "Lite Ferry 15",
+  "durationInfo": "約4時間",
+  "bbox": [
+    123.58484,
+    8.60751,
+    123.73044,
+    9.31641
+  ],
+  "lastChecked": "2026-12-24"
+}

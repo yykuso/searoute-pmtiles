@@ -1,0 +1,17 @@
+{
+  "businessName": "O'Malley Ferries（オマリー・フェリーズ）",
+  "routeName": "ルーナ～イニシュターク島",
+  "portIds": [
+    "IE00012",
+    "IE00014"
+  ],
+  "url": "https://www.omalleyferries.com/",
+  "freq": 2,
+  "bbox": [
+    -10.09113,
+    53.70443,
+    -9.9048,
+    53.76402
+  ],
+  "lastChecked": "2026-12-24"
+}

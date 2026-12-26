@@ -1,0 +1,17 @@
+{
+  "businessName": "Blu Navy",
+  "routeName": "ピオンビーノ～ポルトフェッライオ",
+  "portIds": [
+    "IT00035",
+    "IT00036"
+  ],
+  "url": "https://www.shippingitaly.it/2026/04/22/blu-navy-ha-presentato-la-stagione-2026-che-deve-fare-i-conti-con-il-caro-carburante/",
+  "freq": 2,
+  "bbox": [
+    10.32344,
+    42.80941,
+    10.56661,
+    42.93497
+  ],
+  "lastChecked": "2026-12-24"
+}

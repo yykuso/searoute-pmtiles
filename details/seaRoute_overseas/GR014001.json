@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ペラマ～パルキア（サラミス）",
+  "portIds": [
+    "GR00128",
+    "GR00129"
+  ],
+  "url": "https://www.salamina.gr/",
+  "freq": 2,
+  "bbox": [
+    23.52976,
+    37.95956,
+    23.55576,
+    37.9656
+  ],
+  "lastChecked": "2026-12-24"
+}

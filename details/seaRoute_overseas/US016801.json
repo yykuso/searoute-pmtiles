@@ -1,0 +1,19 @@
+{
+  "businessName": "Cuttyhunk Ferry Company",
+  "routeName": "ニューベッドフォード～カティハンク島",
+  "portIds": [
+    "US00214",
+    "US00262"
+  ],
+  "url": "https://cuttyhunkferryco.com/schedule/",
+  "freq": 2,
+  "freqInfo": "通年（季節ごとの時刻）",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -70.92368,
+    41.42435,
+    -70.8734,
+    41.63407
+  ],
+  "lastChecked": "2026-12-24"
+}

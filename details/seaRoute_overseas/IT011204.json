@@ -1,0 +1,17 @@
+{
+  "businessName": "Caremar",
+  "routeName": "ナポリ～カザミッチョラ（イスキア）",
+  "portIds": [
+    "IT00021",
+    "IT00054"
+  ],
+  "url": "https://shop.caremar.it/it/orari/",
+  "freq": 2,
+  "bbox": [
+    13.90721,
+    40.75093,
+    14.2784,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

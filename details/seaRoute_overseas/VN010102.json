@@ -1,0 +1,19 @@
+{
+  "businessName": "Phú Quốc Express（フーコック・エクスプレス）",
+  "routeName": "ラックザー～フーコック島（バイボン）",
+  "portIds": [
+    "VN00004",
+    "VN00003"
+  ],
+  "url": "https://phuquocexpress.com/lich-tau-tuyen-rach-gia-phu-quoc",
+  "freq": 3,
+  "freqInfo": "1日3往復。旧正月前後は5往復",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    104.03874,
+    10.00529,
+    105.07657,
+    10.14575
+  ],
+  "lastChecked": "2026-12-24"
+}

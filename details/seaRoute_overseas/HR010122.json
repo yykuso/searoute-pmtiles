@@ -1,0 +1,19 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ドルヴェニク・ヴェリ～ドルヴェニク・マリ～トロギル（ソリネ）",
+  "portIds": [
+    "HR00057",
+    "HR00058",
+    "HR00059"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/trogir_soline_-_drvenik_mali_-_drvenik_veli",
+  "freq": 2,
+  "durationInfo": "約60分",
+  "bbox": [
+    16.09015,
+    43.44961,
+    16.24281,
+    43.51535
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Wyre Marine Services（ワイア・マリン）",
+  "routeName": "フリートウッド～ノット・エンド",
+  "portIds": [
+    "GB00187",
+    "GB00188"
+  ],
+  "url": "https://www.hellorayo.co.uk/hits-radio/lancashire/news/fleetwood-knott-end-ferry-service-continues",
+  "freq": 2,
+  "bbox": [
+    -3.00589,
+    53.92779,
+    -3.001,
+    53.92899
+  ],
+  "lastChecked": "2026-12-24"
+}

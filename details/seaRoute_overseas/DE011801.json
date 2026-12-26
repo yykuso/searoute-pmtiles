@@ -1,0 +1,21 @@
+{
+  "businessName": "SFK（キール港湾交通）",
+  "routeName": "キール中央駅～ロイエントロウ～フリードリヒスオルト～メルテンオルト～ラーボエ（フェルデ航路F1）",
+  "portIds": [
+    "DE00059",
+    "DE00060",
+    "DE00061",
+    "DE00062",
+    "DE00063"
+  ],
+  "url": "https://www.sfk-kiel.de/faehrlinien/foerdefaehrlinie",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    10.13534,
+    54.31534,
+    10.21594,
+    54.40343
+  ],
+  "lastChecked": "2026-12-24"
+}

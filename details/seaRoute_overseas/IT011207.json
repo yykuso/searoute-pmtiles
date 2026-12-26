@@ -1,0 +1,17 @@
+{
+  "businessName": "Caremar",
+  "routeName": "ポッツオーリ～カザミッチョラ（イスキア）",
+  "portIds": [
+    "IT00056",
+    "IT00054"
+  ],
+  "url": "https://shop.caremar.it/it/orari/",
+  "freq": 2,
+  "bbox": [
+    13.90721,
+    40.75093,
+    14.11793,
+    40.82375
+  ],
+  "lastChecked": "2026-12-24"
+}

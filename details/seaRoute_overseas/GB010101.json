@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "アードロッサン～ブロディック（アラン島）",
+  "portIds": [
+    "GB00016",
+    "GB00017"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/ardrossan-brodick/",
+  "freq": 2,
+  "bbox": [
+    -5.13619,
+    55.57736,
+    -4.82398,
+    55.64176
+  ],
+  "lastChecked": "2026-12-24"
+}

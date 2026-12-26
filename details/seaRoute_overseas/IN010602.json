@@ -1,0 +1,19 @@
+{
+  "businessName": "Kochi Water Metro",
+  "routeName": "コーチ（ハイコート）～ウィリンドン島～マッタンチェリー",
+  "portIds": [
+    "IN00033",
+    "IN00035",
+    "IN00036"
+  ],
+  "url": "https://www.onmanorama.com/travel/travel-news/2026/12/21/kochi-water-metro-christmas-services.html",
+  "freq": 3,
+  "freqInfo": "1日40便、直航は10便",
+  "bbox": [
+    76.25685,
+    9.95905,
+    76.2727,
+    9.98386
+  ],
+  "lastChecked": "2026-12-24"
+}

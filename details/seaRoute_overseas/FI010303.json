@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "ダールスブルーク～ビスコプセー～ヴェノクサビー～ボーラクス（ヒーティス東側）",
+  "portIds": [
+    "FI00065",
+    "FI00066",
+    "FI00067",
+    "FI00068"
+  ],
+  "url": "https://yhteysalus.fi/hiittisten-reitti/",
+  "freq": 2,
+  "bbox": [
+    22.50601,
+    59.9459,
+    22.71032,
+    60.01911
+  ],
+  "lastChecked": "2026-12-24"
+}

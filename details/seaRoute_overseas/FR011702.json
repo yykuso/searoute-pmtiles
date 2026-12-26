@@ -1,0 +1,20 @@
+{
+  "businessName": "Compagnie Corsaire",
+  "routeName": "サン・マロ～ショゼー諸島",
+  "portIds": [
+    "FR00066",
+    "FR00068"
+  ],
+  "url": "https://compagniecorsaire.com/destination/iles-chausey-saint-malo-dinard/",
+  "info": "季節運航（出航日は限定）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    -2.04439,
+    48.64145,
+    -1.81842,
+    48.87295
+  ],
+  "lastChecked": "2026-12-24"
+}

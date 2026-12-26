@@ -1,0 +1,17 @@
+{
+  "businessName": "（運航会社未確認）",
+  "routeName": "バルチースク～バルチースカヤ・コサ（バルト砂州）",
+  "portIds": [
+    "RU00017",
+    "RU00018"
+  ],
+  "url": "https://klops.ru/kaliningrad/2026-12-13/396761-iz-za-silnogo-vetra-mezhdu-baltiyskom-i-kosoy-s-utra-ne-rabotaet-paromnaya-pereprava",
+  "freq": 2,
+  "bbox": [
+    19.88688,
+    54.63248,
+    19.8916,
+    54.63855
+  ],
+  "lastChecked": "2026-12-24"
+}

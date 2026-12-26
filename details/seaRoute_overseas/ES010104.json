@@ -1,0 +1,18 @@
+{
+  "businessName": "Baleària",
+  "routeName": "バレンシア～イビサ",
+  "portIds": [
+    "ES00015",
+    "ES00016"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "shipName": "Sicilia",
+  "bbox": [
+    -0.32563,
+    38.80517,
+    1.45172,
+    39.45641
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Sandbanks Ferry（サンドバンクス・フェリー）",
+  "routeName": "サンドバンクス～シェル・ベイ（スタッドランド）",
+  "portIds": [
+    "GB00170",
+    "GB00171"
+  ],
+  "url": "https://www.itv.com/news/meridian/2026-07-01/dorset-residents-lament-end-of-paper-tickets-on-local-ferry",
+  "info": "2026年11/2から約7週間の定期整備の予定あり",
+  "freq": 2,
+  "shipName": "Bramble Bush Bay",
+  "durationInfo": "約4分",
+  "bbox": [
+    -1.94995,
+    50.68018,
+    -1.94876,
+    50.68304
+  ],
+  "lastChecked": "2026-12-24"
+}

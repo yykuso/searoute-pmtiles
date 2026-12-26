@@ -1,0 +1,18 @@
+{
+  "businessName": "Vidar Hop（ヴィダル・ホップ）",
+  "routeName": "ナムソス～ロールヴィーク～レカ",
+  "portIds": [
+    "NO00056",
+    "NO00057",
+    "NO00058"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    11.11035,
+    64.45041,
+    11.73812,
+    65.08781
+  ],
+  "lastChecked": "2026-12-24"
+}

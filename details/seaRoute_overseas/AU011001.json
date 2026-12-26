@@ -1,0 +1,19 @@
+{
+  "businessName": "Church Point Ferry",
+  "routeName": "チャーチ・ポイント～スコットランド島～ラベット・ベイ、エルビナ・ベイ",
+  "portIds": [
+    "AU00027",
+    "AU00028",
+    "AU00029"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/chcp/04chc-p",
+  "freq": 2,
+  "freqInfo": "毎日8:20～19:05",
+  "bbox": [
+    151.27698,
+    -33.64422,
+    151.29224,
+    -33.63355
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,25 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 108）",
+  "routeName": "クパン～ナイクリウ～ウィニ～メナンガ～レウォレバ～バラウリン～バラヌサ～カラバヒ～アタププ",
+  "portIds": [
+    "ID00048",
+    "ID00110",
+    "ID00304",
+    "ID00207",
+    "ID00109",
+    "ID00288",
+    "ID00068",
+    "ID00054",
+    "ID00290"
+  ],
+  "url": "https://www.metrotvnews.com/read/kpLCQ0Zv-jadwal-kapal-pelni-dari-pelabuhan-tenau-kupang-selama-juli-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 108",
+  "bbox": [
+    123.0898,
+    -10.19334,
+    124.86006,
+    -8.1573
+  ],
+  "lastChecked": "2026-12-24"
+}

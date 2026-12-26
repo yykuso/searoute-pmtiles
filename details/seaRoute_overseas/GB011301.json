@@ -1,0 +1,17 @@
+{
+  "businessName": "Wightlink（ワイトリンク）",
+  "routeName": "ポーツマス～フィッシュボーン（ワイト島）",
+  "portIds": [
+    "GB00131",
+    "GB00132"
+  ],
+  "url": "https://www.wightlink.co.uk/plan-your-journey/timetables",
+  "freq": 2,
+  "bbox": [
+    -1.21341,
+    50.73435,
+    -1.10621,
+    50.79335
+  ],
+  "lastChecked": "2026-12-24"
+}

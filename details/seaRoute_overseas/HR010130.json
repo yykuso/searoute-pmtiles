@@ -1,0 +1,20 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "イェルサ～スタリ・グラード（フヴァル島）～ボル（ブラチ島）～スプリト",
+  "portIds": [
+    "HR00071",
+    "HR00067",
+    "HR00072",
+    "HR00001"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/split_-_bol_brac_-_jelsa_hvar",
+  "freq": 2,
+  "durationInfo": "ボルまで約1時間5分、そこからイェルサまで約1時間30分",
+  "bbox": [
+    16.39736,
+    43.16201,
+    16.70283,
+    43.50343
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Kitsap Transit",
+  "routeName": "ブレマートン～シアトル（高速旅客船）",
+  "portIds": [
+    "US00053",
+    "US00051"
+  ],
+  "url": "https://www.kitsaptransit.com/service/fast-ferry",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -122.62481,
+    47.55888,
+    -122.33998,
+    47.60239
+  ],
+  "lastChecked": "2026-12-24"
+}

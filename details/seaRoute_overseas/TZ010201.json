@@ -1,0 +1,17 @@
+{
+  "businessName": "Zan Fast Ferries（ザン・ファスト・フェリーズ）",
+  "routeName": "ダルエスサラーム～ザンジバル（ウングジャ島）",
+  "portIds": [
+    "TZ00001",
+    "TZ00002"
+  ],
+  "url": "https://zanfastferries.co.tz/routes",
+  "freq": 2,
+  "bbox": [
+    39.16634,
+    -6.82382,
+    39.31505,
+    -6.15718
+  ],
+  "lastChecked": "2026-12-24"
+}

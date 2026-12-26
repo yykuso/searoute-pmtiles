@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry（ほかの事業者も運航）",
+  "routeName": "パダンバイ～レンバル（ロンボク島）",
+  "portIds": [
+    "ID00016",
+    "ID00027"
+  ],
+  "url": "https://www.asdp.id/",
+  "freq": 2,
+  "bbox": [
+    115.50961,
+    -8.74055,
+    116.07709,
+    -8.53394
+  ],
+  "lastChecked": "2026-12-24"
+}

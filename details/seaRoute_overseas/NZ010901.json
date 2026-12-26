@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Direct（アイランド・ダイレクト）",
+  "routeName": "オークランド（ダウンタウン）～ワイヘキ島",
+  "portIds": [
+    "NZ00009",
+    "NZ00015"
+  ],
+  "url": "https://islanddirect.co.nz/timetable/",
+  "freq": 3,
+  "freqInfo": "1日最大約19往復",
+  "durationInfo": "約40～45分",
+  "bbox": [
+    174.76692,
+    -36.84244,
+    174.99174,
+    -36.78068
+  ],
+  "lastChecked": "2026-12-24"
+}

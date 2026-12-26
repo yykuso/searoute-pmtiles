@@ -1,0 +1,17 @@
+{
+  "businessName": "TransNorte",
+  "routeName": "リオ・グランデ～サン・ジョゼ・ド・ノルテ（旅客船）",
+  "portIds": [
+    "BR00050",
+    "BR00051"
+  ],
+  "url": "https://www.jornaldocomercio.com/jornal-cidades/2026/07/1254671-tarifa-da-travessia-entre-rio-grande-e-sao-jose-do-norte-sofre-reajuste.html",
+  "freq": 2,
+  "bbox": [
+    -52.09573,
+    -32.02963,
+    -52.04396,
+    -32.01216
+  ],
+  "lastChecked": "2026-12-24"
+}

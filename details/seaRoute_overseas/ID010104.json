@@ -1,0 +1,23 @@
+{
+  "businessName": "Eka Jaya",
+  "routeName": "ヌサ・ドゥア～ヌサ・ペニダ～レンボンガン島～スンギギ～ギリ諸島～バンサル",
+  "portIds": [
+    "ID00024",
+    "ID00022",
+    "ID00023",
+    "ID00021",
+    "ID00017",
+    "ID00020"
+  ],
+  "url": "https://ekajayafastferry.com/schedule.aspx",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "durationInfo": "約45分（ヌサ・ペニダまで）、約3時間35分（ギリ・トラワンガンまで）",
+  "bbox": [
+    115.2151,
+    -8.76608,
+    116.09868,
+    -8.35424
+  ],
+  "lastChecked": "2026-12-24"
+}

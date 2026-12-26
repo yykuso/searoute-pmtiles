@@ -1,0 +1,20 @@
+{
+  "businessName": "SFK（キール港湾交通）",
+  "routeName": "ロイエントロウ～ヴェリングドルフ～ディートリヒスドルフ（シュヴェンティーネ航路F2）",
+  "portIds": [
+    "DE00060",
+    "DE00064",
+    "DE00065"
+  ],
+  "url": "https://www.sfk-kiel.de/faehrlinien/schwentine",
+  "info": "年末年始は運休",
+  "freq": 2,
+  "freqInfo": "通年（年末年始は運休）",
+  "bbox": [
+    10.1534,
+    54.32806,
+    10.18266,
+    54.33296
+  ],
+  "lastChecked": "2026-12-24"
+}

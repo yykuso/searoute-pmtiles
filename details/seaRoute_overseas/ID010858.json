@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "カラバヒ（アロール島）～テルク・グリタ（ティモール島）",
+  "portIds": [
+    "ID00054",
+    "ID00113"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    124.30601,
+    -9.01054,
+    124.81002,
+    -8.22218
+  ],
+  "lastChecked": "2026-12-24"
+}

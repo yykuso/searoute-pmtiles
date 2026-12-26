@@ -1,0 +1,18 @@
+{
+  "businessName": "False Creek Ferries",
+  "routeName": "グランビル・アイランド～フォールス・クリークの各桟橋",
+  "portIds": [
+    "CA00144",
+    "CA00145"
+  ],
+  "url": "https://granvilleislandferries.bc.ca/",
+  "freq": 2,
+  "freqInfo": "毎日循環運航",
+  "bbox": [
+    -123.13394,
+    49.26942,
+    -123.10982,
+    49.2742
+  ],
+  "lastChecked": "2026-12-24"
+}

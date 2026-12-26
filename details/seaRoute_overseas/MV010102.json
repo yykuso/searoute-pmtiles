@@ -1,0 +1,17 @@
+{
+  "businessName": "MTCC（RTL）",
+  "routeName": "マーレ～フルマレ",
+  "portIds": [
+    "MV00003",
+    "MV00004"
+  ],
+  "url": "https://raajje.mv/177365",
+  "freq": 2,
+  "bbox": [
+    73.51541,
+    4.17794,
+    73.53718,
+    4.21965
+  ],
+  "lastChecked": "2026-12-24"
+}

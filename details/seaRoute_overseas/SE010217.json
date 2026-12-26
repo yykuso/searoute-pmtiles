@@ -1,0 +1,17 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "ダーラレー～オルネー（西岸）",
+  "portIds": [
+    "SE00096",
+    "SE00099"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.32846,
+    59.04305,
+    18.42437,
+    59.12954
+  ],
+  "lastChecked": "2026-12-24"
+}

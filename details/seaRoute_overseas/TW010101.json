@@ -1,0 +1,20 @@
+{
+  "businessName": "台灣航業",
+  "routeName": "高雄～馬公",
+  "portIds": [
+    "TW00008",
+    "TW00009"
+  ],
+  "url": "https://tnc-kao.com.tw/schedule/timetable",
+  "freq": 1,
+  "freqInfo": "12～2月は週2～3往復が中心",
+  "shipName": "澎湖",
+  "durationInfo": "約4時間30分（夜行は約7時間）",
+  "bbox": [
+    119.53649,
+    22.61614,
+    120.27425,
+    23.56216
+  ],
+  "lastChecked": "2026-12-24"
+}

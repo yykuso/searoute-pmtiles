@@ -1,0 +1,17 @@
+{
+  "businessName": "Toremar",
+  "routeName": "ポルト・サント・ステーファノ～ジーリオ",
+  "portIds": [
+    "IT00040",
+    "IT00041"
+  ],
+  "url": "https://www.toremar.it/it/tratte/tratte.html",
+  "freq": 2,
+  "bbox": [
+    10.9207,
+    42.35992,
+    11.12572,
+    42.45201
+  ],
+  "lastChecked": "2026-12-24"
+}

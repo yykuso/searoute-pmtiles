@@ -1,0 +1,17 @@
+{
+  "businessName": "MBTA（ボストン交通局）",
+  "routeName": "チャールズタウン～ボストン（ロング・ワーフ）",
+  "portIds": [
+    "US00226",
+    "US00221"
+  ],
+  "url": "https://www.mbta.com/schedules/Boat-F4",
+  "freq": 2,
+  "bbox": [
+    -71.05259,
+    42.35943,
+    -71.04613,
+    42.37275
+  ],
+  "lastChecked": "2026-12-24"
+}

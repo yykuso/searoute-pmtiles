@@ -1,0 +1,19 @@
+{
+  "businessName": "Balboa Island Ferry",
+  "routeName": "バルボア島～バルボア半島（ニューポートビーチ）",
+  "portIds": [
+    "US00091",
+    "US00092"
+  ],
+  "url": "https://www.balboaislandferry.com/",
+  "freq": 2,
+  "freqInfo": "毎日6:30～24:00",
+  "durationInfo": "約800フィート",
+  "bbox": [
+    -117.90022,
+    33.60351,
+    -117.89839,
+    33.60553
+  ],
+  "lastChecked": "2026-12-24"
+}

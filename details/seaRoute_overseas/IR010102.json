@@ -1,0 +1,19 @@
+{
+  "businessName": "（各社）",
+  "routeName": "バンダルアッバース～ケシュム島",
+  "portIds": [
+    "IR00003",
+    "IR00004"
+  ],
+  "url": "https://www.mehrnews.com/news/6895196",
+  "info": "戦争の状況で休むことがある",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    56.26883,
+    26.96719,
+    56.28237,
+    27.17361
+  ],
+  "lastChecked": "2026-12-24"
+}

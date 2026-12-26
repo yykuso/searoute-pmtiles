@@ -1,0 +1,17 @@
+{
+  "businessName": "Hayling Ferry（ヘイリング・フェリー）",
+  "routeName": "イーストニー（ポーツマス）～ヘイリング島",
+  "portIds": [
+    "GB00174",
+    "GB00175"
+  ],
+  "url": "https://www.langstoneharbour.org.uk/hayling-ferry-passenger-services",
+  "freq": 2,
+  "bbox": [
+    -1.02979,
+    50.79628,
+    -1.02511,
+    50.7967
+  ],
+  "lastChecked": "2026-12-24"
+}

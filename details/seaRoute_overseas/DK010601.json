@@ -1,0 +1,20 @@
+{
+  "businessName": "Assens-Baagø Færgen（アッセンス市）",
+  "routeName": "アッセンス～ボーウー島",
+  "portIds": [
+    "DK00027",
+    "DK00028"
+  ],
+  "url": "https://via.ritzau.dk/pressemeddelelse/14871486/baagofaergen-fejrer-50-ar-med-jubilaeumssejlads-og-historisk-udstilling?publisherId=13561442&lang=da",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Baagøfærgen",
+  "durationInfo": "約30分",
+  "bbox": [
+    9.80437,
+    55.27033,
+    9.88961,
+    55.29723
+  ],
+  "lastChecked": "2026-12-24"
+}

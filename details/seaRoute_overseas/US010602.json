@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "ポートタウンゼント～クープビル（ウィッドビー島）",
+  "portIds": [
+    "US00045",
+    "US00046"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.75902,
+    48.10846,
+    -122.67035,
+    48.15913
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "İZDENİZ",
+  "routeName": "カルシュヤカ～コナック～ウルラ",
+  "portIds": [
+    "TR00040",
+    "TR00041",
+    "TR00047"
+  ],
+  "url": "https://www.dha.com.tr/yerel-haberler/izmir/izdenizin-yaz-seferleri-27-haziranda-basliyor-2897369",
+  "info": "6月末～9月の土日だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（土日1往復）",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    26.77202,
+    38.36398,
+    27.12513,
+    38.45524
+  ],
+  "lastChecked": "2026-12-24"
+}

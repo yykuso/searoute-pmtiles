@@ -1,0 +1,18 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "レーフスネース～ショッケー～フェーヤン",
+  "portIds": [
+    "SE00115",
+    "SE00116",
+    "SE00117"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    19.08093,
+    59.7219,
+    19.16349,
+    59.75203
+  ],
+  "lastChecked": "2026-12-24"
+}

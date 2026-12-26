@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ロッハライン～フィッシュニッシュ（マル島）",
+  "portIds": [
+    "GB00045",
+    "GB00046"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/lochaline-fishnish/",
+  "freq": 2,
+  "bbox": [
+    -5.81089,
+    56.515,
+    -5.77383,
+    56.53693
+  ],
+  "lastChecked": "2026-12-24"
+}

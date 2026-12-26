@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ラーヴィーク～オッペダール",
+  "portIds": [
+    "NO00300",
+    "NO00301"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.49507,
+    61.05479,
+    5.50719,
+    61.10462
+  ],
+  "lastChecked": "2026-12-24"
+}

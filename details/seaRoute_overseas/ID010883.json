@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ヌサ・ペニダ～パダンバイ（バリ島）",
+  "portIds": [
+    "ID00131",
+    "ID00016"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約1時間",
+  "bbox": [
+    115.50961,
+    -8.67243,
+    115.55411,
+    -8.53394
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Flagship（サンディエゴ湾フェリー）",
+  "routeName": "コンベンションセンター（サンディエゴ）～コロナド",
+  "portIds": [
+    "US00101",
+    "US00100"
+  ],
+  "url": "https://www.sandiego.gov/riskmanagement/services/tap/ferry",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -117.16979,
+    32.69994,
+    -117.16206,
+    32.70363
+  ],
+  "lastChecked": "2026-12-24"
+}

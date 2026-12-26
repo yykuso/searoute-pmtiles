@@ -1,0 +1,17 @@
+{
+  "businessName": "Maddalena Lines（Caronte & Tourist）",
+  "routeName": "パラウ～ラ・マッダレーナ",
+  "portIds": [
+    "IT00030",
+    "IT00031"
+  ],
+  "url": "https://www.carontetourist.it/it/sardegna/orari",
+  "freq": 2,
+  "bbox": [
+    9.38565,
+    41.18153,
+    9.40817,
+    41.21213
+  ],
+  "lastChecked": "2026-12-24"
+}

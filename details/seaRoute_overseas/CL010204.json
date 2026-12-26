@@ -1,0 +1,19 @@
+{
+  "businessName": "TABSA（Transbordadora Austral Broom）",
+  "routeName": "プンタ・デルガダ～バイア・アスル（マゼラン海峡プリメラ・アンゴストゥーラ）",
+  "portIds": [
+    "CL00025",
+    "CL00026"
+  ],
+  "url": "https://www.tabsa.cl/rutas/primera-angostura",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "shipName": "Kénos・Kawéskar・Patagonia",
+  "bbox": [
+    -69.54575,
+    -52.49457,
+    -69.51945,
+    -52.4567
+  ],
+  "lastChecked": "2026-12-24"
+}

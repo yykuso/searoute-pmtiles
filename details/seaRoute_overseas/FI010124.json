@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "モッサラ渡し～対岸",
+  "portIds": [
+    "FI00053",
+    "FI00054"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/mossala.html",
+  "freq": 2,
+  "bbox": [
+    21.40593,
+    60.26562,
+    21.40599,
+    60.26879
+  ],
+  "lastChecked": "2026-12-24"
+}

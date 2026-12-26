@@ -1,0 +1,19 @@
+{
+  "businessName": "Hy-Line Cruises",
+  "routeName": "ハイアニス～ナンタケット島（高速船）",
+  "portIds": [
+    "US00212",
+    "US00213"
+  ],
+  "url": "https://hylinecruises.com/nantucket-ferry/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "durationInfo": "約60分",
+  "bbox": [
+    -70.28877,
+    41.28551,
+    -70.08787,
+    41.65081
+  ],
+  "lastChecked": "2026-12-24"
+}

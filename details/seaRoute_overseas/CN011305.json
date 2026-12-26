@@ -1,0 +1,20 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "中山（中山港）～桂山島～東澳島",
+  "portIds": [
+    "CN00024",
+    "CN00066",
+    "CN00046"
+  ],
+  "url": "https://pub-zhtb.hizh.cn/a/202609/30/AP6abd1062e4b0814cee344b6d.html",
+  "freq": 3,
+  "freqInfo": "1日4便",
+  "durationInfo": "約1時間（桂山島まで）",
+  "bbox": [
+    113.62149,
+    22.02333,
+    113.81557,
+    22.52513
+  ],
+  "lastChecked": "2026-12-24"
+}

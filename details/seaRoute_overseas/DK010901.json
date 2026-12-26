@@ -1,0 +1,21 @@
+{
+  "businessName": "M/F Højestene（スヴェンボー市）",
+  "routeName": "スヴェンボー～スカルー島～ドレイー島",
+  "portIds": [
+    "DK00033",
+    "DK00034",
+    "DK00035"
+  ],
+  "url": "https://www.svendborghavn.dk/da/faerger/hoejestene/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Højestene",
+  "durationInfo": "スカルー島まで約30分、ドレイー島まで約75分",
+  "bbox": [
+    10.43668,
+    54.965,
+    10.61579,
+    55.05895
+  ],
+  "lastChecked": "2026-12-24"
+}

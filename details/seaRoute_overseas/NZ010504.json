@@ -1,0 +1,18 @@
+{
+  "businessName": "Fullers360（フラーズ）",
+  "routeName": "オークランド（ダウンタウン）～ハーフ・ムーン・ベイ",
+  "portIds": [
+    "NZ00009",
+    "NZ00013"
+  ],
+  "url": "https://www.fullers.co.nz/timetables-and-fares",
+  "freq": 2,
+  "durationInfo": "約35分",
+  "bbox": [
+    174.76733,
+    -36.88004,
+    174.90143,
+    -36.83059
+  ],
+  "lastChecked": "2026-12-24"
+}

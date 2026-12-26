@@ -1,0 +1,17 @@
+{
+  "businessName": "Gulen Skyssbåtservice（グーレン旅客船）",
+  "routeName": "エスペヴァール～アイデスヴィーク",
+  "portIds": [
+    "NO00331",
+    "NO00332"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.15475,
+    59.59037,
+    5.18649,
+    59.59516
+  ],
+  "lastChecked": "2026-12-24"
+}

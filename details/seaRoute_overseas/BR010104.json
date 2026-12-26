@@ -1,0 +1,17 @@
+{
+  "businessName": "Acquavias（サンパウロ州 Travessias Litorâneas）",
+  "routeName": "ベルチオガ～グアルジャ",
+  "portIds": [
+    "BR00015",
+    "BR00016"
+  ],
+  "url": "https://acquavias.com.br/bertioga-guaruja/",
+  "freq": 2,
+  "bbox": [
+    -46.14465,
+    -23.86028,
+    -46.14337,
+    -23.85639
+  ],
+  "lastChecked": "2026-12-24"
+}

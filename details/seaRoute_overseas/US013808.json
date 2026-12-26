@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ホーボーケン（14丁目）～ミッドタウン（西39丁目）",
+  "portIds": [
+    "US00281",
+    "US00160"
+  ],
+  "url": "https://www.nywaterway.com/Hoboken14thRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.02252,
+    40.75257,
+    -74.0039,
+    40.76239
+  ],
+  "lastChecked": "2026-12-24"
+}

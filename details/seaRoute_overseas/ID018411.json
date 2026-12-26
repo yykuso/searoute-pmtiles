@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "バタム島（トゥラガ・プングル）～タンジュン・ウバン（ビンタン島）（旅客高速船）",
+  "portIds": [
+    "ID00036",
+    "ID00037"
+  ],
+  "url": "https://kepripedia.com/panduan-mudik-nataru-2026-dari-batam-jadwal-kapal-rute-dan-harga-tiket/",
+  "freq": 3,
+  "freqInfo": "約30分おき（7:00～18:00）",
+  "bbox": [
+    104.13207,
+    1.03337,
+    104.21934,
+    1.08308
+  ],
+  "lastChecked": "2026-12-24"
+}

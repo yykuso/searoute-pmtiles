@@ -1,0 +1,21 @@
+{
+  "businessName": "JVS Journey Sea Transport",
+  "routeName": "マニラ～コロン～クヨ～プエルト・プリンセサ",
+  "portIds": [
+    "PH00046",
+    "PH00053",
+    "PH00058",
+    "PH00054"
+  ],
+  "url": "https://pamasahe.com/posts/jvs-journey-releases-christmas-week-sailings-for-blessed-sea-journey",
+  "freq": 1,
+  "freqInfo": "週1往復程度",
+  "shipName": "M/V Blessed Sea Journey",
+  "bbox": [
+    118.72017,
+    9.70607,
+    121.00389,
+    14.62004
+  ],
+  "lastChecked": "2026-12-24"
+}

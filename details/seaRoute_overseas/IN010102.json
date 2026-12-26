@@ -1,0 +1,20 @@
+{
+  "businessName": "Nautika",
+  "routeName": "ハブロック島～ニール島",
+  "portIds": [
+    "IN00003",
+    "IN00004"
+  ],
+  "url": "https://www.gonautika.com/",
+  "freq": 3,
+  "freqInfo": "1日3便（ハブロック発）",
+  "shipName": "Nautika",
+  "durationInfo": "約45分",
+  "bbox": [
+    92.98322,
+    11.83927,
+    93.06252,
+    12.04334
+  ],
+  "lastChecked": "2026-12-24"
+}

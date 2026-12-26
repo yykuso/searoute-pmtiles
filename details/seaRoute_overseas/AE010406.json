@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "ドバイ・オールド・スーク～アル・サブカ（CR2）",
+  "portIds": [
+    "AE00007",
+    "AE00009"
+  ],
+  "url": "https://rta.ae/links/timetables/en/timetables.html",
+  "freq": 2,
+  "freqInfo": "随時（客が集まり次第）",
+  "bbox": [
+    55.29302,
+    25.26469,
+    55.30316,
+    25.26726
+  ],
+  "lastChecked": "2026-12-24"
+}

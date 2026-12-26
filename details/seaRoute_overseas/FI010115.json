@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "パルヴァ～ヴェルクアンマー",
+  "portIds": [
+    "FI00037",
+    "FI00038"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/velkuanmaa.html",
+  "freq": 2,
+  "bbox": [
+    21.63662,
+    60.45512,
+    21.64792,
+    60.46093
+  ],
+  "lastChecked": "2026-12-24"
+}

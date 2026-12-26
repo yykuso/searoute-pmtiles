@@ -1,0 +1,21 @@
+{
+  "businessName": "Romans Road Shipping Lines",
+  "routeName": "スリガオ～ダパ（シアルガオ島）",
+  "portIds": [
+    "PH00086",
+    "PH00087"
+  ],
+  "url": "https://pamasahe.com/posts/romans-road-ferry-to-undergo-mandatory-dry-docking-starting-january-13-2027",
+  "info": "2027年1月13日から船の入渠予告あり",
+  "freq": 2,
+  "freqInfo": "1日複数便",
+  "shipName": "M/B Romans Road",
+  "durationInfo": "約2時間",
+  "bbox": [
+    125.50148,
+    9.74266,
+    126.0499,
+    9.81978
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Kho Shipping Lines",
+  "routeName": "パサカオ～モボ（マスバテ島）",
+  "portIds": [
+    "PH00074",
+    "PH00062"
+  ],
+  "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/975673/canceled-sea-trips-as-of-friday-february-6/story/",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "durationInfo": "約4時間",
+  "bbox": [
+    123.0426,
+    12.34276,
+    123.65303,
+    13.50363
+  ],
+  "lastChecked": "2026-12-24"
+}

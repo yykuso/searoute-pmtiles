@@ -1,0 +1,18 @@
+{
+  "businessName": "Ferry Mar Menor",
+  "routeName": "サンティアゴ・デ・ラ・リベラ～ラ・マンガ",
+  "portIds": [
+    "ES00071",
+    "ES00072"
+  ],
+  "url": "https://alicantetoday.com/mar_menor_ferry_service_now_operates_on_fridays_1000267355-a.html",
+  "freq": 2,
+  "freqInfo": "水・金・土・日（2026年4月の記事）",
+  "bbox": [
+    -0.80214,
+    37.74734,
+    -0.74202,
+    37.79645
+  ],
+  "lastChecked": "2026-12-24"
+}

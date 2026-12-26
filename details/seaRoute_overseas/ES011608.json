@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "ブエウ～オンス島",
+  "portIds": [
+    "ES00058",
+    "ES00057"
+  ],
+  "url": "https://www.mardeons.es/precios-y-horarios/",
+  "info": "聖週間と5/15～9/15の運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.92951,
+    42.3286,
+    -8.78215,
+    42.37733
+  ],
+  "lastChecked": "2026-12-24"
+}

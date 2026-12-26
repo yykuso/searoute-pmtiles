@@ -1,0 +1,17 @@
+{
+  "businessName": "Lite Ferries",
+  "routeName": "サンボアン（バト、セブ島）～ダピタン",
+  "portIds": [
+    "PH00106",
+    "PH00112"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.29961,
+    8.63681,
+    123.38275,
+    9.45918
+  ],
+  "lastChecked": "2026-12-24"
+}

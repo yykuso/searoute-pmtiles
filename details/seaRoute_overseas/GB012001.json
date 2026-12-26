@@ -1,0 +1,18 @@
+{
+  "businessName": "Plymouth Boat Trips（プリマス・ボート・トリップス）",
+  "routeName": "ストーンハウス（プリマス）～クレミル",
+  "portIds": [
+    "GB00148",
+    "GB00149"
+  ],
+  "url": "https://www.plymouthboattrips.co.uk/ferries/cremyll-ferry/",
+  "freq": 2,
+  "durationInfo": "約8分",
+  "bbox": [
+    -4.17389,
+    50.36083,
+    -4.16403,
+    50.36561
+  ],
+  "lastChecked": "2026-12-24"
+}

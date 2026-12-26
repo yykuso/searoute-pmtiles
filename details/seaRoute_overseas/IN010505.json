@@ -1,0 +1,23 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～ニール島～ハブロック島～ストレート島～ロング島～ランガット",
+  "portIds": [
+    "IN00002",
+    "IN00004",
+    "IN00003",
+    "IN00009",
+    "IN00007",
+    "IN00008"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/citizen-charter.html",
+  "freq": 1,
+  "freqInfo": "週2往復（ポートブレア発は水・土）",
+  "durationInfo": "約7時間",
+  "bbox": [
+    92.7321,
+    11.67397,
+    93.06252,
+    12.48788
+  ],
+  "lastChecked": "2026-12-24"
+}

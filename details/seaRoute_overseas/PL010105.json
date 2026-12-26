@@ -1,0 +1,20 @@
+{
+  "businessName": "Żegluga Gdańska",
+  "routeName": "エルブロンク～クリニツァ・モルスカ",
+  "portIds": [
+    "PL00010",
+    "PL00008"
+  ],
+  "url": "https://www.zegluga.pl/kontakt/wpis/rozpoczecie-sezonu-wysokiego-2026-zapraszamy-na-letnie-rejsy-po-zatoce-gdanskiej-i-nie-tylko",
+  "info": "夏季の運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    19.36026,
+    54.1603,
+    19.45592,
+    54.37792
+  ],
+  "lastChecked": "2026-12-24"
+}

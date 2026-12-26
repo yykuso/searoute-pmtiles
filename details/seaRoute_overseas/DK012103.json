@@ -1,0 +1,18 @@
+{
+  "businessName": "Ærøfærgerne（エーロ市）",
+  "routeName": "フュンシャウ（アルス島）～スービュー（エーロ島）",
+  "portIds": [
+    "DK00059",
+    "DK00058"
+  ],
+  "url": "https://www.aeroe-ferry.dk/en/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    9.98555,
+    54.9414,
+    10.25913,
+    54.99708
+  ],
+  "lastChecked": "2026-12-24"
+}

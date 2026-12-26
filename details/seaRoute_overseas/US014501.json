@@ -1,0 +1,18 @@
+{
+  "businessName": "Cross Sound Ferry",
+  "routeName": "オリエントポイント～ニューロンドン",
+  "portIds": [
+    "US00195",
+    "US00196"
+  ],
+  "url": "https://shelterislandreporter.timesreview.com/2026/04/21/cross-sound-ferry-fares-increase-from-orient-point-as-fuel-costs-surge/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -72.24033,
+    41.15248,
+    -72.08344,
+    41.35559
+  ],
+  "lastChecked": "2026-12-24"
+}

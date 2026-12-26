@@ -1,0 +1,18 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ベルフォード～マンハッタン（ウォール街・ミッドタウン）",
+  "portIds": [
+    "US00165",
+    "US00139"
+  ],
+  "url": "https://www.nywaterway.com/FerryRoutesSchedules.aspx",
+  "freq": 2,
+  "freqInfo": "平日中心",
+  "bbox": [
+    -74.08175,
+    40.43351,
+    -74.01028,
+    40.70055
+  ],
+  "lastChecked": "2026-12-24"
+}

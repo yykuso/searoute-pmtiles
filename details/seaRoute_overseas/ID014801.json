@@ -1,0 +1,20 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 98）",
+  "routeName": "マノクワリ～オランスバリ～サリビ～ビアク",
+  "portIds": [
+    "ID00155",
+    "ID00284",
+    "ID00209",
+    "ID00156"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/962623/jadwal-tol-laut-km-sabuk-nusantara-98-sore-ini-pukul-1700-tiba-di-biak-papua",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 98",
+  "bbox": [
+    134.07595,
+    -1.3614,
+    136.07594,
+    -0.86922
+  ],
+  "lastChecked": "2026-12-24"
+}

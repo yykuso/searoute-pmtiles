@@ -1,0 +1,18 @@
+{
+  "businessName": "上海市客運輪船",
+  "routeName": "長興島～横沙島",
+  "portIds": [
+    "CN00113",
+    "CN00111"
+  ],
+  "url": "https://www.shanghai.gov.cn/nw17239/20260807/d5fa9fe6587149eca7b41aa90e72ec33.html",
+  "freq": 2,
+  "freqInfo": "高峰時は不定時の運航",
+  "bbox": [
+    121.78726,
+    31.36414,
+    121.79327,
+    31.37152
+  ],
+  "lastChecked": "2026-12-24"
+}

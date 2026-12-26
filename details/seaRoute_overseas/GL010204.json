@@ -1,0 +1,19 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "カコトック～ナノルタリク",
+  "portIds": [
+    "GL00002",
+    "GL00020"
+  ],
+  "url": "https://diskoline.gl/timetable/91",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "durationInfo": "約2時間10分",
+  "bbox": [
+    -46.24777,
+    60.0907,
+    -45.22148,
+    60.71737
+  ],
+  "lastChecked": "2026-12-24"
+}

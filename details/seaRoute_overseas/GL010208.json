@@ -1,0 +1,21 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "イルリサット～ケケルタルスアーク",
+  "portIds": [
+    "GL00012",
+    "GL00011"
+  ],
+  "url": "https://diskoline.gl/timetable/90",
+  "info": "夏の時期だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏は1日数便",
+  "durationInfo": "約2時間15分～4時間30分（船で異なる）",
+  "bbox": [
+    -53.59425,
+    69.22309,
+    -51.09396,
+    69.2498
+  ],
+  "lastChecked": "2026-12-24"
+}

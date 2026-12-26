@@ -1,0 +1,20 @@
+{
+  "businessName": "ピアース郡フェリー",
+  "routeName": "スティラクーム～アンダーソン島",
+  "portIds": [
+    "US00064",
+    "US00065"
+  ],
+  "url": "https://www.fox13seattle.com/news/pierce-county-ferry-service-restored-anderson-island",
+  "info": "2026年12月に桟橋の故障で一時欠航の情報あり",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Steilacoom II・Christine Anderson",
+  "bbox": [
+    -122.67726,
+    47.17315,
+    -122.6031,
+    47.18009
+  ],
+  "lastChecked": "2026-12-24"
+}

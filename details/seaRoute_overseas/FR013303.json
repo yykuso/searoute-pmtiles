@@ -1,0 +1,17 @@
+{
+  "businessName": "Réseau Mistral（トゥーロン都市圏の船バス）",
+  "routeName": "トゥーロン～サン・マンドリエ",
+  "portIds": [
+    "FR00016",
+    "FR00110"
+  ],
+  "url": "https://metropoletpm.fr/actualites/le-reseau-mistral-passe-lheure-dete-0",
+  "freq": 2,
+  "bbox": [
+    5.91817,
+    43.07802,
+    5.93075,
+    43.12006
+  ],
+  "lastChecked": "2026-12-24"
+}

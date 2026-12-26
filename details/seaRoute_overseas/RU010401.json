@@ -1,0 +1,20 @@
+{
+  "businessName": "Комета（事業者名は記事に記載なし）",
+  "routeName": "ゲレンジーク～ソチ",
+  "portIds": [
+    "RU00014",
+    "RU00015"
+  ],
+  "url": "https://www.vokrugsveta.ru/news/gudbai-novorossiisk-chernomorskim-kometam-obrezali-marshrut-id7078828/",
+  "freq": 2,
+  "freqInfo": "2026/6/12～毎日",
+  "shipName": "Космонавт Павел Попович",
+  "durationInfo": "約3時間30分",
+  "bbox": [
+    38.03749,
+    43.57939,
+    39.71131,
+    44.56119
+  ],
+  "lastChecked": "2026-12-24"
+}

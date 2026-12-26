@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "メルブ～フィスケボル",
+  "portIds": [
+    "NO00192",
+    "NO00193"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    14.80116,
+    68.43093,
+    14.84068,
+    68.49865
+  ],
+  "lastChecked": "2026-12-24"
+}

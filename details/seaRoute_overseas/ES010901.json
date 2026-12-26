@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "アガエテ（グラン・カナリア島）～サンタ・クルス・デ・テネリフェ",
+  "portIds": [
+    "ES00024",
+    "ES00025"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Bañaderos Express・Bajamar Express",
+  "durationInfo": "約80分",
+  "bbox": [
+    -16.24618,
+    28.09646,
+    -15.71012,
+    28.48254
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "リバティ・ハーバー（ジャージーシティ）～ウォール街（ピア11）",
+  "portIds": [
+    "US00283",
+    "US00139"
+  ],
+  "url": "https://www.nywaterway.com/LbryHarMarin-Pier11WallStRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.04343,
+    40.6978,
+    -74.0055,
+    40.71417
+  ],
+  "lastChecked": "2026-12-24"
+}

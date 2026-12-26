@@ -1,0 +1,18 @@
+{
+  "businessName": "Argyll and Bute Council（アーガイル・アンド・ビュート州）",
+  "routeName": "クアン（セイル島）～ルイング島",
+  "portIds": [
+    "GB00114",
+    "GB00115"
+  ],
+  "url": "https://www.argyll-bute.gov.uk/roads-and-travel/public-transport/isle-luing-isle-seil-ferry-timetable",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "bbox": [
+    -5.63316,
+    56.26642,
+    -5.62923,
+    56.26795
+  ],
+  "lastChecked": "2026-12-24"
+}

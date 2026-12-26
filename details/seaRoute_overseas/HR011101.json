@@ -1,0 +1,17 @@
+{
+  "businessName": "Nautički centar Komiža",
+  "routeName": "コミジャ（ヴィス島）～ビシェヴォ島",
+  "portIds": [
+    "HR00098",
+    "HR00099"
+  ],
+  "url": "https://agencija-zolpp.hr/linije-2026/",
+  "freq": 2,
+  "bbox": [
+    15.99675,
+    42.98119,
+    16.08604,
+    43.04449
+  ],
+  "lastChecked": "2026-12-24"
+}

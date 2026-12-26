@@ -1,0 +1,19 @@
+{
+  "businessName": "滿天星航運",
+  "routeName": "布袋～馬公",
+  "portIds": [
+    "TW00010",
+    "TW00009"
+  ],
+  "url": "https://udn.com/news/story/7327/9645612",
+  "freq": 2,
+  "shipName": "滿天星1～3號",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    119.53775,
+    23.37783,
+    120.1382,
+    23.56185
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Atienza Inter-Island Ferries",
+  "routeName": "コロン～エルニド",
+  "portIds": [
+    "PH00053",
+    "PH00056"
+  ],
+  "url": "https://pamasahe.com/posts/atienza-interisland-ferries-to-resume-daily-coron-el-nido-voyages",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "shipName": "M/V November Cattleya",
+  "durationInfo": "約4時間",
+  "bbox": [
+    119.38612,
+    11.18169,
+    120.21111,
+    11.99125
+  ],
+  "lastChecked": "2026-12-24"
+}

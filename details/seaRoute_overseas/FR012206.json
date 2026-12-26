@@ -1,0 +1,21 @@
+{
+  "businessName": "Navix",
+  "routeName": "ル・クロワジック～ベル・イル島",
+  "portIds": [
+    "FR00081",
+    "FR00024"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Belle-ile-en-Mer-P22-25pdf.pdf",
+  "info": "春と秋だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "春と秋だけ（計画による）。7:45発、帰り17:20発",
+  "durationInfo": "約2時間25分",
+  "bbox": [
+    -3.15184,
+    47.29963,
+    -2.51239,
+    47.3622
+  ],
+  "lastChecked": "2026-12-24"
+}

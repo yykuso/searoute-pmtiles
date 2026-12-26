@@ -1,0 +1,19 @@
+{
+  "businessName": "GT Express Shipping",
+  "routeName": "セント・バーナード（レイテ島）～スリガオ（リパタ）",
+  "portIds": [
+    "PH00158",
+    "PH00083"
+  ],
+  "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/994228/list-cancelled-trips-as-of-7-p-m-on-july-8-2026-due-to-super-typhoon-inday/story/",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "durationInfo": "約3時間",
+  "bbox": [
+    125.13871,
+    9.81609,
+    125.45509,
+    10.27693
+  ],
+  "lastChecked": "2026-12-24"
+}

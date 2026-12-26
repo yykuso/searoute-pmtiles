@@ -1,0 +1,20 @@
+{
+  "businessName": "Jeanalyn Fullante（Pinoy RoRo）",
+  "routeName": "アティモナン～アラバット島（ケソン州）",
+  "portIds": [
+    "PH00038",
+    "PH00039"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "freqInfo": "1日に複数便",
+  "shipName": "MV Pinoy RORO I",
+  "durationInfo": "約1時間",
+  "bbox": [
+    121.93037,
+    14.00221,
+    122.00661,
+    14.09879
+  ],
+  "lastChecked": "2026-12-24"
+}

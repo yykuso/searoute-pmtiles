@@ -1,0 +1,20 @@
+{
+  "businessName": "ハンモックス・ビーチ州立公園",
+  "routeName": "スワンズボロ～ベア島",
+  "portIds": [
+    "US00123",
+    "US00124"
+  ],
+  "url": "https://www.ncparks.gov/state-parks/hammocks-beach-state-park/ferry-schedule",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026-04-03から季節運航、毎時",
+  "bbox": [
+    -77.15192,
+    34.63962,
+    -77.13868,
+    34.66951
+  ],
+  "lastChecked": "2026-12-24"
+}

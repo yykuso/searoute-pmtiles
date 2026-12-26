@@ -1,0 +1,19 @@
+{
+  "businessName": "Turyol",
+  "routeName": "エミノニュ～カドゥキョイ～ビュユクアダ島",
+  "portIds": [
+    "TR00024",
+    "TR00026",
+    "TR00028"
+  ],
+  "url": "https://www.turyol.com/Home/Tarifeler",
+  "freq": 3,
+  "freqInfo": "1日3～4便",
+  "bbox": [
+    28.97316,
+    40.8747,
+    29.1256,
+    41.01901
+  ],
+  "lastChecked": "2026-12-24"
+}

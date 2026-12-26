@@ -1,0 +1,18 @@
+{
+  "businessName": "Barcas Rio",
+  "routeName": "マンガラチバ～アブラアン（イーリャ・グランデ）",
+  "portIds": [
+    "BR00027",
+    "BR00028"
+  ],
+  "url": "https://rjcostaverde.com.br/2026/04/30/barcas-ampliam-horarios-e-reforcam-viagens-para-ilha-grande-no-feriado/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -44.16804,
+    -23.13884,
+    -44.04267,
+    -22.96122
+  ],
+  "lastChecked": "2026-12-24"
+}

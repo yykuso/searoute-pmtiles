@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ルメリ・カヴァウ～エミノニュ（ボスポラス線）",
+  "portIds": [
+    "TR00084",
+    "TR00024"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-da-sis-bogaz-gemi-trafigine-kapatildi-bazi-vapur-seferleri-iptal-edildi-699962",
+  "freq": 2,
+  "bbox": [
+    28.97627,
+    41.01713,
+    29.08787,
+    41.18164
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ケナクレイグ～ポート・エレン（アイラ島）",
+  "portIds": [
+    "GB00032",
+    "GB00034"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/kennacraig-port-askaig-islay-port-ellen-islay/",
+  "freq": 2,
+  "bbox": [
+    -6.20447,
+    55.59982,
+    -5.48324,
+    55.80651
+  ],
+  "lastChecked": "2026-12-24"
+}

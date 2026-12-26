@@ -1,0 +1,19 @@
+{
+  "businessName": "Travel Trident（トライデント）",
+  "routeName": "セント・ピーター・ポート（ガーンジー島）～ハーム島",
+  "portIds": [
+    "GG00001",
+    "GG00004"
+  ],
+  "url": "https://www.traveltrident.com/",
+  "freq": 3,
+  "freqInfo": "1日3便（2026-12-24）",
+  "durationInfo": "約20分",
+  "bbox": [
+    -2.53059,
+    49.45561,
+    -2.45428,
+    49.47051
+  ],
+  "lastChecked": "2026-12-24"
+}

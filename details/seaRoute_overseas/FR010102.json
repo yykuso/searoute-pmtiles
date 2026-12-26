@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Linea（コルシカ・リネア）",
+  "routeName": "マルセイユ～バスティア",
+  "portIds": [
+    "FR00018",
+    "FR00013"
+  ],
+  "url": "https://www.corsicalinea.com/traversees/traversee-marseille-bastia/",
+  "freq": 2,
+  "bbox": [
+    5.30947,
+    42.69634,
+    9.57913,
+    43.31226
+  ],
+  "lastChecked": "2026-12-24"
+}

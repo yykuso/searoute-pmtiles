@@ -1,0 +1,20 @@
+{
+  "businessName": "Travelmar",
+  "routeName": "サレルノ～アマルフィ～ポジターノ",
+  "portIds": [
+    "IT00065",
+    "IT00058",
+    "IT00059"
+  ],
+  "url": "https://www.travelmar.it/it/orari",
+  "freq": 2,
+  "freqInfo": "通年（12/25・1/1を除く）",
+  "durationInfo": "約70分",
+  "bbox": [
+    14.48647,
+    40.6022,
+    14.76681,
+    40.67279
+  ],
+  "lastChecked": "2026-12-24"
+}

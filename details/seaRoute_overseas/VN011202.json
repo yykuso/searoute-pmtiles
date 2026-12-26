@@ -1,0 +1,18 @@
+{
+  "businessName": "Quang Minh",
+  "routeName": "アオティエン～ミンチャウ（クアンラン島）",
+  "portIds": [
+    "VN00021",
+    "VN00031"
+  ],
+  "url": "http://cangaotien.com/bang-gia-le-phi-cang/lich-hoat-dong-cac-hang-tau-tai-cang-ao-tien-2026-85.html",
+  "freq": 2,
+  "freqInfo": "1日1～2往復",
+  "bbox": [
+    107.46117,
+    20.9674,
+    107.57222,
+    21.08004
+  ],
+  "lastChecked": "2026-12-24"
+}

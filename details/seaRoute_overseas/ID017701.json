@@ -1,0 +1,24 @@
+{
+  "businessName": "PELNI（KM Lawit）",
+  "routeName": "スラバヤ～ブノア～ビマ～ワインガプ～エンデ～レウォレバ～クパン～ロテ",
+  "portIds": [
+    "ID00147",
+    "ID00241",
+    "ID00169",
+    "ID00058",
+    "ID00196",
+    "ID00109",
+    "ID00048",
+    "ID00049"
+  ],
+  "url": "https://flores.tribunnews.com/travel/67399/jadwal-km-lawit-november-desember-2026-singgah-di-kupang-ende-lewoleba-dan-waingapu",
+  "freq": 2,
+  "shipName": "KM Lawit",
+  "bbox": [
+    112.66994,
+    -10.72252,
+    123.52688,
+    -6.80966
+  ],
+  "lastChecked": "2026-12-24"
+}

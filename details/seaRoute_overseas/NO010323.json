@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "アルタ～ストーレコルスネス（AltafjordXpressen）",
+  "portIds": [
+    "NO00371",
+    "NO00372"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    23.11247,
+    69.97691,
+    23.32831,
+    70.21545
+  ],
+  "lastChecked": "2026-12-24"
+}

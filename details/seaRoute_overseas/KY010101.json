@@ -1,0 +1,19 @@
+{
+  "businessName": "Cayman Ferries",
+  "routeName": "カマナ・ベイ～カイボ（ラム・ポイント地区）",
+  "portIds": [
+    "KY00001",
+    "KY00002"
+  ],
+  "url": "https://www.caymanferries.com.ky/routes-schedule",
+  "freq": 3,
+  "freqInfo": "火～日1日3～4往復",
+  "durationInfo": "約20分",
+  "bbox": [
+    -81.37615,
+    19.32149,
+    -81.27665,
+    19.35551
+  ],
+  "lastChecked": "2026-12-24"
+}

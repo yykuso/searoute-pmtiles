@@ -1,0 +1,20 @@
+{
+  "businessName": "Empresa Portuaria Nacional",
+  "routeName": "ブルーフィールズ（エル・ブルフ）～グレート・コーン島",
+  "portIds": [
+    "NI00002",
+    "NI00003"
+  ],
+  "url": "https://noticiasbluefields.com/blog/reprograman-viaje-acuatico-bluefields-corn-island-salida-del-miercoles-pasa-al-jueves/",
+  "freq": 1,
+  "freqInfo": "週2往復（水・土発）",
+  "shipName": "Río Escondido",
+  "durationInfo": "約5～6時間",
+  "bbox": [
+    -83.69854,
+    11.9816,
+    -83.06749,
+    12.16166
+  ],
+  "lastChecked": "2026-12-24"
+}

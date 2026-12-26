@@ -1,0 +1,19 @@
+{
+  "businessName": "Líneas Romero",
+  "routeName": "プラヤ・ブランカ（ランサローテ島）～コラレホ（フエルテベントゥラ島）",
+  "portIds": [
+    "ES00029",
+    "ES00028"
+  ],
+  "url": "https://www.lineasromero.com/en",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約30分",
+  "bbox": [
+    -13.86247,
+    28.73975,
+    -13.82897,
+    28.85851
+  ],
+  "lastChecked": "2026-12-24"
+}

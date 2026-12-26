@@ -1,0 +1,20 @@
+{
+  "businessName": "Explore Group（エクスプロア）",
+  "routeName": "オークランド～マン・オ・ウォー（ワイヘキ島）～コロマンデル",
+  "portIds": [
+    "NZ00025",
+    "NZ00028",
+    "NZ00029"
+  ],
+  "url": "https://www.exploregroup.co.nz/auckland/coromandel-peninsula/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約2時間",
+  "bbox": [
+    174.76297,
+    -36.84262,
+    175.46801,
+    -36.651
+  ],
+  "lastChecked": "2026-12-24"
+}

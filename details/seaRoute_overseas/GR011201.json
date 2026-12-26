@@ -1,0 +1,18 @@
+{
+  "businessName": "Skyros Shipping（SNE）",
+  "routeName": "キミ（エヴィア島）～スキロス",
+  "portIds": [
+    "GR00071",
+    "GR00072"
+  ],
+  "url": "https://www.sne.gr/",
+  "freq": 2,
+  "freqInfo": "ほぼ毎日",
+  "bbox": [
+    24.12586,
+    38.61906,
+    24.53673,
+    38.84292
+  ],
+  "lastChecked": "2026-12-24"
+}

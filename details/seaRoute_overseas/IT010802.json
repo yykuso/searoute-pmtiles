@@ -1,0 +1,19 @@
+{
+  "businessName": "Toremar",
+  "routeName": "リヴォルノ～ゴルゴーナ",
+  "portIds": [
+    "IT00005",
+    "IT00034"
+  ],
+  "url": "https://www.toremar.it/it/tratte/tratte.html",
+  "freq": 1,
+  "freqInfo": "週数回",
+  "durationInfo": "1時間30分",
+  "bbox": [
+    9.90721,
+    43.43044,
+    10.29932,
+    43.55076
+  ],
+  "lastChecked": "2026-12-24"
+}

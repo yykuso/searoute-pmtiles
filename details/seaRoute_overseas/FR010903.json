@@ -1,0 +1,19 @@
+{
+  "businessName": "Les Bateliers de la Côte d'Azur",
+  "routeName": "ラ・ロンド・レ・モール～ポール・クロ島",
+  "portIds": [
+    "FR00041",
+    "FR00037"
+  ],
+  "url": "https://www.bateliersdelacotedazur.com/bateau-port-cros.php",
+  "info": "冬は運休（2027年3/27再開）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    6.24827,
+    43.00969,
+    6.38141,
+    43.11609
+  ],
+  "lastChecked": "2026-12-24"
+}

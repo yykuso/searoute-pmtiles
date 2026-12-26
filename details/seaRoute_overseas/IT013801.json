@@ -1,0 +1,19 @@
+{
+  "businessName": "ACTV（14番）",
+  "routeName": "サン・ザッカリーア～リド～プンタ・サッビオーニ～ブラーノ",
+  "portIds": [
+    "IT00075",
+    "IT00074",
+    "IT00089",
+    "IT00083"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.3428,
+    45.4177,
+    12.4471,
+    45.48885
+  ],
+  "lastChecked": "2026-12-24"
+}

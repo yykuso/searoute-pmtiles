@@ -1,0 +1,17 @@
+{
+  "businessName": "Wightlink（ワイトリンク）",
+  "routeName": "ポーツマス・ハーバー～ライド・ピア・ヘッド（ワイト島）",
+  "portIds": [
+    "GB00133",
+    "GB00134"
+  ],
+  "url": "https://www.wightlink.co.uk/plan-your-journey/timetables",
+  "freq": 2,
+  "bbox": [
+    -1.15963,
+    50.73947,
+    -1.10586,
+    50.79643
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Zan Fast Ferries（ザン・ファスト・フェリーズ）",
+  "routeName": "ムコアニ（ペンバ島）～タンガ",
+  "portIds": [
+    "TZ00003",
+    "TZ00004"
+  ],
+  "url": "https://zanfastferries.co.tz/routes",
+  "freq": 2,
+  "bbox": [
+    39.10735,
+    -5.35909,
+    39.64207,
+    -5.0468
+  ],
+  "lastChecked": "2026-12-24"
+}

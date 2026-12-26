@@ -1,0 +1,19 @@
+{
+  "businessName": "Reederei Cassen Eils（カッセン・アイルス）",
+  "routeName": "クックスハーフェン～ヘルゴラント",
+  "portIds": [
+    "DE00032",
+    "DE00033"
+  ],
+  "url": "https://www.helgoland.de/anreise-2/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "shipName": "MS Helgoland",
+  "bbox": [
+    7.88924,
+    53.87575,
+    8.70054,
+    54.17872
+  ],
+  "lastChecked": "2026-12-24"
+}

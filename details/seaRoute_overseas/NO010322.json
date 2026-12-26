@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "オクスフィヨルド～ベルグスフィヨルド～南トヴェルフィヨルド",
+  "portIds": [
+    "NO00362",
+    "NO00365",
+    "NO00366"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    21.71741,
+    70.21899,
+    22.35762,
+    70.33924
+  ],
+  "lastChecked": "2026-12-24"
+}

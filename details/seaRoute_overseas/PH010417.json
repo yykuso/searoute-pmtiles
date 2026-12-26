@@ -1,0 +1,19 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "サンボアンガ～ボンガオ（タウィタウィ）",
+  "portIds": [
+    "PH00001",
+    "PH00159"
+  ],
+  "url": "https://pamasahe.com/posts/montenegro-shipping-lines-launches-new-zamboanga-bongao-route-starting-april-2026",
+  "freq": 1,
+  "freqInfo": "週2往復",
+  "shipName": "M/V Maria Erlinda",
+  "bbox": [
+    119.72129,
+    5.03338,
+    122.07738,
+    6.90061
+  ],
+  "lastChecked": "2026-12-24"
+}

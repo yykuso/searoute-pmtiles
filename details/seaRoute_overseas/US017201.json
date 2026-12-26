@@ -1,0 +1,19 @@
+{
+  "businessName": "Yankee Freedom III（ドライトートゥガス国立公園の指定フェリー）",
+  "routeName": "キーウェスト～フォートジェファーソン（ドライトートゥガス）",
+  "portIds": [
+    "US00266",
+    "US00267"
+  ],
+  "url": "https://www.drytortugas.com/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Yankee Freedom III",
+  "bbox": [
+    -82.88069,
+    24.49961,
+    -81.7995,
+    24.64115
+  ],
+  "lastChecked": "2026-12-24"
+}

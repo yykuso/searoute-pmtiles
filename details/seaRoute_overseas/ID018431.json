@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ジャゴ（シンケップ島）～バタム島",
+  "portIds": [
+    "ID00092",
+    "ID00036"
+  ],
+  "url": "https://www.realitamedia.com/2026/03/operasi-ketupat-seligi-2026-polres.html",
+  "freq": 2,
+  "bbox": [
+    104.07632,
+    -0.33951,
+    104.46692,
+    1.03585
+  ],
+  "lastChecked": "2026-12-24"
+}

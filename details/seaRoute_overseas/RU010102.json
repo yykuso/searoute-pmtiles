@@ -1,0 +1,21 @@
+{
+  "businessName": "Паромная переправа（ウラジオストクの渡船会社）",
+  "routeName": "ウラジオストク～ポポフ島～レイネケ島",
+  "portIds": [
+    "RU00001",
+    "RU00007",
+    "RU00008"
+  ],
+  "url": "http://pereprava.su/information/postoyannoe-raspisanie-na-god.html",
+  "freq": 1,
+  "freqInfo": "週数便",
+  "shipName": "ロトス、モスクワ",
+  "durationInfo": "約1時間35分",
+  "bbox": [
+    131.73455,
+    42.92202,
+    131.886,
+    43.11257
+  ],
+  "lastChecked": "2026-12-24"
+}

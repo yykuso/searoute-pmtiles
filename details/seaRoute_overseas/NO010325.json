@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ハンメルフェスト～アルタ（VargsundXpressen）",
+  "portIds": [
+    "NO00373",
+    "NO00371"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    23.12201,
+    69.97691,
+    23.6868,
+    70.66699
+  ],
+  "lastChecked": "2026-12-24"
+}

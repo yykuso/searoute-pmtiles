@@ -1,0 +1,18 @@
+{
+  "businessName": "TESO（テッセル汽船）",
+  "routeName": "デン・ヘルダー～テッセル島（ト・ホルンチェ）",
+  "portIds": [
+    "NL00004",
+    "NL00005"
+  ],
+  "url": "https://www.teso.nl/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    4.77805,
+    52.96282,
+    4.78444,
+    53.00362
+  ],
+  "lastChecked": "2026-12-24"
+}

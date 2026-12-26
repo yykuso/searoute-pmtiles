@@ -1,0 +1,21 @@
+{
+  "businessName": "고려고속훼리（高麗高速フェリー）",
+  "routeName": "仁川～小延坪島～大延坪島",
+  "portIds": [
+    "KR00130",
+    "KR00134",
+    "KR00135"
+  ],
+  "url": "https://www.kefship.com/schedule/content3.php",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "コリアキング",
+  "durationInfo": "約2時間",
+  "bbox": [
+    125.70898,
+    37.35312,
+    126.59845,
+    37.6479
+  ],
+  "lastChecked": "2026-12-24"
+}

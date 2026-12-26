@@ -1,0 +1,17 @@
+{
+  "businessName": "NLG（Navigazione Libera del Golfo）",
+  "routeName": "カステッランマーレ・ディ・スタービア～カプリ",
+  "portIds": [
+    "IT00057",
+    "IT00051"
+  ],
+  "url": "https://www.nlg.it/tratte/c-mare-di-stabia-capri/",
+  "freq": 2,
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.47589,
+    40.70086
+  ],
+  "lastChecked": "2026-12-24"
+}

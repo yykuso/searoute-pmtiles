@@ -1,0 +1,22 @@
+{
+  "businessName": "신안군（新安郡）",
+  "routeName": "荏子島（鎮里）～智島（点岩）～於義島～木島～在遠島",
+  "portIds": [
+    "KR00237",
+    "KR00238",
+    "KR00239",
+    "KR00240",
+    "KR00241"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_16/page.wscms",
+  "freq": 2,
+  "freqInfo": "1日2便で島を回る",
+  "shipName": "ソムサラン3号",
+  "bbox": [
+    126.03065,
+    35.07943,
+    126.18839,
+    35.155
+  ],
+  "lastChecked": "2026-12-24"
+}

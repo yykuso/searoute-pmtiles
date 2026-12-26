@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ゴロンタロ～パギマナ（スラウェシ島）",
+  "portIds": [
+    "ID00060",
+    "ID00098"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約11時間",
+  "bbox": [
+    122.6587,
+    -0.79551,
+    123.07097,
+    0.49715
+  ],
+  "lastChecked": "2026-12-24"
+}

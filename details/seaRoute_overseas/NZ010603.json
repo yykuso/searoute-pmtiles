@@ -1,0 +1,17 @@
+{
+  "businessName": "Explore Group（エクスプロア）",
+  "routeName": "オークランド（ダウンタウン）～テ・オネワ・ノースコート・ポイント",
+  "portIds": [
+    "NZ00009",
+    "NZ00019"
+  ],
+  "url": "https://at.govt.nz/bus-train-ferry/fares-and-discounts/ferry-fares",
+  "freq": 2,
+  "bbox": [
+    174.74636,
+    -36.84275,
+    174.7683,
+    -36.82687
+  ],
+  "lastChecked": "2026-12-24"
+}

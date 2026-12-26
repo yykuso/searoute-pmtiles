@@ -1,0 +1,17 @@
+{
+  "businessName": "ALD Sea Transport",
+  "routeName": "マンギノオ（カルバヨグ）～オルモック",
+  "portIds": [
+    "PH00136",
+    "PH00161"
+  ],
+  "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/994258/canceled-trips-july-9-2026-super-typhoon-inday/story/",
+  "freq": 2,
+  "bbox": [
+    124.21703,
+    10.84836,
+    124.59789,
+    12.13684
+  ],
+  "lastChecked": "2026-12-24"
+}

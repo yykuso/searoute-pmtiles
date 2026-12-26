@@ -1,0 +1,18 @@
+{
+  "businessName": "SeaExpress Transit ほか（複数社）",
+  "routeName": "カラバル～オロン",
+  "portIds": [
+    "NG00001",
+    "NG00002"
+  ],
+  "url": "https://allafrica.com/stories/202604220338.html",
+  "info": "襲撃・拉致事件の報道あり。治安に注意",
+  "freq": 2,
+  "bbox": [
+    8.26234,
+    4.80291,
+    8.31565,
+    4.96455
+  ],
+  "lastChecked": "2026-12-24"
+}

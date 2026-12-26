@@ -1,0 +1,19 @@
+{
+  "businessName": "コンカルノー市（Passage-Lanriec の渡し船）",
+  "routeName": "ヴィル・クローズ（城壁の町）～ランリエック",
+  "portIds": [
+    "FR00122",
+    "FR00123"
+  ],
+  "url": "https://unidivers.fr/concarneau-bac-electrique-charlie-dalin/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "durationInfo": "数分",
+  "bbox": [
+    -3.91159,
+    47.87256,
+    -3.90979,
+    47.87336
+  ],
+  "lastChecked": "2026-12-24"
+}

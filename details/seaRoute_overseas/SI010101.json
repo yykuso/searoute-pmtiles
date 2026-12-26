@@ -1,0 +1,22 @@
+{
+  "businessName": "Zlatoperka（ズラトペルカ）",
+  "routeName": "ピラン～イゾラ～コペル（日曜はアンカランにも寄港）",
+  "portIds": [
+    "SI00001",
+    "SI00002",
+    "SI00003"
+  ],
+  "url": "https://www.visitizola.com/en/news/zlatoperka-regular-summer-boat-service-between-piran-and-ankaran",
+  "info": "夏季のみ運航（2026年は7/6～8/27、金土を除く）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季（2026年7月6日～8月27日、金土を除く毎日）",
+  "shipName": "Zlatoperka",
+  "bbox": [
+    13.55217,
+    45.52581,
+    13.72979,
+    45.55058
+  ],
+  "lastChecked": "2026-12-24"
+}

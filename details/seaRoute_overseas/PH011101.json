@@ -1,0 +1,17 @@
+{
+  "businessName": "AU. Calucin IV",
+  "routeName": "レアル（ケソン州）～ポリリオ島",
+  "portIds": [
+    "PH00036",
+    "PH00037"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    121.61391,
+    14.65405,
+    121.93503,
+    14.74529
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Horizon",
+  "routeName": "カンヌ～サント・マルグリット島",
+  "portIds": [
+    "FR00047",
+    "FR00098"
+  ],
+  "url": "https://en.cannes-france.com//offers/horizon-ile-sainte-marguerite-en-bateau-au-depart-de-cannes-cannes-en-3605903/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "bbox": [
+    7.01441,
+    43.52228,
+    7.03813,
+    43.54675
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "スタヴスネース～ルンマレー",
+  "portIds": [
+    "SE00090",
+    "SE00105"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.70482,
+    59.28023,
+    18.73139,
+    59.28633
+  ],
+  "lastChecked": "2026-12-24"
+}

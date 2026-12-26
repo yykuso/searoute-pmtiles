@@ -1,0 +1,18 @@
+{
+  "businessName": "Sjøtind（ショーティン）",
+  "routeName": "スンド～ホルスダール～ソールアルノイ",
+  "portIds": [
+    "NO00174",
+    "NO00175",
+    "NO00176"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    13.97366,
+    67.07249,
+    14.06844,
+    67.13679
+  ],
+  "lastChecked": "2026-12-24"
+}

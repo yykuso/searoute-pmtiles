@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "フルヴィーク～エンゲー島",
+  "portIds": [
+    "SE00063",
+    "SE00064"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/angoleden/",
+  "freq": 2,
+  "durationInfo": "約3分",
+  "bbox": [
+    11.54363,
+    58.2374,
+    11.54489,
+    58.23866
+  ],
+  "lastChecked": "2026-12-24"
+}

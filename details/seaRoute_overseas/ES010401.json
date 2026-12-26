@@ -1,0 +1,18 @@
+{
+  "businessName": "Aquabus",
+  "routeName": "イビサ～フォルメンテーラ（ラ・サビナ）",
+  "portIds": [
+    "ES00022",
+    "ES00018"
+  ],
+  "url": "https://www.aquabusferryboats.com/en/schedule",
+  "freq": 2,
+  "freqInfo": "1日多数",
+  "bbox": [
+    1.41055,
+    38.73452,
+    1.44535,
+    38.91243
+  ],
+  "lastChecked": "2026-12-24"
+}

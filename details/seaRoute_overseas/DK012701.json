@@ -1,0 +1,20 @@
+{
+  "businessName": "Alslinjen（アルス航路）",
+  "routeName": "ボイデン（フュン島）～フュンシャウ（アルス島）",
+  "portIds": [
+    "DK00067",
+    "DK00059"
+  ],
+  "url": "https://www.alslinjen.dk/fartplan",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Nerthus（電気フェリー）",
+  "durationInfo": "約40分",
+  "bbox": [
+    9.98527,
+    54.99463,
+    10.08163,
+    55.10662
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Islands Unlimited（アイランズ・アンリミテッド）",
+  "routeName": "セント・ピーター・ポート（ガーンジー島）～ジャージー島",
+  "portIds": [
+    "GG00001",
+    "JE00001"
+  ],
+  "url": "https://guernseypress.com/news/2026/03/20/islands-unlimited-goes-back-on-schedule-from-today",
+  "info": "3～10月の運航。冬は運休",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "週5日、1日最大2往復（3～10月）",
+  "bbox": [
+    -2.52903,
+    49.1595,
+    -2.11604,
+    49.45735
+  ],
+  "lastChecked": "2026-12-24"
+}

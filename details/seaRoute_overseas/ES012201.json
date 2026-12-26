@@ -1,0 +1,21 @@
+{
+  "businessName": "La Canoa de Punta Umbría",
+  "routeName": "ウエルバ～プンタ・ウンブリア",
+  "portIds": [
+    "ES00067",
+    "ES00068"
+  ],
+  "url": "https://www.huelva24.com/provincia/canoa-punta-umbria-cambia-horarios-septiembre-encara-20260830120845-nth.html",
+  "info": "夏のみ運航（2026年は9/13まで）",
+  "note": "season",
+  "freq": 3,
+  "freqInfo": "夏に1日4～5往復",
+  "durationInfo": "約40分",
+  "bbox": [
+    -6.97614,
+    37.17967,
+    -6.95549,
+    37.25504
+  ],
+  "lastChecked": "2026-12-24"
+}

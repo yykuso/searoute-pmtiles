@@ -1,0 +1,17 @@
+{
+  "businessName": "Wergeland-Halsvik（ヴェルゲラン・ハルスヴィーク）",
+  "routeName": "ヒーサロイ～ミョーネス",
+  "portIds": [
+    "NO00296",
+    "NO00297"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.01723,
+    60.99733,
+    5.02977,
+    61.00017
+  ],
+  "lastChecked": "2026-12-24"
+}

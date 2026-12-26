@@ -1,0 +1,18 @@
+{
+  "businessName": "Ionion Pelagos",
+  "routeName": "サミ（ケファロニア）～アスタコス",
+  "portIds": [
+    "GR00097",
+    "GR00104"
+  ],
+  "url": "https://ionionpelagos.com/",
+  "freq": 2,
+  "freqInfo": "1日2便",
+  "bbox": [
+    20.64594,
+    38.25232,
+    21.0842,
+    38.53423
+  ],
+  "lastChecked": "2026-12-24"
+}

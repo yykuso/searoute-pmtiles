@@ -1,0 +1,19 @@
+{
+  "businessName": "Peddells Thursday Island Tours",
+  "routeName": "セイシア～木曜島",
+  "portIds": [
+    "AU00065",
+    "AU00066"
+  ],
+  "url": "https://peddellsferry.com.au/ferry-timetable",
+  "freq": 1,
+  "freqInfo": "時期により週3～6日",
+  "durationInfo": "約1時間10分",
+  "bbox": [
+    142.20919,
+    -10.84657,
+    142.37033,
+    -10.58631
+  ],
+  "lastChecked": "2026-12-24"
+}

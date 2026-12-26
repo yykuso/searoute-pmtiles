@@ -1,0 +1,18 @@
+{
+  "businessName": "Lax Kw'alaams Band",
+  "routeName": "タック入り江（プリンス・ルパート）～エアロ・ポイント（ラックス・クワラームス）",
+  "portIds": [
+    "CA00148",
+    "CA00149"
+  ],
+  "url": "https://laxkwalaams.ca/ferryschedulechangeaugust42026/",
+  "freq": 2,
+  "shipName": "Spirit of Lax Kw'alaams",
+  "bbox": [
+    -130.31471,
+    54.33343,
+    -130.25466,
+    54.4337
+  ],
+  "lastChecked": "2026-12-24"
+}

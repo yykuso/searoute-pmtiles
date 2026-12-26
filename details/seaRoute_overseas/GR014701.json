@@ -1,0 +1,19 @@
+{
+  "businessName": "Αγιορείτικες Γραμμές（アトス山航路）",
+  "routeName": "ウラノーポリ～ダフニ（アトス山）",
+  "portIds": [
+    "GR00146",
+    "GR00147"
+  ],
+  "url": "https://www.skai.gr/news/greece/ouranoupoli-ayksisi-30-ton-epivaton-pou-taksideyoun-pros-to-agion-oros",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約45分～2時間",
+  "bbox": [
+    23.97848,
+    40.21487,
+    24.22151,
+    40.3256
+  ],
+  "lastChecked": "2026-12-24"
+}

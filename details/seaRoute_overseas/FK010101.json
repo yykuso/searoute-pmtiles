@@ -1,0 +1,19 @@
+{
+  "businessName": "Workboat Services",
+  "routeName": "ニュー・ヘイブン～ポート・ハワード",
+  "portIds": [
+    "FK00001",
+    "FK00002"
+  ],
+  "url": "https://www.falklandislands.com/plan-your-trip/visitor-information/workboat-services-limited-p678731",
+  "freq": 1,
+  "freqInfo": "夏は週5日、冬は週6日まで（固定ダイヤなし）",
+  "shipName": "MV Concordia Bay",
+  "bbox": [
+    -59.54109,
+    -51.72881,
+    -59.2055,
+    -51.61857
+  ],
+  "lastChecked": "2026-12-24"
+}

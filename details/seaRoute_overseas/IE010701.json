@@ -1,0 +1,18 @@
+{
+  "businessName": "The Arranmore Ferry（Cara na nOileán）",
+  "routeName": "バートンポート～アランモア島",
+  "portIds": [
+    "IE00017",
+    "IE00018"
+  ],
+  "url": "https://www.thearranmoreferry.com/",
+  "freq": 2,
+  "shipName": "Arranmore Blu ほか",
+  "bbox": [
+    -8.49553,
+    54.9801,
+    -8.44156,
+    54.98976
+  ],
+  "lastChecked": "2026-12-24"
+}

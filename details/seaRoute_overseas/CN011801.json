@@ -1,0 +1,18 @@
+{
+  "businessName": "青島水霊山水陸交通",
+  "routeName": "積米崖～霊山島",
+  "portIds": [
+    "CN00089",
+    "CN00090"
+  ],
+  "url": "https://news.qingdaonews.com/qingdao/2026-05/26/content_23736378.htm",
+  "freq": 2,
+  "durationInfo": "約30～40分",
+  "bbox": [
+    120.15595,
+    35.77221,
+    120.16631,
+    35.92256
+  ],
+  "lastChecked": "2026-12-24"
+}

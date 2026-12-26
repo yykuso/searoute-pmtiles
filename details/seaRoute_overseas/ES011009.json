@@ -1,0 +1,18 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "カディス～ラス・パルマス（グラン・カナリア島）",
+  "portIds": [
+    "ES00039",
+    "ES00026"
+  ],
+  "url": "https://www.baleariacanarias.com/es/rutas-horarios/ferry-cadiz-gran-canaria",
+  "freq": 1,
+  "freqInfo": "週の便数は航路全体で4往復（夏）",
+  "bbox": [
+    -15.41486,
+    28.1358,
+    -6.28988,
+    36.53102
+  ],
+  "lastChecked": "2026-12-24"
+}

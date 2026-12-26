@@ -1,0 +1,27 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 101）",
+  "routeName": "マウメレ～ララントゥカ～ワイウェラン～ウランドニ～レウォレバ～バラウリン～バラヌサ～カラバヒ～マリタイン～アタププ～クパン",
+  "portIds": [
+    "ID00172",
+    "ID00287",
+    "ID00124",
+    "ID00206",
+    "ID00109",
+    "ID00288",
+    "ID00068",
+    "ID00054",
+    "ID00289",
+    "ID00290",
+    "ID00048"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/977821/19-rute-dan-jadwal-tol-laut-km-sabuk-nusantara-101-terbaru-di-september-diawali-maumere-larantuka",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 101",
+  "bbox": [
+    122.21935,
+    -10.19334,
+    125.14562,
+    -8.05529
+  ],
+  "lastChecked": "2026-12-24"
+}

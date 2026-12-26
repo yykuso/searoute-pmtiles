@@ -1,0 +1,21 @@
+{
+  "businessName": "소안농협（所安農協）",
+  "routeName": "莞島（花興浦）～蘆花島（東泉）～所安島",
+  "portIds": [
+    "KR00264",
+    "KR00265",
+    "KR00266"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=350",
+  "freq": 3,
+  "freqInfo": "1日12往復",
+  "shipName": "大韓・民国・万歳",
+  "durationInfo": "約1時間",
+  "bbox": [
+    126.62466,
+    34.1796,
+    126.67869,
+    34.30446
+  ],
+  "lastChecked": "2026-12-24"
+}

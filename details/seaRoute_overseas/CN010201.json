@@ -1,0 +1,19 @@
+{
+  "businessName": "海南海峡航運",
+  "routeName": "海口（新海港）～北海（北海国際客運港）",
+  "portIds": [
+    "CN00031",
+    "CN00035"
+  ],
+  "url": "https://stock.10jqka.com.cn/20260714/c678177237.shtml",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "durationInfo": "約9時間30分",
+  "bbox": [
+    109.10926,
+    20.04884,
+    110.15017,
+    21.41962
+  ],
+  "lastChecked": "2026-12-24"
+}

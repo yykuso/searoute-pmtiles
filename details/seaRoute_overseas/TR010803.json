@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "カドゥキョイ～ベシクタシュ",
+  "portIds": [
+    "TR00026",
+    "TR00029"
+  ],
+  "url": "https://www.birgun.net/haber/ibb-sehir-hatlari-kis-tarifesi-kadikoy-besiktas-vapur-saatleri-eylul-2026-guncel-734844",
+  "freq": 2,
+  "bbox": [
+    29.00082,
+    40.99183,
+    29.02155,
+    41.03999
+  ],
+  "lastChecked": "2026-12-24"
+}

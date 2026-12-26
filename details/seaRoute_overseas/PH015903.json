@@ -1,0 +1,19 @@
+{
+  "businessName": "Trans-Asia Shipping Lines",
+  "routeName": "セブ～タクロバン",
+  "portIds": [
+    "PH00002",
+    "PH00135"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "Asia Pacific",
+  "durationInfo": "約16時間",
+  "bbox": [
+    123.89708,
+    9.978,
+    125.3143,
+    11.2595
+  ],
+  "lastChecked": "2026-12-24"
+}

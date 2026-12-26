@@ -1,0 +1,17 @@
+{
+  "businessName": "ソンクラー県自治体（PAO）",
+  "routeName": "ソンクラー～シンハナコーン",
+  "portIds": [
+    "TH00049",
+    "TH00050"
+  ],
+  "url": "https://ferry.songkhlapao.go.th/new/frontpage",
+  "freq": 2,
+  "bbox": [
+    100.57476,
+    7.21807,
+    100.5798,
+    7.22106
+  ],
+  "lastChecked": "2026-12-24"
+}

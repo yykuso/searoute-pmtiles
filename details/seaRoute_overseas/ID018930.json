@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "アンパナ～ワカイ（トギアン諸島）",
+  "portIds": [
+    "ID00240",
+    "ID00099"
+  ],
+  "url": "https://koran-jakarta.com/2026-07-24/asdp-dorong-integrasi-wilayah-banggai-kian-prospektif",
+  "freq": 2,
+  "bbox": [
+    121.57988,
+    -0.86685,
+    121.86983,
+    -0.38153
+  ],
+  "lastChecked": "2026-12-24"
+}

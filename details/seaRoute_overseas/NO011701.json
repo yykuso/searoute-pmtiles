@@ -1,0 +1,18 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "テッローク～ハーランスフィヨルド～ビンダールセイデ（ビンダール地区）",
+  "portIds": [
+    "NO00128",
+    "NO00129",
+    "NO00130"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.26311,
+    65.09013,
+    12.39867,
+    65.25096
+  ],
+  "lastChecked": "2026-12-24"
+}

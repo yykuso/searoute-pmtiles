@@ -1,0 +1,21 @@
+{
+  "businessName": "Mavi Marmara",
+  "routeName": "ベシクタシュ～カバタシュ～エミノニュ～ヘイベリアダ島～ビュユクアダ島",
+  "portIds": [
+    "TR00029",
+    "TR00030",
+    "TR00024",
+    "TR00032",
+    "TR00028"
+  ],
+  "url": "https://mavimarmara.net/tarifeler/besiktas-buyukada",
+  "info": "12月24日はベシクタシュ～カバタシュが欠航表示",
+  "freq": 2,
+  "bbox": [
+    28.97347,
+    40.87473,
+    29.12556,
+    41.04083
+  ],
+  "lastChecked": "2026-12-24"
+}

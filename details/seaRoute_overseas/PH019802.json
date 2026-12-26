@@ -1,0 +1,20 @@
+{
+  "businessName": "SeaCat（Grand Ferries）",
+  "routeName": "セブ～ナバル～カトバロガン",
+  "portIds": [
+    "PH00002",
+    "PH00133",
+    "PH00134"
+  ],
+  "url": "https://pamasahe.com/posts/seacat-to-resume-cebu-catbalogan-ferry-trips-via-naval-on-december-12",
+  "freq": 1,
+  "freqInfo": "週3便",
+  "durationInfo": "約5時間40分",
+  "bbox": [
+    123.90897,
+    10.29266,
+    124.87738,
+    11.77471
+  ],
+  "lastChecked": "2026-12-24"
+}

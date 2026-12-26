@@ -1,0 +1,18 @@
+{
+  "businessName": "Superdong（スーパードン）",
+  "routeName": "ハーティエン～フーコック島（バイボン）",
+  "portIds": [
+    "VN00002",
+    "VN00003"
+  ],
+  "url": "https://online.superdong.com.vn/",
+  "freq": 2,
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    104.03874,
+    10.14575,
+    104.4886,
+    10.37853
+  ],
+  "lastChecked": "2026-12-24"
+}

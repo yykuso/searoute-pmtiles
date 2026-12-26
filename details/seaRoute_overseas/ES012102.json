@@ -1,0 +1,18 @@
+{
+  "businessName": "カディス湾交通コンソーシアム（UTE Catamaranes）",
+  "routeName": "カディス～ロタ",
+  "portIds": [
+    "ES00039",
+    "ES00066"
+  ],
+  "url": "https://cmtbc.es/?op=maritimo",
+  "freq": 2,
+  "durationInfo": "約35分",
+  "bbox": [
+    -6.35273,
+    36.53082,
+    -6.27533,
+    36.61531
+  ],
+  "lastChecked": "2026-12-24"
+}

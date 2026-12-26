@@ -1,0 +1,18 @@
+{
+  "businessName": "TS Laevad",
+  "routeName": "ヴィルツ～クイヴァストゥ（ムフ島・サーレマー島）",
+  "portIds": [
+    "EE00005",
+    "EE00006"
+  ],
+  "url": "https://www.praamid.ee/",
+  "freq": 2,
+  "freqInfo": "毎日（多数）",
+  "bbox": [
+    23.4006,
+    58.57374,
+    23.5083,
+    58.57672
+  ],
+  "lastChecked": "2026-12-24"
+}

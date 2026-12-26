@@ -1,0 +1,18 @@
+{
+  "businessName": "Hovertravel（ホバートラベル）",
+  "routeName": "サウスシー（ポーツマス）～ライド（ワイト島）",
+  "portIds": [
+    "GB00140",
+    "GB00141"
+  ],
+  "url": "https://www.hovertravel.co.uk/timetables/",
+  "freq": 2,
+  "durationInfo": "約10分",
+  "bbox": [
+    -1.15848,
+    50.73274,
+    -1.09991,
+    50.78495
+  ],
+  "lastChecked": "2026-12-24"
+}

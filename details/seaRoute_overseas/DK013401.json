@@ -1,0 +1,21 @@
+{
+  "businessName": "M/F Columbus（フレゼリクスソン市）",
+  "routeName": "クルフーセ～セーラエル",
+  "portIds": [
+    "DK00080",
+    "DK00081"
+  ],
+  "url": "https://mfcolumbus.frederikssund.dk/",
+  "info": "春～秋の季節運航（2027年3月25日再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "春～秋の季節運航",
+  "shipName": "M/F Columbus",
+  "bbox": [
+    11.90244,
+    55.93731,
+    11.90528,
+    55.94439
+  ],
+  "lastChecked": "2026-12-24"
+}

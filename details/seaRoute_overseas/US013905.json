@@ -1,0 +1,20 @@
+{
+  "businessName": "Seastreak",
+  "routeName": "ニューベッドフォード～ナンタケット島",
+  "portIds": [
+    "US00214",
+    "US00213"
+  ],
+  "url": "https://seastreak.com/ferry-routes-and-schedules/between-new-bedford-nantucket-ma/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年11月末～12月初めの便あり）",
+  "bbox": [
+    -70.91935,
+    41.28619,
+    -70.08861,
+    41.63587
+  ],
+  "lastChecked": "2026-12-24"
+}

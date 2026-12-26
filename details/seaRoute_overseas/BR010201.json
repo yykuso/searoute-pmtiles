@@ -1,0 +1,19 @@
+{
+  "businessName": "Barcas Rio",
+  "routeName": "プラサ・キンゼ（リオ）～アラリボイア（ニテロイ）",
+  "portIds": [
+    "BR00022",
+    "BR00023"
+  ],
+  "url": "https://diariodotransporte.com.br/2026/06/24/barcas-do-rio-de-janeiro-tem-reforco-na-operacao-e-mudancas-de-horarios-nesta-quarta-feira-24-para-jogo-da-selecao-brasileira/",
+  "freq": 2,
+  "freqInfo": "平日は15分前後おき",
+  "durationInfo": "約20分",
+  "bbox": [
+    -43.17145,
+    -22.90274,
+    -43.12497,
+    -22.89407
+  ],
+  "lastChecked": "2026-12-24"
+}

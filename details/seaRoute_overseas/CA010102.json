@@ -1,0 +1,20 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "バーンサイド～セント・ブレンダンズ",
+  "portIds": [
+    "CA00008",
+    "CA00009"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/b-brendans/",
+  "freq": 3,
+  "freqInfo": "冬は1日3往復（2026-12-24の511NL）",
+  "shipName": "MV Grace Sparkes",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -53.7864,
+    48.71574,
+    -53.69602,
+    48.83567
+  ],
+  "lastChecked": "2026-12-24"
+}

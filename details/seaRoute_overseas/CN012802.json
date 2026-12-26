@@ -1,0 +1,18 @@
+{
+  "businessName": "横琴客運碼頭（運航会社は未確認）",
+  "routeName": "珠海（横琴）～外伶仃島",
+  "portIds": [
+    "CN00133",
+    "CN00045"
+  ],
+  "url": "https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3881129.html",
+  "freq": 2,
+  "freqInfo": "毎日運航",
+  "bbox": [
+    113.54657,
+    22.06456,
+    114.02311,
+    22.1172
+  ],
+  "lastChecked": "2026-12-24"
+}

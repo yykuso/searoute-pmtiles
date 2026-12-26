@@ -1,0 +1,19 @@
+{
+  "businessName": "Somarco（Barcazas Somarco）",
+  "routeName": "フィヨルド・ラルゴ～カレタ・ゴンサロ",
+  "portIds": [
+    "CL00039",
+    "CL00017"
+  ],
+  "url": "https://www.barcazas.cl/informacion-de-ruta/",
+  "freq": 2,
+  "freqInfo": "両方向に運航",
+  "shipName": "Kotaix ほか",
+  "bbox": [
+    -72.60396,
+    -42.55871,
+    -72.52335,
+    -42.54552
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "セーボ～レクネス",
+  "portIds": [
+    "NO00118",
+    "NO00119"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.47617,
+    62.20432,
+    6.53429,
+    62.21197
+  ],
+  "lastChecked": "2026-12-24"
+}

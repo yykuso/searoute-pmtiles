@@ -1,0 +1,19 @@
+{
+  "businessName": "Ionian Sea Ferries",
+  "routeName": "アルゴストリ～リクスリ",
+  "portIds": [
+    "GR00110",
+    "GR00111"
+  ],
+  "url": "https://www.ionianseaferries.gr/el/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Agios Gerasimos ほか",
+  "bbox": [
+    20.43942,
+    38.18158,
+    20.48977,
+    38.20154
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ホーボーケン（NJトランジット・ターミナル）～ウォール街（ピア11）",
+  "portIds": [
+    "US00166",
+    "US00139"
+  ],
+  "url": "https://www.nywaterway.com/HobNJTT-Pier11WallStRoute.aspx",
+  "freq": 2,
+  "freqInfo": "平日の通勤時間帯",
+  "bbox": [
+    -74.02656,
+    40.69845,
+    -74.0055,
+    40.73504
+  ],
+  "lastChecked": "2026-12-24"
+}

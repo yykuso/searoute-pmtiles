@@ -1,0 +1,18 @@
+{
+  "businessName": "Blekingetrafiken",
+  "routeName": "カールスクルーナ（ハンデルスハムネン）～トルンメネース",
+  "portIds": [
+    "SE00017",
+    "SE00154"
+  ],
+  "url": "https://www.blekingetrafiken.se/reseinformation/skargardstrafik/karlskrona-skargard/",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    15.59686,
+    56.15373,
+    15.72443,
+    56.1636
+  ],
+  "lastChecked": "2026-12-24"
+}

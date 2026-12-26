@@ -1,0 +1,16 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "バルーオスンド渡し（島側）～バルーオスンド渡し（本土側）",
+  "portIds": [
+    "FI00011"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/barosund.html",
+  "freq": 2,
+  "bbox": [
+    23.87634,
+    59.97586,
+    23.87992,
+    59.97719
+  ],
+  "lastChecked": "2026-12-24"
+}

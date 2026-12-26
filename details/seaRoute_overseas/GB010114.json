@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "トバモリー（マル島）～キルホアン",
+  "portIds": [
+    "GB00037",
+    "GB00038"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/tobermory-kilchoan/",
+  "freq": 2,
+  "bbox": [
+    -6.09418,
+    56.62348,
+    -6.05659,
+    56.68878
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Dream Ferries",
+  "routeName": "ラ・セイバ～ウティラ島",
+  "portIds": [
+    "HN00001",
+    "HN00004"
+  ],
+  "url": "https://hondurasferry.com/en/horarios-y-precios-en/",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "Utila Dream",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -86.90047,
+    15.80249,
+    -86.76078,
+    16.09537
+  ],
+  "lastChecked": "2026-12-24"
+}

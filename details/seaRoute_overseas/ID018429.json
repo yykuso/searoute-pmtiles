@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "アライ・インシット～ペチャ・ブユン",
+  "portIds": [
+    "ID00391",
+    "ID00392"
+  ],
+  "url": "https://selatpanjangpos.id/rute-domestik-dan-internasional-tetap-beroperasi-ksop-selatpanjang-sampaikan-jadwal-terbaru/",
+  "freq": 2,
+  "freqInfo": "水曜2往復",
+  "shipName": "KMP Tirus Meranti",
+  "bbox": [
+    102.66496,
+    0.99909,
+    102.6665,
+    1.01667
+  ],
+  "lastChecked": "2026-12-24"
+}

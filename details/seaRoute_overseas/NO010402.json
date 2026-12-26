@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord Shuttle（フィヨルド・シャトル）",
+  "routeName": "ホレン～ニー・ヘッレスンド",
+  "portIds": [
+    "NO00020",
+    "NO00021"
+  ],
+  "url": "https://www.akt.no/planlegg-reisen/rutetabeller-agder/",
+  "freq": 2,
+  "bbox": [
+    7.80883,
+    58.05166,
+    7.83505,
+    58.07696
+  ],
+  "lastChecked": "2026-12-24"
+}

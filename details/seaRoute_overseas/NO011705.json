@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "ホルン～アンダルスヴォーグ",
+  "portIds": [
+    "NO00135",
+    "NO00138"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.30242,
+    65.57557,
+    12.39554,
+    65.5856
+  ],
+  "lastChecked": "2026-12-24"
+}

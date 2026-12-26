@@ -1,0 +1,17 @@
+{
+  "businessName": "Atlânticoline",
+  "routeName": "カイス・ド・ピコ（ピコ島）～ヴェラス（サン・ジョルジェ島）",
+  "portIds": [
+    "PT00037",
+    "PT00038"
+  ],
+  "url": "https://www.atlanticoline.pt/horarios/",
+  "freq": 2,
+  "bbox": [
+    -28.32107,
+    38.53104,
+    -28.20355,
+    38.67935
+  ],
+  "lastChecked": "2026-12-24"
+}

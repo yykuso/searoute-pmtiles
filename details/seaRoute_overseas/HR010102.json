@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ヴァルビスカ（クルク島）～メラグ（ツレス島）",
+  "portIds": [
+    "HR00011",
+    "HR00012"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/valbiska_krk_-_merag_cres",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    14.44807,
+    44.98016,
+    14.49687,
+    45.02788
+  ],
+  "lastChecked": "2026-12-24"
+}

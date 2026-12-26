@@ -1,0 +1,18 @@
+{
+  "businessName": "招商蛇口（蛇口郵輪母港）",
+  "routeName": "深圳（蛇口）～珠海（九洲港）",
+  "portIds": [
+    "CN00022",
+    "CN00021"
+  ],
+  "url": "https://www.cmskchp.com/transport",
+  "freq": 2,
+  "durationInfo": "約60分",
+  "bbox": [
+    113.58644,
+    22.236,
+    113.91111,
+    22.4712
+  ],
+  "lastChecked": "2026-12-24"
+}

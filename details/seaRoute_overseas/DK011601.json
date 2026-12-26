@@ -1,0 +1,20 @@
+{
+  "businessName": "Færgefarten Orø-Holbæk（ホルベック市）",
+  "routeName": "ホルベック～オーロー島",
+  "portIds": [
+    "DK00047",
+    "DK00048"
+  ],
+  "url": "https://holbaek.dk/service-og-selvbetjening/teknik-og-miljoe/faergefarten-oroe-holbaek",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Orø",
+  "durationInfo": "約25分",
+  "bbox": [
+    11.70843,
+    55.72087,
+    11.79974,
+    55.75522
+  ],
+  "lastChecked": "2026-12-24"
+}

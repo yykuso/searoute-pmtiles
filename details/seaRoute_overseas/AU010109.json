@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～ワトソンズ・ベイ（F9）",
+  "portIds": [
+    "AU00001",
+    "AU00010"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f9/090f9",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.2111,
+    -33.8606,
+    151.28098,
+    -33.84353
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,23 @@
+{
+  "businessName": "CV Interilhas（CVインテリリャス）",
+  "routeName": "ミンデロ（サンヴィセンテ島）～タラファル（サンニコラウ島）～パルメイラ（サル島）～サル・レイ（ボアヴィスタ島）～プライア（サンティアゴ島）",
+  "portIds": [
+    "CV00001",
+    "CV00007",
+    "CV00008",
+    "CV00009",
+    "CV00003"
+  ],
+  "url": "https://cvinterilhas.cv/rotas-e-horarios",
+  "freq": 1,
+  "freqInfo": "週2回（公式の表示）",
+  "shipName": "Dona Tututa",
+  "durationInfo": "ミンデロ→サンニコラウ約5時間、サンニコラウ→サル約8時間",
+  "bbox": [
+    -25.00082,
+    14.8981,
+    -22.92043,
+    16.93
+  ],
+  "lastChecked": "2026-12-24"
+}

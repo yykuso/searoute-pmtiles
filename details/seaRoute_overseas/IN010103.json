@@ -1,0 +1,20 @@
+{
+  "businessName": "Nautika",
+  "routeName": "ニール島～ポートブレア",
+  "portIds": [
+    "IN00004",
+    "IN00002"
+  ],
+  "url": "https://www.gonautika.com/",
+  "freq": 3,
+  "freqInfo": "1日3便（ニール発）",
+  "shipName": "Nautika",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    92.7321,
+    11.67397,
+    93.03965,
+    11.86551
+  ],
+  "lastChecked": "2026-12-24"
+}

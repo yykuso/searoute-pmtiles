@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "アースラ～アイリスマー（ハンマロンサルミ）",
+  "portIds": [
+    "FI00014",
+    "FI00015"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/hammaronsalmi.html",
+  "freq": 2,
+  "bbox": [
+    21.96154,
+    60.31377,
+    21.96331,
+    60.31624
+  ],
+  "lastChecked": "2026-12-24"
+}

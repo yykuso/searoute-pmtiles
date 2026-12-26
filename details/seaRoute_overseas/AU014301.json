@@ -1,0 +1,19 @@
+{
+  "businessName": "Transperth",
+  "routeName": "エリザベス・キー～サウス・パース（メンズ・ストリート）",
+  "portIds": [
+    "AU00097",
+    "AU00098"
+  ],
+  "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/ferry-service-winter-timetable",
+  "freq": 2,
+  "freqInfo": "毎日15～30分間隔",
+  "durationInfo": "約10分",
+  "bbox": [
+    115.85394,
+    -31.97056,
+    115.85618,
+    -31.9582
+  ],
+  "lastChecked": "2026-12-24"
+}

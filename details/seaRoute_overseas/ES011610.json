@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "ポルトノボ～オンス島",
+  "portIds": [
+    "ES00056",
+    "ES00057"
+  ],
+  "url": "https://www.mardeons.es/precios-y-horarios/",
+  "info": "聖週間と5/15～9/15の運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.92951,
+    42.3767,
+    -8.82201,
+    42.39558
+  ],
+  "lastChecked": "2026-12-24"
+}

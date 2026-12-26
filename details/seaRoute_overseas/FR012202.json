@@ -1,0 +1,21 @@
+{
+  "businessName": "Navix",
+  "routeName": "ポール・ナヴァロ～ベル・イル島",
+  "portIds": [
+    "FR00077",
+    "FR00024"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Belle-ile-en-Mer-P22-25pdf.pdf",
+  "info": "季節運航（2026年は4/4～10/2）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4/4～7/5・8/29～10/2は曜日限定、7/6～8/28が夏ダイヤ。ポール・ナヴァロ9:35発、帰り18:00発",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -3.15186,
+    47.34673,
+    -2.91634,
+    47.55048
+  ],
+  "lastChecked": "2026-12-24"
+}

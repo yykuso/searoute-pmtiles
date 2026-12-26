@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "朱家尖（西岙）～登歩島",
+  "portIds": [
+    "CN00093",
+    "CN00095"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 1,
+  "freqInfo": "週に数便",
+  "bbox": [
+    122.30565,
+    29.88352,
+    122.36621,
+    29.8998
+  ],
+  "lastChecked": "2026-12-24"
+}

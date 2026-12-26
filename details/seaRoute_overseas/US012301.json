@@ -1,0 +1,18 @@
+{
+  "businessName": "Flagship（サンディエゴ湾フェリー）",
+  "routeName": "ブロードウェイ・ピア（サンディエゴ）～コロナド",
+  "portIds": [
+    "US00099",
+    "US00100"
+  ],
+  "url": "https://www.sandiego.gov/riskmanagement/services/tap/ferry",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -117.17868,
+    32.69994,
+    -117.16979,
+    32.71525
+  ],
+  "lastChecked": "2026-12-24"
+}

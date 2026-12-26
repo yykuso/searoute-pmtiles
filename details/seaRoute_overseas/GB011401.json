@@ -1,0 +1,18 @@
+{
+  "businessName": "Red Funnel（レッド・ファンネル）",
+  "routeName": "サウサンプトン～イースト・カウズ（ワイト島）",
+  "portIds": [
+    "GB00137",
+    "GB00138"
+  ],
+  "url": "https://www.redfunnel.co.uk/isle-of-wight-ferry/plan/timetables",
+  "freq": 2,
+  "durationInfo": "約1時間",
+  "bbox": [
+    -1.40746,
+    50.75913,
+    -1.29058,
+    50.89601
+  ],
+  "lastChecked": "2026-12-24"
+}

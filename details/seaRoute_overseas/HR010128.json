@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ロガチ（ショルタ島）～スプリト",
+  "portIds": [
+    "HR00068",
+    "HR00001"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/split_-_rogac_solta",
+  "freq": 2,
+  "durationInfo": "約60分",
+  "bbox": [
+    16.30062,
+    43.39713,
+    16.43966,
+    43.50233
+  ],
+  "lastChecked": "2026-12-24"
+}

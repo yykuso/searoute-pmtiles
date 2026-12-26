@@ -1,0 +1,20 @@
+{
+  "businessName": "Molslinjen",
+  "routeName": "オッデン（シェラン島）～オーフス",
+  "portIds": [
+    "DK00076",
+    "DK00077"
+  ],
+  "url": "https://via.ritzau.dk/pressemeddelelse/14878988/faerger-far-forrygende-start-pa-2026?publisherId=12030451&lang=da",
+  "freq": 3,
+  "freqInfo": "1日最大12便",
+  "shipName": "Express 4 ほか",
+  "durationInfo": "約80～90分",
+  "bbox": [
+    10.25309,
+    55.96695,
+    11.29969,
+    56.15756
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Schleifähre Missunde",
+  "routeName": "ブローダースビー～コーゼル（ミスンデの渡し）",
+  "portIds": [
+    "DE00066",
+    "DE00067"
+  ],
+  "url": "https://www.yacht.de/reisen-chartern/deutschland/schleifaehre-missunde-ii-kehrt-zurueck/",
+  "info": "渡し船の交代で運休中。再開日は未定",
+  "note": "suspend",
+  "freq": 2,
+  "bbox": [
+    9.71514,
+    54.52317,
+    9.71683,
+    54.52415
+  ],
+  "lastChecked": "2026-12-24"
+}

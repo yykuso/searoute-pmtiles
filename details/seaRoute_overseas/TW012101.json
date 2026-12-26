@@ -1,0 +1,20 @@
+{
+  "businessName": "龍鴻・大發・帆利",
+  "routeName": "後壁湖～蘭嶼",
+  "portIds": [
+    "TW00028",
+    "TW00023"
+  ],
+  "url": "https://www.cna.com.tw/news/ahel/202608050200.aspx",
+  "info": "春～秋の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "春～秋の季節運航",
+  "bbox": [
+    120.74563,
+    21.89018,
+    121.50802,
+    22.06105
+  ],
+  "lastChecked": "2026-12-24"
+}

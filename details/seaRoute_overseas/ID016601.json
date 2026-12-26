@@ -1,0 +1,19 @@
+{
+  "businessName": "フェリー KMP Temi",
+  "routeName": "トゥアル～カイマナ～ファクファク",
+  "portIds": [
+    "ID00303",
+    "ID00192",
+    "ID00190"
+  ],
+  "url": "https://ambon.antaranews.com/berita/316198/asdp-ambon-tambah-dua-lintasan-perintis-di-2026",
+  "freq": 2,
+  "shipName": "KMP Temi",
+  "bbox": [
+    132.30993,
+    -5.63356,
+    133.75788,
+    -2.93233
+  ],
+  "lastChecked": "2026-12-24"
+}

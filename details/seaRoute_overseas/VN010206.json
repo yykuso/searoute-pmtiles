@@ -1,0 +1,17 @@
+{
+  "businessName": "Superdong（スーパードン）",
+  "routeName": "フーコック島～トーチャウ島",
+  "portIds": [
+    "VN00008",
+    "VN00009"
+  ],
+  "url": "https://online.superdong.com.vn/",
+  "freq": 2,
+  "bbox": [
+    103.45025,
+    9.2954,
+    104.0148,
+    10.01258
+  ],
+  "lastChecked": "2026-12-24"
+}

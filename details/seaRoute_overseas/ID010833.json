@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ビトゥン（スラウェシ島）～トベロ（ハルマヘラ島）",
+  "portIds": [
+    "ID00070",
+    "ID00089"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    125.2002,
+    1.44022,
+    128.08281,
+    2.23359
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バトゥリチン（カリマンタン）～タンジュン・スルダン（ラウト島）",
+  "portIds": [
+    "ID00077",
+    "ID00079"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    116.00951,
+    -3.47443,
+    116.04162,
+    -3.45174
+  ],
+  "lastChecked": "2026-12-24"
+}

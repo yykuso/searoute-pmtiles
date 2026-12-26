@@ -1,0 +1,17 @@
+{
+  "businessName": "Ultramar",
+  "routeName": "プラヤ・トルトゥガス（カンクン）～イスラ・ムヘーレス",
+  "portIds": [
+    "MX00009",
+    "MX00008"
+  ],
+  "url": "https://www.ultramarferry.com/es",
+  "freq": 2,
+  "bbox": [
+    -86.76869,
+    21.14025,
+    -86.74674,
+    21.25415
+  ],
+  "lastChecked": "2026-12-24"
+}

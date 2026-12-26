@@ -1,0 +1,18 @@
+{
+  "businessName": "Société des traversiers du Québec（STQ・ケベック州フェリー公社）",
+  "routeName": "モンマニー～イル・オー・グリュ",
+  "portIds": [
+    "CA00047",
+    "CA00048"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-lisle-aux-grues-montmagny/horaire",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -70.55676,
+    46.9901,
+    -70.53037,
+    47.05517
+  ],
+  "lastChecked": "2026-12-24"
+}

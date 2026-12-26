@@ -1,0 +1,26 @@
+{
+  "businessName": "PELNI（KM Bukit Raya）",
+  "routeName": "スラバヤ～ポンティアナック～スラサン～ミダイ～ナトゥナ～タレンパ～レトゥン～キジャン～ブリニュ～ジャカルタ（タンジュン・プリオク）",
+  "portIds": [
+    "ID00147",
+    "ID00093",
+    "ID00179",
+    "ID00184",
+    "ID00193",
+    "ID00185",
+    "ID00186",
+    "ID00309",
+    "ID00334",
+    "ID00335"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987501/jadwal-kapal-pelni-bukit-raya-hingga-10-desember-2026-terdekat-pontianak-serasan-midai-natuna",
+  "freq": 2,
+  "shipName": "KM Bukit Raya",
+  "bbox": [
+    104.46043,
+    -7.19641,
+    112.73307,
+    3.6785
+  ],
+  "lastChecked": "2026-12-24"
+}

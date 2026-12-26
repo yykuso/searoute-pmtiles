@@ -1,0 +1,21 @@
+{
+  "businessName": "Department of Marine and Ports（バミューダ政府）",
+  "routeName": "ロイヤル・ネイバル・ドックヤード～セント・ジョージ（オレンジ航路）",
+  "portIds": [
+    "BM00002",
+    "BM00006"
+  ],
+  "url": "https://www.gov.bm/news/introduction-2026-summer-ferry-schedule",
+  "info": "5～10月の季節運航。冬は休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季は月～土",
+  "durationInfo": "約45分",
+  "bbox": [
+    -64.83465,
+    32.3147,
+    -64.65954,
+    32.39356
+  ],
+  "lastChecked": "2026-12-24"
+}

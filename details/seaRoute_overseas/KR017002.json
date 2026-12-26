@@ -1,0 +1,21 @@
+{
+  "businessName": "신아해운（新亜海運）",
+  "routeName": "白也～蓋島（花山）～金鰲島（咸九味）",
+  "portIds": [
+    "KR00302",
+    "KR00300",
+    "KR00301"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 2,
+  "freqInfo": "平日4往復、土日5往復",
+  "shipName": "閑麗フェリー7号",
+  "durationInfo": "約30～40分",
+  "bbox": [
+    127.65426,
+    34.53766,
+    127.7098,
+    34.6182
+  ],
+  "lastChecked": "2026-12-24"
+}

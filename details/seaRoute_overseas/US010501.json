@@ -1,0 +1,19 @@
+{
+  "businessName": "ケチカン・ゲートウェイ郡",
+  "routeName": "ケチカン～ケチカン空港（グラビーナ島）",
+  "portIds": [
+    "US00008",
+    "US00039"
+  ],
+  "url": "https://www.borough.ketchikan.ak.us/147/Airport-Ferry",
+  "freq": 2,
+  "freqInfo": "30分ごと（両岸の発時刻）、2026年夏の平日昼は15分ごと",
+  "shipName": "M/V Ken Eichner 2・M/V Oral Freeman",
+  "bbox": [
+    -131.70712,
+    55.35384,
+    -131.69228,
+    55.3565
+  ],
+  "lastChecked": "2026-12-24"
+}

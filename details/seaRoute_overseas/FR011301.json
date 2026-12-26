@@ -1,0 +1,19 @@
+{
+  "businessName": "RTM（La Navette）",
+  "routeName": "マルセイユ旧港～レスタック",
+  "portIds": [
+    "FR00049",
+    "FR00052"
+  ],
+  "url": "https://www.rtm.fr/lanavette",
+  "info": "冬は運休（2027年春に再開）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    5.31015,
+    43.29424,
+    5.37368,
+    43.36079
+  ],
+  "lastChecked": "2026-12-24"
+}

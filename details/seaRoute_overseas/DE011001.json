@@ -1,0 +1,22 @@
+{
+  "businessName": "Adler-Schiffe（アドラー・エクスプレス）",
+  "routeName": "ノルトシュトラント～ヘルヌム（ジルト島）",
+  "portIds": [
+    "DE00029",
+    "DE00031"
+  ],
+  "url": "https://www.sylt.de/en/anreise-mobilitaet/autozug-faehre/adler-schiffe",
+  "info": "季節運航（2026年は3/28～11/1）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026-03-28～11-01 毎日2便（5/18までは月曜運休、3/30・4/6は運航）。ノルトシュトラント9:15・14:35発、ヘルヌム12:00・17:15発",
+  "shipName": "Adler-Express",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    8.29467,
+    54.49782,
+    8.80732,
+    54.75758
+  ],
+  "lastChecked": "2026-12-24"
+}

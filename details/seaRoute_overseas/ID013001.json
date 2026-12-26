@@ -1,0 +1,25 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 70）",
+  "routeName": "タフナ～マンガラン～リルン～メロングアネ～ダパラン～カコロタン～カラトゥン～マランピット～ビトゥン",
+  "portIds": [
+    "ID00221",
+    "ID00229",
+    "ID00214",
+    "ID00088",
+    "ID00215",
+    "ID00216",
+    "ID00218",
+    "ID00217",
+    "ID00151"
+  ],
+  "url": "https://waktu.news/jadwal-km-sabuk-nusantara-70-voyage-24-hingga-26-oktober-2026-cek-rute-dan-jam-keberangkatan/",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 70",
+  "bbox": [
+    125.19156,
+    1.43536,
+    127.15394,
+    4.73104
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ウェジム～コフィアウ島",
+  "portIds": [
+    "ID00354",
+    "ID00355"
+  ],
+  "url": "https://koran-jakarta.com/2026-02-06/gebrakan-baru-di-sorong-asdp-buka-jalur-foley-waigama-traveling-ke-raja-ampat-kini-tak-lagi-mahal/amp",
+  "freq": 2,
+  "bbox": [
+    129.85098,
+    -1.4635,
+    130.26813,
+    -1.13967
+  ],
+  "lastChecked": "2026-12-24"
+}

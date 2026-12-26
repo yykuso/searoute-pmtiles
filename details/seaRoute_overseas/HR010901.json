@@ -1,0 +1,18 @@
+{
+  "businessName": "Porat Ilovik",
+  "routeName": "イロヴィク～ムルトヴァシュカ（ロシニ島）～マリ・ロシニ",
+  "portIds": [
+    "HR00018",
+    "HR00095",
+    "HR00004"
+  ],
+  "url": "https://agencija-zolpp.hr/linije-2026/",
+  "freq": 2,
+  "bbox": [
+    14.43345,
+    44.46178,
+    14.54972,
+    44.548
+  ],
+  "lastChecked": "2026-12-24"
+}

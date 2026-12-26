@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ルウク～バンガイ",
+  "portIds": [
+    "ID00160",
+    "ID00150"
+  ],
+  "url": "https://koran-jakarta.com/2026-07-24/asdp-dorong-integrasi-wilayah-banggai-kian-prospektif",
+  "freq": 2,
+  "bbox": [
+    122.79546,
+    -1.8042,
+    123.71567,
+    -0.94787
+  ],
+  "lastChecked": "2026-12-24"
+}

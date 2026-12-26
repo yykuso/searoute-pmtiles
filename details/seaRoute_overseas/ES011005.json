@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "ロス・クリスティアーノス（テネリフェ島）～サン・セバスティアン（ラ・ゴメラ島）",
+  "portIds": [
+    "ES00030",
+    "ES00031"
+  ],
+  "url": "https://www.diariodelpuerto.com/maritimo/balearia-canarias-presenta-su-programacion-para-el-verano-NC26179859",
+  "freq": 3,
+  "freqInfo": "1日4便（夏）",
+  "shipName": "Pepita Castellví・Volcán de Tirajana",
+  "bbox": [
+    -17.111,
+    28.04091,
+    -16.71595,
+    28.08662
+  ],
+  "lastChecked": "2026-12-24"
+}

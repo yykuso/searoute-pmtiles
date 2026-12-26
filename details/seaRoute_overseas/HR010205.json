@@ -1,0 +1,19 @@
+{
+  "businessName": "TP Line",
+  "routeName": "ウブリ（ラストヴォ島）～コルチュラ～ソブラ～ドゥブロヴニク",
+  "portIds": [
+    "HR00054",
+    "HR00086",
+    "HR00076",
+    "HR00075"
+  ],
+  "url": "https://tp-line.hr/hr/plovidbeni-red/9808",
+  "freq": 2,
+  "bbox": [
+    16.79703,
+    42.65788,
+    18.08574,
+    42.9667
+  ],
+  "lastChecked": "2026-12-24"
+}

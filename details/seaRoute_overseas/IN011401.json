@@ -1,0 +1,22 @@
+{
+  "businessName": "ラクシャドウィープ政府",
+  "routeName": "カバラッティ～アガッティ～アミニ",
+  "portIds": [
+    "IN00049",
+    "IN00050",
+    "IN00051"
+  ],
+  "url": "https://lakshadweep.irctc.co.in/alert-announcements",
+  "info": "高速船は9月15日～5月15日。入島許可が必要",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "週ごとに公表",
+  "shipName": "HSC Parali",
+  "bbox": [
+    72.19242,
+    10.57185,
+    72.73457,
+    11.12658
+  ],
+  "lastChecked": "2026-12-24"
+}

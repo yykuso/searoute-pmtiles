@@ -1,0 +1,17 @@
+{
+  "businessName": "Grimaldi",
+  "routeName": "リヴォルノ～オルビア",
+  "portIds": [
+    "IT00122",
+    "IT00067"
+  ],
+  "url": "https://www.livornotoday.it/attualita/traghetto-livorno-olbia-navette-stazione-porto-orari.html",
+  "freq": 2,
+  "bbox": [
+    9.52233,
+    40.9225,
+    10.3064,
+    43.5805
+  ],
+  "lastChecked": "2026-12-24"
+}

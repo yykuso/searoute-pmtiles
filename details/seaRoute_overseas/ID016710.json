@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スマラン～ポンティアナック",
+  "portIds": [
+    "ID00329",
+    "ID00093"
+  ],
+  "url": "https://www.jatengnews.id/2026/12/21/dlu-semarang-siapkan-5-kapal-untuk-angkutan-nataru-2026-2027-harga-tiket-tak-naik/",
+  "freq": 2,
+  "shipName": "KM Dharma Kartika 7",
+  "bbox": [
+    108.99871,
+    -6.94798,
+    110.4243,
+    0.08344
+  ],
+  "lastChecked": "2026-12-24"
+}

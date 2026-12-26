@@ -1,0 +1,26 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "クラリェヴィツァ～ツリクヴェニツァ～セニ～バシュカ（クルク島）～ロパル～ラブ～ルン（パグ島）",
+  "portIds": [
+    "HR00079",
+    "HR00080",
+    "HR00081",
+    "HR00082",
+    "HR00017",
+    "HR00022",
+    "HR00083"
+  ],
+  "url": "https://www.jadrolinija.hr/hr/novost/nova-brzobrodska-linija-kraljevica-%E2%80%93-crikvenica-%E2%80%93-senj-%E2%80%93-baska-krk-%E2%80%93-lopar-rab-%E2%80%93-rab-rab-%E2%80%93-lun-pag-je-krenula-s-prometovanjem",
+  "info": "6月24日～8月30日だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年6月24日～8月30日）",
+  "shipName": "Silba",
+  "bbox": [
+    14.55103,
+    44.69225,
+    14.89799,
+    45.27507
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Naviera Austral",
+  "routeName": "ケジョン～メリンカ～プエルト・シスネス",
+  "portIds": [
+    "CL00006",
+    "CL00007",
+    "CL00008"
+  ],
+  "url": "https://www.navieraustral.cl/quellon-melinka-puerto-cisnes/",
+  "freq": 2,
+  "shipName": "Jacaf",
+  "durationInfo": "約12時間30分",
+  "bbox": [
+    -73.74927,
+    -44.72651,
+    -72.67881,
+    -43.12221
+  ],
+  "lastChecked": "2026-12-24"
+}

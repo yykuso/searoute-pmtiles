@@ -1,0 +1,19 @@
+{
+  "businessName": "Transtejo Soflusa",
+  "routeName": "トラファリア～ポルト・ブランダン～ベレン（リスボン）",
+  "portIds": [
+    "PT00009",
+    "PT00010",
+    "PT00011"
+  ],
+  "url": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/partidas-trafaria/",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    -9.23088,
+    38.67487,
+    -9.19834,
+    38.69449
+  ],
+  "lastChecked": "2026-12-24"
+}

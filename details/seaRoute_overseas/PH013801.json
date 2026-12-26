@@ -1,0 +1,17 @@
+{
+  "businessName": "Montenegro Shipping Lines、Tri-Star Megalink、FastCat、Seen Sam Shipping",
+  "routeName": "ドゥマンガス（パナイ島）～バコロド",
+  "portIds": [
+    "PH00092",
+    "PH00009"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    122.70798,
+    10.67662,
+    122.94079,
+    10.77549
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,23 @@
+{
+  "businessName": "에이치엘해운（HL海運）",
+  "routeName": "珍島港（彭木）～下鳥島（倉柔）～観梅島～東巨次島～西巨次島",
+  "portIds": [
+    "KR00027",
+    "KR00252",
+    "KR00253",
+    "KR00254",
+    "KR00255"
+  ],
+  "url": "https://www.jindo.go.kr/tour/sub.cs?m=81",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "翰林フェリー11号",
+  "durationInfo": "約3時間",
+  "bbox": [
+    125.91504,
+    34.23816,
+    126.13423,
+    34.37501
+  ],
+  "lastChecked": "2026-12-24"
+}

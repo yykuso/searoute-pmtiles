@@ -1,0 +1,19 @@
+{
+  "businessName": "Lite Ferries",
+  "routeName": "カルバヨグ～マヤ（セブ島）",
+  "portIds": [
+    "PH00066",
+    "PH00069"
+  ],
+  "url": "https://pamasahe.com/posts/lite-ferries-releases-christmas-and-new-year-2026-2027-holiday-sailing-schedules",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "durationInfo": "約9時間",
+  "bbox": [
+    124.06513,
+    11.28201,
+    124.59306,
+    12.05951
+  ],
+  "lastChecked": "2026-12-24"
+}

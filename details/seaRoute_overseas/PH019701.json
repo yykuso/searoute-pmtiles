@@ -1,0 +1,19 @@
+{
+  "businessName": "ALD Sea Transport",
+  "routeName": "マンダウエ～ヒロンゴス（レイテ島）",
+  "portIds": [
+    "PH00122",
+    "PH00130"
+  ],
+  "url": "https://pamasahe.com/posts/new-roro-route-opens-between-mandaue-city-and-hilongos-starting-november-2026",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "shipName": "M/V ALD 8",
+  "bbox": [
+    123.94804,
+    10.31889,
+    124.74077,
+    10.3685
+  ],
+  "lastChecked": "2026-12-24"
+}

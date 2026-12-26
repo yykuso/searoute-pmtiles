@@ -1,0 +1,20 @@
+{
+  "businessName": "NLG（Navigazione Libera del Golfo）",
+  "routeName": "テッラチーナ～ポンツァ",
+  "portIds": [
+    "IT00060",
+    "IT00044"
+  ],
+  "url": "https://www.nlg.it/tratte/linea-terracina-ponza/",
+  "info": "冬は運休（2027年は4～10月の運航）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    12.96317,
+    40.89485,
+    13.26246,
+    41.28327
+  ],
+  "lastChecked": "2026-12-24"
+}

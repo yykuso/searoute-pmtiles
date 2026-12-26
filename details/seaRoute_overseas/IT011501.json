@@ -1,0 +1,20 @@
+{
+  "businessName": "Navi Tremiti",
+  "routeName": "ヴィエステ～トレーミティ諸島",
+  "portIds": [
+    "IT00063",
+    "IT00062"
+  ],
+  "url": "https://www.nlg.it/tratte/linea-vieste-tremiti/",
+  "info": "季節運航（2026年は6/15～9/26）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    15.49697,
+    41.88668,
+    16.17598,
+    42.1207
+  ],
+  "lastChecked": "2026-12-24"
+}

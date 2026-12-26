@@ -1,0 +1,18 @@
+{
+  "businessName": "La Méridionale（ラ・メリディオナル）",
+  "routeName": "マルセイユ～ポルト・ヴェッキオ",
+  "portIds": [
+    "FR00018",
+    "FR00021"
+  ],
+  "url": "https://www.lameridionale.fr/en/destinations/ferry-corsica",
+  "freq": 1,
+  "freqInfo": "週に数便（夜行）",
+  "bbox": [
+    5.3082,
+    41.29132,
+    9.40146,
+    43.31226
+  ],
+  "lastChecked": "2026-12-24"
+}

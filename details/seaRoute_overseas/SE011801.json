@@ -1,0 +1,19 @@
+{
+  "businessName": "Västtrafik（296番線）",
+  "routeName": "エッケレー～カルヴスンド～フラムネース（ビョルケー島）～グレーテー島",
+  "portIds": [
+    "SE00185",
+    "SE00186",
+    "SE00187",
+    "SE00188"
+  ],
+  "url": "https://www.vastsverige.com/se-och-gora/batupplevelser/linjekartor/linjekarta-goteborgs-norra-skargard/",
+  "freq": 2,
+  "bbox": [
+    11.65838,
+    57.69497,
+    11.6897,
+    57.71465
+  ],
+  "lastChecked": "2026-12-24"
+}

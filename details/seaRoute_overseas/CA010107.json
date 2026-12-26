@@ -1,0 +1,19 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "ローズ・ブランシュ～ラ・ポイル",
+  "portIds": [
+    "CA00026",
+    "CA00027"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/k-lapoile/",
+  "freq": 2,
+  "shipName": "MV Marine Trader（511NL）",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    -58.70277,
+    47.59801,
+    -58.3812,
+    47.68394
+  ],
+  "lastChecked": "2026-12-24"
+}

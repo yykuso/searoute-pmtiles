@@ -1,0 +1,20 @@
+{
+  "businessName": "삼보해운（三宝海運）",
+  "routeName": "仙水～注文島（サルコジ）",
+  "portIds": [
+    "KR00153",
+    "KR00157"
+  ],
+  "url": "http://www.kangwha-sambo.co.kr/jumundo2/timetable.asp",
+  "freq": 3,
+  "freqInfo": "冬は1日3往復",
+  "shipName": "三宝6号",
+  "durationInfo": "約50～55分",
+  "bbox": [
+    126.26359,
+    37.62591,
+    126.38519,
+    37.63962
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Transtejo Soflusa",
+  "routeName": "バレイロ～テレイロ・ド・パソ（リスボン）",
+  "portIds": [
+    "PT00003",
+    "PT00004"
+  ],
+  "url": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/ligacao-barreiro-terreiro-do-paco/",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    -9.13343,
+    38.65062,
+    -9.079,
+    38.70629
+  ],
+  "lastChecked": "2026-12-24"
+}

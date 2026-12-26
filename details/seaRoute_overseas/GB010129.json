@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "オーバン～カッスルベイ（バラ島）",
+  "portIds": [
+    "GB00041",
+    "GB00061"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/oban-castlebay/",
+  "freq": 2,
+  "bbox": [
+    -7.49135,
+    56.41237,
+    -5.47644,
+    56.95412
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Neva Travel",
+  "routeName": "サンクトペテルブルク～クロンシュタット（オストロフ・フォルトフ）",
+  "portIds": [
+    "RU00019",
+    "RU00020"
+  ],
+  "url": "https://neva.travel/ru/skorostnyye-katamarany-v-kronshtadt/",
+  "freq": 2,
+  "freqInfo": "5～10月の航行期",
+  "durationInfo": "約1時間～1時間30分",
+  "bbox": [
+    29.73575,
+    59.918,
+    30.30803,
+    59.99076
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "トルーン～ブロディック（アラン島）",
+  "portIds": [
+    "GB00018",
+    "GB00017"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/troon-brodick/",
+  "info": "2027年1/19～3/25は運航なし（アードロッサン発着のみ）",
+  "freq": 2,
+  "bbox": [
+    -5.13619,
+    55.54948,
+    -4.67972,
+    55.58122
+  ],
+  "lastChecked": "2026-12-24"
+}

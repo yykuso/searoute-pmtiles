@@ -1,0 +1,18 @@
+{
+  "businessName": "MTCC（RTL）",
+  "routeName": "マーレ～ヴェラナ国際空港（フルレ）",
+  "portIds": [
+    "MV00001",
+    "MV00006"
+  ],
+  "url": "https://maldivesobserver.com/story/2026/11/maldives-public-ferry-rtl-routes-fares-booking",
+  "freq": 3,
+  "freqInfo": "15分おき（5:30～24:00）",
+  "bbox": [
+    73.50102,
+    4.17154,
+    73.52428,
+    4.18919
+  ],
+  "lastChecked": "2026-12-24"
+}

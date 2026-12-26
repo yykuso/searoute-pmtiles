@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ソールホルメン～モルダールスヴォーゲン",
+  "portIds": [
+    "NO00093",
+    "NO00094"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.93751,
+    62.71851,
+    6.98586,
+    62.72929
+  ],
+  "lastChecked": "2026-12-24"
+}

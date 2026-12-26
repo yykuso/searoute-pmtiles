@@ -1,0 +1,22 @@
+{
+  "businessName": "Seajets",
+  "routeName": "キサモス～アンティキティラ～キティラ～ギティオ～ピレウス",
+  "portIds": [
+    "GR00144",
+    "GR00075",
+    "GR00074",
+    "GR00145",
+    "GR00016"
+  ],
+  "url": "https://www.kythiraika.gr/tropopoiiseis-dromologion-aqua-jewel-apo-04-12-026-eos-06-12-2026/",
+  "freq": 1,
+  "freqInfo": "週数便",
+  "shipName": "Aqua Jewel",
+  "bbox": [
+    22.56977,
+    35.51738,
+    23.86177,
+    37.94406
+  ],
+  "lastChecked": "2026-12-24"
+}

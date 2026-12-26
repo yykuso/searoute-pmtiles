@@ -1,0 +1,20 @@
+{
+  "businessName": "대부해운（大阜海運）",
+  "routeName": "仁川～豊島～六島",
+  "portIds": [
+    "KR00130",
+    "KR00147",
+    "KR00148"
+  ],
+  "url": "http://www.daebuhw.com/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "西海ヌリ",
+  "bbox": [
+    126.39367,
+    37.09331,
+    126.59899,
+    37.45597
+  ],
+  "lastChecked": "2026-12-24"
+}

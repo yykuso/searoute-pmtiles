@@ -1,0 +1,17 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "カディス～サンタ・クルス・デ・テネリフェ",
+  "portIds": [
+    "ES00039",
+    "ES00025"
+  ],
+  "url": "https://www.baleariacanarias.com/es/rutas-horarios/ferry-cadiz-tenerife",
+  "freq": 2,
+  "bbox": [
+    -16.24523,
+    28.46965,
+    -6.28988,
+    36.53102
+  ],
+  "lastChecked": "2026-12-24"
+}

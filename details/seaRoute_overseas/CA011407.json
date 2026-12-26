@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "スワルツ・ベイ～フルフォード・ハーバー（ソルトスプリング島）",
+  "portIds": [
+    "CA00088",
+    "CA00094"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.45311,
+    48.69455,
+    -123.40156,
+    48.76941
+  ],
+  "lastChecked": "2026-12-24"
+}

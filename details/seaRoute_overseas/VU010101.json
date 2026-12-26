@@ -1,0 +1,21 @@
+{
+  "businessName": "Aelan Express",
+  "routeName": "ポートビラ（エファテ島）～リッツリッツ（マラクラ島）～ルーガンビル（サント島）",
+  "portIds": [
+    "VU00001",
+    "VU00002",
+    "VU00003"
+  ],
+  "url": "https://www.vanuatu.travel/en/things-to-know/travelling-around-vanuatu/ferry-services",
+  "freq": 1,
+  "freqInfo": "週2往復（就航時は月木発・火金戻り）",
+  "shipName": "MV Blue Wota",
+  "durationInfo": "約6～7時間",
+  "bbox": [
+    167.19415,
+    -17.75475,
+    168.31208,
+    -15.51577
+  ],
+  "lastChecked": "2026-12-24"
+}

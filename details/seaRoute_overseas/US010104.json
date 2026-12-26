@@ -1,0 +1,17 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ジュノー～テナキースプリングス",
+  "portIds": [
+    "US00011",
+    "US00016"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 2,
+  "bbox": [
+    -135.21995,
+    57.76802,
+    -134.6792,
+    58.43484
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "NCDOT Ferry Division（州フェリー局）",
+  "routeName": "サウスポート～フォートフィッシャー",
+  "portIds": [
+    "US00107",
+    "US00108"
+  ],
+  "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-03-27-ferry-schedule-march-31.aspx",
+  "freq": 2,
+  "freqInfo": "春ダイヤの平日1日32発",
+  "bbox": [
+    -77.99273,
+    33.9321,
+    -77.93967,
+    33.96221
+  ],
+  "lastChecked": "2026-12-24"
+}

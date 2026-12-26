@@ -1,0 +1,19 @@
+{
+  "businessName": "King County Water Taxi",
+  "routeName": "シアトル～ウェストシアトル",
+  "portIds": [
+    "US00051",
+    "US00061"
+  ],
+  "url": "https://kingcounty.gov/en/dept/metro/travel-options/water-taxi",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約10～15分",
+  "bbox": [
+    -122.37962,
+    47.58943,
+    -122.3392,
+    47.60116
+  ],
+  "lastChecked": "2026-12-24"
+}

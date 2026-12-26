@@ -1,0 +1,21 @@
+{
+  "businessName": "澎湖縣政府公共車船管理處",
+  "routeName": "高雄～七美～馬公",
+  "portIds": [
+    "TW00008",
+    "TW00013",
+    "TW00009"
+  ],
+  "url": "https://www.phpto.gov.tw/home.jsp?id=106",
+  "freq": 1,
+  "freqInfo": "月に数回（2026年12月下旬は12/28に七美→高雄、12/29に高雄→七美）",
+  "shipName": "南海之星",
+  "durationInfo": "高雄～七美 約2時間50分",
+  "bbox": [
+    119.40711,
+    22.61598,
+    120.27436,
+    23.5624
+  ],
+  "lastChecked": "2026-12-24"
+}

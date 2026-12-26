@@ -1,0 +1,19 @@
+{
+  "businessName": "Lolland Færgefart",
+  "routeName": "クラーゲネス（ロラン島）～アスコー島",
+  "portIds": [
+    "DK00020",
+    "DK00021"
+  ],
+  "url": "https://www.folketidende.dk/nyheder/personalemode-aflyser-o-faerger/5401040",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約40分",
+  "bbox": [
+    11.35968,
+    54.88176,
+    11.48329,
+    54.91672
+  ],
+  "lastChecked": "2026-12-24"
+}

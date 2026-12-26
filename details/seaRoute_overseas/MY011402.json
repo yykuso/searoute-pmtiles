@@ -1,0 +1,19 @@
+{
+  "businessName": "（事業者名は未確認）",
+  "routeName": "バトゥ・ムサン（バトゥ・カワン）～アマン島",
+  "portIds": [
+    "MY00035",
+    "MY00036"
+  ],
+  "url": "https://www.kosmo.com.my/2026/10/08/rasuah-efektif-pancing-loban-pulau-aman/",
+  "freq": 2,
+  "freqInfo": "7～19時、毎時",
+  "durationInfo": "約10分",
+  "bbox": [
+    100.39304,
+    5.26567,
+    100.40548,
+    5.26849
+  ],
+  "lastChecked": "2026-12-24"
+}

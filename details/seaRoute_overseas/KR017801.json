@@ -1,0 +1,18 @@
+{
+  "businessName": "국화훼리（菊花フェリー）",
+  "routeName": "長古項～菊花島",
+  "portIds": [
+    "KR00324",
+    "KR00325"
+  ],
+  "url": "https://www.hscity.go.kr/www/partInfo/trnsportEnvrn/islandTrnsportInfo/piltgTrnsportSchdul.jsp",
+  "freq": 3,
+  "freqInfo": "11/15～3/14は1日4往復、ほかは6往復",
+  "bbox": [
+    126.56025,
+    37.03505,
+    126.56573,
+    37.06101
+  ],
+  "lastChecked": "2026-12-24"
+}

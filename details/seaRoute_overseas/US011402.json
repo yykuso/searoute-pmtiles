@@ -1,0 +1,17 @@
+{
+  "businessName": "Golden Gate Ferry（ゴールデンゲート橋・道路・交通局）",
+  "routeName": "サウサリート～サンフランシスコ",
+  "portIds": [
+    "US00080",
+    "US00073"
+  ],
+  "url": "https://www.goldengate.org/ferry/schedules-maps/",
+  "freq": 2,
+  "bbox": [
+    -122.47758,
+    37.79662,
+    -122.38851,
+    37.85611
+  ],
+  "lastChecked": "2026-12-24"
+}

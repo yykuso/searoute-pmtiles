@@ -1,0 +1,20 @@
+{
+  "businessName": "Ferry Boat Meganisi II",
+  "routeName": "ニドリ（レフカダ）～メガニシ（スピリア）",
+  "portIds": [
+    "GR00112",
+    "GR00113"
+  ],
+  "url": "https://ferryboatmeganisi.gr/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Meganisi II",
+  "durationInfo": "約25分",
+  "bbox": [
+    20.70994,
+    38.66424,
+    20.78241,
+    38.70596
+  ],
+  "lastChecked": "2026-12-24"
+}

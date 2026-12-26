@@ -1,0 +1,19 @@
+{
+  "businessName": "Tirrenia",
+  "routeName": "ジェノヴァ～ポルト・トッレス",
+  "portIds": [
+    "IT00001",
+    "IT00004"
+  ],
+  "url": "https://www.tirrenia.it/traghetti-sardegna/genova-porto-torres/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "durationInfo": "夜行",
+  "bbox": [
+    8.39277,
+    40.84128,
+    8.94074,
+    44.41237
+  ],
+  "lastChecked": "2026-12-24"
+}

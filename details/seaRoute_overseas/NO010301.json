@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ラウネス（ヒドラ島）～クヴェッランストランド",
+  "portIds": [
+    "NO00014",
+    "NO00015"
+  ],
+  "url": "https://www.akt.no/planlegg-reisen/rutetabeller-agder/",
+  "freq": 2,
+  "bbox": [
+    6.61215,
+    58.23618,
+    6.63134,
+    58.24175
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "（事業者名未確認）",
+  "routeName": "ギデル～ル・プールデュ",
+  "portIds": [
+    "FR00120",
+    "FR00121"
+  ],
+  "url": "https://laita-croisieres.fr/",
+  "info": "季節運航（2027年4月3日再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約5分",
+  "bbox": [
+    -3.53171,
+    47.77135,
+    -3.52955,
+    47.77184
+  ],
+  "lastChecked": "2026-12-24"
+}

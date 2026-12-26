@@ -1,0 +1,18 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "バタンガス～カラパン（ミンドロ島）",
+  "portIds": [
+    "PH00011",
+    "PH00012"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "durationInfo": "約2時間",
+  "bbox": [
+    121.03186,
+    13.42958,
+    121.19446,
+    13.75209
+  ],
+  "lastChecked": "2026-12-24"
+}

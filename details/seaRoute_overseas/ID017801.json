@@ -1,0 +1,30 @@
+{
+  "businessName": "PELNI（KM Leuser）",
+  "routeName": "スラバヤ～ブノア～ビマ～ラブアン・バジョ～マカッサル～バウバウ～ワンチ～ナムロレ～アンボン～サウムラキ～トゥアル～ドボ～ティミカ～メラウケ",
+  "portIds": [
+    "ID00147",
+    "ID00241",
+    "ID00169",
+    "ID00035",
+    "ID00148",
+    "ID00149",
+    "ID00177",
+    "ID00342",
+    "ID00242",
+    "ID00301",
+    "ID00303",
+    "ID00336",
+    "ID00236",
+    "ID00343"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987200/jadwal-kapal-pelni-km-leuser-hingga-25-desember-surabaya-merauke-2kali-transit-ambondobo-timika",
+  "freq": 2,
+  "shipName": "KM Leuser",
+  "bbox": [
+    112.66994,
+    -9.00834,
+    140.3904,
+    -3.69397
+  ],
+  "lastChecked": "2026-12-24"
+}

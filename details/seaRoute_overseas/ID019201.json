@@ -1,0 +1,18 @@
+{
+  "businessName": "先駆航路（KM Mohammad Husni Thamrin）",
+  "routeName": "ブンクル（プラウ・バアイ）～エンガノ島",
+  "portIds": [
+    "ID00399",
+    "ID00401"
+  ],
+  "url": "https://rri.co.id/bengkulu/daerah-3t/2598740/galombang-tinggi-transportasi-laut-menuju-pulau-terluar-enggano-terhenti",
+  "freq": 2,
+  "shipName": "KM Mohammad Husni Thamrin",
+  "bbox": [
+    102.25079,
+    -5.34626,
+    102.30414,
+    -3.89543
+  ],
+  "lastChecked": "2026-12-24"
+}

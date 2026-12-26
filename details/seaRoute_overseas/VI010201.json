@@ -1,0 +1,18 @@
+{
+  "businessName": "（車両バージ・3社）",
+  "routeName": "レッド・フック～エニグヘッド・ポンド（セント・ジョン島）",
+  "portIds": [
+    "VI00002",
+    "VI00005"
+  ],
+  "url": "https://www.viport.com/schedules-ferrycargoschedules",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -64.84897,
+    18.32485,
+    -64.79445,
+    18.32806
+  ],
+  "lastChecked": "2026-12-24"
+}

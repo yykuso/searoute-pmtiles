@@ -1,0 +1,22 @@
+{
+  "businessName": "2GO Travel",
+  "routeName": "マニラ～バコロド～イロイロ～セブ～オサミス～イリガン",
+  "portIds": [
+    "PH00046",
+    "PH00009",
+    "PH00047",
+    "PH00018",
+    "PH00048",
+    "PH00049"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "MV St. Anthony de Padua ほか",
+  "bbox": [
+    120.283,
+    8.135,
+    124.23178,
+    14.62179
+  ],
+  "lastChecked": "2026-12-24"
+}

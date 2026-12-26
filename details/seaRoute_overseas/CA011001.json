@@ -1,0 +1,19 @@
+{
+  "businessName": "Bay Ferries",
+  "routeName": "セント・ジョン～ディグビー",
+  "portIds": [
+    "CA00073",
+    "CA00074"
+  ],
+  "url": "https://www.ferries.ca/",
+  "freq": 2,
+  "freqInfo": "通年・毎日（12月24日の公式表示はセント・ジョン発09:00、ディグビー発13:00）",
+  "shipName": "MV Fundy Rose",
+  "bbox": [
+    -66.06212,
+    44.65762,
+    -65.75009,
+    45.25529
+  ],
+  "lastChecked": "2026-12-24"
+}

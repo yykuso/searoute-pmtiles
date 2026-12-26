@@ -1,0 +1,21 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "イスト～ザプンテル～ブルグリェ～モラト～ザダル",
+  "portIds": [
+    "HR00024",
+    "HR00041",
+    "HR00042",
+    "HR00036",
+    "HR00029"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar_-_molat_-_brgulje_-_zapuntel_-_ist",
+  "freq": 2,
+  "durationInfo": "約1時間50分",
+  "bbox": [
+    14.73348,
+    44.11715,
+    15.2269,
+    44.28284
+  ],
+  "lastChecked": "2026-12-24"
+}

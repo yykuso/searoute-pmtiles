@@ -1,0 +1,17 @@
+{
+  "businessName": "NLG（Navigazione Libera del Golfo）",
+  "routeName": "ナポリ～ポジターノ",
+  "portIds": [
+    "IT00021",
+    "IT00059"
+  ],
+  "url": "https://www.nlg.it/tratte/napolibeverello-positano/",
+  "freq": 2,
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.48634,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

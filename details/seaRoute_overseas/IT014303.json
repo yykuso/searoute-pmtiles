@@ -1,0 +1,22 @@
+{
+  "businessName": "Alilaguna",
+  "routeName": "マルコ・ポーロ空港～ムラーノ～リド～サン・マルコ（赤線）",
+  "portIds": [
+    "IT00097",
+    "IT00079",
+    "IT00074",
+    "IT00073"
+  ],
+  "url": "https://www.alilaguna.it/linee",
+  "info": "夏季の運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    12.3287,
+    45.41737,
+    12.36953,
+    45.5007
+  ],
+  "lastChecked": "2026-12-24"
+}

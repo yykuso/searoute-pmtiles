@@ -1,0 +1,17 @@
+{
+  "businessName": "Dentur Avrasya",
+  "routeName": "ウスキュダル～カバタシュ",
+  "portIds": [
+    "TR00027",
+    "TR00030"
+  ],
+  "url": "https://www.denturavrasya.com/tr-TR/hatlarimiz/uskudar-kabatas",
+  "freq": 2,
+  "bbox": [
+    28.9942,
+    41.02804,
+    29.01578,
+    41.03406
+  ],
+  "lastChecked": "2026-12-24"
+}

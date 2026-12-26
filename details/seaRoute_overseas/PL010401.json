@@ -1,0 +1,19 @@
+{
+  "businessName": "Żegluga Świnoujska",
+  "routeName": "シフィノウイシチェ中心部（ウズナム島）～ワルシュフ（ヴォリン島）",
+  "portIds": [
+    "PL00014",
+    "PL00015"
+  ],
+  "url": "https://www.swinoujskie.info/2026/05/29/promy-wchodza-w-sezon-letni/",
+  "freq": 2,
+  "freqInfo": "通年（繁忙時は十数分ごと）",
+  "shipName": "Bielik、Karsibór",
+  "bbox": [
+    14.25591,
+    53.9056,
+    14.26689,
+    53.90721
+  ],
+  "lastChecked": "2026-12-24"
+}

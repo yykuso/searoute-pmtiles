@@ -1,0 +1,17 @@
+{
+  "businessName": "Navegação Ferreira",
+  "routeName": "ベレン～カマラ港（マラジョ島サルヴァテーラ）",
+  "portIds": [
+    "BR00066",
+    "BR00053"
+  ],
+  "url": "https://www.oliberal.com/para/empresas-de-navegacao-suspendem-viagens-para-o-marajo-no-natal-e-ano-novo-1.1206325",
+  "freq": 2,
+  "bbox": [
+    -48.61696,
+    -1.44008,
+    -48.49476,
+    -0.94312
+  ],
+  "lastChecked": "2026-12-24"
+}

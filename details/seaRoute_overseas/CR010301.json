@@ -1,0 +1,17 @@
+{
+  "businessName": "Asociación de Transportistas Marítimos Unidos de Isla Chira",
+  "routeName": "プンタレナス～チラ島",
+  "portIds": [
+    "CR00004",
+    "CR00005"
+  ],
+  "url": "https://aresep.go.cr/cabotaje/tarifas-lanchas/",
+  "freq": 2,
+  "bbox": [
+    -85.10401,
+    9.97844,
+    -84.83105,
+    10.10602
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Isle au Haut Boat Services（郵便船）",
+  "routeName": "ストーニントン～ダックハーバー（アイルオーホー島）",
+  "portIds": [
+    "US00253",
+    "US00255"
+  ],
+  "url": "https://www.isleauhaut.com/",
+  "info": "季節運航（5月中旬～10月中旬）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026-05-16～10-12",
+  "bbox": [
+    -68.66615,
+    44.02904,
+    -68.63215,
+    44.15408
+  ],
+  "lastChecked": "2026-12-24"
+}

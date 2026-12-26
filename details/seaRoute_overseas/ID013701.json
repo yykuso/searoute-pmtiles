@@ -1,0 +1,21 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 81）",
+  "routeName": "ジャヤプラ～デパプレ～カイプリ～ダワイ～セルイ",
+  "portIds": [
+    "ID00157",
+    "ID00244",
+    "ID00245",
+    "ID00246",
+    "ID00247"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/963019/jadwal-tol-laut-km-sabuk-nusantara-81-mulai-13-mei-2026-biak-manokwari-tiba-serui-hari-sabtu",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 81",
+  "bbox": [
+    136.24579,
+    -2.54459,
+    140.75501,
+    -1.357
+  ],
+  "lastChecked": "2026-12-24"
+}

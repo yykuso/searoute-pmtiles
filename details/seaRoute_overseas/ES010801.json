@@ -1,0 +1,19 @@
+{
+  "businessName": "Santa Eulalia Ferry",
+  "routeName": "サンタ・エウラリア～フォルメンテーラ",
+  "portIds": [
+    "ES00023",
+    "ES00018"
+  ],
+  "url": "https://www.santaeulaliaferry.com/ferry-formentera/",
+  "info": "4～10月の運航。冬は運休",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    1.40693,
+    38.73437,
+    1.53684,
+    38.98314
+  ],
+  "lastChecked": "2026-12-24"
+}

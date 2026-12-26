@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "トロンハイム～ヴァンヴィーカン",
+  "portIds": [
+    "NO00026",
+    "NO00029"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    10.2234,
+    63.43679,
+    10.39636,
+    63.55341
+  ],
+  "lastChecked": "2026-12-24"
+}

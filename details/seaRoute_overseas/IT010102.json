@@ -1,0 +1,19 @@
+{
+  "businessName": "Caronte & Tourist Isole Minori（Siremar）",
+  "routeName": "ナポリ～エオリエ諸島～ミラッツォ",
+  "portIds": [
+    "IT00021",
+    "IT00020",
+    "IT00019"
+  ],
+  "url": "https://www.carontetourist.it/it/isole-sicilia/orari",
+  "freq": 2,
+  "durationInfo": "夜行",
+  "bbox": [
+    14.25729,
+    38.21533,
+    15.25919,
+    40.83747
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Island Packers（国立公園の島への定期船）",
+  "routeName": "ベンチュラ～サンタクルーズ島（スコーピオン、プリズナーズ）",
+  "portIds": [
+    "US00094",
+    "US00096"
+  ],
+  "url": "https://islandpackers.com/",
+  "freq": 2,
+  "bbox": [
+    -119.55602,
+    34.04943,
+    -119.26408,
+    34.24982
+  ],
+  "lastChecked": "2026-12-24"
+}

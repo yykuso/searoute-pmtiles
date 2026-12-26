@@ -1,0 +1,18 @@
+{
+  "businessName": "Catalina Express",
+  "routeName": "ロングビーチ～アバロン（サンタカタリナ島）",
+  "portIds": [
+    "US00086",
+    "US00087"
+  ],
+  "url": "https://catalinaexpress.com/schedule-fares/",
+  "freq": 2,
+  "freqInfo": "通年運航",
+  "bbox": [
+    -118.32256,
+    33.34454,
+    -118.17397,
+    33.76286
+  ],
+  "lastChecked": "2026-12-24"
+}

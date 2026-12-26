@@ -1,0 +1,18 @@
+{
+  "businessName": "TEMESA（タンザニア電気機械サービス庁）",
+  "routeName": "マゴゴニ～キガンボニ（ダルエスサラーム港口）",
+  "portIds": [
+    "TZ00005",
+    "TZ00006"
+  ],
+  "url": "https://www.temesa.go.tz/vivuko",
+  "freq": 2,
+  "shipName": "MV Kazi",
+  "bbox": [
+    39.29652,
+    -6.82149,
+    39.30135,
+    -6.81953
+  ],
+  "lastChecked": "2026-12-24"
+}

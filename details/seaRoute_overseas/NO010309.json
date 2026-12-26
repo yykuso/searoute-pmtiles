@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "モーショーエン～フンドーラ",
+  "portIds": [
+    "NO00155",
+    "NO00156"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.96002,
+    65.85046,
+    13.19079,
+    65.93214
+  ],
+  "lastChecked": "2026-12-24"
+}

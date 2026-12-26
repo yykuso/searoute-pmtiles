@@ -1,0 +1,19 @@
+{
+  "businessName": "Krilo Shipping Company（KSC）",
+  "routeName": "ミルナ（ブラチ島）～ロガチ（ショルタ島）～スプリト",
+  "portIds": [
+    "HR00089",
+    "HR00068",
+    "HR00001"
+  ],
+  "url": "https://www.dalmacijanews.hr/clanak/soltanima-i-milnarima-najnoviji-katamaran-u-hrvatskoj/",
+  "freq": 2,
+  "shipName": "Orangina",
+  "bbox": [
+    16.30062,
+    43.3286,
+    16.44029,
+    43.50233
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Rååbåtarna",
+  "routeName": "ロー（ヘルシンボリ）～ヴェーン島",
+  "portIds": [
+    "SE00210",
+    "SE00148"
+  ],
+  "url": "https://raabatarna.nu/bat-till-ven/avgangar/",
+  "info": "夏の時期に運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏は毎日数便",
+  "durationInfo": "約30分",
+  "bbox": [
+    12.72287,
+    55.90314,
+    12.74372,
+    55.99247
+  ],
+  "lastChecked": "2026-12-24"
+}

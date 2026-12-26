@@ -1,0 +1,18 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "セート～アジャクシオ",
+  "portIds": [
+    "FR00011",
+    "FR00017"
+  ],
+  "url": "https://www.lejournaldesentreprises.com/breve/corsica-ferries-opere-deux-nouvelles-liaisons-depuis-le-port-de-sete-2142003",
+  "freq": 1,
+  "freqInfo": "週1便（2026年4月18日から、8月を除く）",
+  "bbox": [
+    3.70291,
+    41.8912,
+    8.75185,
+    43.40004
+  ],
+  "lastChecked": "2026-12-24"
+}

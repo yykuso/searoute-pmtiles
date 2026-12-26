@@ -1,0 +1,19 @@
+{
+  "businessName": "Toremar",
+  "routeName": "ゴルゴーナ～カプライア",
+  "portIds": [
+    "IT00034",
+    "IT00033"
+  ],
+  "url": "https://www.toremar.it/it/tratte/tratte.html",
+  "freq": 1,
+  "freqInfo": "週数回",
+  "durationInfo": "1時間30分",
+  "bbox": [
+    9.83848,
+    43.05206,
+    9.90923,
+    43.43014
+  ],
+  "lastChecked": "2026-12-24"
+}

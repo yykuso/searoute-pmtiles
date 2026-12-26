@@ -1,0 +1,20 @@
+{
+  "businessName": "Oderhaff Reederei Peters",
+  "routeName": "ユッカーミュンデ～カミンケ（ウーゼドム島）",
+  "portIds": [
+    "DE00055",
+    "DE00056"
+  ],
+  "url": "https://reederei-peters.de/fahrradfaehre-usedom/",
+  "info": "5～10月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "5～10月の季節運航",
+  "bbox": [
+    14.04931,
+    53.73653,
+    14.20818,
+    53.86749
+  ],
+  "lastChecked": "2026-12-24"
+}

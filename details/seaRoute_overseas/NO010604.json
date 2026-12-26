@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ラウヴスタ～ヴォルダ",
+  "portIds": [
+    "NO00107",
+    "NO00108"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    5.94237,
+    62.14045,
+    6.06448,
+    62.16613
+  ],
+  "lastChecked": "2026-12-24"
+}

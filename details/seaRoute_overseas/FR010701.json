@@ -1,0 +1,18 @@
+{
+  "businessName": "TLV-TVM",
+  "routeName": "ラ・トゥール・フォンデュ（ジアン半島）～ポルクロール島",
+  "portIds": [
+    "FR00034",
+    "FR00035"
+  ],
+  "url": "https://www.tlv-tvm.com/horaires-tarifs-horaires-2/",
+  "freq": 3,
+  "freqInfo": "冬は行き1日最大8便",
+  "bbox": [
+    6.15298,
+    43.0033,
+    6.19964,
+    43.02749
+  ],
+  "lastChecked": "2026-12-24"
+}

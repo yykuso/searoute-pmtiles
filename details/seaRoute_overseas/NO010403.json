@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord Shuttle（フィヨルド・シャトル）",
+  "routeName": "エーヴェネス～シェルデボトン",
+  "portIds": [
+    "NO00187",
+    "NO00188"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    16.67126,
+    68.40813,
+    16.69664,
+    68.45565
+  ],
+  "lastChecked": "2026-12-24"
+}

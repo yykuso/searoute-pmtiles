@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "クロッカルヴィーク～レーロイ～イェッレスタ",
+  "portIds": [
+    "NO00281",
+    "NO00282",
+    "NO00283"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.15709,
+    60.22309,
+    5.24029,
+    60.25616
+  ],
+  "lastChecked": "2026-12-24"
+}

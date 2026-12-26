@@ -1,0 +1,20 @@
+{
+  "businessName": "Seastreak",
+  "routeName": "ニューベッドフォード～マーサズ・ヴィニヤード島",
+  "portIds": [
+    "US00214",
+    "US00211"
+  ],
+  "url": "https://seastreak.com/ferry-routes-and-schedules/between-new-bedford-marthas-vineyard-ma/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    -70.91935,
+    41.45844,
+    -70.55371,
+    41.63587
+  ],
+  "lastChecked": "2026-12-24"
+}

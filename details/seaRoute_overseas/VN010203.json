@@ -1,0 +1,19 @@
+{
+  "businessName": "Superdong（スーパードン）",
+  "routeName": "ラックザー～ナムズー島（アンソン）",
+  "portIds": [
+    "VN00004",
+    "VN00005"
+  ],
+  "url": "https://online.superdong.com.vn/",
+  "freq": 2,
+  "freqInfo": "1日1往復（7:30発、帰り11:00発。観光案内の記載）",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    104.3612,
+    9.69284,
+    105.07687,
+    10.01015
+  ],
+  "lastChecked": "2026-12-24"
+}

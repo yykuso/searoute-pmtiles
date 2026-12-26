@@ -1,0 +1,20 @@
+{
+  "businessName": "완도농협（莞島農協）",
+  "routeName": "薬山島（堂木）～生日島（西城）",
+  "portIds": [
+    "KR00285",
+    "KR00287"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=352",
+  "freq": 3,
+  "freqInfo": "1日7往復",
+  "shipName": "莞農フェリー5号",
+  "durationInfo": "約30分",
+  "bbox": [
+    126.93912,
+    34.33719,
+    126.99602,
+    34.38264
+  ],
+  "lastChecked": "2026-12-24"
+}

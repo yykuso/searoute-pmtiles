@@ -1,0 +1,20 @@
+{
+  "businessName": "Endelave Færgen（ホーセンス市）",
+  "routeName": "スナップトゥン～エンデラヴェ島",
+  "portIds": [
+    "DK00039",
+    "DK00040"
+  ],
+  "url": "https://mf-endelave.dk/billetterogsejlplan",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Endelave",
+  "durationInfo": "約65～70分",
+  "bbox": [
+    10.05227,
+    55.7622,
+    10.2727,
+    55.82243
+  ],
+  "lastChecked": "2026-12-24"
+}

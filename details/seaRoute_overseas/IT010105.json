@@ -1,0 +1,17 @@
+{
+  "businessName": "Caronte & Tourist Isole Minori（Siremar）",
+  "routeName": "トラーパニ～パンテッレリーア",
+  "portIds": [
+    "IT00022",
+    "IT00026"
+  ],
+  "url": "https://www.carontetourist.it/it/isole-sicilia/orari",
+  "freq": 2,
+  "bbox": [
+    11.94123,
+    36.83419,
+    12.50658,
+    38.014
+  ],
+  "lastChecked": "2026-12-24"
+}

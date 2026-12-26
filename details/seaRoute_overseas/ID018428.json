@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "アライ・インシット（テビン・ティンギ島）～メンカパン",
+  "portIds": [
+    "ID00391",
+    "ID00128"
+  ],
+  "url": "https://selatpanjangpos.id/rute-domestik-dan-internasional-tetap-beroperasi-ksop-selatpanjang-sampaikan-jadwal-terbaru/",
+  "freq": 1,
+  "freqInfo": "週5日（月火木土日）1往復",
+  "shipName": "KMP Tirus Meranti",
+  "bbox": [
+    102.25126,
+    0.901,
+    102.6665,
+    1.169
+  ],
+  "lastChecked": "2026-12-24"
+}

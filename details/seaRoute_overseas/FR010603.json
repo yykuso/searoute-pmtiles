@@ -1,0 +1,19 @@
+{
+  "businessName": "Compagnie Vendéenne",
+  "routeName": "バルバートル（ノワールムーティエ島）～ポール・ジョアンヴィル（ユー島）",
+  "portIds": [
+    "FR00033",
+    "FR00031"
+  ],
+  "url": "https://www.compagnie-vendeenne.com/fr/tarifs",
+  "info": "冬は運休（2027年は3/26から）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -2.3485,
+    46.72555,
+    -2.14677,
+    46.89426
+  ],
+  "lastChecked": "2026-12-24"
+}

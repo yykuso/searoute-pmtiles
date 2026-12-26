@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～コカトゥー島（F8）",
+  "portIds": [
+    "AU00001",
+    "AU00009"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f8/090f8",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.17344,
+    -33.86052,
+    151.21172,
+    -33.84405
+  ],
+  "lastChecked": "2026-12-24"
+}

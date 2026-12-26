@@ -1,0 +1,20 @@
+{
+  "businessName": "鴻宇海運",
+  "routeName": "南竿～大坵",
+  "portIds": [
+    "TW00006",
+    "TW00030"
+  ],
+  "url": "https://www.matsu-nsa.gov.tw/zh-TW/transport/island",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4～9月のみ。1日1便（5～8月は2便）、帰りは北竿経由",
+  "durationInfo": "約40分",
+  "bbox": [
+    119.94284,
+    26.16026,
+    119.99556,
+    26.24448
+  ],
+  "lastChecked": "2026-12-24"
+}

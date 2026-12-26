@@ -1,0 +1,17 @@
+{
+  "businessName": "Prudence & Bay Islands Transport",
+  "routeName": "ブリストル～プルーデンス島",
+  "portIds": [
+    "US00205",
+    "US00206"
+  ],
+  "url": "https://prudencebayislandstransport.com/",
+  "freq": 2,
+  "bbox": [
+    -71.30416,
+    41.61894,
+    -71.27874,
+    41.66831
+  ],
+  "lastChecked": "2026-12-24"
+}

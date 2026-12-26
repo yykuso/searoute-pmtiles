@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バンダ・アチェ（ウレーレー）～ラムテン（ナシ島）",
+  "portIds": [
+    "ID00038",
+    "ID00398"
+  ],
+  "url": "https://infopublik.id/kategori/nusantara/974665/pascainsiden-kmp-aceh-hebat-2-asdp-sesuaikan-operasi-pelayaran-untuk-jaga-konektivitas-aceh",
+  "freq": 2,
+  "shipName": "KMP Papuyu",
+  "bbox": [
+    95.162,
+    5.56626,
+    95.29637,
+    5.64624
+  ],
+  "lastChecked": "2026-12-24"
+}

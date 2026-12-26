@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "シンキル～シナバン（シムルエ島）",
+  "portIds": [
+    "ID00143",
+    "ID00091"
+  ],
+  "url": "https://rri.co.id/aceh-singkil/ekonomi/bisnis",
+  "freq": 2,
+  "bbox": [
+    96.38297,
+    2.21637,
+    97.81261,
+    2.53015
+  ],
+  "lastChecked": "2026-12-24"
+}

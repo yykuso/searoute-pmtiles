@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "クパン（ティモール島）～レウォレバ（レンバタ島）",
+  "portIds": [
+    "ID00055",
+    "ID00109"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    123.17414,
+    -10.21737,
+    123.51936,
+    -8.38911
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "タラカン島～トリトリ（スラウェシ島）",
+  "portIds": [
+    "ID00130",
+    "ID00140"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約30時間",
+  "bbox": [
+    117.50772,
+    1.03683,
+    120.80847,
+    3.43146
+  ],
+  "lastChecked": "2026-12-24"
+}

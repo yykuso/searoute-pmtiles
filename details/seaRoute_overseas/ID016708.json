@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～バンジャルマシン",
+  "portIds": [
+    "ID00147",
+    "ID00332"
+  ],
+  "url": "https://kalsel.antaranews.com/berita/550952/lima-kapal-roro-dikerahkan-layani-penumpang-nataru",
+  "freq": 2,
+  "shipName": "KM Dharma Rucitra 1・Dharma Kartika 2",
+  "bbox": [
+    112.66561,
+    -7.19861,
+    114.5586,
+    -3.32622
+  ],
+  "lastChecked": "2026-12-24"
+}

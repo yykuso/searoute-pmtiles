@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "アンダベロイ～アーベルネス",
+  "portIds": [
+    "NO00016",
+    "NO00017"
+  ],
+  "url": "https://www.akt.no/planlegg-reisen/rutetabeller-agder/",
+  "freq": 2,
+  "bbox": [
+    6.65383,
+    58.23218,
+    6.66807,
+    58.23835
+  ],
+  "lastChecked": "2026-12-24"
+}

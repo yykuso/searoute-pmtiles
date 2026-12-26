@@ -1,0 +1,21 @@
+{
+  "businessName": "Rhode Island Fast Ferry",
+  "routeName": "クオンセット・ポイント～オーク・ブラフス（マーサズ・ヴィニヤード島）",
+  "portIds": [
+    "US00286",
+    "US00211"
+  ],
+  "url": "https://www.fastferry.com/marthas-vineyard-fast-ferry/",
+  "info": "季節運航（2027年に再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約1時間45分",
+  "bbox": [
+    -71.41268,
+    41.40169,
+    -70.55502,
+    41.58674
+  ],
+  "lastChecked": "2026-12-24"
+}

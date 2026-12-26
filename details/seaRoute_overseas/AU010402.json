@@ -1,0 +1,17 @@
+{
+  "businessName": "Captain Cook Cruises（SeaLink）",
+  "routeName": "サーキュラー・キー～シャーク島",
+  "portIds": [
+    "AU00001",
+    "AU00016"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/ccsh/04ccs-h",
+  "freq": 2,
+  "bbox": [
+    151.21012,
+    -33.86052,
+    151.25772,
+    -33.85467
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "세종해운（世宗海運）",
+  "routeName": "月尾島～永宗島（旧邑ペットト）",
+  "portIds": [
+    "KR00151",
+    "KR00152"
+  ],
+  "url": "https://www.yeongjong.go.kr/tour/content/view.do?sn=804",
+  "freq": 3,
+  "freqInfo": "30分おき前後",
+  "bbox": [
+    126.58187,
+    37.47562,
+    126.5973,
+    37.49436
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Kenya Ports Authority（KPA、旧 Kenya Ferry Services）",
+  "routeName": "モンバサ島～リコニ（キリンディニ水道）",
+  "portIds": [
+    "KE00001",
+    "KE00002"
+  ],
+  "url": "https://peopledaily.digital/news/likoni-ferry-gets-major-facelift-as-ruto-inspects-project-to-ease-mombasa-congestion",
+  "freq": 2,
+  "bbox": [
+    39.66266,
+    -4.08215,
+    39.66551,
+    -4.07828
+  ],
+  "lastChecked": "2026-12-24"
+}

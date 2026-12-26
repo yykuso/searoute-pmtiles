@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "パダン～シベルト（メンタワイ諸島）",
+  "portIds": [
+    "ID00132",
+    "ID00362"
+  ],
+  "url": "https://www.metrotvnews.com/read/NrWC8ogP-rute-padang-siberut-dan-tua-pejat-diprediksi-padat-saat-libur-lebaran-2026",
+  "freq": 2,
+  "bbox": [
+    99.19681,
+    -1.5657,
+    100.39881,
+    -1.03089
+  ],
+  "lastChecked": "2026-12-24"
+}

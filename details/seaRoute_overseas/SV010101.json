@@ -1,0 +1,17 @@
+{
+  "businessName": "（乗合船）",
+  "routeName": "プエルト・エル・トリウンフォ～エル・ホバル（エスピリトゥ・サント島）",
+  "portIds": [
+    "SV00002",
+    "SV00003"
+  ],
+  "url": "https://www.elsalvador.com/turismo/sabores-de-el-salvador/bahia-de-jiquilisco-usulutan-festival-gastronomico/1305111/2026/",
+  "freq": 2,
+  "bbox": [
+    -88.59759,
+    13.24584,
+    -88.55136,
+    13.26878
+  ],
+  "lastChecked": "2026-12-24"
+}

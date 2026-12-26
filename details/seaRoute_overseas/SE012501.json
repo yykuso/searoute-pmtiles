@@ -1,0 +1,19 @@
+{
+  "businessName": "Östgötatrafiken（群島交通 781番）",
+  "routeName": "アルケースンド～アスペーヤ～ビルケー",
+  "portIds": [
+    "SE00203",
+    "SE00204",
+    "SE00205"
+  ],
+  "url": "https://www.ostgotatrafiken.se/res-med-oss/bestallningstrafik/skargardstrafik/tidtabeller-for-skargardstrafik",
+  "freq": 2,
+  "freqInfo": "時刻表制（前日18時までの予約）",
+  "bbox": [
+    16.9426,
+    58.42107,
+    16.9764,
+    58.48908
+  ],
+  "lastChecked": "2026-12-24"
+}

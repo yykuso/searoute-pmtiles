@@ -1,0 +1,18 @@
+{
+  "businessName": "SNAV",
+  "routeName": "カザミッチョラ（イスキア）～プローチダ",
+  "portIds": [
+    "IT00054",
+    "IT00055"
+  ],
+  "url": "https://www.snav.it/en/orari-e-tratte",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    13.90721,
+    40.75093,
+    14.02992,
+    40.77308
+  ],
+  "lastChecked": "2026-12-24"
+}

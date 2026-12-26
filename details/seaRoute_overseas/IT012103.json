@@ -1,0 +1,17 @@
+{
+  "businessName": "GNV",
+  "routeName": "ジェノヴァ～パレルモ",
+  "portIds": [
+    "IT00001",
+    "IT00003"
+  ],
+  "url": "https://www.gnv.it/it/destinazioni-traghetti/sicilia/genova-palermo",
+  "freq": 2,
+  "bbox": [
+    8.91232,
+    38.12127,
+    13.39024,
+    44.40894
+  ],
+  "lastChecked": "2026-12-24"
+}

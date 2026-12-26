@@ -1,0 +1,19 @@
+{
+  "businessName": "Labrador Marine（州の委託）",
+  "routeName": "セント・バーブ～ブラン・サブロン（ベル・アイル海峡）",
+  "portIds": [
+    "CA00024",
+    "CA00025"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/j-pollo/",
+  "freq": 2,
+  "shipName": "MV Qajaq W",
+  "durationInfo": "約1時間45分",
+  "bbox": [
+    -57.15118,
+    51.20422,
+    -56.77158,
+    51.41608
+  ],
+  "lastChecked": "2026-12-24"
+}

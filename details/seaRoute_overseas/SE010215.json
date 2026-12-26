@@ -1,0 +1,17 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "ティーレシェー～ダーラレー",
+  "portIds": [
+    "SE00095",
+    "SE00096"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.36056,
+    59.11127,
+    18.48956,
+    59.23165
+  ],
+  "lastChecked": "2026-12-24"
+}

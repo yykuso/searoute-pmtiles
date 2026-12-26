@@ -1,0 +1,17 @@
+{
+  "businessName": "Mount Batten Ferry（マウント・バッテン・フェリー）",
+  "routeName": "バービカン（プリマス）～マウント・バッテン",
+  "portIds": [
+    "GB00150",
+    "GB00191"
+  ],
+  "url": "https://www.mountbattenferry.co.uk/",
+  "freq": 2,
+  "bbox": [
+    -4.13354,
+    50.36068,
+    -4.12703,
+    50.36536
+  ],
+  "lastChecked": "2026-12-24"
+}

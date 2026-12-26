@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ビラ（スラウェシ島）～ラブアン・バジョ（フローレス島）",
+  "portIds": [
+    "ID00086",
+    "ID00035"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約18時間",
+  "bbox": [
+    119.8172,
+    -8.50073,
+    120.61087,
+    -5.60589
+  ],
+  "lastChecked": "2026-12-24"
+}

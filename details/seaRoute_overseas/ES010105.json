@@ -1,0 +1,18 @@
+{
+  "businessName": "Baleària",
+  "routeName": "デニア～イビサ",
+  "portIds": [
+    "ES00017",
+    "ES00016"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "shipName": "Eleanor Roosevelt・Ramon Llull ほか",
+  "bbox": [
+    0.11408,
+    38.80418,
+    1.45172,
+    38.90778
+  ],
+  "lastChecked": "2026-12-24"
+}

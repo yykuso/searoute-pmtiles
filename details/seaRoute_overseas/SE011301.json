@@ -1,0 +1,21 @@
+{
+  "businessName": "ルレオ市の群島観光船（M/S Symfoni）",
+  "routeName": "ルレオ南港～ユンケーン島～クルンタルナ～スモーシェール",
+  "portIds": [
+    "SE00174",
+    "SE00175",
+    "SE00176",
+    "SE00177"
+  ],
+  "url": "https://ranea.lulea.se/uppleva--gora/lulea-skargard/archipelago/timetable.html",
+  "info": "6月上旬～9月中旬だけ運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    22.15102,
+    65.45631,
+    22.7176,
+    65.58029
+  ],
+  "lastChecked": "2026-12-24"
+}

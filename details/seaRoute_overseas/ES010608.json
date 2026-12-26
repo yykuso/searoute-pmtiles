@@ -1,0 +1,18 @@
+{
+  "businessName": "Trasmed",
+  "routeName": "バルセロナ～アルクディア（マヨルカ島）",
+  "portIds": [
+    "ES00003",
+    "ES00019"
+  ],
+  "url": "https://www.trasmed.com/rutas/ferry-barcelona-mallorca-alcudia",
+  "freq": 2,
+  "shipName": "Ciudad de Barcelona",
+  "bbox": [
+    2.17707,
+    39.82394,
+    3.22877,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

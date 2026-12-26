@@ -1,0 +1,18 @@
+{
+  "businessName": "Mersey Ferries（マージー・フェリー）",
+  "routeName": "リヴァプール（ピア・ヘッド）～シーコム",
+  "portIds": [
+    "GB00168",
+    "GB00169"
+  ],
+  "url": "https://britbrief.co.uk/business/transport/mersey-ferries-back-in-operation-after-five-day-suspension.html",
+  "freq": 2,
+  "shipName": "Royal Daffodil",
+  "bbox": [
+    -3.01458,
+    53.4041,
+    -2.99836,
+    53.40979
+  ],
+  "lastChecked": "2026-12-24"
+}

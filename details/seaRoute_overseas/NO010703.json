@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "フラック～ロールヴィーク",
+  "portIds": [
+    "NO00043",
+    "NO00044"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    10.13987,
+    63.4512,
+    10.2042,
+    63.50922
+  ],
+  "lastChecked": "2026-12-24"
+}

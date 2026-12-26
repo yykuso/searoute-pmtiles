@@ -1,0 +1,18 @@
+{
+  "businessName": "Mavi Marmara",
+  "routeName": "ボスタンジュ～ヘイベリアダ島・ビュユクアダ島",
+  "portIds": [
+    "TR00033",
+    "TR00032"
+  ],
+  "url": "https://mavimarmara.net/tarifeler/bostanci-buyukada",
+  "freq": 3,
+  "freqInfo": "1日16便（ボスタンジュ発）",
+  "bbox": [
+    29.09456,
+    40.8781,
+    29.10096,
+    40.9516
+  ],
+  "lastChecked": "2026-12-24"
+}

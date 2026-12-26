@@ -1,0 +1,19 @@
+{
+  "businessName": "İDO",
+  "routeName": "イェニカプ～ヤロワ",
+  "portIds": [
+    "TR00061",
+    "TR00062"
+  ],
+  "url": "https://www.yalovahayat.com/gundem/ido-2026-kis-tarifesi-satisa-sunuldu-124265",
+  "freq": 2,
+  "freqInfo": "2時間ごと",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    28.95629,
+    40.66083,
+    29.27919,
+    41.00217
+  ],
+  "lastChecked": "2026-12-24"
+}

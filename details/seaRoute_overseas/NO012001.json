@@ -1,0 +1,18 @@
+{
+  "businessName": "Charter i Nord（チャーター・イ・ノール）",
+  "routeName": "ショップスヴィーク～ドラーグ～ヘルモボトン（ティスフィヨルド）",
+  "portIds": [
+    "NO00183",
+    "NO00182",
+    "NO00184"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    16.07826,
+    67.81661,
+    16.51759,
+    68.09749
+  ],
+  "lastChecked": "2026-12-24"
+}

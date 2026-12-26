@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "ロス・クリスティアーノス（テネリフェ島）～ラ・エスタカ（エル・イエロ島）",
+  "portIds": [
+    "ES00030",
+    "ES00033"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Bentago Express",
+  "durationInfo": "約140分",
+  "bbox": [
+    -17.90199,
+    27.7797,
+    -16.71568,
+    28.04692
+  ],
+  "lastChecked": "2026-12-24"
+}

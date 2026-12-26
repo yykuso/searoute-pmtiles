@@ -1,0 +1,21 @@
+{
+  "businessName": "Tofa Ramsay Shipping",
+  "routeName": "ヌクアロファ～パンガイ（ハアパイ）～ネイアフ（ババウ）",
+  "portIds": [
+    "TO00001",
+    "TO00002",
+    "TO00003"
+  ],
+  "url": "https://www.portsauthoritytonga.com/the-menu/51-domestic-ferry-schedules/383-domestic-ferry-latest-scheduled-for-wk-52-21-26-dec-2026",
+  "freq": 1,
+  "freqInfo": "週1往復程度",
+  "shipName": "MV Taka-i-Pomana",
+  "durationInfo": "約23時間",
+  "bbox": [
+    -175.19416,
+    -21.1369,
+    -173.98517,
+    -18.6513
+  ],
+  "lastChecked": "2026-12-24"
+}

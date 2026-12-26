@@ -1,0 +1,20 @@
+{
+  "businessName": "Tunøfærgen（オッダー市）",
+  "routeName": "ホウ～トゥーネー島",
+  "portIds": [
+    "DK00053",
+    "DK00054"
+  ],
+  "url": "https://tunoefaergen.odder.dk/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Tunøfærgen",
+  "durationInfo": "約60分",
+  "bbox": [
+    10.25867,
+    55.9118,
+    10.46007,
+    55.94908
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "New Horizon Ferry",
+  "routeName": "ウェスト・エンド（トルトラ島）～グレート・ハーバー（ヨスト・ヴァン・ダイク島）",
+  "portIds": [
+    "VG00006",
+    "VG00007"
+  ],
+  "url": "https://www.newhorizonferry.com/schedule/",
+  "freq": 3,
+  "freqInfo": "毎日5往復",
+  "bbox": [
+    -64.75331,
+    18.38622,
+    -64.70321,
+    18.4434
+  ],
+  "lastChecked": "2026-12-24"
+}

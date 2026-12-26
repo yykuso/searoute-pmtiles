@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "サペ（スンバワ島）～ワイケロ（スンバ島）",
+  "portIds": [
+    "ID00034",
+    "ID00136"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約8時間",
+  "bbox": [
+    119.02177,
+    -9.38451,
+    119.26908,
+    -8.5265
+  ],
+  "lastChecked": "2026-12-24"
+}

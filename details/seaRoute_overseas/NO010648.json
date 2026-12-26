@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ソールロルネス～スタングネス",
+  "portIds": [
+    "NO00385",
+    "NO00386"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    16.59097,
+    68.71764,
+    16.85302,
+    68.77691
+  ],
+  "lastChecked": "2026-12-24"
+}

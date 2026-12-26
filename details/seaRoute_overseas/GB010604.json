@@ -1,0 +1,18 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "ベルモント（アンスト島）～ハマーズ・ネス（フェトラー島）",
+  "portIds": [
+    "GB00098",
+    "GB00099"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    -0.97455,
+    60.62939,
+    -0.92838,
+    60.68324
+  ],
+  "lastChecked": "2026-12-24"
+}

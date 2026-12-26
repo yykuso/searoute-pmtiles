@@ -1,0 +1,19 @@
+{
+  "businessName": "TP Line",
+  "routeName": "ウブリ（ラストヴォ島）～ヴェラ・ルカ～フヴァル～スプリト",
+  "portIds": [
+    "HR00054",
+    "HR00055",
+    "HR00056",
+    "HR00001"
+  ],
+  "url": "https://tp-line.hr/hr/plovidbeni-red/9604",
+  "freq": 2,
+  "bbox": [
+    16.35965,
+    42.74535,
+    16.82463,
+    43.50343
+  ],
+  "lastChecked": "2026-12-24"
+}

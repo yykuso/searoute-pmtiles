@@ -1,0 +1,18 @@
+{
+  "businessName": "Clarke Inc.（STQの委託）",
+  "routeName": "リヴィエール・デュ・ルー～サン・シメオン",
+  "portIds": [
+    "CA00049",
+    "CA00050"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-riviere-du-loup-saint-simeon/accueil",
+  "freq": 2,
+  "durationInfo": "約65分",
+  "bbox": [
+    -69.87385,
+    47.78488,
+    -69.56936,
+    47.84773
+  ],
+  "lastChecked": "2026-12-24"
+}

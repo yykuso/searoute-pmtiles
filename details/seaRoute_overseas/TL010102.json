@@ -1,0 +1,20 @@
+{
+  "businessName": "APORTIL",
+  "routeName": "ディリ～オエクシ",
+  "portIds": [
+    "TL00001",
+    "TL00003"
+  ],
+  "url": "https://timorleste.tl/plan-your-trip/ferries",
+  "freq": 1,
+  "freqInfo": "週2往復",
+  "shipName": "Berlin Ramelau",
+  "durationInfo": "約12時間",
+  "bbox": [
+    124.39239,
+    -9.18655,
+    125.5752,
+    -8.52967
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Singapore Island Cruise",
+  "routeName": "マリーナサウス桟橋～ラザルス島・セントジョンズ島～クス島",
+  "portIds": [
+    "SG00003",
+    "SG00004",
+    "SG00005"
+  ],
+  "url": "https://islandcruise.com.sg/ferry-schedule/",
+  "freq": 2,
+  "bbox": [
+    103.84422,
+    1.22368,
+    103.86898,
+    1.27148
+  ],
+  "lastChecked": "2026-12-24"
+}

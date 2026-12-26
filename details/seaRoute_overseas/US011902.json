@@ -1,0 +1,19 @@
+{
+  "businessName": "Catalina Express",
+  "routeName": "サンペドロ～アバロン",
+  "portIds": [
+    "US00088",
+    "US00087"
+  ],
+  "url": "https://catalinaexpress.com/schedule-fares/",
+  "freq": 2,
+  "freqInfo": "通年運航",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    -118.32263,
+    33.34454,
+    -118.24864,
+    33.74955
+  ],
+  "lastChecked": "2026-12-24"
+}

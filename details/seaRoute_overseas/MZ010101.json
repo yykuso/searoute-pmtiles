@@ -1,0 +1,19 @@
+{
+  "businessName": "Transmarítima（トランスマリティマ）",
+  "routeName": "マプト～カニャカ（イニャカ島）",
+  "portIds": [
+    "MZ00001",
+    "MZ00002"
+  ],
+  "url": "https://clubofmozambique.com/news/inhaca-island-kanyaka-ferry-suspended-for-maintenance-ribwene-vessel-takes-over-with-revised-timetable/",
+  "freq": 2,
+  "freqInfo": "2026年11月の整備代船ダイヤは火・木を除く運航（08:00発、15:00戻り）",
+  "shipName": "Kanyaka・Ribwene",
+  "bbox": [
+    32.5728,
+    -26.00364,
+    32.90519,
+    -25.97959
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "（大鏡島の渡し）",
+  "routeName": "麗水（菊洞）～大鏡島",
+  "portIds": [
+    "KR00316",
+    "KR00317"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 3,
+  "freqInfo": "10分おき",
+  "durationInfo": "約3分",
+  "bbox": [
+    127.7221,
+    34.72198,
+    127.72284,
+    34.72657
+  ],
+  "lastChecked": "2026-12-24"
+}

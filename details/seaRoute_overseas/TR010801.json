@@ -1,0 +1,19 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "カドゥキョイ～カラキョイ～エミノニュ",
+  "portIds": [
+    "TR00026",
+    "TR00025",
+    "TR00024"
+  ],
+  "url": "https://www.birgun.net/haber/ibb-sehir-hatlari-kis-tarifesi-kadikoy-karakoy-eminonu-vapur-saatleri-eylul-2026-guncel-734842",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    28.97316,
+    40.99275,
+    29.02278,
+    41.02329
+  ],
+  "lastChecked": "2026-12-24"
+}

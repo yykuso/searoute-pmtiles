@@ -1,0 +1,18 @@
+{
+  "businessName": "Levante Ferries",
+  "routeName": "キリニ～ザキントス",
+  "portIds": [
+    "GR00092",
+    "GR00093"
+  ],
+  "url": "https://www.levanteferries.com/routes/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    20.90048,
+    37.77904,
+    21.15729,
+    37.95249
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "RTM（La Navette）",
+  "routeName": "マルセイユ旧港～ポワント・ルージュ",
+  "portIds": [
+    "FR00049",
+    "FR00053"
+  ],
+  "url": "https://www.rtm.fr/lanavette",
+  "info": "冬は運休（2027年春に再開）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    5.33913,
+    43.24308,
+    5.37368,
+    43.29664
+  ],
+  "lastChecked": "2026-12-24"
+}

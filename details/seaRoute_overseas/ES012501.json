@@ -1,0 +1,21 @@
+{
+  "businessName": "Sa Calma Boats",
+  "routeName": "ポルト・ダンドラッチ～サン・テルム（マヨルカ島）",
+  "portIds": [
+    "ES00073",
+    "ES00074"
+  ],
+  "url": "https://sacalmaboats.com/en/ferry-transfer-mallorca",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約30分",
+  "bbox": [
+    2.33928,
+    39.5422,
+    2.38968,
+    39.5786
+  ],
+  "lastChecked": "2026-12-24"
+}

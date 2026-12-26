@@ -1,0 +1,20 @@
+{
+  "businessName": "Birkholmposten（郵便船）",
+  "routeName": "マースタル（エーロ島）～ビルクホルム島",
+  "portIds": [
+    "DK00031",
+    "DK00032"
+  ],
+  "url": "https://birkholmposten.dk/index.html",
+  "freq": 2,
+  "freqInfo": "日祝を除く毎日（要予約）",
+  "shipName": "Birkholmposten II",
+  "durationInfo": "約25分",
+  "bbox": [
+    10.49789,
+    54.85466,
+    10.52546,
+    54.92733
+  ],
+  "lastChecked": "2026-12-24"
+}

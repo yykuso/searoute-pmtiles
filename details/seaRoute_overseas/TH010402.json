@@ -1,0 +1,20 @@
+{
+  "businessName": "Songserm（ソンサーム）",
+  "routeName": "サムイ島（ナトン）～パンガン島（トンサラ）～タオ島",
+  "portIds": [
+    "TH00011",
+    "TH00008",
+    "TH00007"
+  ],
+  "url": "https://songserm.com/time-table",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約3時間15分～3時間30分",
+  "bbox": [
+    99.81244,
+    9.5381,
+    99.98349,
+    10.08481
+  ],
+  "lastChecked": "2026-12-24"
+}

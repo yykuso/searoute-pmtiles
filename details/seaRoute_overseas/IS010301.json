@@ -1,0 +1,20 @@
+{
+  "businessName": "Sæfari（道路局の委託）",
+  "routeName": "ダルヴィーク～グリムセイ島",
+  "portIds": [
+    "IS00007",
+    "IS00008"
+  ],
+  "url": "https://www.vegagerdin.is/en/the-transportation-system/public-transport/ferries/saefari-grimsey",
+  "freq": 1,
+  "freqInfo": "夏週5便・冬週3～4便（通年）",
+  "shipName": "Sæfari",
+  "durationInfo": "約3時間",
+  "bbox": [
+    -18.52861,
+    65.97247,
+    -18.01607,
+    66.53841
+  ],
+  "lastChecked": "2026-12-24"
+}

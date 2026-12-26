@@ -1,0 +1,17 @@
+{
+  "businessName": "（事業者は要確認）",
+  "routeName": "ビサウ～ブバケ（ビジャゴ諸島）",
+  "portIds": [
+    "GW00001",
+    "GW00003"
+  ],
+  "url": "https://angnoticias.blogspot.com/2026/03/",
+  "freq": 2,
+  "bbox": [
+    -15.82633,
+    11.2962,
+    -15.57186,
+    11.8591
+  ],
+  "lastChecked": "2026-12-24"
+}

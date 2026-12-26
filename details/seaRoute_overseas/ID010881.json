@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ンダオ島～ロテ島",
+  "portIds": [
+    "ID00120",
+    "ID00103"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    122.6709,
+    -10.81083,
+    123.23236,
+    -10.56988
+  ],
+  "lastChecked": "2026-12-24"
+}

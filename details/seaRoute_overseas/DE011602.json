@@ -1,0 +1,21 @@
+{
+  "businessName": "FRS Weiße Flotte（ヴァイセ・フロッテ）",
+  "routeName": "シュタールブローデ～グレーヴィッツ（リューゲン島）",
+  "portIds": [
+    "DE00047",
+    "DE00048"
+  ],
+  "url": "https://www.frs-weisse-flotte.de/fahrplan/ruegen-faehre",
+  "info": "季節運航（2026年は3/27～11/1）。冬は休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026-03-27～11-01）",
+  "durationInfo": "約15分",
+  "bbox": [
+    13.29206,
+    54.23346,
+    13.31517,
+    54.24096
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "（渡船・複数社）",
+  "routeName": "ガラタス～ポロス",
+  "portIds": [
+    "GR00126",
+    "GR00048"
+  ],
+  "url": "https://poros.gr/dromologia-topikwn-sygkinwniwn.html",
+  "freq": 2,
+  "freqInfo": "冬季は30分～1時間ごと",
+  "bbox": [
+    23.44836,
+    37.4973,
+    23.45394,
+    37.50306
+  ],
+  "lastChecked": "2026-12-24"
+}

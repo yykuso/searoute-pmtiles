@@ -1,0 +1,19 @@
+{
+  "businessName": "Sunlines",
+  "routeName": "レッペネーメ～ケルナセ（プランリ島）",
+  "portIds": [
+    "EE00021",
+    "EE00022"
+  ],
+  "url": "https://sunlines.ee/graafikud-ja-hinnad/prangli-liin/",
+  "freq": 2,
+  "freqInfo": "毎日（冬ダイヤ）",
+  "shipName": "Wrangö",
+  "bbox": [
+    24.86703,
+    59.5511,
+    25.05203,
+    59.63899
+  ],
+  "lastChecked": "2026-12-24"
+}

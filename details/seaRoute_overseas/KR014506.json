@@ -1,0 +1,22 @@
+{
+  "businessName": "대부해운（大阜海運）",
+  "routeName": "白翎島～大青島～小青島",
+  "portIds": [
+    "KR00133",
+    "KR00132",
+    "KR00131"
+  ],
+  "url": "http://www.daebuhw.com/",
+  "info": "12月21日から船の検査で休航中",
+  "note": "suspend",
+  "freq": 2,
+  "freqInfo": "通常1日2往復",
+  "shipName": "プルンナレ",
+  "bbox": [
+    124.7175,
+    37.77743,
+    124.74722,
+    37.95511
+  ],
+  "lastChecked": "2026-12-24"
+}

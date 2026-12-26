@@ -1,0 +1,23 @@
+{
+  "businessName": "Apetahi Express",
+  "routeName": "パペーテ（タヒチ島）～ファレ（フアヒネ島）～ウトゥロア（ライアテア島）～タハア島～ヴァイタペ（ボラボラ島）～モーピティ島",
+  "portIds": [
+    "PF00002",
+    "PF00004",
+    "PF00005",
+    "PF00006",
+    "PF00007",
+    "PF00008"
+  ],
+  "url": "https://tuateaferries.com/fr/horaires/",
+  "info": "2027年1月12～28日などは点検で運休",
+  "freq": 2,
+  "shipName": "Apetahi Express",
+  "bbox": [
+    -152.25068,
+    -17.5402,
+    -149.56949,
+    -16.45697
+  ],
+  "lastChecked": "2026-12-24"
+}

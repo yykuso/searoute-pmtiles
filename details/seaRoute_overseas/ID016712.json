@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～クマイ",
+  "portIds": [
+    "ID00147",
+    "ID00333"
+  ],
+  "url": "https://www.antaranews.com/berita/5931095/delapan-kapal-disiapkan-layani-angkutan-nataru-di-pelabuhan-kumai",
+  "freq": 2,
+  "shipName": "KM Dharma Kencana 3・Kirana 3",
+  "bbox": [
+    111.57852,
+    -7.19641,
+    112.73307,
+    -2.73964
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Langkawi Ferry Line Ventures",
+  "routeName": "クアラ・ペルリス～ランカウイ島（クア）",
+  "portIds": [
+    "MY00015",
+    "MY00003"
+  ],
+  "url": "https://www.langkawiferryline.com/",
+  "info": "水深の都合で時刻が変わることがある",
+  "freq": 2,
+  "bbox": [
+    99.84518,
+    6.27879,
+    100.12742,
+    6.4007
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Sibbo Skärgårdstrafik（国の群島交通）",
+  "routeName": "カルクストランド～シムサロー～ロイスー～グラネー（シポー群島）",
+  "portIds": [
+    "FI00104",
+    "FI00105",
+    "FI00106",
+    "FI00107"
+  ],
+  "url": "https://yhteysalus.fi/sipoon-reitti/",
+  "freq": 2,
+  "bbox": [
+    25.23615,
+    60.2185,
+    25.3916,
+    60.25264
+  ],
+  "lastChecked": "2026-12-24"
+}

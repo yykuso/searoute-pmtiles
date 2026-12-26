@@ -1,0 +1,19 @@
+{
+  "businessName": "Les Vedettes des Îles d'Or",
+  "routeName": "カヴァレール～ポルクロール島",
+  "portIds": [
+    "FR00040",
+    "FR00035"
+  ],
+  "url": "https://www.vedettesilesdor.fr/excursions/ile-de-porquerolles/",
+  "info": "5～8月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    6.1995,
+    43.0031,
+    6.54696,
+    43.17212
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Friendly Islands Shipping Agency（FISA）",
+  "routeName": "ヌクアロファ～パンガイ（ハアパイ）～ネイアフ（ババウ）",
+  "portIds": [
+    "TO00001",
+    "TO00002",
+    "TO00003"
+  ],
+  "url": "https://kanivatonga.co.nz/2026/02/friendliness-defined-mv-otuangaofa-hailed-after-reversing-to-pick-up-late-passenger/",
+  "freq": 1,
+  "freqInfo": "週1往復程度",
+  "shipName": "MV 'Otuanga'ofa",
+  "durationInfo": "約23時間",
+  "bbox": [
+    -175.19416,
+    -21.1369,
+    -173.98517,
+    -18.6513
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "（利水島の渡し）",
+  "routeName": "矢方～利水島",
+  "portIds": [
+    "KR00322",
+    "KR00323"
+  ],
+  "url": "https://thetravelnews.co.kr/2026/07/geoje-isudo-one-night-three-meals-island-trip/",
+  "freq": 3,
+  "freqInfo": "1日6便",
+  "durationInfo": "約10分",
+  "bbox": [
+    128.70888,
+    34.96602,
+    128.72354,
+    34.96867
+  ],
+  "lastChecked": "2026-12-24"
+}

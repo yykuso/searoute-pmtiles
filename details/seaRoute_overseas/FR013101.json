@@ -1,0 +1,19 @@
+{
+  "businessName": "Yélo（ラ・ロシェル公共交通）",
+  "routeName": "ラ・ロシェル旧港～ミニム港",
+  "portIds": [
+    "FR00099",
+    "FR00100"
+  ],
+  "url": "https://www.yelo-larochelle.fr/services/passeur-bus-de-mer/",
+  "freq": 2,
+  "freqInfo": "30～60分ごと",
+  "durationInfo": "約20分",
+  "bbox": [
+    -1.16888,
+    46.14237,
+    -1.15356,
+    46.15609
+  ],
+  "lastChecked": "2026-12-24"
+}

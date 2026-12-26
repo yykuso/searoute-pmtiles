@@ -1,0 +1,18 @@
+{
+  "businessName": "Vedettes de Bréhat",
+  "routeName": "ラルクエスト～ブレア島",
+  "portIds": [
+    "FR00063",
+    "FR00064"
+  ],
+  "url": "https://www.vedettesdebrehat.com/Horaires-du-7-avril-au-30?lang=fr",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -3.01292,
+    48.8239,
+    -3.00451,
+    48.83797
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ミル・ベイ～ブレントウッド・ベイ",
+  "portIds": [
+    "CA00102",
+    "CA00103"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.51777,
+    48.57704,
+    -123.46734,
+    48.61399
+  ],
+  "lastChecked": "2026-12-24"
+}

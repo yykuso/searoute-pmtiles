@@ -1,0 +1,18 @@
+{
+  "businessName": "River Navigation Department（ゴア州）",
+  "routeName": "パナジ～ベティム",
+  "portIds": [
+    "IN00062",
+    "IN00063"
+  ],
+  "url": "https://rnd.goa.gov.in/ferry-routes/",
+  "freq": 2,
+  "freqInfo": "6:00～22:00",
+  "bbox": [
+    73.82552,
+    15.50176,
+    73.82569,
+    15.50571
+  ],
+  "lastChecked": "2026-12-24"
+}

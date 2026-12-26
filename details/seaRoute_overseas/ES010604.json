@@ -1,0 +1,18 @@
+{
+  "businessName": "Trasmed",
+  "routeName": "バレンシア～イビサ",
+  "portIds": [
+    "ES00015",
+    "ES00016"
+  ],
+  "url": "https://www.trasmed.com/rutas/ferry-valencia-ibiza",
+  "freq": 2,
+  "shipName": "Ciudad de Granada",
+  "bbox": [
+    -0.32563,
+    38.80517,
+    1.45172,
+    39.45641
+  ],
+  "lastChecked": "2026-12-24"
+}

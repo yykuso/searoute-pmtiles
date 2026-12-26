@@ -1,0 +1,20 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ポート・ハーディ～ベラ・ベラ～シアウォーター～オーシャン・フォールズ～ベラ・クーラ",
+  "portIds": [
+    "CA00125",
+    "CA00126",
+    "CA00129",
+    "CA00130",
+    "CA00131"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -128.14206,
+    50.72541,
+    -126.79493,
+    52.44796
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "PELNI（KM Jet Liner）",
+  "routeName": "クンダリ～ラハ",
+  "portIds": [
+    "ID00159",
+    "ID00158"
+  ],
+  "url": "https://zonautara.com/2026/11/12/jadwal-dan-rute-kapal-pelni-km-jet-liner-untuk-12-desember-2026-hingga-2-januari-2027/",
+  "freq": 2,
+  "shipName": "KM Jet Liner",
+  "bbox": [
+    122.611,
+    -4.83867,
+    122.9273,
+    -3.96634
+  ],
+  "lastChecked": "2026-12-24"
+}

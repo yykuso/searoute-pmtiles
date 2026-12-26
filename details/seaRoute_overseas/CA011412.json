@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ナナイモ・ハーバー～デスカンソ・ベイ（ガブリオラ島）",
+  "portIds": [
+    "CA00104",
+    "CA00105"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.93116,
+    49.16676,
+    -123.85871,
+    49.17853
+  ],
+  "lastChecked": "2026-12-24"
+}

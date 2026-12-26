@@ -1,0 +1,19 @@
+{
+  "businessName": "TransLink（SeaBus）",
+  "routeName": "ウォーターフロント（バンクーバー）～ロンズデール・キー（ノース・バンクーバー）",
+  "portIds": [
+    "CA00138",
+    "CA00139"
+  ],
+  "url": "https://www.translink.ca/schedules-and-maps/seabus",
+  "freq": 2,
+  "freqInfo": "日中15分間隔",
+  "durationInfo": "約12分",
+  "bbox": [
+    -123.10903,
+    49.28702,
+    -123.08392,
+    49.30954
+  ],
+  "lastChecked": "2026-12-24"
+}

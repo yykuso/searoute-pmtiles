@@ -1,0 +1,19 @@
+{
+  "businessName": "Magnetic Island Ferries",
+  "routeName": "タウンズビル～ネリー・ベイ（車両フェリー）",
+  "portIds": [
+    "AU00052",
+    "AU00053"
+  ],
+  "url": "https://magneticislandferries.com.au/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約40分",
+  "bbox": [
+    146.82638,
+    -19.25491,
+    146.85592,
+    -19.15916
+  ],
+  "lastChecked": "2026-12-24"
+}

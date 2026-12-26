@@ -1,0 +1,20 @@
+{
+  "businessName": "（会社名を確認中）",
+  "routeName": "島飛島～小蘭芝島",
+  "portIds": [
+    "KR00181",
+    "KR00182"
+  ],
+  "url": "https://www.dangjin.go.kr/prog/tursmCn/tour/sub02_01_02/view.do?cntno=83",
+  "freq": 3,
+  "freqInfo": "冬は1日4往復、夏は5往復",
+  "shipName": "ダイアンフェリー",
+  "durationInfo": "約10分",
+  "bbox": [
+    126.45408,
+    37.01799,
+    126.46086,
+    37.03313
+  ],
+  "lastChecked": "2026-12-24"
+}

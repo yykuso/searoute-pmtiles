@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "アンキフィ～エル・ヴィル（ノシ・ベ）",
+  "portIds": [
+    "MG00001",
+    "MG00002"
+  ],
+  "url": "https://www.2424.mg/transport-maritime-lapmf-rappelle-la-necessite-dune-autorisation-speciale-et-dequipements-specifiques-pour-naviguer-de-nuit-vers-nosy-be",
+  "freq": 3,
+  "freqInfo": "大型船は最大1日3往復（2026年8月の港湾庁の説明）",
+  "bbox": [
+    48.28106,
+    -13.55802,
+    48.37131,
+    -13.40773
+  ],
+  "lastChecked": "2026-12-24"
+}

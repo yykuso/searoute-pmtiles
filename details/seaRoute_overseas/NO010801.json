@@ -1,0 +1,17 @@
+{
+  "businessName": "Vidar Hop（ヴィダル・ホップ）",
+  "routeName": "サンドヴィークベルゲット～セーテルヴィーク",
+  "portIds": [
+    "NO00034",
+    "NO00035"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    10.44094,
+    64.32852,
+    10.48165,
+    64.39559
+  ],
+  "lastChecked": "2026-12-24"
+}

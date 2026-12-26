@@ -1,0 +1,17 @@
+{
+  "businessName": "Sea Dreams",
+  "routeName": "ロドス～シミ（～パノルミティス）",
+  "portIds": [
+    "GR00006",
+    "GR00083"
+  ],
+  "url": "https://seadreams.gr/timetable/",
+  "freq": 2,
+  "bbox": [
+    27.83824,
+    36.445,
+    28.23201,
+    36.63535
+  ],
+  "lastChecked": "2026-12-24"
+}

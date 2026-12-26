@@ -1,0 +1,17 @@
+{
+  "businessName": "Trasmed",
+  "routeName": "パルマ（マヨルカ島）～イビサ",
+  "portIds": [
+    "ES00014",
+    "ES00016"
+  ],
+  "url": "https://www.trasmed.com/rutas/ferry-mallorca-palma-ibiza",
+  "freq": 2,
+  "bbox": [
+    1.44594,
+    38.89556,
+    2.64677,
+    39.55646
+  ],
+  "lastChecked": "2026-12-24"
+}

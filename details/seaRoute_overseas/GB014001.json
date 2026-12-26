@@ -1,0 +1,21 @@
+{
+  "businessName": "Greenslade Pleasure Boats（ブラウンシー島フェリー）",
+  "routeName": "プール・キー～ブラウンシー島",
+  "portIds": [
+    "GB00194",
+    "GB00195"
+  ],
+  "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island/booking-your-visit-and-travelling-to-brownsea-island",
+  "info": "冬は運休。2027年3/13に再開",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "開島期は毎時（13時台を除く）",
+  "durationInfo": "約20分",
+  "bbox": [
+    -1.98576,
+    50.68889,
+    -1.95537,
+    50.7119
+  ],
+  "lastChecked": "2026-12-24"
+}

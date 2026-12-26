@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "サウスアンボイ～ミッドタウン（西39丁目）",
+  "portIds": [
+    "US00285",
+    "US00160"
+  ],
+  "url": "https://www.nywaterway.com/SouthAmboyMidtownRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.27443,
+    40.48585,
+    -74.0039,
+    40.76077
+  ],
+  "lastChecked": "2026-12-24"
+}

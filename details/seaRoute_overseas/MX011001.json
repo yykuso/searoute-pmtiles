@@ -1,0 +1,19 @@
+{
+  "businessName": "SEMAR（Marinabús）",
+  "routeName": "アカプルコ（ソカロ）～プエルト・マルケス",
+  "portIds": [
+    "MX00018",
+    "MX00019"
+  ],
+  "url": "https://certezadiario.com/marinabus-el-barco-que-late-con-acapulco-seguridad-y-mar-en-calma/",
+  "freq": 3,
+  "freqInfo": "1日16便（開業時の公表）",
+  "shipName": "Marinabús Acapulco 1",
+  "bbox": [
+    -99.90203,
+    16.79727,
+    -99.83764,
+    16.84824
+  ],
+  "lastChecked": "2026-12-24"
+}

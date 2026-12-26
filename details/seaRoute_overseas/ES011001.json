@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "ラス・パルマス（グラン・カナリア島）～サンタ・クルス・デ・テネリフェ",
+  "portIds": [
+    "ES00026",
+    "ES00025"
+  ],
+  "url": "https://www.diariodelpuerto.com/maritimo/balearia-canarias-presenta-su-programacion-para-el-verano-NC26179859",
+  "freq": 3,
+  "freqInfo": "高速船1日6便、在来フェリー1日2往復",
+  "shipName": "Mercedes Pinto・Volcán de Taidía・Volcán de Tagoro・Ciudad de Ibiza",
+  "bbox": [
+    -16.24523,
+    28.1358,
+    -15.39425,
+    28.46965
+  ],
+  "lastChecked": "2026-12-24"
+}

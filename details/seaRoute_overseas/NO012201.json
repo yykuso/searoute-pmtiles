@@ -1,0 +1,18 @@
+{
+  "businessName": "Rødne（ロドネ）",
+  "routeName": "ラウヴヴィーク～フォルサン～リーセボトン（リーセフィヨルド）",
+  "portIds": [
+    "NO00126",
+    "NO00226",
+    "NO00227"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    6.05552,
+    58.89421,
+    6.64526,
+    59.05486
+  ],
+  "lastChecked": "2026-12-24"
+}

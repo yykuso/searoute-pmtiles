@@ -1,0 +1,21 @@
+{
+  "businessName": "（複数社：PNP、Ajanta、Maldar など）",
+  "routeName": "ムンバイ（インド門）～マンドワ",
+  "portIds": [
+    "IN00005",
+    "IN00006"
+  ],
+  "url": "https://navbharatlive.com/maharashtra/mumbai/mumbai-mandwa-ro-ro-ferry-fare-hike-fuel-price-impact-1712465.html",
+  "info": "雨季（6～9月ごろ）は休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "雨季（6～9月ごろ）は休み",
+  "durationInfo": "約1時間",
+  "bbox": [
+    72.83452,
+    18.80804,
+    72.88421,
+    18.92301
+  ],
+  "lastChecked": "2026-12-24"
+}

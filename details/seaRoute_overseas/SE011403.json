@@ -1,0 +1,22 @@
+{
+  "businessName": "Ressel Rederi",
+  "routeName": "カルマル～フェリエスターデン（エーランド島）",
+  "portIds": [
+    "SE00191",
+    "SE00192"
+  ],
+  "url": "https://kalmar.se/trafik-och-resor/buss-bat-och-tag/bat.html",
+  "info": "夏だけ運航（2026年は6/15～8/16）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏に1日数往復（2026-06-15～08-16）",
+  "shipName": "M/S Dessi",
+  "durationInfo": "約30分",
+  "bbox": [
+    16.36949,
+    56.64967,
+    16.46325,
+    56.66328
+  ],
+  "lastChecked": "2026-12-24"
+}

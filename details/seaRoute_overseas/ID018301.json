@@ -1,0 +1,25 @@
+{
+  "businessName": "PELNI（KM Wilis）",
+  "routeName": "カラバヒ～クパン～エンデ～ワインガプ～ワイケロ～ビマ～ラブアン・バジョ～マカッサル～バトゥリチン",
+  "portIds": [
+    "ID00054",
+    "ID00048",
+    "ID00196",
+    "ID00058",
+    "ID00136",
+    "ID00169",
+    "ID00035",
+    "ID00148",
+    "ID00271"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987633/jadwal-kapal-pelni-km-wilis-hingga-29-desember-makassar-bima-ende-kupang-kalabahi-batulicin-3kali",
+  "freq": 2,
+  "shipName": "KM Wilis",
+  "bbox": [
+    115.9238,
+    -10.19334,
+    124.51565,
+    -3.43223
+  ],
+  "lastChecked": "2026-12-24"
+}

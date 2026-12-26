@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "コトカ～クーツァロ",
+  "portIds": [
+    "FI00108",
+    "FI00113"
+  ],
+  "url": "https://yhteysalus.fi/kotka-pyhtaan-reitti/",
+  "freq": 2,
+  "bbox": [
+    26.96364,
+    60.44053,
+    27.00867,
+    60.4625
+  ],
+  "lastChecked": "2026-12-24"
+}

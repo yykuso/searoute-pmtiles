@@ -1,0 +1,19 @@
+{
+  "businessName": "FRS Weiße Flotte（ヴァイセ・フロッテ）",
+  "routeName": "リューゲン島本島側～ヴィットウ半島側（ヴィットウ渡し）",
+  "portIds": [
+    "DE00045",
+    "DE00046"
+  ],
+  "url": "https://www.frs-weisse-flotte.de/fahrplan/wittower-faehre",
+  "freq": 2,
+  "freqInfo": "通年",
+  "durationInfo": "約8分",
+  "bbox": [
+    13.24494,
+    54.55471,
+    13.24757,
+    54.55787
+  ],
+  "lastChecked": "2026-12-24"
+}

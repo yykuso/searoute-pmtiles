@@ -1,0 +1,18 @@
+{
+  "businessName": "Mentawai Fast",
+  "routeName": "パダン～メンタワイ諸島（高速船）",
+  "portIds": [
+    "ID00168",
+    "ID00133"
+  ],
+  "url": "https://rri.co.id/padang/ekonomi/bisnis/2290014/pascalebaran-pengiriman-barang-kapal-mentawai-fast-masih-tinggi",
+  "freq": 2,
+  "freqInfo": "日曜以外に曜日別で1日1～2区間",
+  "bbox": [
+    99.59294,
+    -2.03076,
+    100.35212,
+    -0.96561
+  ],
+  "lastChecked": "2026-12-24"
+}

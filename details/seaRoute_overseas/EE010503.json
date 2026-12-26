@@ -1,0 +1,21 @@
+{
+  "businessName": "Sunlines",
+  "routeName": "タリン（リンナハル港）～ナイッサール島",
+  "portIds": [
+    "EE00023",
+    "EE00025"
+  ],
+  "url": "https://sunlines.ee/graafikud-ja-hinnad/naissaare-liin/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "1日1往復（季節運航）",
+  "shipName": "Strande",
+  "bbox": [
+    24.55235,
+    59.44769,
+    24.75548,
+    59.55789
+  ],
+  "lastChecked": "2026-12-24"
+}

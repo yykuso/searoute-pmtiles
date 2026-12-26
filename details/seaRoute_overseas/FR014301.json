@@ -1,0 +1,21 @@
+{
+  "businessName": "Les Bateaux Bleus",
+  "routeName": "サン・ラファエル～サン・トロペ",
+  "portIds": [
+    "FR00127",
+    "FR00043"
+  ],
+  "url": "https://lesbateauxbleus.com/",
+  "info": "4～10月の季節運航（2027年4月再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（4～10月）",
+  "durationInfo": "約1時間",
+  "bbox": [
+    6.63066,
+    43.2703,
+    6.76381,
+    43.42328
+  ],
+  "lastChecked": "2026-12-24"
+}

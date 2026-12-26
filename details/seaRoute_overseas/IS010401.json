@@ -1,0 +1,18 @@
+{
+  "businessName": "Sævar（道路局の委託）",
+  "routeName": "アウルスコウグスサンドゥル～フリーセイ島",
+  "portIds": [
+    "IS00009",
+    "IS00010"
+  ],
+  "url": "https://www.vegagerdin.is/en/the-transportation-system/public-transport/ferries/saevar-hrisey",
+  "freq": 2,
+  "shipName": "Sævar",
+  "bbox": [
+    -18.38332,
+    65.94592,
+    -18.35221,
+    65.97928
+  ],
+  "lastChecked": "2026-12-24"
+}

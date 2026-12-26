@@ -1,0 +1,18 @@
+{
+  "businessName": "Pentland Ferries（ペントランド・フェリーズ）",
+  "routeName": "ギルズ・ベイ～セント・マーガレッツ・ホープ（サウス・ロナルドセイ島）",
+  "portIds": [
+    "GB00072",
+    "GB00073"
+  ],
+  "url": "https://pentlandferries.co.uk/",
+  "freq": 2,
+  "durationInfo": "約1時間余り",
+  "bbox": [
+    -3.16131,
+    58.63922,
+    -2.95519,
+    58.83997
+  ],
+  "lastChecked": "2026-12-24"
+}

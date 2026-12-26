@@ -1,0 +1,18 @@
+{
+  "businessName": "Bridgeport & Port Jefferson Ferry",
+  "routeName": "ポートジェファソン～ブリッジポート",
+  "portIds": [
+    "US00197",
+    "US00198"
+  ],
+  "url": "https://www.88844ferry.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -73.18532,
+    40.94763,
+    -73.06954,
+    41.17522
+  ],
+  "lastChecked": "2026-12-24"
+}

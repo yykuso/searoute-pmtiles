@@ -1,0 +1,20 @@
+{
+  "businessName": "Munkholmenの渡船",
+  "routeName": "トロンハイム～ムンクホルメン島",
+  "portIds": [
+    "NO00026",
+    "NO00457"
+  ],
+  "url": "https://www.munkholmen.no/english",
+  "info": "5～9月の運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "5～9月",
+  "bbox": [
+    10.3855,
+    63.43422,
+    10.39636,
+    63.45114
+  ],
+  "lastChecked": "2026-12-24"
+}

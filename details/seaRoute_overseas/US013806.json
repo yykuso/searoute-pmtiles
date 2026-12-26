@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "エッジウォーター～ミッドタウン（西39丁目）",
+  "portIds": [
+    "US00169",
+    "US00160"
+  ],
+  "url": "https://www.nywaterway.com/FerryRoutesSchedules.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.01042,
+    40.76059,
+    -73.96907,
+    40.82791
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "ケイスティオー～ダーレン（イニオー）",
+  "portIds": [
+    "FI00022",
+    "FI00023"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/keistio.html",
+  "freq": 2,
+  "bbox": [
+    21.34945,
+    60.37231,
+    21.37135,
+    60.38156
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "エイズハウグ～イェルディンガ",
+  "portIds": [
+    "NO00049",
+    "NO00050"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    11.44966,
+    64.93167,
+    11.46774,
+    64.94517
+  ],
+  "lastChecked": "2026-12-24"
+}

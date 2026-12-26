@@ -1,0 +1,22 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "スプリト～ボル（ブラチ島）～フヴァル～ヴィス",
+  "portIds": [
+    "HR00001",
+    "HR00072",
+    "HR00056",
+    "HR00053"
+  ],
+  "url": "https://www.jadrolinija.hr/hr/novost/nova-brzobrodska-linija-split-%E2%80%93-bol-%E2%80%93-hvar-%E2%80%93-vis-jedna-linija-vise-dozivljaja",
+  "info": "6月19日～9月13日だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年6月19日～9月13日）、毎日",
+  "bbox": [
+    16.18436,
+    43.06139,
+    16.65733,
+    43.50343
+  ],
+  "lastChecked": "2026-12-24"
+}

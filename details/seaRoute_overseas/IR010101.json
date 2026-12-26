@@ -1,0 +1,17 @@
+{
+  "businessName": "（各社）",
+  "routeName": "チャーラク～キシュ島",
+  "portIds": [
+    "IR00001",
+    "IR00002"
+  ],
+  "url": "https://newspaper.irandaily.ir/8107/8/23308",
+  "freq": 2,
+  "bbox": [
+    54.00445,
+    26.56798,
+    54.28449,
+    26.72416
+  ],
+  "lastChecked": "2026-12-24"
+}

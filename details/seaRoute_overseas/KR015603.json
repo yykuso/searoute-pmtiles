@@ -1,0 +1,22 @@
+{
+  "businessName": "신안교통재단（新安交通財団）",
+  "routeName": "荷衣島（堂頭）～陵山島～大也島～都草島（柿木）",
+  "portIds": [
+    "KR00224",
+    "KR00225",
+    "KR00226",
+    "KR00227"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_13/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日3～4往復",
+  "shipName": "スローシティ3号",
+  "durationInfo": "約40分",
+  "bbox": [
+    125.94271,
+    34.61439,
+    126.01235,
+    34.65657
+  ],
+  "lastChecked": "2026-12-24"
+}

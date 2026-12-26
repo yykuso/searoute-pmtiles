@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "サペ（スンバワ島）～ワインガプ（スンバ島）",
+  "portIds": [
+    "ID00034",
+    "ID00058"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    119.02178,
+    -9.63659,
+    120.25886,
+    -8.52
+  ],
+  "lastChecked": "2026-12-24"
+}

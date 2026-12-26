@@ -1,0 +1,19 @@
+{
+  "businessName": "Triton Ferries",
+  "routeName": "ラヴリオ～キスノス",
+  "portIds": [
+    "GR00058",
+    "GR00060"
+  ],
+  "url": "https://tritonferries.gr/dromologia/dromologia-f-b-ionis/",
+  "freq": 1,
+  "freqInfo": "週2便前後",
+  "shipName": "Ionis",
+  "bbox": [
+    24.06273,
+    37.39036,
+    24.39645,
+    37.71209
+  ],
+  "lastChecked": "2026-12-24"
+}

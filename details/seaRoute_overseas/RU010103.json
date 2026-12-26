@@ -1,0 +1,21 @@
+{
+  "businessName": "Паромная переправа（ウラジオストクの渡船会社）",
+  "routeName": "ウラジオストク～ペスチャヌイ半島",
+  "portIds": [
+    "RU00001",
+    "RU00009"
+  ],
+  "url": "http://pereprava.su/information/postoyannoe-raspisanie-na-god.html",
+  "info": "5月～9月ごろの季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（週5日ほど、1日2便）",
+  "shipName": "パッサート",
+  "bbox": [
+    131.77706,
+    43.0714,
+    131.886,
+    43.18151
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Roble Shipping、Lite Ferries",
+  "routeName": "セブ～オロキエタ（ミンダナオ島）",
+  "portIds": [
+    "PH00002",
+    "PH00115"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.65959,
+    8.45913,
+    123.90907,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

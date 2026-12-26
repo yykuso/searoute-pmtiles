@@ -1,0 +1,19 @@
+{
+  "businessName": "Minoan Lines",
+  "routeName": "ピレウス～イラクリオン",
+  "portIds": [
+    "GR00016",
+    "GR00018"
+  ],
+  "url": "https://www.minoan.gr/dhmofilh-dromologia",
+  "freq": 2,
+  "freqInfo": "ほぼ毎日（夜行中心）",
+  "durationInfo": "約9時間",
+  "bbox": [
+    23.60964,
+    35.3427,
+    25.16011,
+    37.94877
+  ],
+  "lastChecked": "2026-12-24"
+}

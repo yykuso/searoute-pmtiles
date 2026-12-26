@@ -1,0 +1,20 @@
+{
+  "businessName": "Bequia Express",
+  "routeName": "キングスタウン～カヌアン～マイロー～クリフトン（ユニオン島）",
+  "portIds": [
+    "VC00001",
+    "VC00003",
+    "VC00004",
+    "VC00005"
+  ],
+  "url": "https://bequiaexpress.com/schedules/",
+  "freq": 1,
+  "freqInfo": "週数便",
+  "bbox": [
+    -61.4167,
+    12.59029,
+    -61.22377,
+    13.14913
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "カマル（マドゥラ島）～ウジュン（スラバヤ）",
+  "portIds": [
+    "ID00114",
+    "ID00115"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約24分",
+  "bbox": [
+    112.72207,
+    -7.19861,
+    112.73684,
+    -7.17546
+  ],
+  "lastChecked": "2026-12-24"
+}

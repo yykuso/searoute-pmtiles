@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "スラットパンジャン～ブトン（シアク）",
+  "portIds": [
+    "ID00011",
+    "ID00128"
+  ],
+  "url": "https://www.riautime.com/news/detail/10933/tarif-tiket-kapal-dari-selatpanjang-naik-mulai-1-februari-2026",
+  "freq": 2,
+  "bbox": [
+    102.25126,
+    0.901,
+    102.71368,
+    1.169
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～マヤブンダー～コルカタ",
+  "portIds": [
+    "IN00019",
+    "IN00010",
+    "IN00022"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/online-enquiry.html",
+  "freq": 2,
+  "freqInfo": "月1往復ほど",
+  "shipName": "Nalanda、Sindhu",
+  "durationInfo": "約3日6時間～3日16時間",
+  "bbox": [
+    88.06498,
+    11.68353,
+    93.13777,
+    22.561
+  ],
+  "lastChecked": "2026-12-24"
+}

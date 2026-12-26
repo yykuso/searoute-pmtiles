@@ -1,0 +1,20 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "マルテペ～ビュユクアダ島～ヘイベリアダ島～ブルガズアダ島～クナルアダ島",
+  "portIds": [
+    "TR00089",
+    "TR00028",
+    "TR00032",
+    "TR00035",
+    "TR00034"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-sehir-hatlari-vapur-ucret-tarifesi-2026-guncel-654761",
+  "freq": 2,
+  "bbox": [
+    29.05584,
+    40.87473,
+    29.12781,
+    40.91903
+  ],
+  "lastChecked": "2026-12-24"
+}

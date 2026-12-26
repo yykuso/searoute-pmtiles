@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ボードー～ヴァーラン（ヘッリグヴァール）",
+  "portIds": [
+    "NO00177",
+    "NO00181"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    13.90094,
+    67.28433,
+    14.37452,
+    67.42045
+  ],
+  "lastChecked": "2026-12-24"
+}

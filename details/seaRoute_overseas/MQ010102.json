@@ -1,0 +1,18 @@
+{
+  "businessName": "Blue Lines",
+  "routeName": "フォール・ド・フランス（ポワント・シモン）～アンス・ア・ラーヌ",
+  "portIds": [
+    "MQ00002",
+    "MQ00004"
+  ],
+  "url": "https://www.bluelines.mq/aide",
+  "freq": 2,
+  "freqInfo": "毎日（約1時間ごと）",
+  "bbox": [
+    -61.07064,
+    14.54101,
+    -61.06631,
+    14.60212
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "厦門輪渡",
+  "routeName": "厦門～鼓浪嶼",
+  "portIds": [
+    "CN00067",
+    "CN00068"
+  ],
+  "url": "https://www.xmferry.com/xwzx/zxgg/32752.htm",
+  "freq": 3,
+  "freqInfo": "三丘田行きは20分おき（東渡発7:30～17:30）、内厝澳行きは1時間おき（東渡発8:10～17:10）",
+  "durationInfo": "約20分",
+  "bbox": [
+    118.06451,
+    24.45284,
+    118.06972,
+    24.48286
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Transtejo Soflusa",
+  "routeName": "セイシャル～カイス・ド・ソドレ（リスボン）",
+  "portIds": [
+    "PT00008",
+    "PT00006"
+  ],
+  "url": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/ligacao-seixal-cais-do-sodre/",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    -9.1445,
+    38.64789,
+    -9.09555,
+    38.70461
+  ],
+  "lastChecked": "2026-12-24"
+}

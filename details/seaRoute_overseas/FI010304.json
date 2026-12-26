@@ -1,0 +1,20 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "ロスラクス（ホウツカリ）～ネートー～オーセルホルム～カンヴィーク～ペルカラ（イニオー追加航路）",
+  "portIds": [
+    "FI00069",
+    "FI00070",
+    "FI00071",
+    "FI00020",
+    "FI00072"
+  ],
+  "url": "https://yhteysalus.fi/inion-lisareitti/",
+  "freq": 2,
+  "bbox": [
+    21.10283,
+    60.2222,
+    21.47479,
+    60.4433
+  ],
+  "lastChecked": "2026-12-24"
+}

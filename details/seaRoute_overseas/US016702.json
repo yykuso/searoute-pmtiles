@@ -1,0 +1,21 @@
+{
+  "businessName": "Downeast Windjammer",
+  "routeName": "イーストポート～ルベック",
+  "portIds": [
+    "US00288",
+    "US00289"
+  ],
+  "url": "https://downeastwindjammer.com/ferries/eastport-lubec/",
+  "info": "6月中旬～9月中旬の金土日のみ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "6月中旬～9月中旬の金土日",
+  "shipName": "Seneca",
+  "bbox": [
+    -66.98386,
+    44.86284,
+    -66.97723,
+    44.90692
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Port Authority of Trinidad and Tobago（TTIT）",
+  "routeName": "ポート・オブ・スペイン～スカボロー（トバゴ）",
+  "portIds": [
+    "TT00001",
+    "TT00002"
+  ],
+  "url": "https://www.ttt.live/buccoo-reef-back-in-service-boosting-sea-bridge-capacity/",
+  "freq": 2,
+  "shipName": "APT James／Buccoo Reef",
+  "bbox": [
+    -61.71111,
+    10.61791,
+    -60.72389,
+    11.18175
+  ],
+  "lastChecked": "2026-12-24"
+}

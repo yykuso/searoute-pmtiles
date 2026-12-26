@@ -1,0 +1,20 @@
+{
+  "businessName": "Les Petits Passeurs（ヴァンヌ都市圏）",
+  "routeName": "コンロー（ヴァンヌ）～バララック（セネ）",
+  "portIds": [
+    "FR00074",
+    "FR00073"
+  ],
+  "url": "https://www.rcf.fr/articles/actualite/les-petits-passeurs-relient-vannes-a-sene-et-saintarmel-en-bateau-pour-une",
+  "info": "4～9月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4～9月",
+  "bbox": [
+    -2.77758,
+    47.62582,
+    -2.77487,
+    47.62713
+  ],
+  "lastChecked": "2026-12-24"
+}

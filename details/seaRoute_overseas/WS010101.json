@@ -1,0 +1,18 @@
+{
+  "businessName": "Samoa Shipping Corporation（サモア海運公社）",
+  "routeName": "ムリファヌア（ウポル島）～サレロロガ（サバイイ島）",
+  "portIds": [
+    "WS00002",
+    "WS00003"
+  ],
+  "url": "https://www.ssc.ws/timetable-fares-domestic/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -172.2174,
+    -13.83003,
+    -172.03645,
+    -13.74506
+  ],
+  "lastChecked": "2026-12-24"
+}

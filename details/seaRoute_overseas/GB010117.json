@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "オーバン～クレイグニュア（マル島）",
+  "portIds": [
+    "GB00041",
+    "GB00044"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/oban-craignure/",
+  "freq": 2,
+  "bbox": [
+    -5.70568,
+    56.4116,
+    -5.47728,
+    56.47462
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Laguna Navegação",
+  "routeName": "ラグーナ中心部～ポンタ・ダ・バッハ（潟の水路のバルサ）",
+  "portIds": [
+    "BR00063",
+    "BR00064"
+  ],
+  "url": "https://hcnoticias.com.br/geral/balsa-de-laguna-tera-novas-tarifas-e-travessia-de-carro-custara-r-26-196836",
+  "freq": 2,
+  "bbox": [
+    -48.76276,
+    -28.4979,
+    -48.76195,
+    -28.49623
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Caldey Island（コールディー島の渡船）",
+  "routeName": "テンビー～コールディー島",
+  "portIds": [
+    "GB00189",
+    "GB00190"
+  ],
+  "url": "https://caldeyislandwales.com/",
+  "info": "4～9月の運航。2027年は復活祭に再開",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -4.69884,
+    51.64042,
+    -4.68309,
+    51.67569
+  ],
+  "lastChecked": "2026-12-24"
+}

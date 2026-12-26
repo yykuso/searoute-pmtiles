@@ -1,0 +1,22 @@
+{
+  "businessName": "Thành Thành Phát（Phú Quý Express）",
+  "routeName": "ファンティエット～フークイ島",
+  "portIds": [
+    "VN00013",
+    "VN00014"
+  ],
+  "url": "https://phuquyexpress.com/phu-quy-express-chay-lai-phan-thiet-phu-quy-09-01-2027/",
+  "info": "今は休み。2027年1月9日に再開予定",
+  "note": "suspend",
+  "freq": 2,
+  "freqInfo": "2027年1月はほぼ1日おきに片道ずつ、3月は多くの日に1日1往復",
+  "shipName": "Phú Quý Express",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    108.10217,
+    10.49808,
+    108.95131,
+    10.91868
+  ],
+  "lastChecked": "2026-12-24"
+}

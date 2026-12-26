@@ -1,0 +1,17 @@
+{
+  "businessName": "Caremar",
+  "routeName": "ポッツオーリ～プローチダ",
+  "portIds": [
+    "IT00056",
+    "IT00055"
+  ],
+  "url": "https://shop.caremar.it/it/orari/",
+  "freq": 2,
+  "bbox": [
+    14.02639,
+    40.76593,
+    14.11793,
+    40.82375
+  ],
+  "lastChecked": "2026-12-24"
+}

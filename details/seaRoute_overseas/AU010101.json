@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～マンリー（F1）",
+  "portIds": [
+    "AU00001",
+    "AU00002"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f1/090f1",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.2113,
+    -33.86069,
+    151.28371,
+    -33.80043
+  ],
+  "lastChecked": "2026-12-24"
+}

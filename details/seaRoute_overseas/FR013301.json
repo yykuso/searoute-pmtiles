@@ -1,0 +1,17 @@
+{
+  "businessName": "Réseau Mistral（トゥーロン都市圏の船バス）",
+  "routeName": "トゥーロン～ラ・セーヌ・シュル・メール",
+  "portIds": [
+    "FR00016",
+    "FR00108"
+  ],
+  "url": "https://metropoletpm.fr/actualites/le-reseau-mistral-passe-lheure-dete-0",
+  "freq": 2,
+  "bbox": [
+    5.88189,
+    43.10232,
+    5.9282,
+    43.11636
+  ],
+  "lastChecked": "2026-12-24"
+}

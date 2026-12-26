@@ -1,0 +1,19 @@
+{
+  "businessName": "Psara Glory（公共サービス契約）",
+  "routeName": "ヒオス～オイヌセス",
+  "portIds": [
+    "GR00005",
+    "GR00138"
+  ],
+  "url": "https://www.alithia.gr/oikonomia/i-doxa-ton-psaron-stis-oinoysses",
+  "freq": 1,
+  "freqInfo": "週5日",
+  "shipName": "Psara Glory",
+  "bbox": [
+    26.13774,
+    38.3689,
+    26.22228,
+    38.51274
+  ],
+  "lastChecked": "2026-12-24"
+}

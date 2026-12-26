@@ -1,0 +1,18 @@
+{
+  "businessName": "NCDOT Ferry Division（州フェリー局）",
+  "routeName": "チェリーブランチ～ミネソットビーチ（ニューズ河口）",
+  "portIds": [
+    "US00109",
+    "US00110"
+  ],
+  "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-03-27-ferry-schedule-march-31.aspx",
+  "freq": 2,
+  "freqInfo": "通年ダイヤ",
+  "bbox": [
+    -76.81126,
+    34.9374,
+    -76.80629,
+    34.96758
+  ],
+  "lastChecked": "2026-12-24"
+}

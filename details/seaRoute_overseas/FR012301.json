@@ -1,0 +1,18 @@
+{
+  "businessName": "La Maritime d'Aix（Keolis）",
+  "routeName": "フラ（ラ・フュメ岬）～エクス島",
+  "portIds": [
+    "FR00082",
+    "FR00083"
+  ],
+  "url": "https://www.liaison-maritime-fouras-aix.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -1.17414,
+    46.00219,
+    -1.1184,
+    46.01013
+  ],
+  "lastChecked": "2026-12-24"
+}

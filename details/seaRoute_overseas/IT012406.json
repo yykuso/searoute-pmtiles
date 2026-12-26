@@ -1,0 +1,17 @@
+{
+  "businessName": "Grimaldi",
+  "routeName": "リヴォルノ～パレルモ",
+  "portIds": [
+    "IT00122",
+    "IT00003"
+  ],
+  "url": "https://www.civonline.it/news/porto/1259772/grimaldi-lines-e-trenitalia-una-partnership-per-unire-trasporto-marittimo-e-ferroviario.html",
+  "freq": 2,
+  "bbox": [
+    10.22063,
+    38.12112,
+    13.39087,
+    43.5805
+  ],
+  "lastChecked": "2026-12-24"
+}

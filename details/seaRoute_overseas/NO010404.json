@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord Shuttle（フィヨルド・シャトル）",
+  "routeName": "セリェ～セリェ島",
+  "portIds": [
+    "NO00319",
+    "NO00320"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.31881,
+    62.04517,
+    5.34253,
+    62.04764
+  ],
+  "lastChecked": "2026-12-24"
+}

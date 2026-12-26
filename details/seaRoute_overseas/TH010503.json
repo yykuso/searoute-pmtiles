@@ -1,0 +1,20 @@
+{
+  "businessName": "Boonsiri（ブンシリ）",
+  "routeName": "チャーン島～マーク島～クート島",
+  "portIds": [
+    "TH00018",
+    "TH00019",
+    "TH00017"
+  ],
+  "url": "https://boonsiriferry.com/en/timetable",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    102.31672,
+    11.70735,
+    102.57367,
+    11.96697
+  ],
+  "lastChecked": "2026-12-24"
+}

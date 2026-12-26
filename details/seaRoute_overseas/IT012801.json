@@ -1,0 +1,21 @@
+{
+  "businessName": "ACTV（2番）",
+  "routeName": "サン・ザッカリーア～ジュデッカ～トロンケット～ローマ広場～リアルト～サン・マルコ",
+  "portIds": [
+    "IT00075",
+    "IT00076",
+    "IT00077",
+    "IT00071",
+    "IT00072",
+    "IT00073"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.30227,
+    45.42559,
+    12.3428,
+    45.44243
+  ],
+  "lastChecked": "2026-12-24"
+}

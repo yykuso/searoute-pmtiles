@@ -1,0 +1,17 @@
+{
+  "businessName": "ANEK／Superfast（Attica）",
+  "routeName": "ピレウス～イラクリオン",
+  "portIds": [
+    "GR00016",
+    "GR00018"
+  ],
+  "url": "https://www.hellenicseaways.gr/en-gb/informations/2026/131026-151026-itineraries-modifications-due-to-bad-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    23.60964,
+    35.3427,
+    25.16011,
+    37.94877
+  ],
+  "lastChecked": "2026-12-24"
+}

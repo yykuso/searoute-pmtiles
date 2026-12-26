@@ -1,0 +1,20 @@
+{
+  "businessName": "San Pedro Belize Express",
+  "routeName": "ベリーズシティ～キーカーカー～サンペドロ（アンバーグリス・キー）",
+  "portIds": [
+    "BZ00003",
+    "BZ00004",
+    "BZ00005"
+  ],
+  "url": "https://belizewatertaxi.com/info/schedule",
+  "freq": 2,
+  "freqInfo": "1日各方向8便",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    -88.18679,
+    17.48971,
+    -87.95972,
+    17.91919
+  ],
+  "lastChecked": "2026-12-24"
+}

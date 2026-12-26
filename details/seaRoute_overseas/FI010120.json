@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "クスタヴィ～ヴァルトサラ島",
+  "portIds": [
+    "FI00047",
+    "FI00048"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/vartsala.html",
+  "freq": 2,
+  "bbox": [
+    21.31948,
+    60.54097,
+    21.336,
+    60.54258
+  ],
+  "lastChecked": "2026-12-24"
+}

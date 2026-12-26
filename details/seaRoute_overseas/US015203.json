@@ -1,0 +1,18 @@
+{
+  "businessName": "Steamship Authority（ウッズホール・マーサズヴィニヤード・ナンタケット汽船公社）",
+  "routeName": "ハイアニス～ナンタケット島",
+  "portIds": [
+    "US00212",
+    "US00213"
+  ],
+  "url": "https://www.steamshipauthority.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -70.28877,
+    41.28551,
+    -70.08787,
+    41.65081
+  ],
+  "lastChecked": "2026-12-24"
+}

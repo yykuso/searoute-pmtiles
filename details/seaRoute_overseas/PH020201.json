@@ -1,0 +1,20 @@
+{
+  "businessName": "JP Shipping Lines",
+  "routeName": "スリガオ～ダパ（シアルガオ島）",
+  "portIds": [
+    "PH00086",
+    "PH00087"
+  ],
+  "url": "https://pamasahe.com/posts/jp-shipping-lines-fortune-angel-2-resumes-siargao-operations-introduces-wi-fi",
+  "freq": 2,
+  "freqInfo": "日曜を除き1日1往復",
+  "shipName": "Fortune Angel 2",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    125.50148,
+    9.74266,
+    126.0499,
+    9.81978
+  ],
+  "lastChecked": "2026-12-24"
+}

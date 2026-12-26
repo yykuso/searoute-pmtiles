@@ -1,0 +1,20 @@
+{
+  "businessName": "비금농협（飛禽農協）",
+  "routeName": "岩泰島（南江）～飛禽島（佳山）",
+  "portIds": [
+    "KR00219",
+    "KR00220"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_09/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日6往復前後",
+  "shipName": "ソムドゥリ",
+  "durationInfo": "約40分",
+  "bbox": [
+    125.99877,
+    34.76079,
+    126.11806,
+    34.79966
+  ],
+  "lastChecked": "2026-12-24"
+}

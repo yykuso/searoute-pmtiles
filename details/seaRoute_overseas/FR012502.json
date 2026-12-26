@@ -1,0 +1,18 @@
+{
+  "businessName": "UBA（アルカション船頭組合）",
+  "routeName": "アンデルノス～アルカション",
+  "portIds": [
+    "FR00090",
+    "FR00088"
+  ],
+  "url": "https://bateliers-arcachon.com/navettes/andernos-arcachon-2/",
+  "freq": 2,
+  "durationInfo": "約60分",
+  "bbox": [
+    -1.16879,
+    44.66493,
+    -1.1015,
+    44.74409
+  ],
+  "lastChecked": "2026-12-24"
+}

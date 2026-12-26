@@ -1,0 +1,18 @@
+{
+  "businessName": "Oderhaff Reederei Peters",
+  "routeName": "カンプ～カルニン（ウーゼドム島）",
+  "portIds": [
+    "DE00057",
+    "DE00058"
+  ],
+  "url": "https://reederei-peters.de/fahradfaehre-kamp-karnin/",
+  "freq": 2,
+  "freqInfo": "5/1～10/4、毎時",
+  "bbox": [
+    13.85004,
+    53.84183,
+    13.85911,
+    53.84447
+  ],
+  "lastChecked": "2026-12-24"
+}

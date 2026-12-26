@@ -1,0 +1,19 @@
+{
+  "businessName": "Thunderbolt",
+  "routeName": "コロサル～サルテネハ～サンペドロ",
+  "portIds": [
+    "BZ00006",
+    "BZ00007",
+    "BZ00005"
+  ],
+  "url": "https://www.sanpedrosun.com/business-and-economy/2026/04/11/water-taxi-and-airline-fares-increase-across-belize/",
+  "freq": 2,
+  "freqInfo": "1日1往復（第三者情報）",
+  "bbox": [
+    -88.38582,
+    17.90766,
+    -87.96406,
+    18.38941
+  ],
+  "lastChecked": "2026-12-24"
+}

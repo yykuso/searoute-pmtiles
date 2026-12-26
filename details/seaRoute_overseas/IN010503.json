@@ -1,0 +1,19 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ハブロック島～ニール島",
+  "portIds": [
+    "IN00003",
+    "IN00004"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/online-enquiry.html",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    92.98322,
+    11.83927,
+    93.06252,
+    12.04334
+  ],
+  "lastChecked": "2026-12-24"
+}

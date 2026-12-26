@@ -1,0 +1,18 @@
+{
+  "businessName": "SL（運航 Djurgårdens färjetrafik）",
+  "routeName": "スルッセン～アルメンナ・グレンド（ユールゴーデン島）～シェップスホルメン島",
+  "portIds": [
+    "SE00123",
+    "SE00119",
+    "SE00124"
+  ],
+  "url": "https://transport.integration.sl.se/v1/lines?transport_authority_id=1",
+  "freq": 2,
+  "bbox": [
+    18.07613,
+    59.32124,
+    18.09452,
+    59.32499
+  ],
+  "lastChecked": "2026-12-24"
+}

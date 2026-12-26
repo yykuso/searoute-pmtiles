@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "バトゥリチン（カリマンタン）～パレパレ",
+  "portIds": [
+    "ID00077",
+    "ID00330"
+  ],
+  "url": "https://www.detik.com/sulsel/parepare/d-8653925/jadwal-kapal-dlu-keberangkatan-parepare-periode-10-29-september-2026",
+  "freq": 2,
+  "shipName": "KM Dharma Ferry 3",
+  "bbox": [
+    115.98755,
+    -4.159,
+    119.62022,
+    -3.45174
+  ],
+  "lastChecked": "2026-12-24"
+}

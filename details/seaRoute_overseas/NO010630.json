@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "オスロ（アーケル・ブリッゲ）～スレンメスタ",
+  "portIds": [
+    "NO00063",
+    "NO00243"
+  ],
+  "url": "https://ruter.no/planlegg-reise/rutetabeller-og-linjekart/baat",
+  "freq": 2,
+  "bbox": [
+    10.48945,
+    59.78452,
+    10.73148,
+    59.91073
+  ],
+  "lastChecked": "2026-12-24"
+}

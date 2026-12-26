@@ -1,0 +1,21 @@
+{
+  "businessName": "ムーラ市",
+  "routeName": "フェトヒエ～ショヴァリエ島",
+  "portIds": [
+    "TR00071",
+    "TR00072"
+  ],
+  "url": "https://www.hamlegazetesi.com.tr/muglada-deniz-ulasiminda-yaz-sezonu-basladi",
+  "info": "夏だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季",
+  "durationInfo": "約20分",
+  "bbox": [
+    29.1022,
+    36.62285,
+    29.10515,
+    36.6498
+  ],
+  "lastChecked": "2026-12-24"
+}

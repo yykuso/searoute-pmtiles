@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "六横島（大岙）～長峙島",
+  "portIds": [
+    "CN00062",
+    "CN00097"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "各方向1日9便（春節）",
+  "bbox": [
+    122.13342,
+    29.77141,
+    122.1778,
+    29.95949
+  ],
+  "lastChecked": "2026-12-24"
+}

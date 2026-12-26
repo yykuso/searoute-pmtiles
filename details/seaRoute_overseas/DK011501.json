@@ -1,0 +1,20 @@
+{
+  "businessName": "Sejerøbugtens Færger（カルンボー市）",
+  "routeName": "ハウンスー～セイエルー島",
+  "portIds": [
+    "DK00044",
+    "DK00045"
+  ],
+  "url": "https://www.kalundborg.dk/service-and-selvbetjening/trafik-veje-and-groenne-omraader/trafik/sejeroebugtens-faerger",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Sejerø",
+  "durationInfo": "約55分",
+  "bbox": [
+    11.13675,
+    55.75387,
+    11.32654,
+    55.8801
+  ],
+  "lastChecked": "2026-12-24"
+}

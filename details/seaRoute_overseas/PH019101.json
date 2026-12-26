@@ -1,0 +1,19 @@
+{
+  "businessName": "EB Aznar Shipping",
+  "routeName": "カウィット（メデジン）～サンタフェ（バンタヤン島）",
+  "portIds": [
+    "PH00156",
+    "PH00102"
+  ],
+  "url": "https://pamasahe.com/posts/aznar-shipping-releases-updated-daily-ferry-schedule-for-kawit-to-bantayan-island-route",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "durationInfo": "約55分",
+  "bbox": [
+    123.80834,
+    11.15713,
+    123.9431,
+    11.18277
+  ],
+  "lastChecked": "2026-12-24"
+}

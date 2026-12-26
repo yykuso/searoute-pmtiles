@@ -1,0 +1,17 @@
+{
+  "businessName": "Padstow Harbour Commissioners（パドストー港湾委員会）",
+  "routeName": "パドストー～ロック",
+  "portIds": [
+    "GB00178",
+    "GB00179"
+  ],
+  "url": "https://padstow-harbour.co.uk/ferry/",
+  "freq": 2,
+  "bbox": [
+    -4.9364,
+    50.54176,
+    -4.9256,
+    50.5459
+  ],
+  "lastChecked": "2026-12-24"
+}

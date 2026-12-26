@@ -1,0 +1,18 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ロング島～カダムタラ",
+  "portIds": [
+    "IN00007",
+    "IN00029"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/harbour-services.html",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "bbox": [
+    92.78712,
+    12.3019,
+    92.91753,
+    12.36916
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "フアヒン（クラビ本土）～ランタノイ島（クローンマーク）",
+  "portIds": [
+    "TH00046",
+    "TH00047"
+  ],
+  "url": "https://www.infoquest.co.th/2026/636050",
+  "freq": 2,
+  "durationInfo": "約15分",
+  "bbox": [
+    99.09007,
+    7.68237,
+    99.09926,
+    7.69304
+  ],
+  "lastChecked": "2026-12-24"
+}

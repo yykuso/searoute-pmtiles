@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "リッラ・ヴァールホルメン～ビョルケー島",
+  "portIds": [
+    "SE00019",
+    "SE00020"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/bjorkoleden/",
+  "freq": 2,
+  "durationInfo": "約6分",
+  "bbox": [
+    11.68935,
+    57.70882,
+    11.70279,
+    57.71308
+  ],
+  "lastChecked": "2026-12-24"
+}

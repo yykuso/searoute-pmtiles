@@ -1,0 +1,20 @@
+{
+  "businessName": "Transmarchilay",
+  "routeName": "パルグア～チャカオ（チャカオ水道、チロエ島）",
+  "portIds": [
+    "CL00035",
+    "CL00036"
+  ],
+  "url": "https://www.transmarchilay.cl/horarios-y-tarifas/",
+  "freq": 2,
+  "freqInfo": "24時間運航",
+  "shipName": "El Trauco・CMA・Trehuaco ほか",
+  "durationInfo": "約20～35分",
+  "bbox": [
+    -73.51174,
+    -41.83074,
+    -73.48002,
+    -41.79964
+  ],
+  "lastChecked": "2026-12-24"
+}

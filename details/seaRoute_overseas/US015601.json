@@ -1,0 +1,18 @@
+{
+  "businessName": "Chappy Ferry",
+  "routeName": "エドガータウン～チャパキディック島",
+  "portIds": [
+    "US00217",
+    "US00218"
+  ],
+  "url": "https://chappyferry.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -70.51,
+    41.38864,
+    -70.50836,
+    41.38942
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Master Motors",
+  "routeName": "イコアラシ（ベレン）～カマラ港（マラジョ島サルヴァテーラ）",
+  "portIds": [
+    "BR00052",
+    "BR00053"
+  ],
+  "url": "https://www.oliberal.com/para/travessia-icoaraci-camara-ganha-novos-horarios-com-mais-disponibilidade-de-viagens-para-o-marajo-1.1089146",
+  "freq": 2,
+  "bbox": [
+    -48.60833,
+    -1.3011,
+    -48.48615,
+    -0.94312
+  ],
+  "lastChecked": "2026-12-24"
+}

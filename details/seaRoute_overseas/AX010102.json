@@ -1,0 +1,18 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "スヴィーノー～デーゲルビー（フェーグレー）",
+  "portIds": [
+    "AX00004",
+    "AX00005"
+  ],
+  "url": "https://visitaland.com/resa/resa-pa-aland/alands-skargard/",
+  "freq": 2,
+  "shipName": "M/S Skarven",
+  "bbox": [
+    20.26755,
+    60.03181,
+    20.38579,
+    60.06656
+  ],
+  "lastChecked": "2026-12-24"
+}

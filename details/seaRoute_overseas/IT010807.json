@@ -1,0 +1,20 @@
+{
+  "businessName": "Toremar",
+  "routeName": "ピオンビーノ～リオ・マリーナ～ピアノーザ",
+  "portIds": [
+    "IT00035",
+    "IT00038",
+    "IT00039"
+  ],
+  "url": "https://www.toremar.it/it/tratte/tratte.html",
+  "freq": 1,
+  "freqInfo": "週1便",
+  "durationInfo": "2時間50分",
+  "bbox": [
+    10.09894,
+    42.58933,
+    10.56722,
+    42.93542
+  ],
+  "lastChecked": "2026-12-24"
+}
