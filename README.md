@@ -168,6 +168,7 @@ node scripts/generate-lightweight-json.mjs
 - `lightweight/seaRoute_overseas.json`（海外の国内航路。国は routeId の先頭 2 文字で分ける）
 - `lightweight/seaRoute_KR.json`（移行中だけ。`seaRoute_overseas` の韓国の分を前のレイヤー名でも配信する。詳細 JSON とタイルも同じ。処理は `scripts/legacy-kr.mjs`）
 - `lightweight/routePages.json`（航路詳細ページ用の集約 JSON。`seaRoute` / `seaRoute_international` / `seaRoute_overseas` の全航路を routeId 昇順で収録し、details の全項目と発着港 `ports`（名称・座標）を含む。`ports` は details の `portIds` と `ports/ports.geojson` から作り、線の端（1.5km 以内）に近い乗り場から順に並べる。`portIds` がない、またはマスタにない ID がある航路だけ、線の `portName1` / `portName2` と端の座標から作る。`seaRoute_limited` は含まない。移行中は `seaRoute_overseas` の `layer` を `seaRoute_KR` と書く。routeId がレイヤーをまたいで重複すると生成を失敗させる）
+- `lightweight/overseasCountries.json`（地図の移動ボタン用。海外の国内航路がある国と、選んだときに映す範囲 `bbox`。国の形は `scripts/country-shape.json`（OpenStreetMap の国境から作成。韓国の範囲に竹島は入れない）、計算は `scripts/overseas-countries.mjs`。形のない国は航路の範囲）
 - `lightweight/portData.geojson`（サイトの港マーカー用。`ports/ports.geojson` から `portId`・`portName`（乗り場名）・座標だけを残したもの）
 - `lightweight/portPages.json`（港ページ用。`places`：航路のある地名すべて（`hasPage`・`featured`＝港一覧に載せる・`routeIds`）、`pages`：ページを作る地名（航路 2 本以上か `page: true`）ごとの乗り場・発着する航路（その地名の乗り場 `portIds`・行き先の地名 `dests`）・行き先の乗り場 `destPorts`。航路名などは `routePages.json` を routeId で引く）
 

@@ -34,9 +34,9 @@
 
 | 公開 | 中身 | 次へ進む条件 |
 |---|---|---|
-| 1. データ | Task 1〜3 | `lightweight/seaRoute_overseas.json` が 55 件で読める |
+| 1. データ | Task 1〜3 | `lightweight/seaRoute_overseas.json` が 55 件、`lightweight/overseasCountries.json` が韓国 1 件で読め、本番の `searoute.pmtiles` に `seaRoute_overseas` のレイヤーがある |
 | 2. サイト | Task 4〜6 | 本番で韓国の地図・一覧・航路ページ・港ページが前と同じ |
-| 3. データ | Task 7 | 韓国の航路ページが残っている |
+| 3. データ | Task 7 | 韓国の航路ページが残っている。サイトを切り替え前に戻すときは、先にこの公開を戻す（前のサイトは新しい `layer` ではビルドできない） |
 
 ---
 

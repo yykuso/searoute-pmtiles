@@ -2,6 +2,7 @@ import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { LEGACY_KR_LAYER, legacyKrFeatures, OVERSEAS_LAYER, publicLayerName } from "./legacy-kr.mjs";
+import { buildOverseasCountries } from "./overseas-countries.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -14,6 +15,8 @@ const PORTS_GEOJSON = "ports/ports.geojson";
 const PORT_DATA_OUTPUT = "lightweight/portData.geojson";
 const PLACES_JSON = "ports/places.json";
 const PORT_PAGES_OUTPUT = "lightweight/portPages.json";
+const COUNTRY_SHAPE_JSON = "scripts/country-shape.json";
+const OVERSEAS_COUNTRIES_OUTPUT = "lightweight/overseasCountries.json";
 // 線の端からこの距離（m）以内の乗り場だけを、発着港の並び順に使う（海の途中で終わる支線の端を除くため）
 const ENDPOINT_MATCH_METERS = 1500;
 
@@ -455,8 +458,18 @@ async function generateDataset(dataset) {
   if (dataset.output) await writeRouteList(dataset.layer, dataset.output, features, detailsMap);
   if (dataset.layer === OVERSEAS_LAYER) {
     await writeRouteList(LEGACY_KR_LAYER, `lightweight/${LEGACY_KR_LAYER}.json`, legacyKrFeatures(features), detailsMap);
+    await generateOverseasCountries(features);
   }
   return loaded;
+}
+
+// 地図の移動ボタンで選べる国と、選んだときに映す範囲を書く
+async function generateOverseasCountries(features) {
+  const records = buildOverseasCountries(features, await readJson(path.join(repoRoot, COUNTRY_SHAPE_JSON)));
+  const outputPath = path.join(repoRoot, OVERSEAS_COUNTRIES_OUTPUT);
+  await mkdir(path.dirname(outputPath), { recursive: true });
+  await writeFile(outputPath, `${JSON.stringify({ records })}\n`, "utf8");
+  console.log(`[overseasCountries] generated ${OVERSEAS_COUNTRIES_OUTPUT} (records=${records.length})`);
 }
 
 // 一覧と検索に使う軽量 JSON を書く
