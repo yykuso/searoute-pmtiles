@@ -1,0 +1,19 @@
+{
+  "businessName": "Trasmed",
+  "routeName": "バレンシア～パルマ（マヨルカ島）",
+  "portIds": [
+    "ES00015",
+    "ES00014"
+  ],
+  "url": "https://www.trasmed.com/rutas/ferry-valencia-mallorca-palma",
+  "freq": 2,
+  "shipName": "Ciudad de Soller",
+  "durationInfo": "約7時間",
+  "bbox": [
+    -0.32563,
+    39.42342,
+    2.64551,
+    39.55598
+  ],
+  "lastChecked": "2026-12-24"
+}

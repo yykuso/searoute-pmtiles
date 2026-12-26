@@ -1,0 +1,20 @@
+{
+  "businessName": "Appledore Instow Ferry（ボランティア運営）",
+  "routeName": "アップルドア～インストウ",
+  "portIds": [
+    "GB00180",
+    "GB00181"
+  ],
+  "url": "https://appledoreinstowferry.com/",
+  "info": "4～10月の運航。2027年は3/28に再開",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "満潮の前後約2時間",
+  "bbox": [
+    -4.19058,
+    51.05103,
+    -4.18217,
+    51.05251
+  ],
+  "lastChecked": "2026-12-24"
+}

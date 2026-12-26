@@ -1,0 +1,18 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "レイクス（本島）～シンビスター（ウォルセイ島）",
+  "portIds": [
+    "GB00100",
+    "GB00101"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -1.17118,
+    60.34122,
+    -1.02923,
+    60.35212
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Mudeford Ferry（マデフォード・フェリー）",
+  "routeName": "マデフォード・キー～マデフォード・サンドバンク",
+  "portIds": [
+    "GB00172",
+    "GB00173"
+  ],
+  "url": "https://www.bournemouth.co.uk/listing/mudeford-ferry",
+  "info": "冬は週末・休日に天候次第で運航",
+  "freq": 2,
+  "freqInfo": "約15分間隔（夏季）",
+  "bbox": [
+    -1.74367,
+    50.71997,
+    -1.74201,
+    50.72361
+  ],
+  "lastChecked": "2026-12-24"
+}

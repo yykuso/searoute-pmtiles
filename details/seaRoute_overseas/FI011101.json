@@ -1,0 +1,21 @@
+{
+  "businessName": "Merenkävijät",
+  "routeName": "ヘルシンキ本土～ハラッカ島・サルッカ島",
+  "portIds": [
+    "FI00124",
+    "FI00125",
+    "FI00126"
+  ],
+  "url": "https://www.merenkavijat.fi/yhteysveneen-aikataulu-ja-hinnasto.html",
+  "info": "冬は運休（2026年は10/18で終了）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "秋の時刻は30分間隔",
+  "bbox": [
+    24.95771,
+    60.15143,
+    24.96704,
+    60.15411
+  ],
+  "lastChecked": "2026-12-24"
+}

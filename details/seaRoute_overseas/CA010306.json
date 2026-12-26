@@ -1,0 +1,20 @@
+{
+  "businessName": "Société des traversiers du Québec（STQ・ケベック州フェリー公社）",
+  "routeName": "ノートルダム・デ・セット・ドゥルール（イル・ヴェルト）～リル・ヴェルト",
+  "portIds": [
+    "CA00051",
+    "CA00052"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-de-lile-verte/horaire",
+  "info": "冬は船の代わりにヘリコプター（2027年4月まで）",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -69.40666,
+    48.02432,
+    -69.34739,
+    48.0397
+  ],
+  "lastChecked": "2026-12-24"
+}

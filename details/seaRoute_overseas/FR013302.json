@@ -1,0 +1,17 @@
+{
+  "businessName": "Réseau Mistral（トゥーロン都市圏の船バス）",
+  "routeName": "トゥーロン～レ・サブレット",
+  "portIds": [
+    "FR00016",
+    "FR00109"
+  ],
+  "url": "https://metropoletpm.fr/actualites/le-reseau-mistral-passe-lheure-dete-0",
+  "freq": 2,
+  "bbox": [
+    5.89691,
+    43.08074,
+    5.93075,
+    43.12006
+  ],
+  "lastChecked": "2026-12-24"
+}

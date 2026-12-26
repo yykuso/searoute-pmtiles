@@ -1,0 +1,19 @@
+{
+  "businessName": "Derwent Ferry Co",
+  "routeName": "ベルリーブ～ホバート（ブルック・ストリート）",
+  "portIds": [
+    "AU00088",
+    "AU00089"
+  ],
+  "url": "https://derwentferries.com.au/timetable/",
+  "freq": 2,
+  "freqInfo": "平日8往復程度、土曜7往復（日祝なし）",
+  "durationInfo": "約15分",
+  "bbox": [
+    147.33263,
+    -42.88508,
+    147.36441,
+    -42.87338
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "ACTV（22番）",
+  "routeName": "プンタ・サッビオーニ～オスペダーレ～フォンダメンテ・ノーヴェ～サン・ジョッベ",
+  "portIds": [
+    "IT00089",
+    "IT00095",
+    "IT00080",
+    "IT00096"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.31817,
+    45.4379,
+    12.42466,
+    45.44994
+  ],
+  "lastChecked": "2026-12-24"
+}

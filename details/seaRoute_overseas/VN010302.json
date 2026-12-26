@@ -1,0 +1,22 @@
+{
+  "businessName": "Thành Thành Phát（Phú Quý Express）",
+  "routeName": "ホーチミン（ニャーロン・カインホイ）～コンダオ島（ベンダム）",
+  "portIds": [
+    "VN00024",
+    "VN00011"
+  ],
+  "url": "https://phuquyexpress.com/phu-quy-express-02-chay-lai-sai-gon-con-dao-13-02-2027/",
+  "info": "冬は休み。2027年2月13日に再開予定",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "ほぼ1日おきに片道ずつ。2027年3月は1日1往復の日もある",
+  "shipName": "Phú Quý Express 02",
+  "durationInfo": "約5時間15分",
+  "bbox": [
+    106.54865,
+    8.65744,
+    106.82075,
+    10.776
+  ],
+  "lastChecked": "2026-12-24"
+}

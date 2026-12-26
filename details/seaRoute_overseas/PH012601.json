@@ -1,0 +1,17 @@
+{
+  "businessName": "DCS Sunriser Sea Transport、Charlie Boy'z Sea Transportation ほか",
+  "routeName": "マスバテ～ラグンディ（ティカオ島）",
+  "portIds": [
+    "PH00045",
+    "PH00071"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.61189,
+    12.3686,
+    123.74675,
+    12.389
+  ],
+  "lastChecked": "2026-12-24"
+}

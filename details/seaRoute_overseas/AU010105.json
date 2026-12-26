@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～ニュートラル・ベイ（F5）",
+  "portIds": [
+    "AU00001",
+    "AU00006"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f5/090f5",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.21082,
+    -33.86058,
+    151.22098,
+    -33.84236
+  ],
+  "lastChecked": "2026-12-24"
+}

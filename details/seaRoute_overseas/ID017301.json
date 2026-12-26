@@ -1,0 +1,22 @@
+{
+  "businessName": "PELNI（KM Egon）",
+  "routeName": "ボンタン～パレパレ～バトゥリチン～スラバヤ～レンバル～ワインガプ",
+  "portIds": [
+    "ID00337",
+    "ID00330",
+    "ID00271",
+    "ID00147",
+    "ID00027",
+    "ID00058"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987205/jadwal-kapal-pelni-km-egon-16-22-november-waingapu-lembar-surabaya-batulicin-parepare-bontang",
+  "freq": 2,
+  "shipName": "KM Egon",
+  "bbox": [
+    112.65909,
+    -9.63749,
+    120.25311,
+    0.17717
+  ],
+  "lastChecked": "2026-12-24"
+}

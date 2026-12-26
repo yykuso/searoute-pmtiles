@@ -1,0 +1,19 @@
+{
+  "businessName": "G&V Line Iadera",
+  "routeName": "ザダル～サリ～ザグラヴ（ドゥギ島）",
+  "portIds": [
+    "HR00029",
+    "HR00084",
+    "HR00085"
+  ],
+  "url": "https://www.gv-zadar.com/linija/drzavna-brodska-linija-br-406-zadar-sali-dugi-otok-zaglav-dugi-otok-i-obratno/",
+  "freq": 2,
+  "shipName": "Anamarija",
+  "bbox": [
+    15.14421,
+    43.93484,
+    15.26321,
+    44.11911
+  ],
+  "lastChecked": "2026-12-24"
+}

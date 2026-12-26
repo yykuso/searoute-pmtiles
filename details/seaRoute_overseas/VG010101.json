@@ -1,0 +1,18 @@
+{
+  "businessName": "Speedy's Ferries（スピーディーズ）",
+  "routeName": "ロード・タウン（トルトラ島）～スパニッシュ・タウン（ヴァージン・ゴルダ島）",
+  "portIds": [
+    "VG00004",
+    "VG00003"
+  ],
+  "url": "https://speedysbvi.com/speedys-bvi-ferry-schedule",
+  "freq": 3,
+  "freqInfo": "1日5～7往復（日曜運休）",
+  "bbox": [
+    -64.6179,
+    18.40774,
+    -64.43758,
+    18.45279
+  ],
+  "lastChecked": "2026-12-24"
+}

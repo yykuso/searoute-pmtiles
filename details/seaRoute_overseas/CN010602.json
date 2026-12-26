@@ -1,0 +1,19 @@
+{
+  "businessName": "招商蛇口（蛇口郵輪母港）",
+  "routeName": "深圳（蛇口）～東澳島",
+  "portIds": [
+    "CN00022",
+    "CN00046"
+  ],
+  "url": "https://www.cmskchp.com/ticketPrice",
+  "freq": 3,
+  "freqInfo": "1日4往復（2026年春節）",
+  "durationInfo": "約50～70分",
+  "bbox": [
+    113.71141,
+    22.02331,
+    113.91248,
+    22.4719
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "（サナリー発のアンビエ島航路）",
+  "routeName": "サナリー・シュル・メール～アンビエ島",
+  "portIds": [
+    "FR00129",
+    "FR00095"
+  ],
+  "url": "https://www.sanary-tourisme.com/en/im-here/departing-from-sanary/",
+  "info": "季節運航（2026年は6/6～9/26）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026/6/6～9/26（6月と9月は金土日）",
+  "durationInfo": "約20分",
+  "bbox": [
+    5.78413,
+    43.07892,
+    5.80244,
+    43.11757
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Wightlink（ワイトリンク）",
+  "routeName": "リミントン～ヤーマス（ワイト島）",
+  "portIds": [
+    "GB00135",
+    "GB00136"
+  ],
+  "url": "https://www.wightlink.co.uk/plan-your-journey/timetables",
+  "freq": 2,
+  "bbox": [
+    -1.52891,
+    50.70651,
+    -1.50053,
+    50.75684
+  ],
+  "lastChecked": "2026-12-24"
+}

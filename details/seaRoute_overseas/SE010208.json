@@ -1,0 +1,19 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "オーセットラ～ノッラ・イングマシェー～フーサレー～メーヤ",
+  "portIds": [
+    "SE00083",
+    "SE00084",
+    "SE00085",
+    "SE00086"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.63805,
+    59.42314,
+    18.93326,
+    59.50473
+  ],
+  "lastChecked": "2026-12-24"
+}

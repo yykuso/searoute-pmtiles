@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "フィエルベルグ～シュドネス～ウートビョア",
+  "portIds": [
+    "NO00278",
+    "NO00279",
+    "NO00280"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.61447,
+    59.67851,
+    5.74186,
+    59.73816
+  ],
+  "lastChecked": "2026-12-24"
+}

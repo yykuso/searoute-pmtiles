@@ -1,0 +1,20 @@
+{
+  "businessName": "ACTV（4.1・4.2番）",
+  "routeName": "ムラーノ～フォンダメンテ・ノーヴェ～ローマ広場～ジュデッカ～サン・ザッカリーア（環状）",
+  "portIds": [
+    "IT00079",
+    "IT00080",
+    "IT00071",
+    "IT00076",
+    "IT00075"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.3192,
+    45.42559,
+    12.3489,
+    45.45109
+  ],
+  "lastChecked": "2026-12-24"
+}

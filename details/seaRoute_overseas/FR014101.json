@@ -1,0 +1,20 @@
+{
+  "businessName": "Le Passeur des Îles",
+  "routeName": "ロクマリアケール～ケルネール",
+  "portIds": [
+    "FR00078",
+    "FR00126"
+  ],
+  "url": "https://morbihan.com/a-voir-a-faire/activites-et-loisirs/le-passeur-des-iles-arzon-fr-4407716/",
+  "info": "4～9月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年4月4日～9月30日）",
+  "bbox": [
+    -2.93649,
+    47.56069,
+    -2.87566,
+    47.56779
+  ],
+  "lastChecked": "2026-12-24"
+}

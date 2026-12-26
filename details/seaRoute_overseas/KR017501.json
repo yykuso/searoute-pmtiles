@@ -1,0 +1,20 @@
+{
+  "businessName": "（得粮島の渡し）",
+  "routeName": "鹿洞～得粮島",
+  "portIds": [
+    "KR00020",
+    "KR00320"
+  ],
+  "url": "https://tour.goheung.go.kr/front/M0000033/content/view.do",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "得粮5号",
+  "durationInfo": "約40分",
+  "bbox": [
+    127.09907,
+    34.52223,
+    127.14445,
+    34.5948
+  ],
+  "lastChecked": "2026-12-24"
+}

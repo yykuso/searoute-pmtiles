@@ -1,0 +1,21 @@
+{
+  "businessName": "Aava Lines（エスポー市の群島航路）",
+  "routeName": "スオメノヤ～スイノンサルミ～ペンタラ島～ソウッカ",
+  "portIds": [
+    "FI00130",
+    "FI00138",
+    "FI00137",
+    "FI00136"
+  ],
+  "url": "https://www.visitespoo.fi/en/visitor/see-do/seaside-archipelago/public-boats-espoo-islands/direct-boat-line-pentala-island",
+  "freq": 2,
+  "freqInfo": "6/2～8/30 火～日",
+  "shipName": "m/s Vallisaari",
+  "bbox": [
+    24.64679,
+    60.10727,
+    24.72163,
+    60.14582
+  ],
+  "lastChecked": "2026-12-24"
+}

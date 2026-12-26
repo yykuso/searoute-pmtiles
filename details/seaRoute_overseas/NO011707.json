@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "サンネスショーエン～ブロンノイスン",
+  "portIds": [
+    "NO00140",
+    "NO00133"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.19611,
+    65.47501,
+    12.63992,
+    66.02894
+  ],
+  "lastChecked": "2026-12-24"
+}

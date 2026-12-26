@@ -1,0 +1,17 @@
+{
+  "businessName": "Liberty Lines",
+  "routeName": "ミラッツォ～エオリエ諸島",
+  "portIds": [
+    "IT00019",
+    "IT00020"
+  ],
+  "url": "https://www.libertylines.it/orari-tariffe/",
+  "freq": 2,
+  "bbox": [
+    14.95569,
+    38.21533,
+    15.25919,
+    38.47138
+  ],
+  "lastChecked": "2026-12-24"
+}

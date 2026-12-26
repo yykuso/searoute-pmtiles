@@ -1,0 +1,18 @@
+{
+  "businessName": "中港客運",
+  "routeName": "中山（中山客運口岸）～深圳（蛇口）",
+  "portIds": [
+    "CN00024",
+    "CN00022"
+  ],
+  "url": "http://jt.zs.gov.cn/xxml/zwgk/ghjhzj/content/post_2591581.html",
+  "freq": 2,
+  "durationInfo": "約50分",
+  "bbox": [
+    113.62117,
+    22.42222,
+    113.91085,
+    22.52941
+  ],
+  "lastChecked": "2026-12-24"
+}

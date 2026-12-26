@@ -1,0 +1,19 @@
+{
+  "businessName": "FRS Express des Îles",
+  "routeName": "トロワ・リヴィエール～テール・ド・オー（レ・サント）",
+  "portIds": [
+    "GP00002",
+    "GP00003"
+  ],
+  "url": "https://www.frs-express.com/en/timetable-rates/les-saintes-from-trois-rivieres-timetables-fares",
+  "freq": 3,
+  "freqInfo": "閑散期1日4往復、繁忙期は増便",
+  "durationInfo": "約25分",
+  "bbox": [
+    -61.64701,
+    15.86872,
+    -61.58353,
+    15.9681
+  ],
+  "lastChecked": "2026-12-24"
+}

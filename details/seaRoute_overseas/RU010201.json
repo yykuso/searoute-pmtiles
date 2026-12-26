@@ -1,0 +1,18 @@
+{
+  "businessName": "SASCO・SakhPasFlot（複数社）",
+  "routeName": "ワニノ～ホルムスク（サハリン）",
+  "portIds": [
+    "RU00010",
+    "RU00011"
+  ],
+  "url": "https://1prime.ru/20260417/sahalin-9-869224777.html",
+  "freq": 2,
+  "shipName": "サハリン8・9・10、アレクサンドル・デエフ",
+  "bbox": [
+    140.26543,
+    47.04723,
+    142.04231,
+    49.0882
+  ],
+  "lastChecked": "2026-12-24"
+}

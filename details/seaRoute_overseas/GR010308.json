@@ -1,0 +1,21 @@
+{
+  "businessName": "Hellenic Seaways（Attica）",
+  "routeName": "ラヴリオ～ケア～キスノス～シロス～ティノス～アンドロス",
+  "portIds": [
+    "GR00058",
+    "GR00059",
+    "GR00060",
+    "GR00024",
+    "GR00025",
+    "GR00061"
+  ],
+  "url": "https://www.bluestarferries.com/en-gb/informations/2026/3-1-26-13-1-26-previous-itineraries-modifications-due-to-adverse-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    24.06282,
+    37.3904,
+    25.1565,
+    37.88492
+  ],
+  "lastChecked": "2026-12-24"
+}

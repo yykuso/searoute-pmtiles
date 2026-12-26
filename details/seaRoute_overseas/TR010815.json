@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "カドゥキョイ～サルイェル",
+  "portIds": [
+    "TR00026",
+    "TR00078"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-da-sis-etkisi-bazi-vapur-seferleri-iptal-edildi-710631",
+  "freq": 2,
+  "bbox": [
+    28.99765,
+    40.9926,
+    29.07937,
+    41.16608
+  ],
+  "lastChecked": "2026-12-24"
+}

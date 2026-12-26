@@ -1,0 +1,20 @@
+{
+  "businessName": "クランベリー諸島町営通勤フェリー（Downeast Windjammer 運航）",
+  "routeName": "ノースイーストハーバー～グレートクランベリー島～アイルズフォード",
+  "portIds": [
+    "US00256",
+    "US00257",
+    "US00258"
+  ],
+  "url": "https://www.cranberryisles-me.gov/public-services/transportation/",
+  "freq": 2,
+  "freqInfo": "冬は平日1日2往復",
+  "shipName": "Miss Lizzie・First Light",
+  "bbox": [
+    -68.28427,
+    44.2593,
+    -68.23955,
+    44.2957
+  ],
+  "lastChecked": "2026-12-24"
+}

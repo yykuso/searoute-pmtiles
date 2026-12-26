@@ -1,0 +1,17 @@
+{
+  "businessName": "Argyll and Bute Council（アーガイル・アンド・ビュート州）",
+  "routeName": "ポート・アスケイグ（アイラ島）～フィオリン（ジュラ島）",
+  "portIds": [
+    "GB00033",
+    "GB00118"
+  ],
+  "url": "https://www.argyll-bute.gov.uk/roads-and-travel/public-transport/port-askaig-islay-feolin-jura-ferry-timetable",
+  "freq": 2,
+  "bbox": [
+    -6.1047,
+    55.84794,
+    -6.09067,
+    55.84827
+  ],
+  "lastChecked": "2026-12-24"
+}

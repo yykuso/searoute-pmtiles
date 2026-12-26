@@ -1,0 +1,18 @@
+{
+  "businessName": "River Navigation Department（ゴア州）",
+  "routeName": "ナロア～ディワール島",
+  "portIds": [
+    "IN00072",
+    "IN00073"
+  ],
+  "url": "https://rnd.goa.gov.in/ferry-routes/",
+  "freq": 2,
+  "freqInfo": "6:00～24:00",
+  "bbox": [
+    73.92314,
+    15.53911,
+    73.92322,
+    15.54082
+  ],
+  "lastChecked": "2026-12-24"
+}

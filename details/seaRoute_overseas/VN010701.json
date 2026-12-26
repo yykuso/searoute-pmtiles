@@ -1,0 +1,20 @@
+{
+  "businessName": "Havaco、Tuần Châu Express など",
+  "routeName": "アオティエン～コートー島",
+  "portIds": [
+    "VN00021",
+    "VN00022"
+  ],
+  "url": "https://havaco.com.vn/tau-cao-toc-havaco/",
+  "freq": 3,
+  "freqInfo": "HAVACO は1日3往復（アオティエン発7:00・10:00・13:00、コートー発10:00・13:00・16:00）",
+  "shipName": "Tuan Chau Express",
+  "durationInfo": "約1時間～1時間30分",
+  "bbox": [
+    107.46117,
+    20.9692,
+    107.7596,
+    21.14181
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Dream Ferries",
+  "routeName": "ラ・セイバ～グアナハ島",
+  "portIds": [
+    "HN00001",
+    "HN00003"
+  ],
+  "url": "https://hondurasferry.com/en/horarios-y-precios-en/",
+  "freq": 1,
+  "freqInfo": "週4日前後",
+  "shipName": "Utila Dream",
+  "durationInfo": "約3～3時間40分",
+  "bbox": [
+    -86.76078,
+    15.80249,
+    -85.88815,
+    16.44069
+  ],
+  "lastChecked": "2026-12-24"
+}

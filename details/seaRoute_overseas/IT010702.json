@@ -1,0 +1,17 @@
+{
+  "businessName": "Liberty Lines",
+  "routeName": "ポルト・エンペドクレ～ペラージェ諸島（リノーザ・ランペドゥーザ）",
+  "portIds": [
+    "IT00024",
+    "IT00025"
+  ],
+  "url": "https://www.libertylines.it/orari-tariffe/",
+  "freq": 2,
+  "bbox": [
+    12.60135,
+    35.489,
+    13.53468,
+    37.28734
+  ],
+  "lastChecked": "2026-12-24"
+}

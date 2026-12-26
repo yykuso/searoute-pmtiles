@@ -1,0 +1,19 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "ヴィドリン～アウト・スケリーズ",
+  "portIds": [
+    "GB00102",
+    "GB00103"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "info": "事前予約がある時だけ運航",
+  "freq": 2,
+  "durationInfo": "約90分",
+  "bbox": [
+    -1.12942,
+    60.37259,
+    -0.73384,
+    60.43677
+  ],
+  "lastChecked": "2026-12-24"
+}

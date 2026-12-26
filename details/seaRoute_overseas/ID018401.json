@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "マナド～タフナ（サンギヘ島）",
+  "portIds": [
+    "ID00344",
+    "ID00221"
+  ],
+  "url": "https://manado.tribunnews.com/manado/1883913/jadwal-kapal-yang-akan-berangkat-dari-pelabuhan-manado-hari-ini-senin-13-juli-2026-total-ada-10?page=all",
+  "freq": 2,
+  "shipName": "KM Mercy Teratai・Merit Teratai・Saint Mary",
+  "bbox": [
+    124.79874,
+    1.49643,
+    125.50089,
+    3.60231
+  ],
+  "lastChecked": "2026-12-24"
+}

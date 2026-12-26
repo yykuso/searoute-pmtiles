@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "メキャルヴィーク～クヴィッツォイ（車載フェリー）",
+  "portIds": [
+    "NO00208",
+    "NO00209"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.41767,
+    59.02374,
+    5.61615,
+    59.05753
+  ],
+  "lastChecked": "2026-12-24"
+}

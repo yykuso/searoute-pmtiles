@@ -1,0 +1,18 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "アナドル・カヴァウ～ルメリ・カヴァウ～サルイェル",
+  "portIds": [
+    "TR00083",
+    "TR00084",
+    "TR00078"
+  ],
+  "url": "https://www.birgun.net/haber/sehir-hatlari-duyurdu-bazi-vapur-seferleri-iptal-edildi-746174",
+  "freq": 2,
+  "bbox": [
+    29.05759,
+    41.16459,
+    29.08787,
+    41.18164
+  ],
+  "lastChecked": "2026-12-24"
+}

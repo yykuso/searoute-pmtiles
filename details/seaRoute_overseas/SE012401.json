@@ -1,0 +1,18 @@
+{
+  "businessName": "Östgötatrafiken（群島交通 776番）",
+  "routeName": "フィルッデン～ハルステーナ",
+  "portIds": [
+    "SE00199",
+    "SE00202"
+  ],
+  "url": "https://www.ostgotatrafiken.se/res-med-oss/bestallningstrafik/skargardstrafik/tidtabeller-for-skargardstrafik",
+  "freq": 2,
+  "freqInfo": "時刻表制（前日18時までの予約）",
+  "bbox": [
+    16.85085,
+    58.19075,
+    17.00454,
+    58.25956
+  ],
+  "lastChecked": "2026-12-24"
+}

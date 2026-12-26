@@ -1,0 +1,20 @@
+{
+  "businessName": "Grenaa-Anholt Færgefart（ノーユアス市）",
+  "routeName": "グレーノ～アンホルト島",
+  "portIds": [
+    "DK00018",
+    "DK00019"
+  ],
+  "url": "https://www.anholtfergen.dk/sejlplan",
+  "freq": 1,
+  "freqInfo": "夏は毎日、冬は週4～6便",
+  "shipName": "M/F Anholt",
+  "durationInfo": "約2時間45分（帰りは約3時間10分）",
+  "bbox": [
+    10.92564,
+    56.40865,
+    11.51183,
+    56.71591
+  ],
+  "lastChecked": "2026-12-24"
+}

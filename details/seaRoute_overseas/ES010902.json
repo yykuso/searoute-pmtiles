@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "ラス・パルマス（グラン・カナリア島）～モロ・ハブレ（フエルテベントゥラ島）",
+  "portIds": [
+    "ES00026",
+    "ES00027"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Betancuria Express",
+  "durationInfo": "約2時間",
+  "bbox": [
+    -15.41486,
+    28.04837,
+    -14.36094,
+    28.14137
+  ],
+  "lastChecked": "2026-12-24"
+}

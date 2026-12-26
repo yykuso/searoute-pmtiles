@@ -1,0 +1,20 @@
+{
+  "businessName": "ΑΞΤΑΔΑ（アリストテリス市の公社）ほか",
+  "routeName": "トリピティ～アムリアニ",
+  "portIds": [
+    "GR00142",
+    "GR00143"
+  ],
+  "url": "https://ammouliani.com.gr/ferry-ammouliani/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Ammouliani 2003 ほか",
+  "durationInfo": "約10～15分",
+  "bbox": [
+    23.91818,
+    40.33457,
+    23.9204,
+    40.36396
+  ],
+  "lastChecked": "2026-12-24"
+}

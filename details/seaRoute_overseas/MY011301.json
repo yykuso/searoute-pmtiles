@@ -1,0 +1,19 @@
+{
+  "businessName": "Kudat Ferries Service",
+  "routeName": "クダット～バンギ島",
+  "portIds": [
+    "MY00032",
+    "MY00033"
+  ],
+  "url": "https://www.malaymail.com/news/malaysia/2026/07/01/sabahs-pulau-banggi-down-to-one-daily-ferry-trip-after-operator-cuts-service/225931",
+  "info": "2026年7月から1日1往復に減便。2027年に元の便数へ戻す約束",
+  "freq": 2,
+  "freqInfo": "1日1往復（バンギ8:00発、クダット14:30発）",
+  "bbox": [
+    116.84664,
+    6.8696,
+    117.08571,
+    7.10896
+  ],
+  "lastChecked": "2026-12-24"
+}

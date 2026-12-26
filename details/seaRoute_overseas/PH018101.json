@@ -1,0 +1,19 @@
+{
+  "businessName": "Trans-Olango Shipping、Angela P. Ompad、Pablito B. Ompad ほか",
+  "routeName": "マクタン島～サンタ・ロサ（オランゴ島）",
+  "portIds": [
+    "PH00140",
+    "PH00144"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "freqInfo": "1日に多数",
+  "durationInfo": "約20分",
+  "bbox": [
+    124.01901,
+    10.27472,
+    124.04093,
+    10.30173
+  ],
+  "lastChecked": "2026-12-24"
+}

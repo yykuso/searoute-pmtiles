@@ -1,0 +1,22 @@
+{
+  "businessName": "신한해운（新韓海運）",
+  "routeName": "大川～狐島～鹿島～外煙島",
+  "portIds": [
+    "KR00161",
+    "KR00167",
+    "KR00168",
+    "KR00169"
+  ],
+  "url": "http://www.shinhanhewoon.com/timer/index.jsp",
+  "freq": 2,
+  "freqInfo": "冬は1日1往復",
+  "shipName": "ヘラン1号",
+  "durationInfo": "約2時間20分",
+  "bbox": [
+    126.07935,
+    36.22323,
+    126.51239,
+    36.33183
+  ],
+  "lastChecked": "2026-12-24"
+}

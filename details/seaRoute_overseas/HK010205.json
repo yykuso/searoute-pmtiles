@@ -1,0 +1,19 @@
+{
+  "businessName": "Sun Ferry（新渡輪）",
+  "routeName": "北角～九龍城",
+  "portIds": [
+    "HK00045",
+    "HK00047"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 3,
+  "freqInfo": "30分おき",
+  "durationInfo": "約14分",
+  "bbox": [
+    114.19401,
+    22.29418,
+    114.20004,
+    22.31791
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社、Astramab加盟）",
+  "routeName": "サルヴァドール～マール・グランデ（イタパリカ島ヴェラ・クルス）",
+  "portIds": [
+    "BR00032",
+    "BR00033"
+  ],
+  "url": "https://atarde.com.br/bahia/mau-tempo-suspende-travessias-de-salvador-para-mar-grande-morro-de-sp-e-boipeba-1392601",
+  "freq": 2,
+  "bbox": [
+    -38.60588,
+    -12.97164,
+    -38.51529,
+    -12.96305
+  ],
+  "lastChecked": "2026-12-24"
+}

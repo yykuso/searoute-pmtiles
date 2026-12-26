@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "サウスアンボイ～ブルックフィールド・プレイス",
+  "portIds": [
+    "US00285",
+    "US00161"
+  ],
+  "url": "https://www.nywaterway.com/SouthAmboyBPTRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.27437,
+    40.48957,
+    -74.01807,
+    40.71516
+  ],
+  "lastChecked": "2026-12-24"
+}

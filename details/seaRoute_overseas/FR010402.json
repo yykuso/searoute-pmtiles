@@ -1,0 +1,20 @@
+{
+  "businessName": "Compagnie Océane（BreizhGo）",
+  "routeName": "キブロン～ソゾン（ベル・イル島）",
+  "portIds": [
+    "FR00023",
+    "FR00025"
+  ],
+  "url": "https://oceane.breizhgo.bzh/line/belle-ile-en-mer-depuis-sauzon/",
+  "info": "5月・7月・8月に運航",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -3.21749,
+    47.3746,
+    -3.11991,
+    47.47697
+  ],
+  "lastChecked": "2026-12-24"
+}

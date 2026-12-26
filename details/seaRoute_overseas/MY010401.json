@@ -1,0 +1,20 @@
+{
+  "businessName": "（スピードボート各社）",
+  "routeName": "クアラ・ブスッ～プルフンティアン諸島",
+  "portIds": [
+    "MY00020",
+    "MY00021"
+  ],
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/northeast-monsoon-rough-seas-shut-most-pulau-perhentian-accommodation",
+  "info": "季節風で10月下旬から桟橋閉鎖、例年3月ごろ再開。大型船は通る場合あり",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約30～45分",
+  "bbox": [
+    102.55823,
+    5.83056,
+    102.7383,
+    5.89938
+  ],
+  "lastChecked": "2026-12-24"
+}

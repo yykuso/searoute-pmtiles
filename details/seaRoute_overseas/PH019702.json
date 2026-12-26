@@ -1,0 +1,19 @@
+{
+  "businessName": "ALD Sea Transport",
+  "routeName": "マトノグ～マンギノオ（カルバヨグ）",
+  "portIds": [
+    "PH00080",
+    "PH00136"
+  ],
+  "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/994258/canceled-trips-july-9-2026-super-typhoon-inday/story/",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "durationInfo": "約3時間30分",
+  "bbox": [
+    124.08717,
+    12.1248,
+    124.45721,
+    12.58372
+  ],
+  "lastChecked": "2026-12-24"
+}

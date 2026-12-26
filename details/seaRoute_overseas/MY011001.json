@@ -1,0 +1,18 @@
+{
+  "businessName": "Bestuba（トゥバ島の住民協同組合）",
+  "routeName": "ランカウイ島（クア）～トゥバ島",
+  "portIds": [
+    "MY00003",
+    "MY00031"
+  ],
+  "url": "https://www.bernama.com/en/news.php?id=2526299",
+  "freq": 2,
+  "durationInfo": "約10～15分",
+  "bbox": [
+    99.85029,
+    6.25326,
+    99.8606,
+    6.3057
+  ],
+  "lastChecked": "2026-12-24"
+}

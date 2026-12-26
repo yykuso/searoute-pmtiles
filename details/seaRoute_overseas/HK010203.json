@@ -1,0 +1,22 @@
+{
+  "businessName": "Sun Ferry（新渡輪）",
+  "routeName": "坪洲～梅窩～芝麻湾～長洲（横水渡）",
+  "portIds": [
+    "HK00009",
+    "HK00008",
+    "HK00010",
+    "HK00007"
+  ],
+  "url": "https://www.sunferry.com.hk/en/route-and-fare",
+  "info": "2026年10月26日から当面、時刻を一部調整中",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "坪洲～梅窩 約18～20分",
+  "bbox": [
+    114.00039,
+    22.20871,
+    114.03714,
+    22.28448
+  ],
+  "lastChecked": "2026-12-24"
+}

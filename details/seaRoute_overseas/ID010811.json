@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "サバン（ウェー島）～バンダ・アチェ（ウレーレー）",
+  "portIds": [
+    "ID00039",
+    "ID00038"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約1時間",
+  "bbox": [
+    95.29456,
+    5.56534,
+    95.35257,
+    5.82668
+  ],
+  "lastChecked": "2026-12-24"
+}

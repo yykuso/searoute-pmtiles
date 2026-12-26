@@ -1,0 +1,18 @@
+{
+  "businessName": "Ventrafiken（ヴェン航路）",
+  "routeName": "ランツクルーナ～ヴェーン島",
+  "portIds": [
+    "SE00147",
+    "SE00148"
+  ],
+  "url": "https://www.ventrafiken.se/",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    12.72231,
+    55.86535,
+    12.82572,
+    55.90386
+  ],
+  "lastChecked": "2026-12-24"
+}

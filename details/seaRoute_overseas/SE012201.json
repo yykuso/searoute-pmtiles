@@ -1,0 +1,20 @@
+{
+  "businessName": "（郵便船）",
+  "routeName": "グレンセー運河（ヴェステルヴィーク）～スラドー・トッレー・ハッセレー・ノッラ・マルメー",
+  "portIds": [
+    "SE00196",
+    "SE00197",
+    "SE00198",
+    "SE00179"
+  ],
+  "url": "https://www.vastervik.com/skargardstrafiken/",
+  "freq": 2,
+  "freqInfo": "通年 月・水・金",
+  "bbox": [
+    16.67488,
+    57.7696,
+    16.76952,
+    57.83106
+  ],
+  "lastChecked": "2026-12-24"
+}

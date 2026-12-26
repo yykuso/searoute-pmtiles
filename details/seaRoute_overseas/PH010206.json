@@ -1,0 +1,18 @@
+{
+  "businessName": "Starlite Ferries",
+  "routeName": "バタンガス～ロハス・シティ（パナイ島）",
+  "portIds": [
+    "PH00011",
+    "PH00017"
+  ],
+  "url": "https://starliteferries.com/schedule-and-rates-2025-2/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    121.03102,
+    11.60265,
+    122.70712,
+    13.75316
+  ],
+  "lastChecked": "2026-12-24"
+}

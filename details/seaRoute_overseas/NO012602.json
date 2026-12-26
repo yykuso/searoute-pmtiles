@@ -1,0 +1,20 @@
+{
+  "businessName": "Lustrabaatane（ルストラボートネ）",
+  "routeName": "カウパンゲル～グドヴァンゲン（車載フェリー）",
+  "portIds": [
+    "NO00309",
+    "NO00451"
+  ],
+  "url": "https://www.lustrabaatane.no/kaupanger-gudvangen",
+  "info": "冬は運休（2027年は5月20日～9月15日）",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    6.84144,
+    60.88145,
+    7.25131,
+    61.1829
+  ],
+  "lastChecked": "2026-12-24"
+}

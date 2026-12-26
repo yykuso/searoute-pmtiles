@@ -1,0 +1,19 @@
+{
+  "businessName": "Bundhaya Speed Boat（ブンダヤ）",
+  "routeName": "プーケット～ピピ島～ランタ島",
+  "portIds": [
+    "TH00026",
+    "TH00027",
+    "TH00029"
+  ],
+  "url": "https://www.bundhayaspeedboat.com/routes",
+  "freq": 2,
+  "durationInfo": "プーケット～ランタ島 約1時間30分",
+  "bbox": [
+    98.41478,
+    7.64875,
+    99.04116,
+    7.87287
+  ],
+  "lastChecked": "2026-12-24"
+}

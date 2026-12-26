@@ -1,0 +1,18 @@
+{
+  "businessName": "Vidar Hop（ヴィダル・ホップ）",
+  "routeName": "ヴォーガホルメン～ロドイ～ミーケン（ロドイ地区）",
+  "portIds": [
+    "NO00161",
+    "NO00162",
+    "NO00163"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.47697,
+    66.64417,
+    13.28025,
+    66.76408
+  ],
+  "lastChecked": "2026-12-24"
+}

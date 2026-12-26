@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ネスナ～ネスナ諸島（車載フェリー）",
+  "portIds": [
+    "NO00150",
+    "NO00158"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.8572,
+    66.20046,
+    13.01032,
+    66.23478
+  ],
+  "lastChecked": "2026-12-24"
+}

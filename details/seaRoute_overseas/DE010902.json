@@ -1,0 +1,21 @@
+{
+  "businessName": "Adler-Schiffe（アドラー）",
+  "routeName": "ヘルヌム（ジルト島）～ヘルゴラント",
+  "portIds": [
+    "DE00031",
+    "DE00033"
+  ],
+  "url": "https://www.helgoland.de/anreise-2/",
+  "info": "夏季の月～金に運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季の月～金",
+  "shipName": "Adler-Cat",
+  "bbox": [
+    7.88962,
+    54.17061,
+    8.41437,
+    54.75932
+  ],
+  "lastChecked": "2026-12-24"
+}

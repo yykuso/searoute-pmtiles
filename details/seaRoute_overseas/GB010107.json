@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "グーロック～ダヌーン",
+  "portIds": [
+    "GB00026",
+    "GB00027"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/gourock-dunoon/",
+  "freq": 2,
+  "bbox": [
+    -4.92167,
+    55.94557,
+    -4.81388,
+    55.96457
+  ],
+  "lastChecked": "2026-12-24"
+}

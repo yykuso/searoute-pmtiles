@@ -1,0 +1,20 @@
+{
+  "businessName": "Naviera Austral",
+  "routeName": "ピチコロ～カレタ・ゴンサロ（直行便）",
+  "portIds": [
+    "CL00016",
+    "CL00017"
+  ],
+  "url": "https://www.navieraustral.cl/pichicolo-caleta-gonzalo/",
+  "freq": 2,
+  "freqInfo": "毎日2往復（2026-12-28～2027-03-31）",
+  "shipName": "Klio",
+  "durationInfo": "約5時間",
+  "bbox": [
+    -72.85362,
+    -42.55871,
+    -72.57545,
+    -42.00652
+  ],
+  "lastChecked": "2026-12-24"
+}

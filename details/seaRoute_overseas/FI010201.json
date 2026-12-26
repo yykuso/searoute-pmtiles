@@ -1,0 +1,18 @@
+{
+  "businessName": "Suomenlinnan Liikenne（運航 Suomen Saaristovarustamo）",
+  "routeName": "クルーヌヴオレンランタ～メリトゥッリントリ",
+  "portIds": [
+    "FI00055",
+    "FI00056"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/kruunuvuorenranta-meritullintori.html",
+  "freq": 2,
+  "shipName": "ms Kökar",
+  "bbox": [
+    24.96033,
+    60.16609,
+    25.01174,
+    60.17123
+  ],
+  "lastChecked": "2026-12-24"
+}

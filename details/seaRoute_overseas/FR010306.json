@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "ニース～バスティア",
+  "portIds": [
+    "FR00022",
+    "FR00013"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "freq": 2,
+  "bbox": [
+    7.28581,
+    42.69593,
+    9.57974,
+    43.69385
+  ],
+  "lastChecked": "2026-12-24"
+}

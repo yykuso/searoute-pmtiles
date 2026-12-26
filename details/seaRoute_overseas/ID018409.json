@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "バタム島（トゥラガ・プングル）～スナヤン（リンガ諸島）",
+  "portIds": [
+    "ID00036",
+    "ID00380"
+  ],
+  "url": "https://kepripedia.com/panduan-mudik-nataru-2026-dari-batam-jadwal-kapal-rute-dan-harga-tiket/",
+  "freq": 2,
+  "bbox": [
+    104.12683,
+    0.0089,
+    104.7156,
+    1.03337
+  ],
+  "lastChecked": "2026-12-24"
+}

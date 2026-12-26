@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "クパン（ティモール島）～サブ島",
+  "portIds": [
+    "ID00055",
+    "ID00122"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    121.82565,
+    -10.48834,
+    123.51916,
+    -10.10266
+  ],
+  "lastChecked": "2026-12-24"
+}

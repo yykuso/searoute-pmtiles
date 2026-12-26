@@ -1,0 +1,17 @@
+{
+  "businessName": "Laziomar",
+  "routeName": "フォルミア～ポンツァ",
+  "portIds": [
+    "IT00043",
+    "IT00044"
+  ],
+  "url": "https://www.laziomar.it/en/timetables/formia-ponza-and-vice-versa",
+  "freq": 2,
+  "bbox": [
+    12.96329,
+    40.89493,
+    13.61765,
+    41.25613
+  ],
+  "lastChecked": "2026-12-24"
+}

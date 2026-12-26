@@ -1,0 +1,17 @@
+{
+  "businessName": "Le Bateau Frioul If（RTM）",
+  "routeName": "マルセイユ旧港～イフ島",
+  "portIds": [
+    "FR00049",
+    "FR00051"
+  ],
+  "url": "https://www.lebateau-frioul-if.fr/",
+  "freq": 2,
+  "bbox": [
+    5.32655,
+    43.28046,
+    5.37372,
+    43.29676
+  ],
+  "lastChecked": "2026-12-24"
+}

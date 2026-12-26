@@ -1,0 +1,18 @@
+{
+  "businessName": "Fishers Island Ferry District",
+  "routeName": "ニューロンドン～フィッシャーズ島",
+  "portIds": [
+    "US00196",
+    "US00199"
+  ],
+  "url": "https://www.fiferry.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -72.09281,
+    41.257,
+    -72.03084,
+    41.35268
+  ],
+  "lastChecked": "2026-12-24"
+}

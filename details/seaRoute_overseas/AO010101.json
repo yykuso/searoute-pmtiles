@@ -1,0 +1,20 @@
+{
+  "businessName": "Secil Marítima（セシル・マリティマ）",
+  "routeName": "カビンダ～ソヨ",
+  "portIds": [
+    "AO00001",
+    "AO00002"
+  ],
+  "url": "https://fr.allafrica.com/stories/202610090560.html",
+  "freq": 1,
+  "freqInfo": "隔日で片道（カビンダ発の翌日にソヨ発）",
+  "shipName": "Tchiowa",
+  "durationInfo": "カビンダ→ソヨ約6時間30分～7時間（逆向きは5時間30分～6時間の見込み）",
+  "bbox": [
+    12.12176,
+    -6.12757,
+    12.36881,
+    -5.5398
+  ],
+  "lastChecked": "2026-12-24"
+}

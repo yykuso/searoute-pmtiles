@@ -1,0 +1,19 @@
+{
+  "businessName": "M2M Ferries",
+  "routeName": "ムンバイ～マンドワ",
+  "portIds": [
+    "IN00005",
+    "IN00006"
+  ],
+  "url": "https://m2mferries.com/",
+  "freq": 3,
+  "freqInfo": "1日7往復",
+  "durationInfo": "約1時間",
+  "bbox": [
+    72.83452,
+    18.80804,
+    72.88421,
+    18.92301
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,27 @@
+{
+  "businessName": "PELNI（KM Sangiang）",
+  "routeName": "ビトゥン～ジャイロロ～テルナテ～バチャン～サナナ～ナムレア～アンボン～バンダ～ゲセル～ファクファク～ソロン",
+  "portIds": [
+    "ID00151",
+    "ID00406",
+    "ID00152",
+    "ID00153",
+    "ID00258",
+    "ID00097",
+    "ID00242",
+    "ID00302",
+    "ID00233",
+    "ID00190",
+    "ID00154"
+  ],
+  "url": "https://zonautara.com/2026/11/04/jadwal-dan-rute-kapal-pelni-km-sangiang-untuk-desember-2026/",
+  "freq": 2,
+  "shipName": "KM Sangiang",
+  "bbox": [
+    125.16024,
+    -4.5249,
+    132.32892,
+    1.43849
+  ],
+  "lastChecked": "2026-12-24"
+}

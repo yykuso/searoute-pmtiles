@@ -1,0 +1,20 @@
+{
+  "businessName": "BonTours",
+  "routeName": "ノリス・ポイント～ウッディ・ポイント（ボン湾）",
+  "portIds": [
+    "CA00157",
+    "CA00158"
+  ],
+  "url": "https://bontours.ca/tour-item/bonne-bay-water-shuttle/",
+  "info": "夏の運航（2027年に再開）",
+  "note": "season",
+  "freq": 3,
+  "freqInfo": "1日4往復（夏）",
+  "bbox": [
+    -57.91255,
+    49.50293,
+    -57.87496,
+    49.5178
+  ],
+  "lastChecked": "2026-12-24"
+}

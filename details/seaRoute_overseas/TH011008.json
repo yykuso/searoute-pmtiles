@@ -1,0 +1,21 @@
+{
+  "businessName": "Bundhaya Speed Boat（ブンダヤ）",
+  "routeName": "アオナン～ライレイ～ピピ島～ランタ島",
+  "portIds": [
+    "TH00030",
+    "TH00037",
+    "TH00027",
+    "TH00029"
+  ],
+  "url": "https://bundhayaspeedboat.com/routes",
+  "info": "ランタ島発アオナン行きは季節運航",
+  "freq": 2,
+  "durationInfo": "アオナン～ランタ島 約1時間30分",
+  "bbox": [
+    98.74893,
+    7.64875,
+    99.04116,
+    8.04758
+  ],
+  "lastChecked": "2026-12-24"
+}

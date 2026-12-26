@@ -1,0 +1,18 @@
+{
+  "businessName": "Bluewater Express",
+  "routeName": "タンジュン・ゲモク（テロック・ガディン桟橋）～ティオマン島",
+  "portIds": [
+    "MY00019",
+    "MY00018"
+  ],
+  "url": "https://tioman.gov.my/pengangkutan/",
+  "freq": 2,
+  "durationInfo": "約2時間～2時間30分",
+  "bbox": [
+    103.62308,
+    2.65804,
+    104.15688,
+    2.82028
+  ],
+  "lastChecked": "2026-12-24"
+}

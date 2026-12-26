@@ -1,0 +1,19 @@
+{
+  "businessName": "Lomprayah（ロンプラヤ）",
+  "routeName": "ドンサック～サムイ島～パンガン島～タオ島",
+  "portIds": [
+    "TH00010",
+    "TH00011",
+    "TH00008",
+    "TH00007"
+  ],
+  "url": "https://lomprayah.com/time-table",
+  "freq": 2,
+  "bbox": [
+    99.67799,
+    9.34009,
+    99.98349,
+    10.08481
+  ],
+  "lastChecked": "2026-12-24"
+}

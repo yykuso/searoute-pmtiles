@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "カールスクルーナ～アスポー島",
+  "portIds": [
+    "SE00017",
+    "SE00018"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/aspoleden/",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    15.55047,
+    56.12426,
+    15.60406,
+    56.16352
+  ],
+  "lastChecked": "2026-12-24"
+}

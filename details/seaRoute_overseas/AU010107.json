@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～ダブル・ベイ（F7）",
+  "portIds": [
+    "AU00001",
+    "AU00008"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f7/090f7",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.21132,
+    -33.87281,
+    151.24341,
+    -33.85532
+  ],
+  "lastChecked": "2026-12-24"
+}

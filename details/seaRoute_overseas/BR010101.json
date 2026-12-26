@@ -1,0 +1,17 @@
+{
+  "businessName": "Acquavias（サンパウロ州 Travessias Litorâneas）",
+  "routeName": "サン・セバスチアン～イーリャベラ",
+  "portIds": [
+    "BR00009",
+    "BR00010"
+  ],
+  "url": "https://acquavias.com.br/sao-sebastiao-ilhabela/",
+  "freq": 2,
+  "bbox": [
+    -45.39726,
+    -23.81812,
+    -45.37623,
+    -23.80951
+  ],
+  "lastChecked": "2026-12-24"
+}

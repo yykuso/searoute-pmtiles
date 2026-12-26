@@ -1,0 +1,17 @@
+{
+  "businessName": "Næssundfærgen（ネスン渡船）",
+  "routeName": "ネスン（モルス島）～ネスン対岸（テュー）",
+  "portIds": [
+    "DK00084",
+    "DK00085"
+  ],
+  "url": "https://www.limfjordupdate.dk/naessundfaergen-sejler-naar-vilsundbroen-lukker/",
+  "freq": 2,
+  "bbox": [
+    8.48715,
+    56.73863,
+    8.50391,
+    56.74006
+  ],
+  "lastChecked": "2026-12-24"
+}

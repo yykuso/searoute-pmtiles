@@ -1,0 +1,17 @@
+{
+  "businessName": "Rederij Doeksen（ドゥクセン）",
+  "routeName": "テルスヘリング島～フリーラント島",
+  "portIds": [
+    "NL00007",
+    "NL00008"
+  ],
+  "url": "https://www.rederij-doeksen.nl/dienstregeling/extra-informatie",
+  "freq": 2,
+  "bbox": [
+    5.07632,
+    53.29376,
+    5.219,
+    53.35627
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ザダル～シルバ～マリ・ロシニ",
+  "portIds": [
+    "HR00029",
+    "HR00026",
+    "HR00004"
+  ],
+  "url": "https://www.jadrolinija.hr/hr/novost/nova-poveznica-sjevernog-i-srednjeg-jadrana",
+  "info": "6月18日～8月29日だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年6月18日～8月29日）、毎日",
+  "durationInfo": "約2時間",
+  "bbox": [
+    14.41702,
+    44.11862,
+    15.22334,
+    44.56003
+  ],
+  "lastChecked": "2026-12-24"
+}

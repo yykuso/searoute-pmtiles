@@ -1,0 +1,17 @@
+{
+  "businessName": "Acquavias（サンパウロ州 Travessias Litorâneas）",
+  "routeName": "カナネイア～イーリャ・コンプリーダ",
+  "portIds": [
+    "BR00019",
+    "BR00020"
+  ],
+  "url": "https://acquavias.com.br/cananeia-ilha-comprida/",
+  "freq": 2,
+  "bbox": [
+    -47.92631,
+    -25.02046,
+    -47.9183,
+    -25.01585
+  ],
+  "lastChecked": "2026-12-24"
+}

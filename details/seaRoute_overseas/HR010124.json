@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "スチュライ（フヴァル島）～ドルヴェニク",
+  "portIds": [
+    "HR00061",
+    "HR00062"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/drvenik_-_sucuraj_hvar",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    17.18911,
+    43.12256,
+    17.24897,
+    43.15478
+  ],
+  "lastChecked": "2026-12-24"
+}

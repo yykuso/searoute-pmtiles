@@ -1,0 +1,19 @@
+{
+  "businessName": "Delcomar",
+  "routeName": "ラ・マッダレーナ～パラウ",
+  "portIds": [
+    "IT00031",
+    "IT00030"
+  ],
+  "url": "https://delcomar.it/la-maddalena-palau/",
+  "freq": 2,
+  "freqInfo": "多数",
+  "durationInfo": "約30分",
+  "bbox": [
+    9.38565,
+    41.18153,
+    9.40817,
+    41.21213
+  ],
+  "lastChecked": "2026-12-24"
+}

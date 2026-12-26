@@ -1,0 +1,19 @@
+{
+  "businessName": "Bluebridge（ブルーブリッジ）",
+  "routeName": "ウェリントン～ピクトン",
+  "portIds": [
+    "NZ00003",
+    "NZ00002"
+  ],
+  "url": "https://www.bluebridge.co.nz/",
+  "freq": 3,
+  "freqInfo": "1日最大4往復",
+  "durationInfo": "約3時間30分",
+  "bbox": [
+    174.00502,
+    -41.39025,
+    174.85694,
+    -41.21056
+  ],
+  "lastChecked": "2026-12-24"
+}

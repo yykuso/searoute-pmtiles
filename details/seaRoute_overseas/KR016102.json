@@ -1,0 +1,20 @@
+{
+  "businessName": "서진도농협（西珍島農協）",
+  "routeName": "珍島港（彭木）～観梅島",
+  "portIds": [
+    "KR00027",
+    "KR00253"
+  ],
+  "url": "https://www.jindo.go.kr/tour/sub.cs?m=81",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "セソム観梅",
+  "durationInfo": "約1時間～1時間20分",
+  "bbox": [
+    126.01171,
+    34.2396,
+    126.13423,
+    34.37501
+  ],
+  "lastChecked": "2026-12-24"
+}

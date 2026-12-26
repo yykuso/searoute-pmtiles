@@ -1,0 +1,18 @@
+{
+  "businessName": "İZDENİZ",
+  "routeName": "ボスタンル～コナック",
+  "portIds": [
+    "TR00036",
+    "TR00041"
+  ],
+  "url": "https://www.izdeniz.com.tr/sefer-sonuclari?type=1&day=Per%C5%9Fembe&departure=Bostanl%C4%B1&arrival=Konak",
+  "freq": 3,
+  "freqInfo": "1日40便（木曜・ボスタンル発）",
+  "bbox": [
+    27.09758,
+    38.41878,
+    27.12513,
+    38.45178
+  ],
+  "lastChecked": "2026-12-24"
+}

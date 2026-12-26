@@ -1,0 +1,18 @@
+{
+  "businessName": "Transtejo Soflusa",
+  "routeName": "カシーリャス～カイス・ド・ソドレ（リスボン）",
+  "portIds": [
+    "PT00005",
+    "PT00006"
+  ],
+  "url": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/ligacao-cacilhas-cais-do-sodre/",
+  "freq": 2,
+  "durationInfo": "約10分",
+  "bbox": [
+    -9.14886,
+    38.68827,
+    -9.1452,
+    38.70437
+  ],
+  "lastChecked": "2026-12-24"
+}

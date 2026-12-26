@@ -1,0 +1,21 @@
+{
+  "businessName": "Navette de l'île Verte（Aquilade）",
+  "routeName": "ラ・シオタ旧港～ヴェルト島",
+  "portIds": [
+    "FR00096",
+    "FR00097"
+  ],
+  "url": "https://en.destinationlaciotat.com/offers/navette-de-lile-verte-la-ciotat-en-4176037/",
+  "info": "季節運航（2026年は7～10月）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約10分",
+  "bbox": [
+    5.6081,
+    43.16177,
+    5.62539,
+    43.17332
+  ],
+  "lastChecked": "2026-12-24"
+}

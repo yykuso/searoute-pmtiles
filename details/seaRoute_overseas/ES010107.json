@@ -1,0 +1,17 @@
+{
+  "businessName": "Baleària",
+  "routeName": "イビサ～パルマ（マヨルカ島）",
+  "portIds": [
+    "ES00016",
+    "ES00014"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "bbox": [
+    1.44594,
+    38.89556,
+    2.64677,
+    39.55646
+  ],
+  "lastChecked": "2026-12-24"
+}

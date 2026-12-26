@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ジャンカル（ジャワ島）～レンバル（ロンボク島）",
+  "portIds": [
+    "ID00107",
+    "ID00027"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    114.21084,
+    -8.7422,
+    116.07709,
+    -7.6919
+  ],
+  "lastChecked": "2026-12-24"
+}

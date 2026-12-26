@@ -1,0 +1,18 @@
+{
+  "businessName": "KM Al-Sudais 21",
+  "routeName": "マナド～テルナテ",
+  "portIds": [
+    "ID00344",
+    "ID00152"
+  ],
+  "url": "https://manado.tribunnews.com/manado/1883913/jadwal-kapal-yang-akan-berangkat-dari-pelabuhan-manado-hari-ini-senin-13-juli-2026-total-ada-10?page=all",
+  "freq": 2,
+  "shipName": "KM Al-Sudais 21",
+  "bbox": [
+    124.79874,
+    0.7461,
+    127.38855,
+    1.962
+  ],
+  "lastChecked": "2026-12-24"
+}

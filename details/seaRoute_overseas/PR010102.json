@@ -1,0 +1,18 @@
+{
+  "businessName": "Puerto Rico Ferry（HMS Ferries／Hornblower）",
+  "routeName": "セイバ～ビエケス島",
+  "portIds": [
+    "PR00004",
+    "PR00005"
+  ],
+  "url": "https://www.puertoricoferry.com/en/routes-schedules/ceiba-vieques/",
+  "freq": 2,
+  "durationInfo": "約1時間（公式の説明）",
+  "bbox": [
+    -65.62159,
+    18.15223,
+    -65.44317,
+    18.22788
+  ],
+  "lastChecked": "2026-12-24"
+}

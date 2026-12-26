@@ -1,0 +1,25 @@
+{
+  "businessName": "Bundhaya Speed Boat（ブンダヤ）",
+  "routeName": "プーケット～ピピ島～ランタ島～ガイ島～ムック島～クラダン島～リペ島",
+  "portIds": [
+    "TH00026",
+    "TH00027",
+    "TH00029",
+    "TH00032",
+    "TH00033",
+    "TH00034",
+    "TH00002"
+  ],
+  "url": "https://www.bundhayaspeedboat.com/routes",
+  "info": "おおむね10月中旬・11月～5月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "プーケット～リペ島 約5時間",
+  "bbox": [
+    98.41478,
+    6.4766,
+    99.40478,
+    7.87287
+  ],
+  "lastChecked": "2026-12-24"
+}

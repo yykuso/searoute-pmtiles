@@ -1,0 +1,20 @@
+{
+  "businessName": "（Success の運航会社）",
+  "routeName": "ディリ（コルメラ）～アタウロ島",
+  "portIds": [
+    "TL00001",
+    "TL00002"
+  ],
+  "url": "https://timorleste.tl/plan-your-trip/ferries",
+  "freq": 1,
+  "freqInfo": "週2往復（火・金）",
+  "shipName": "Success",
+  "durationInfo": "約3時間",
+  "bbox": [
+    125.5752,
+    -8.5537,
+    125.61277,
+    -8.22228
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària",
+  "routeName": "バルセロナ～アルクディア（マヨルカ島）～マオー（メノルカ島）",
+  "portIds": [
+    "ES00003",
+    "ES00019",
+    "ES00021"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "shipName": "Abel Matutes",
+  "bbox": [
+    2.17707,
+    39.8062,
+    4.31845,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

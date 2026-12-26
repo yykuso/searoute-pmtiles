@@ -1,0 +1,20 @@
+{
+  "businessName": "FRS Finland",
+  "routeName": "カラサタマ～ハウキラハティ～ノッカラン・マヤッカ（西群島航路）",
+  "portIds": [
+    "FI00116",
+    "FI00117",
+    "FI00118"
+  ],
+  "url": "https://www.hel.fi/en/culture-and-leisure/outdoor-activities-parks-and-nature-destinations/islands/vesiliikenne",
+  "info": "夏の季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    24.75486,
+    60.1309,
+    24.98874,
+    60.18239
+  ],
+  "lastChecked": "2026-12-24"
+}

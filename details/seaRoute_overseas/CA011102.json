@@ -1,0 +1,18 @@
+{
+  "businessName": "ノバスコシア州政府（州営フェリー）",
+  "routeName": "ポート・ビッカートン～アイザックス・ハーバー（カントリー・ハーバー）",
+  "portIds": [
+    "CA00077",
+    "CA00078"
+  ],
+  "url": "https://novascotia.ca/tran/hottopics/ferries.asp",
+  "freq": 2,
+  "freqInfo": "夏は30分間隔の時間帯あり・夜は随時",
+  "bbox": [
+    -61.703,
+    45.16917,
+    -61.69726,
+    45.17437
+  ],
+  "lastChecked": "2026-12-24"
+}

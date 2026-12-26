@@ -1,0 +1,18 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "ラーウィック～ブレッセー島",
+  "portIds": [
+    "GB00104",
+    "GB00105"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "freq": 2,
+  "durationInfo": "約7分",
+  "bbox": [
+    -1.14286,
+    60.15565,
+    -1.12321,
+    60.15798
+  ],
+  "lastChecked": "2026-12-24"
+}

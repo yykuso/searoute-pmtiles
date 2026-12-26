@@ -1,0 +1,21 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 51）",
+  "routeName": "ビマ～ラブハン・ロンボク～チュルカン・バワン（バリ島）～サプケン～カンゲアン",
+  "portIds": [
+    "ID00169",
+    "ID00203",
+    "ID00204",
+    "ID00205",
+    "ID00051"
+  ],
+  "url": "https://www.balipost.com/news/2026/03/04/532570/Awal-Arus-Mudik,Pelabuhan-Celukan...html",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 51",
+  "bbox": [
+    114.83473,
+    -8.49918,
+    118.71264,
+    -6.82016
+  ],
+  "lastChecked": "2026-12-24"
+}

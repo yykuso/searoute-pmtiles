@@ -1,0 +1,18 @@
+{
+  "businessName": "NorthLink Ferries（ノースリンク）",
+  "routeName": "スクラブスター～ストロムネス（オークニー本島）",
+  "portIds": [
+    "GB00067",
+    "GB00068"
+  ],
+  "url": "https://www.northlinkferries.co.uk/",
+  "freq": 2,
+  "durationInfo": "約90分",
+  "bbox": [
+    -3.54088,
+    58.60973,
+    -3.2937,
+    58.96362
+  ],
+  "lastChecked": "2026-12-24"
+}

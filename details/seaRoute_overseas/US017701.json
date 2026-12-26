@@ -1,0 +1,18 @@
+{
+  "businessName": "Cumberland Island Ferry（国立海浜公園の指定事業者）",
+  "routeName": "セントメアリーズ～カンバーランド島（シーキャンプ）",
+  "portIds": [
+    "US00277",
+    "US00278"
+  ],
+  "url": "https://www.ajc.com/news/2026/09/national-park-service-adopts-new-visitation-policy-for-georgias-cumberland-island/",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    -81.5503,
+    30.70799,
+    -81.47138,
+    30.76434
+  ],
+  "lastChecked": "2026-12-24"
+}

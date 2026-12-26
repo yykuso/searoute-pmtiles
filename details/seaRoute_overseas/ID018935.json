@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "トロブル（スラウェシ島）～タンポ（ムナ島）",
+  "portIds": [
+    "ID00420",
+    "ID00421"
+  ],
+  "url": "https://rri.co.id/baubau/arus-mudikbalik/2443168/asdp-baubau-arus-penumpang-iduladha-masih-tergolong-normal",
+  "freq": 2,
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    122.45683,
+    -4.62411,
+    122.71638,
+    -4.44685
+  ],
+  "lastChecked": "2026-12-24"
+}

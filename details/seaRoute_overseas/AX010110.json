@@ -1,0 +1,17 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "スネッケー～セグリンゲ",
+  "portIds": [
+    "AX00020",
+    "AX00021"
+  ],
+  "url": "https://alandsradio.ax/nyheter/turlistan-tillbaka-pa-seglingelinjens-linfarja",
+  "freq": 2,
+  "bbox": [
+    20.71025,
+    60.21522,
+    20.72619,
+    60.21944
+  ],
+  "lastChecked": "2026-12-24"
+}

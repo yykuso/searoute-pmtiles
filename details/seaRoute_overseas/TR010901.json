@@ -1,0 +1,19 @@
+{
+  "businessName": "Marmara RoRo",
+  "routeName": "テキルダー～サライラル～エルデク",
+  "portIds": [
+    "TR00058",
+    "TR00059",
+    "TR00017"
+  ],
+  "url": "https://www.marmararoro.com/seferlerimiz.html",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    27.506,
+    40.39537,
+    27.79065,
+    40.9654
+  ],
+  "lastChecked": "2026-12-24"
+}

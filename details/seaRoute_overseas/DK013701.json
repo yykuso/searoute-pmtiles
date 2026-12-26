@@ -1,0 +1,19 @@
+{
+  "businessName": "Thyborøn-Agger Færgefart",
+  "routeName": "テュボロン～アッガー",
+  "portIds": [
+    "DK00086",
+    "DK00087"
+  ],
+  "url": "https://www.tvmidtvest.dk/lemvig/faerge-indstillet-pa-ubestemt-tid-3f193",
+  "info": "アッガー側の可動橋の故障・整備で臨時運休することがある",
+  "freq": 2,
+  "shipName": "Kanalen",
+  "bbox": [
+    8.22492,
+    56.68353,
+    8.24869,
+    56.70177
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Transcaribe",
+  "routeName": "カリカ（プンタ・ベナド）～コスメル",
+  "portIds": [
+    "MX00014",
+    "MX00012"
+  ],
+  "url": "https://transcaribe.net/",
+  "freq": 2,
+  "bbox": [
+    -87.12599,
+    20.51255,
+    -86.95142,
+    20.57514
+  ],
+  "lastChecked": "2026-12-24"
+}

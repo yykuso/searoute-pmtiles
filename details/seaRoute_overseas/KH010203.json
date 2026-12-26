@@ -1,0 +1,19 @@
+{
+  "businessName": "Vireak Buntham Speed Ferry",
+  "routeName": "シアヌークビル～スダック島",
+  "portIds": [
+    "KH00002",
+    "KH00005"
+  ],
+  "url": "https://vireakbunthamspeedferry.com/list-schedule/koh-sdach-dara-sakor-to-sihanouk-ville/",
+  "freq": 2,
+  "freqInfo": "スダック島発は1日1便",
+  "durationInfo": "約2時間55分",
+  "bbox": [
+    103.07356,
+    10.64361,
+    103.5008,
+    10.92704
+  ],
+  "lastChecked": "2026-12-24"
+}

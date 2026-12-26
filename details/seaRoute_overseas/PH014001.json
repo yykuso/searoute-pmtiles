@@ -1,0 +1,18 @@
+{
+  "businessName": "Tri-Star Megalink、Tabuelan Sea Transport ほか",
+  "routeName": "タブエラン（セブ島）～エスカランテ（ネグロス島）",
+  "portIds": [
+    "PH00096",
+    "PH00097"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "durationInfo": "約2時間",
+  "bbox": [
+    123.55948,
+    10.81939,
+    123.87024,
+    10.83301
+  ],
+  "lastChecked": "2026-12-24"
+}

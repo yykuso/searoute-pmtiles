@@ -1,0 +1,18 @@
+{
+  "businessName": "CTMA",
+  "routeName": "スーリス（プリンス・エドワード島）～カップ・オー・ムール（マドレーヌ諸島）",
+  "portIds": [
+    "CA00057",
+    "CA00055"
+  ],
+  "url": "https://traversierctma.ca/en/",
+  "freq": 2,
+  "durationInfo": "約5時間",
+  "bbox": [
+    -62.25765,
+    46.3307,
+    -61.6619,
+    47.38047
+  ],
+  "lastChecked": "2026-12-24"
+}

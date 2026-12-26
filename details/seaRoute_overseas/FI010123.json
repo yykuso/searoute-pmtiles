@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "モッサラ（ホウツカリ）～ダーレン（イニオー）",
+  "portIds": [
+    "FI00052",
+    "FI00023"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/the-archipelago-trail-houtskari-inio.html",
+  "info": "冬は運休（2027年は5/7～9/12）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    21.36597,
+    60.28877,
+    21.43954,
+    60.38145
+  ],
+  "lastChecked": "2026-12-24"
+}

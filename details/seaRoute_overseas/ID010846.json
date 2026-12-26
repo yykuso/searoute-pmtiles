@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ジャンペア島～ラブアン・バジョ（フローレス島）",
+  "portIds": [
+    "ID00106",
+    "ID00035"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    119.8172,
+    -8.50073,
+    120.61087,
+    -7.04602
+  ],
+  "lastChecked": "2026-12-24"
+}

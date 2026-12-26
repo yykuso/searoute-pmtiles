@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "スタヴァンゲル～イェルサ（高速船528）",
+  "portIds": [
+    "NO00215",
+    "NO00224"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.97298,
+    6.03627,
+    59.33522
+  ],
+  "lastChecked": "2026-12-24"
+}

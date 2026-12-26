@@ -1,0 +1,18 @@
+{
+  "businessName": "Palm Beach Ferries（Riverside Marine）",
+  "routeName": "パーム・ビーチ～グレート・マッカレル・ビーチ（ザ・ベイスン、カラウォン寄港）",
+  "portIds": [
+    "AU00024",
+    "AU00025"
+  ],
+  "url": "https://www.transport.nsw.gov.au/operations/ferries",
+  "freq": 2,
+  "freqInfo": "毎日7:45～20:10",
+  "bbox": [
+    151.3014,
+    -33.59575,
+    151.31896,
+    -33.59048
+  ],
+  "lastChecked": "2026-12-24"
+}

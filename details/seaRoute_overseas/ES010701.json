@@ -1,0 +1,18 @@
+{
+  "businessName": "GNV",
+  "routeName": "バルセロナ～パルマ（マヨルカ島）",
+  "portIds": [
+    "ES00003",
+    "ES00014"
+  ],
+  "url": "https://www.gnv.it/es/destinos-ferris/baleares/barcelona-palma-de-mallorca",
+  "freq": 2,
+  "durationInfo": "約6時間15分",
+  "bbox": [
+    2.17707,
+    39.45066,
+    2.64488,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

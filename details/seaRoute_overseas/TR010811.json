@@ -1,0 +1,18 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "アシヤン～アナドルヒサル～キュチュクス",
+  "portIds": [
+    "TR00055",
+    "TR00082",
+    "TR00081"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-sehir-hatlari-vapur-ucret-tarifesi-2026-guncel-654761",
+  "freq": 2,
+  "bbox": [
+    29.05503,
+    41.07958,
+    29.0664,
+    41.08337
+  ],
+  "lastChecked": "2026-12-24"
+}

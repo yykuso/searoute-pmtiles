@@ -1,0 +1,20 @@
+{
+  "businessName": "高雄市輪船",
+  "routeName": "前鎮～中洲",
+  "portIds": [
+    "TW00042",
+    "TW00043"
+  ],
+  "url": "https://kcs.kcg.gov.tw/Content_List.aspx?n=C0BCB904EB284223",
+  "info": "浮き桟橋の工事で運休（2026年12月15日～2027年2月2日）",
+  "note": "suspend",
+  "freq": 3,
+  "freqInfo": "30～60分おき（中洲発6時～前鎮発22時）",
+  "bbox": [
+    120.29908,
+    22.57599,
+    120.30586,
+    22.58692
+  ],
+  "lastChecked": "2026-12-24"
+}

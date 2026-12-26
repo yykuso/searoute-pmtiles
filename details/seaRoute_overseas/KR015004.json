@@ -1,0 +1,23 @@
+{
+  "businessName": "대원종합선기（大元総合船機）",
+  "routeName": "壮子島～串里島～防築島～明島～末島",
+  "portIds": [
+    "KR00186",
+    "KR00187",
+    "KR00188",
+    "KR00189",
+    "KR00190"
+  ],
+  "url": "https://tour.gunsan.go.kr/tour/m2806",
+  "freq": 2,
+  "freqInfo": "平日3往復、土日4往復",
+  "shipName": "群山カーフェリー",
+  "durationInfo": "約45分",
+  "bbox": [
+    126.31681,
+    35.81031,
+    126.39477,
+    35.85569
+  ],
+  "lastChecked": "2026-12-24"
+}

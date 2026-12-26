@@ -1,0 +1,20 @@
+{
+  "businessName": "Alicost",
+  "routeName": "アマルフィ～イスキア",
+  "portIds": [
+    "IT00058",
+    "IT00053"
+  ],
+  "url": "https://www.alilauro.it/en/tratte/amalfi-ischia-ischia-amalfi/",
+  "info": "季節運航。冬は休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    13.93938,
+    40.55604,
+    14.60151,
+    40.74838
+  ],
+  "lastChecked": "2026-12-24"
+}

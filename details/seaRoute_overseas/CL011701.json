@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0017）",
+  "routeName": "プルキ島（チョペ方面）～カルブコ（補助バルサ）",
+  "portIds": [
+    "CL00028",
+    "CL00027"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.12981,
+    -41.7822,
+    -73.07101,
+    -41.7682
+  ],
+  "lastChecked": "2026-12-24"
+}

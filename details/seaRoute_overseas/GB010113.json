@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "テイインローン～ギガ島",
+  "portIds": [
+    "GB00035",
+    "GB00036"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/tayinloan-gigha/",
+  "freq": 2,
+  "bbox": [
+    -5.73315,
+    55.65756,
+    -5.67091,
+    55.67789
+  ],
+  "lastChecked": "2026-12-24"
+}

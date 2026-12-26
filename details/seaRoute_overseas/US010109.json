@@ -1,0 +1,17 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ホーマー～セルドビア",
+  "portIds": [
+    "US00021",
+    "US00022"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 2,
+  "bbox": [
+    -151.73144,
+    59.44045,
+    -151.39824,
+    59.60406
+  ],
+  "lastChecked": "2026-12-24"
+}

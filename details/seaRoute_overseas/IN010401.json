@@ -1,0 +1,20 @@
+{
+  "businessName": "ITT Majestic",
+  "routeName": "ポートブレア～ハブロック島",
+  "portIds": [
+    "IN00002",
+    "IN00003"
+  ],
+  "url": "https://ittmajestic.com/ferry-services",
+  "freq": 2,
+  "freqInfo": "1日1便（ポートブレア発）",
+  "shipName": "ITT Majestic",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    92.7321,
+    11.67397,
+    92.98324,
+    12.05333
+  ],
+  "lastChecked": "2026-12-24"
+}

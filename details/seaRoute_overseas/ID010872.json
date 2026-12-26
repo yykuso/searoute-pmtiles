@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ラブアン・バジョ（フローレス島）～リンチャ島",
+  "portIds": [
+    "ID00035",
+    "ID00123"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    119.78374,
+    -8.61796,
+    119.87513,
+    -8.49169
+  ],
+  "lastChecked": "2026-12-24"
+}

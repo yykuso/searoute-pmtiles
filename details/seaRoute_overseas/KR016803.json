@@ -1,0 +1,21 @@
+{
+  "businessName": "평화해운（平和海運）",
+  "routeName": "鹿洞～草島～巨文島",
+  "portIds": [
+    "KR00020",
+    "KR00294",
+    "KR00295"
+  ],
+  "url": "https://tour.goheung.go.kr/front/M0000033/content/view.do",
+  "freq": 2,
+  "freqInfo": "1日1往復（月曜運休）",
+  "shipName": "平和フェリー11号",
+  "durationInfo": "約3時間20分",
+  "bbox": [
+    127.14363,
+    34.02772,
+    127.30861,
+    34.5229
+  ],
+  "lastChecked": "2026-12-24"
+}

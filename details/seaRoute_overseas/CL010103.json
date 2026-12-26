@@ -1,0 +1,20 @@
+{
+  "businessName": "Naviera Austral",
+  "routeName": "ケジョン（チロエ島）～メリンカ",
+  "portIds": [
+    "CL00006",
+    "CL00007"
+  ],
+  "url": "https://www.navieraustral.cl/quellon-melinka/",
+  "freq": 1,
+  "freqInfo": "週5便（ケジョン発）",
+  "shipName": "Jacaf・Queulat",
+  "durationInfo": "約5時間30分",
+  "bbox": [
+    -73.74898,
+    -43.90685,
+    -73.60827,
+    -43.12221
+  ],
+  "lastChecked": "2026-12-24"
+}

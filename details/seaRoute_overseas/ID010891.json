@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "タンジュン・アピアピ（スマトラ島）～ムントック（バンカ島）",
+  "portIds": [
+    "ID00138",
+    "ID00045"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    104.80432,
+    -2.36992,
+    105.13356,
+    -2.08494
+  ],
+  "lastChecked": "2026-12-24"
+}

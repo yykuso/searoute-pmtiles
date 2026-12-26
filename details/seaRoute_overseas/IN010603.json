@@ -1,0 +1,19 @@
+{
+  "businessName": "Kochi Water Metro",
+  "routeName": "コーチ（ハイコート）～ヴァイピン",
+  "portIds": [
+    "IN00033",
+    "IN00037"
+  ],
+  "url": "https://watermetro.co.in/boat-schedule",
+  "freq": 3,
+  "freqInfo": "1日13便（ハイコート発）",
+  "durationInfo": "約20分（時刻表では16分）",
+  "bbox": [
+    76.24458,
+    9.97415,
+    76.2727,
+    9.98386
+  ],
+  "lastChecked": "2026-12-24"
+}

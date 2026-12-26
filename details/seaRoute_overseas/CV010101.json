@@ -1,0 +1,20 @@
+{
+  "businessName": "CV Interilhas（CVインテリリャス）",
+  "routeName": "ミンデロ（サンヴィセンテ島）～ポルト・ノヴォ（サントアンタン島）",
+  "portIds": [
+    "CV00001",
+    "CV00002"
+  ],
+  "url": "https://cvinterilhas.cv/rotas-e-horarios",
+  "freq": 1,
+  "freqInfo": "週14回（公式のバルラヴェント線の表示）",
+  "shipName": "Chiquinho BL",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -25.05981,
+    16.88934,
+    -24.99517,
+    17.01714
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 80）",
+  "routeName": "アンボン～ゲセル～ブラ～ゴロム～ケスイ～テオル",
+  "portIds": [
+    "ID00242",
+    "ID00233",
+    "ID00232",
+    "ID00234",
+    "ID00238",
+    "ID00243"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/979621/jadwal-tol-laut-km-sabuk-nusantara-80-september-2026-rute-gorom-ke-kesui-besok",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 80",
+  "bbox": [
+    128.07409,
+    -4.73735,
+    131.76358,
+    -3.04929
+  ],
+  "lastChecked": "2026-12-24"
+}

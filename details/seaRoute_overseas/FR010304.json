@@ -1,0 +1,19 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "トゥーロン～ポルト・ヴェッキオ",
+  "portIds": [
+    "FR00016",
+    "FR00021"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "info": "4～10月の季節運航（冬は休み）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    5.83952,
+    41.29184,
+    9.39983,
+    43.11722
+  ],
+  "lastChecked": "2026-12-24"
+}

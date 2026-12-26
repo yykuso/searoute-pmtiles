@@ -1,0 +1,17 @@
+{
+  "businessName": "Christiansøfarten（クリスティアンスエ航路）",
+  "routeName": "グズイェム（ボーンホルム島）～クリスティアンスエ",
+  "portIds": [
+    "DK00074",
+    "DK00075"
+  ],
+  "url": "https://www.christiansoefarten.dk/da",
+  "freq": 2,
+  "bbox": [
+    14.97144,
+    55.21235,
+    15.186,
+    55.32334
+  ],
+  "lastChecked": "2026-12-24"
+}

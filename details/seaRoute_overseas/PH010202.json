@@ -1,0 +1,18 @@
+{
+  "businessName": "Starlite Ferries",
+  "routeName": "バタンガス～カティクラン（ボラカイ島の入口）",
+  "portIds": [
+    "PH00011",
+    "PH00013"
+  ],
+  "url": "https://starliteferries.com/schedule-and-rates-2025-2/",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "bbox": [
+    121.03066,
+    11.92774,
+    121.94867,
+    13.75379
+  ],
+  "lastChecked": "2026-12-24"
+}

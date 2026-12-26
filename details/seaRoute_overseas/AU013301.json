@@ -1,0 +1,19 @@
+{
+  "businessName": "Western Port Ferries",
+  "routeName": "ストーニー・ポイント～フレンチ島（タンカートン）～フィリップ島（カウズ）",
+  "portIds": [
+    "AU00073",
+    "AU00074",
+    "AU00075"
+  ],
+  "url": "https://www.westernportferries.com.au/Prices-Timetable/Timetable",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    145.22473,
+    -38.44615,
+    145.27071,
+    -38.37166
+  ],
+  "lastChecked": "2026-12-24"
+}

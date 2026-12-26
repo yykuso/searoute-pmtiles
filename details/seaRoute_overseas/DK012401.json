@@ -1,0 +1,19 @@
+{
+  "businessName": "Samsølinjen（Molslinjen）",
+  "routeName": "カルンボー～バレン（サムス島）",
+  "portIds": [
+    "DK00062",
+    "DK00063"
+  ],
+  "url": "https://via.ritzau.dk/pressemeddelelse/15005280/elektrisk-faerge-sommer?publisherId=12030451&lang=da",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Tyrfing（電気フェリー）",
+  "bbox": [
+    10.64473,
+    55.66707,
+    11.0912,
+    55.81054
+  ],
+  "lastChecked": "2026-12-24"
+}

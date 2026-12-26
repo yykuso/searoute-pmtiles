@@ -1,0 +1,18 @@
+{
+  "businessName": "（DTPR補助航路 CAM0074）",
+  "routeName": "ニエブラ～カルボネロス～コラル",
+  "portIds": [
+    "CL00064",
+    "CL00065",
+    "CL00066"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.42421,
+    -39.88196,
+    -73.36884,
+    -39.87227
+  ],
+  "lastChecked": "2026-12-24"
+}

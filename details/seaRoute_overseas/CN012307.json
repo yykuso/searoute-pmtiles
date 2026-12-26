@@ -1,0 +1,17 @@
+{
+  "businessName": "（運航会社は未確認）",
+  "routeName": "湛江（海浜渡口）～特呈島",
+  "portIds": [
+    "CN00143",
+    "CN00144"
+  ],
+  "url": "https://www.gdzjdaily.com.cn/p/2947777.html",
+  "freq": 2,
+  "bbox": [
+    110.41537,
+    21.16511,
+    110.4295,
+    21.19752
+  ],
+  "lastChecked": "2026-12-24"
+}

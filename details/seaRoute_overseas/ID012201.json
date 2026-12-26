@@ -1,0 +1,26 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 48）",
+  "routeName": "タンジュン・ピナン～タンベラン～ミダイ～スラット・ランパ（ナトゥナ）～ラウト島（ナトゥナ）～スルアン～スラット・ランパ（ナトゥナ）～スビ～パンジャン島～スラサン～シンテテ",
+  "portIds": [
+    "ID00052",
+    "ID00137",
+    "ID00184",
+    "ID00193",
+    "ID00182",
+    "ID00194",
+    "ID00180",
+    "ID00195",
+    "ID00179",
+    "ID00178"
+  ],
+  "url": "https://batam.tribunnews.com/natuna/685366/jadwal-kapal-km-sabuk-nusantara-48-lintasi-natuna-periode-9-hingga-20-juni-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 48",
+  "bbox": [
+    104.41015,
+    0.62968,
+    109.05452,
+    4.66254
+  ],
+  "lastChecked": "2026-12-24"
+}

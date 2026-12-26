@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "シアトル～ブレマートン",
+  "portIds": [
+    "US00051",
+    "US00053"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.62481,
+    47.55888,
+    -122.33998,
+    47.60239
+  ],
+  "lastChecked": "2026-12-24"
+}

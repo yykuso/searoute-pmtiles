@@ -1,0 +1,20 @@
+{
+  "businessName": "신안군（新安郡）",
+  "routeName": "曽島（羽田）～慈恩島（高橋）",
+  "portIds": [
+    "KR00235",
+    "KR00236"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_05/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "shipName": "スローシティ",
+  "durationInfo": "約15分",
+  "bbox": [
+    126.09059,
+    34.92282,
+    126.12572,
+    34.94781
+  ],
+  "lastChecked": "2026-12-24"
+}

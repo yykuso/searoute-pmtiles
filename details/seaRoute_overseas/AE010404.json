@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "アル・シーフ～バニヤス（CR6）",
+  "portIds": [
+    "AE00012",
+    "AE00008"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/dubai-creek-abra",
+  "freq": 2,
+  "freqInfo": "月～土7:30～23:45、日10:00～23:50",
+  "bbox": [
+    55.31021,
+    25.26002,
+    55.31142,
+    25.26259
+  ],
+  "lastChecked": "2026-12-24"
+}

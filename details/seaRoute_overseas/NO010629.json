@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "リーサケル～ネソッドタンゲン",
+  "portIds": [
+    "NO00241",
+    "NO00240"
+  ],
+  "url": "https://ruter.no/planlegg-reise/rutetabeller-og-linjekart/baat",
+  "freq": 2,
+  "bbox": [
+    10.64165,
+    59.87092,
+    10.65717,
+    59.91135
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Seabird Express（シーバード・エクスプレス）",
+  "routeName": "フリータウン（マレータウン）～ルンギ（空港側）",
+  "portIds": [
+    "SL00001",
+    "SL00002"
+  ],
+  "url": "https://lungiexpress.com/schedule.php",
+  "freq": 3,
+  "freqInfo": "到着便に合わせて随時（フリータウン発は公式の週間表で1日3～4便）",
+  "durationInfo": "約30分",
+  "bbox": [
+    -13.26326,
+    8.49506,
+    -13.2145,
+    8.61881
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "イルリサット～カシギアングイト～アーシアート",
+  "portIds": [
+    "GL00012",
+    "GL00026",
+    "GL00010"
+  ],
+  "url": "https://diskoline.gl/timetable/90",
+  "info": "夏の時期だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏の運航日",
+  "durationInfo": "約3時間",
+  "bbox": [
+    -52.82608,
+    68.71901,
+    -51.09396,
+    69.22309
+  ],
+  "lastChecked": "2026-12-24"
+}

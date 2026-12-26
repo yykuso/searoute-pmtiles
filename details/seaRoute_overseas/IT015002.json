@@ -1,0 +1,18 @@
+{
+  "businessName": "Terminal Fusina",
+  "routeName": "フジーナ～アルベローニ（リド）・ペッレストリーナ",
+  "portIds": [
+    "IT00123",
+    "IT00124"
+  ],
+  "url": "https://www.terminalfusina.it/linee/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    12.25872,
+    45.34115,
+    12.30876,
+    45.41815
+  ],
+  "lastChecked": "2026-12-24"
+}

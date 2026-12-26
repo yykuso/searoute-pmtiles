@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "オールハンメレン～サイエルスタ",
+  "portIds": [
+    "NO00059",
+    "NO00060"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    11.34621,
+    64.63585,
+    11.36021,
+    64.63807
+  ],
+  "lastChecked": "2026-12-24"
+}

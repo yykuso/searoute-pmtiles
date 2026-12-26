@@ -1,0 +1,20 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～チェンナイ",
+  "portIds": [
+    "IN00019",
+    "IN00020"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/online-enquiry.html",
+  "freq": 2,
+  "freqInfo": "月2便ほど",
+  "shipName": "MV Swaraj Dweep、Sindhu",
+  "durationInfo": "約3日",
+  "bbox": [
+    80.29989,
+    11.15706,
+    92.84188,
+    13.1051
+  ],
+  "lastChecked": "2026-12-24"
+}

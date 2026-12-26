@@ -1,0 +1,17 @@
+{
+  "businessName": "Sjøtind（ショーティン）",
+  "routeName": "オルネス～ボルガ（メロイ地区の旅客船）",
+  "portIds": [
+    "NO00170",
+    "NO00171"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    13.23698,
+    66.79915,
+    13.70352,
+    66.87431
+  ],
+  "lastChecked": "2026-12-24"
+}

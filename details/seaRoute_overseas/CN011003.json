@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "朱家尖～白沙島（大沙頭）",
+  "portIds": [
+    "CN00042",
+    "CN00073"
+  ],
+  "url": "https://news.qq.com/rain/a/20251226A06V7S00",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "bbox": [
+    122.36813,
+    29.9384,
+    122.4485,
+    29.95411
+  ],
+  "lastChecked": "2026-12-24"
+}

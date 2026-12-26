@@ -1,0 +1,19 @@
+{
+  "businessName": "Satun Pakbara Speed Boat Club（SPC）",
+  "routeName": "パークバーラー～リペ島",
+  "portIds": [
+    "TH00031",
+    "TH00002"
+  ],
+  "url": "https://www.spcthailand.com/schedule/",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    99.30327,
+    6.47448,
+    99.72124,
+    6.86044
+  ],
+  "lastChecked": "2026-12-24"
+}

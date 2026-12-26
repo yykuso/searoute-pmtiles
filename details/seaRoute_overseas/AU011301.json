@@ -1,0 +1,17 @@
+{
+  "businessName": "SeaLink（ストラドブローク）",
+  "routeName": "クリーブランド（トゥーンダ・ハーバー）～ダンウィッチ（ノース・ストラドブローク島）",
+  "portIds": [
+    "AU00034",
+    "AU00035"
+  ],
+  "url": "https://jp.translink.com.au/plan-your-journey/timetables/ferry/n/sealink/outbound/2026-06-14",
+  "freq": 2,
+  "bbox": [
+    153.28465,
+    -27.54169,
+    153.40016,
+    -27.50334
+  ],
+  "lastChecked": "2026-12-24"
+}

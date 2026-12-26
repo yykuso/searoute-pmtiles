@@ -1,0 +1,19 @@
+{
+  "businessName": "Phú Quốc Express（フーコック・エクスプレス）",
+  "routeName": "チャンデー～コンダオ島（ベンダム）",
+  "portIds": [
+    "VN00010",
+    "VN00011"
+  ],
+  "url": "https://phuquocexpress.com/lich-tau-tuyen-tran-de-con-dao",
+  "freq": 2,
+  "freqInfo": "冬（2026年12月～2027年1月）は土曜に行き、日曜に帰り。2027年2月7日から毎日",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    106.20455,
+    8.65744,
+    106.56687,
+    9.5212
+  ],
+  "lastChecked": "2026-12-24"
+}

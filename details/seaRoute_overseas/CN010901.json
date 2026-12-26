@@ -1,0 +1,19 @@
+{
+  "businessName": "中鉄渤海鉄路輪渡",
+  "routeName": "旅順（旅順西站）～烟台（烟台北站）",
+  "portIds": [
+    "CN00052",
+    "CN00053"
+  ],
+  "url": "https://m.gmw.cn/2026-07/02/content_1304516516.htm",
+  "freq": 2,
+  "shipName": "中铁渤海2号",
+  "durationInfo": "約7時間",
+  "bbox": [
+    121.0868,
+    37.5842,
+    121.44008,
+    38.81721
+  ],
+  "lastChecked": "2026-12-24"
+}

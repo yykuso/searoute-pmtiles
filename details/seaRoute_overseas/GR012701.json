@@ -1,0 +1,18 @@
+{
+  "businessName": "Thassos Ferries／Thassos Seaways（複数社）",
+  "routeName": "ケラモティ～リメナス（タソス）",
+  "portIds": [
+    "GR00114",
+    "GR00115"
+  ],
+  "url": "https://www.thassos-ferries.gr/el/Itineraries.php?cat_id=1",
+  "freq": 3,
+  "freqInfo": "毎日約7～9便",
+  "bbox": [
+    24.68142,
+    40.77992,
+    24.70255,
+    40.86088
+  ],
+  "lastChecked": "2026-12-24"
+}

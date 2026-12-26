@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Connections（SeaLink）",
+  "routeName": "リバー・ヘッズ～キングフィッシャー・ベイ（クガリ）",
+  "portIds": [
+    "AU00048",
+    "AU00049"
+  ],
+  "url": "https://www.islandconnections.com.au/kgari-fraser-island/ferry-information/ferry-timetable/",
+  "freq": 3,
+  "freqInfo": "1日3往復（4便の帰りあり）",
+  "durationInfo": "約45～50分",
+  "bbox": [
+    152.92424,
+    -25.42998,
+    153.02758,
+    -25.38748
+  ],
+  "lastChecked": "2026-12-24"
+}

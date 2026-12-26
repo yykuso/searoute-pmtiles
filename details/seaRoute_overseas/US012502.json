@@ -1,0 +1,19 @@
+{
+  "businessName": "Texas Department of Transportation（テキサス州運輸局）",
+  "routeName": "アランサスパス～ポートアランサス（マスタング島）",
+  "portIds": [
+    "US00117",
+    "US00118"
+  ],
+  "url": "https://www.txdot.gov/discover/ferry-boat-schedules.html",
+  "freq": 2,
+  "freqInfo": "24時間運航、2～6隻",
+  "durationInfo": "約10分未満",
+  "bbox": [
+    -97.07043,
+    27.83981,
+    -97.06914,
+    27.84403
+  ],
+  "lastChecked": "2026-12-24"
+}

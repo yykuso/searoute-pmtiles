@@ -1,0 +1,20 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "フェアウェル～チェンジ諸島（チェンジアイランズ）～フォーゴ島",
+  "portIds": [
+    "CA00010",
+    "CA00011",
+    "CA00012"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/c-fogo/",
+  "freq": 2,
+  "shipName": "MV Beaumont Hamel・MV Astron W",
+  "durationInfo": "チェンジ諸島まで約20分、フォーゴ島まで直行約45分・経由約1時間15分",
+  "bbox": [
+    -54.47628,
+    49.5562,
+    -54.30102,
+    49.57161
+  ],
+  "lastChecked": "2026-12-24"
+}

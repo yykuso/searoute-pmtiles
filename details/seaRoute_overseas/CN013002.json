@@ -1,0 +1,18 @@
+{
+  "businessName": "台山港航経営開発",
+  "routeName": "台山（山咀港）～下川島",
+  "portIds": [
+    "CN00140",
+    "CN00142"
+  ],
+  "url": "http://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423601.html",
+  "freq": 3,
+  "freqInfo": "1日10便（山咀発8:30～17:30、島発8:15～17:15）",
+  "bbox": [
+    112.64787,
+    21.68113,
+    112.68689,
+    21.84991
+  ],
+  "lastChecked": "2026-12-24"
+}

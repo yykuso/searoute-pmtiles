@@ -1,0 +1,19 @@
+{
+  "businessName": "Archipelago Philippine Ferries（FastCat）",
+  "routeName": "サンボアンガ～イサベラ（バシラン島）",
+  "portIds": [
+    "PH00001",
+    "PH00146"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "FastCat M10",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    121.97079,
+    6.70845,
+    122.0779,
+    6.90061
+  ],
+  "lastChecked": "2026-12-24"
+}

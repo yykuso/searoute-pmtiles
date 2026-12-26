@@ -1,0 +1,20 @@
+{
+  "businessName": "Żegluga Gdańska",
+  "routeName": "ソポト～ヘル",
+  "portIds": [
+    "PL00007",
+    "PL00005"
+  ],
+  "url": "https://www.zegluga.pl/",
+  "info": "季節運航（2026年は10/12で終了）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年は10月12日で終了）",
+  "bbox": [
+    18.57606,
+    54.44811,
+    18.80021,
+    54.59991
+  ],
+  "lastChecked": "2026-12-24"
+}

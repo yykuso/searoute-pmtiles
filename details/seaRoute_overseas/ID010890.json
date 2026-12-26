@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "タンベラン諸島～タンジュン・ウバン（ビンタン島）",
+  "portIds": [
+    "ID00137",
+    "ID00037"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    104.2137,
+    0.62772,
+    107.55071,
+    1.06061
+  ],
+  "lastChecked": "2026-12-24"
+}

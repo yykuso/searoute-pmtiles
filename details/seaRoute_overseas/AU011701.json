@@ -1,0 +1,18 @@
+{
+  "businessName": "Micat",
+  "routeName": "ブリスベン港～モートン島（車両フェリー）",
+  "portIds": [
+    "AU00044",
+    "AU00045"
+  ],
+  "url": "https://www.moretonislandadventures.com.au/micat-moreton-island-ferry/",
+  "freq": 2,
+  "shipName": "Micat",
+  "bbox": [
+    153.15441,
+    -27.40167,
+    153.36994,
+    -27.16056
+  ],
+  "lastChecked": "2026-12-24"
+}

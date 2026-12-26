@@ -1,0 +1,19 @@
+{
+  "businessName": "石南輪渡",
+  "routeName": "莆田（石城碼頭）～南日島（山初碼頭）",
+  "portIds": [
+    "CN00138",
+    "CN00139"
+  ],
+  "url": "https://jtyst.fujian.gov.cn/zwgk/jtyw/mtsy/202606/t20260629_7169110.htm",
+  "freq": 2,
+  "shipName": "南日島1号、瑞洲208 など",
+  "durationInfo": "約40分",
+  "bbox": [
+    119.35515,
+    25.2417,
+    119.45169,
+    25.24993
+  ],
+  "lastChecked": "2026-12-24"
+}

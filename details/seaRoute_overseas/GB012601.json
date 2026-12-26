@@ -1,0 +1,19 @@
+{
+  "businessName": "P&O Ferries（P&Oフェリーズ）",
+  "routeName": "ラーン～ケアンライアン",
+  "portIds": [
+    "GB00013",
+    "GB00163"
+  ],
+  "url": "https://www.poferries.com/en/routes/cairnryan-to-larne",
+  "freq": 3,
+  "freqInfo": "1日6便",
+  "durationInfo": "約2時間",
+  "bbox": [
+    -5.79651,
+    54.84821,
+    -5.03696,
+    55.0246
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "シベニク～ズラリン～オボニャン～カプリイェ～ジリイェ",
+  "portIds": [
+    "HR00049",
+    "HR00048",
+    "HR00050",
+    "HR00051",
+    "HR00052"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/sibenik_-_zlarin_-_obonjan_-_kaprije_-_zirje",
+  "freq": 2,
+  "durationInfo": "約1時間25分",
+  "bbox": [
+    15.65451,
+    43.6556,
+    15.89364,
+    43.7312
+  ],
+  "lastChecked": "2026-12-24"
+}

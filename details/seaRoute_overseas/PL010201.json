@@ -1,0 +1,21 @@
+{
+  "businessName": "Zefir（トルクミツコの船）",
+  "routeName": "トルクミツコ～クリニツァ・モルスカ",
+  "portIds": [
+    "PL00011",
+    "PL00008"
+  ],
+  "url": "https://www.nowinypolnocne.pl/artykul/1298,rejsy-wracaja-na-zalew-wislany-zefir-bedzie-kursowal-z-tolkmicka-do-krynicy-morskiej",
+  "info": "季節運航（5/1開始）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（5月1日開始）",
+  "shipName": "Zefir",
+  "bbox": [
+    19.44702,
+    54.32459,
+    19.52206,
+    54.37792
+  ],
+  "lastChecked": "2026-12-24"
+}

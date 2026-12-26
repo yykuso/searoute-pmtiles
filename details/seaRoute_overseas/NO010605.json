@@ -1,0 +1,19 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ラーシュネス～オーラム～ヴォクサ～クヴァムソイヤ（車載フェリー）",
+  "portIds": [
+    "NO00022",
+    "NO00023",
+    "NO00024",
+    "NO00025"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    5.42005,
+    62.1978,
+    5.5691,
+    62.21524
+  ],
+  "lastChecked": "2026-12-24"
+}

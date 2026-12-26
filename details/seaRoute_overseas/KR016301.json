@@ -1,0 +1,20 @@
+{
+  "businessName": "청산농협（青山農協）",
+  "routeName": "莞島～青山島",
+  "portIds": [
+    "KR00022",
+    "KR00263"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=351",
+  "freq": 3,
+  "freqInfo": "冬は1日6往復",
+  "shipName": "スローシティ青山島・青山アイランド・クイーン青山",
+  "durationInfo": "約50分",
+  "bbox": [
+    126.75947,
+    34.18109,
+    126.85387,
+    34.32165
+  ],
+  "lastChecked": "2026-12-24"
+}

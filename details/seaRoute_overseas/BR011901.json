@@ -1,0 +1,18 @@
+{
+  "businessName": "サントス市（運営は CET-Santos との案内）",
+  "routeName": "サントス中心部（税関わきの桟橋）～イーリャ・ジアーナ",
+  "portIds": [
+    "BR00013",
+    "BR00065"
+  ],
+  "url": "https://www.santos.sp.gov.br/?q=noticia%2Ftransito-em-santos-tera-operacao-especial-no-domingo-de-eleicao",
+  "freq": 2,
+  "durationInfo": "約20～30分",
+  "bbox": [
+    -46.32467,
+    -23.93171,
+    -46.30733,
+    -23.91519
+  ],
+  "lastChecked": "2026-12-24"
+}

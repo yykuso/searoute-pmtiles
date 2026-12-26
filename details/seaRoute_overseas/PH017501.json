@@ -1,0 +1,17 @@
+{
+  "businessName": "Roble Shipping",
+  "routeName": "セブ～ビリャバ（レイテ島）",
+  "portIds": [
+    "PH00002",
+    "PH00132"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.90907,
+    10.1968,
+    124.39134,
+    11.2308
+  ],
+  "lastChecked": "2026-12-24"
+}

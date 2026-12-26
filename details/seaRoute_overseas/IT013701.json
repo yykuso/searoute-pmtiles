@@ -1,0 +1,19 @@
+{
+  "businessName": "ACTV（13番）",
+  "routeName": "フォンダメンテ・ノーヴェ～ヴィニョーレ～サンテラズモ～トレポルティ",
+  "portIds": [
+    "IT00080",
+    "IT00090",
+    "IT00091",
+    "IT00088"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.34094,
+    45.443,
+    12.4471,
+    45.47748
+  ],
+  "lastChecked": "2026-12-24"
+}

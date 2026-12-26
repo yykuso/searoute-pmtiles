@@ -1,0 +1,18 @@
+{
+  "businessName": "VG Shipping Lines、Gabisan Shipping Lines、Island Shipping",
+  "routeName": "セブ～タリボン",
+  "portIds": [
+    "PH00002",
+    "PH00126"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "durationInfo": "約4時間",
+  "bbox": [
+    123.91167,
+    10.15703,
+    124.36103,
+    10.35157
+  ],
+  "lastChecked": "2026-12-24"
+}

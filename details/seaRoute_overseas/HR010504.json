@@ -1,0 +1,22 @@
+{
+  "businessName": "Kapetan Luka - Krilo",
+  "routeName": "ドゥブロヴニク～ポメナ（ムリェト島）～コルチュラ",
+  "portIds": [
+    "HR00075",
+    "HR00090",
+    "HR00086"
+  ],
+  "url": "https://www.croatiaweek.com/dubrovnik-catamaran-mljet-korcula-krilo-2026/",
+  "info": "5月1日～10月15日だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年5月1日～10月15日）、毎日1往復",
+  "durationInfo": "約2時間",
+  "bbox": [
+    17.13672,
+    42.6542,
+    18.08547,
+    42.96719
+  ],
+  "lastChecked": "2026-12-24"
+}

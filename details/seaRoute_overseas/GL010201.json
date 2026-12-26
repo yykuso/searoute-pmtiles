@@ -1,0 +1,19 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "カコトック～ナルサーク",
+  "portIds": [
+    "GL00002",
+    "GL00001"
+  ],
+  "url": "https://diskoline.gl/timetable/91",
+  "freq": 2,
+  "freqInfo": "運航日は1日数便",
+  "durationInfo": "約45分",
+  "bbox": [
+    -46.2465,
+    60.7006,
+    -46.0355,
+    60.90729
+  ],
+  "lastChecked": "2026-12-24"
+}

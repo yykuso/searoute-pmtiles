@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Sør（トルハッテン・ソール、旧Bastø Fosen）",
+  "routeName": "モス～ホルテン",
+  "portIds": [
+    "NO00424",
+    "NO00425"
+  ],
+  "url": "https://www.torghatten.no/our-routes/Rv19",
+  "freq": 2,
+  "bbox": [
+    10.48938,
+    59.40969,
+    10.65425,
+    59.42944
+  ],
+  "lastChecked": "2026-12-24"
+}

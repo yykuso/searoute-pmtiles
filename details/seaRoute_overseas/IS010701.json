@@ -1,0 +1,21 @@
+{
+  "businessName": "Hornstrandaferðir",
+  "routeName": "イーサフィヨルズル～ヘステイリ（ホルンストランディル）",
+  "portIds": [
+    "IS00015",
+    "IS00016"
+  ],
+  "url": "https://hornstrandaferdir.is/boat-schedule/",
+  "info": "夏の運航（6～8月は毎日）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "6～8月は毎日",
+  "shipName": "Hesteyri ÍS 95",
+  "bbox": [
+    -23.11837,
+    66.06757,
+    -22.85921,
+    66.33406
+  ],
+  "lastChecked": "2026-12-24"
+}

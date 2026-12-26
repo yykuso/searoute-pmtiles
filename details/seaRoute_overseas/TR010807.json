@@ -1,0 +1,20 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ベシクタシュ～クナルアダ島～ブルガズアダ島～ヘイベリアダ島～ビュユクアダ島",
+  "portIds": [
+    "TR00029",
+    "TR00034",
+    "TR00035",
+    "TR00032",
+    "TR00028"
+  ],
+  "url": "https://adagazetesi.com.tr/sehir-hatlari-adalar-kis-tarifesi-2026.html",
+  "freq": 2,
+  "bbox": [
+    29.00082,
+    40.87473,
+    29.12556,
+    41.03999
+  ],
+  "lastChecked": "2026-12-24"
+}

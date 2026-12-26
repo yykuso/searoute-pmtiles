@@ -1,0 +1,17 @@
+{
+  "businessName": "Atlânticoline",
+  "routeName": "オルタ（ファイアル島）～マダレナ（ピコ島）",
+  "portIds": [
+    "PT00035",
+    "PT00036"
+  ],
+  "url": "https://www.atlanticoline.pt/horarios/",
+  "freq": 2,
+  "bbox": [
+    -28.62038,
+    38.53541,
+    -28.53021,
+    38.54033
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Get West Adventure Cruises（MV Uchuck III）",
+  "routeName": "ゴールド・リバー～キュコット",
+  "portIds": [
+    "CA00150",
+    "CA00151"
+  ],
+  "url": "https://www.getwest.ca/transportation/one-way-fares/",
+  "info": "4/23～10/9ごろ（5月を除く）の木・金",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4/23～10/9ごろ（5月を除く）。木曜7:00ゴールド・リバー発、金曜8:00キュコット発",
+  "shipName": "Uchuck III",
+  "durationInfo": "約9～11時間",
+  "bbox": [
+    -127.37524,
+    49.56,
+    -126.11709,
+    50.02668
+  ],
+  "lastChecked": "2026-12-24"
+}

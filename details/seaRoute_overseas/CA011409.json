@@ -1,0 +1,21 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ツワッセン～ロング・ハーバー～オッター・ベイ～スターディーズ・ベイ～ヴィレッジ・ベイ～ライアル・ハーバー（南ガルフ諸島）",
+  "portIds": [
+    "CA00087",
+    "CA00099",
+    "CA00095",
+    "CA00097",
+    "CA00096",
+    "CA00098"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.44591,
+    48.79809,
+    -123.12966,
+    49.00412
+  ],
+  "lastChecked": "2026-12-24"
+}

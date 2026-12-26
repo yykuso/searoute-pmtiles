@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "シアトル～ベインブリッジ島",
+  "portIds": [
+    "US00051",
+    "US00052"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.50941,
+    47.6029,
+    -122.33984,
+    47.6225
+  ],
+  "lastChecked": "2026-12-24"
+}

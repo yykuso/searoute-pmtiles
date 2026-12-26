@@ -1,0 +1,18 @@
+{
+  "businessName": "Hubbard's Marina",
+  "routeName": "フォート・デ・ソト～エグモント・キー",
+  "portIds": [
+    "US00297",
+    "US00298"
+  ],
+  "url": "https://www.hubbardsmarina.com/egmont-key-ferry-cruise/",
+  "freq": 2,
+  "freqInfo": "毎日9時・11時発、火木土日は14時発もあり（公式ページ）",
+  "bbox": [
+    -82.75937,
+    27.59898,
+    -82.72577,
+    27.61558
+  ],
+  "lastChecked": "2026-12-24"
+}

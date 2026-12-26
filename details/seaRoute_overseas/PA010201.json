@@ -1,0 +1,19 @@
+{
+  "businessName": "Ferry Bocas",
+  "routeName": "アルミランテ～イスラ・コロン（ボカス・タウン）",
+  "portIds": [
+    "PA00003",
+    "PA00004"
+  ],
+  "url": "https://ferrybocas.com/es/",
+  "freq": 2,
+  "freqInfo": "毎日2往復",
+  "durationInfo": "約1時間40分",
+  "bbox": [
+    -82.40247,
+    9.27879,
+    -82.23818,
+    9.33961
+  ],
+  "lastChecked": "2026-12-24"
+}

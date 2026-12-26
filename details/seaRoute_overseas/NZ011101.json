@@ -1,0 +1,18 @@
+{
+  "businessName": "Whitianga Ferry（フィティアンガ・フェリー）",
+  "routeName": "フィティアンガ～フェリー・ランディング",
+  "portIds": [
+    "NZ00037",
+    "NZ00038"
+  ],
+  "url": "https://www.whitiangaferry.co.nz/",
+  "freq": 2,
+  "freqInfo": "約10分間隔",
+  "bbox": [
+    175.70894,
+    -36.83266,
+    175.71093,
+    -36.83194
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "カディス湾交通コンソーシアム（UTE Catamaranes）",
+  "routeName": "カディス～エル・プエルト・デ・サンタ・マリア",
+  "portIds": [
+    "ES00039",
+    "ES00065"
+  ],
+  "url": "https://cmtbc.es/?op=maritimo",
+  "freq": 3,
+  "freqInfo": "平日1日11便以上",
+  "durationInfo": "約30分",
+  "bbox": [
+    -6.28976,
+    36.53082,
+    -6.22618,
+    36.59381
+  ],
+  "lastChecked": "2026-12-24"
+}

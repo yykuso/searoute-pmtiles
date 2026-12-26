@@ -1,0 +1,21 @@
+{
+  "businessName": "COSAMA（コサマ）",
+  "routeName": "ダカール～カラバヌ～ジガンショール",
+  "portIds": [
+    "SN00003",
+    "SN00005",
+    "SN00006"
+  ],
+  "url": "https://cosama.sn/horaire.php",
+  "freq": 1,
+  "freqInfo": "週2往復（ダカール火・金20時、ジガンショール木・日13時）",
+  "shipName": "Aline Sitoe Diatta",
+  "durationInfo": "ダカール発約15時間、ジガンショール発約17時間",
+  "bbox": [
+    -17.43019,
+    12.53989,
+    -16.26823,
+    14.67876
+  ],
+  "lastChecked": "2026-12-24"
+}

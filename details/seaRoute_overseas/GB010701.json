@@ -1,0 +1,18 @@
+{
+  "businessName": "Argyll and Bute Council（アーガイル・アンド・ビュート州）",
+  "routeName": "エレナベイク～イーズデール島",
+  "portIds": [
+    "GB00112",
+    "GB00113"
+  ],
+  "url": "https://www.argyll-bute.gov.uk/roads-and-travel/public-transport/ellenabeich-easdale-ferry-timetable",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "bbox": [
+    -5.65389,
+    56.2924,
+    -5.651,
+    56.29473
+  ],
+  "lastChecked": "2026-12-24"
+}

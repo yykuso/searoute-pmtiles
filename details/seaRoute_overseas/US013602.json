@@ -1,0 +1,22 @@
+{
+  "businessName": "NYC Ferry（ニューヨーク市）",
+  "routeName": "東34丁目～コーリアーズ・フック～ウォール街～アトランティック街～レッドフック～ガバナーズ島（South Brooklyn線）",
+  "portIds": [
+    "US00145",
+    "US00146",
+    "US00139",
+    "US00147",
+    "US00148",
+    "US00149"
+  ],
+  "url": "https://www.ferry.nyc/routes-and-schedules/south-brooklyn/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -74.0165,
+    40.68099,
+    -73.97037,
+    40.74351
+  ],
+  "lastChecked": "2026-12-24"
+}

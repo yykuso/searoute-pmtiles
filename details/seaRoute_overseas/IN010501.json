@@ -1,0 +1,19 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～ハブロック島",
+  "portIds": [
+    "IN00002",
+    "IN00003"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/citizen-charter.html",
+  "freq": 3,
+  "freqInfo": "1日3便",
+  "durationInfo": "約2時間15分",
+  "bbox": [
+    92.7321,
+    11.67397,
+    92.98324,
+    12.05333
+  ],
+  "lastChecked": "2026-12-24"
+}

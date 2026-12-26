@@ -1,0 +1,17 @@
+{
+  "businessName": "（事業者は要確認）",
+  "routeName": "ビサウ～ボラマ",
+  "portIds": [
+    "GW00001",
+    "GW00004"
+  ],
+  "url": "https://angnoticias.blogspot.com/2026/03/",
+  "freq": 2,
+  "bbox": [
+    -15.57467,
+    11.57975,
+    -15.45465,
+    11.8591
+  ],
+  "lastChecked": "2026-12-24"
+}

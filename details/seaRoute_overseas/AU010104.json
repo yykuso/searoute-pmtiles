@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～ピアモント・ベイ（F4）",
+  "portIds": [
+    "AU00001",
+    "AU00005"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f4/090f4",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.198,
+    -33.8682,
+    151.21206,
+    -33.85159
+  ],
+  "lastChecked": "2026-12-24"
+}

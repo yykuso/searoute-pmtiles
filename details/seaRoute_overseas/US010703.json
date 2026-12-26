@@ -1,0 +1,18 @@
+{
+  "businessName": "Kitsap Transit",
+  "routeName": "サウスワース～シアトル（高速旅客船）",
+  "portIds": [
+    "US00056",
+    "US00051"
+  ],
+  "url": "https://www.kitsaptransit.com/service/fast-ferry",
+  "freq": 2,
+  "durationInfo": "約26分",
+  "bbox": [
+    -122.49588,
+    47.51297,
+    -122.3392,
+    47.6013
+  ],
+  "lastChecked": "2026-12-24"
+}

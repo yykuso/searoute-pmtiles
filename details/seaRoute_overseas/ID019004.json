@@ -1,0 +1,18 @@
+{
+  "businessName": "ジャカルタ州交通局",
+  "routeName": "ムアラ・アンケ～クラパ島～サビラ島",
+  "portIds": [
+    "ID00363",
+    "ID00371",
+    "ID00372"
+  ],
+  "url": "https://koran-jakarta.com/2026-01-13/dishub-dki-jakarta-operasional-kapal-cepat-ke-kepulauan-seribu-dihentikan-akibat-cuaca-buruk/amp",
+  "freq": 2,
+  "bbox": [
+    106.46049,
+    -6.10433,
+    106.77831,
+    -5.20625
+  ],
+  "lastChecked": "2026-12-24"
+}

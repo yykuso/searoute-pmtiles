@@ -1,0 +1,21 @@
+{
+  "businessName": "Strandfaraskip Landsins（フェロー公共交通公社）",
+  "routeName": "セルヴァーグル～ミキネス島",
+  "portIds": [
+    "FO00003",
+    "FO00004"
+  ],
+  "url": "https://www.ssl.fo/en/timetable/ferry/36-soervagur-mykines",
+  "info": "4～10月の季節運航。冬は運休",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏は1日2往復、春秋は1日1往復",
+  "durationInfo": "約45分",
+  "bbox": [
+    -7.64961,
+    62.07097,
+    -7.32385,
+    62.10194
+  ],
+  "lastChecked": "2026-12-24"
+}

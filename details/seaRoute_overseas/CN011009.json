@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "鰲江（平陽）～南麂島",
+  "portIds": [
+    "CN00078",
+    "CN00079"
+  ],
+  "url": "https://news.qq.com/rain/a/20260104A02JRP00",
+  "freq": 2,
+  "shipName": "南麂之星",
+  "bbox": [
+    120.57863,
+    27.47715,
+    121.05843,
+    27.5915
+  ],
+  "lastChecked": "2026-12-24"
+}

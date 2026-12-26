@@ -1,0 +1,18 @@
+{
+  "businessName": "舟山海星輪船",
+  "routeName": "沈家門～東極島",
+  "portIds": [
+    "CN00044",
+    "CN00064"
+  ],
+  "url": "https://news.qq.com/rain/a/20251226A06V7S00",
+  "freq": 2,
+  "freqInfo": "1日1往復（2026年元旦）",
+  "bbox": [
+    122.31716,
+    29.94335,
+    122.68394,
+    30.19133
+  ],
+  "lastChecked": "2026-12-24"
+}

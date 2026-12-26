@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "ポイント・ディファイアンス（タコマ）～タレクア（ヴァション島）",
+  "portIds": [
+    "US00057",
+    "US00058"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.51414,
+    47.30632,
+    -122.50778,
+    47.33201
+  ],
+  "lastChecked": "2026-12-24"
+}

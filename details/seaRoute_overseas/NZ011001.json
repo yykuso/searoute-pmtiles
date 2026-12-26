@@ -1,0 +1,19 @@
+{
+  "businessName": "Northland Ferries（ノースランド・フェリーズ）",
+  "routeName": "パイヒア～ラッセル",
+  "portIds": [
+    "NZ00030",
+    "NZ00031"
+  ],
+  "url": "https://northlandferries.co.nz/bay-of-islands-ferry/",
+  "freq": 2,
+  "freqInfo": "毎日多数",
+  "durationInfo": "約15分",
+  "bbox": [
+    174.09326,
+    -35.2805,
+    174.12059,
+    -35.2618
+  ],
+  "lastChecked": "2026-12-24"
+}

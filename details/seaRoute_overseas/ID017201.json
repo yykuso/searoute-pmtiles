@@ -1,0 +1,26 @@
+{
+  "businessName": "PELNI（KM Dorolonda）",
+  "routeName": "ジャカルタ～スラバヤ～マカッサル～バウバウ～アンボン～バンダ～トゥアル～ドボ～カイマナ～ファクファク",
+  "portIds": [
+    "ID00335",
+    "ID00147",
+    "ID00148",
+    "ID00149",
+    "ID00242",
+    "ID00302",
+    "ID00303",
+    "ID00336",
+    "ID00192",
+    "ID00190"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987534/jadwal-kapal-pelni-dorolonda-hingga-8-desember-jayapura-manokwari-surabaya-jakarta-fakfak-ambon",
+  "freq": 2,
+  "shipName": "KM Dorolonda",
+  "bbox": [
+    106.88239,
+    -7.19641,
+    134.23946,
+    -2.93233
+  ],
+  "lastChecked": "2026-12-24"
+}

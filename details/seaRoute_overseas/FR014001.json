@@ -1,0 +1,20 @@
+{
+  "businessName": "Laïta Croisières",
+  "routeName": "ロメネ～グロワ島",
+  "portIds": [
+    "FR00124",
+    "FR00029"
+  ],
+  "url": "https://laita-croisieres.fr/",
+  "info": "季節運航（2026年は4/19～9/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年4月19日～9月30日）",
+  "bbox": [
+    -3.44671,
+    47.64407,
+    -3.42576,
+    47.70102
+  ],
+  "lastChecked": "2026-12-24"
+}

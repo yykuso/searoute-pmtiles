@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "ニース～ポルト・ヴェッキオ",
+  "portIds": [
+    "FR00022",
+    "FR00021"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "freq": 2,
+  "bbox": [
+    7.28581,
+    41.58725,
+    9.62995,
+    43.69385
+  ],
+  "lastChecked": "2026-12-24"
+}

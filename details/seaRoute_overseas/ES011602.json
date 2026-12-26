@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "ビーゴ～シエス諸島",
+  "portIds": [
+    "ES00050",
+    "ES00053"
+  ],
+  "url": "https://www.mardeons.es/precios-y-horarios/",
+  "info": "夏と聖週間が中心の運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.89982,
+    42.22508,
+    -8.72418,
+    42.2446
+  ],
+  "lastChecked": "2026-12-24"
+}

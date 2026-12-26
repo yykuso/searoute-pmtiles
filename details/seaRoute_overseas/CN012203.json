@@ -1,0 +1,17 @@
+{
+  "businessName": "（定海客運站）",
+  "routeName": "定海～小巨島（東岠）",
+  "portIds": [
+    "CN00114",
+    "CN00117"
+  ],
+  "url": "https://www.sina.cn/weibo/detail/5379171503046967.html",
+  "freq": 2,
+  "bbox": [
+    122.10231,
+    29.98232,
+    122.1127,
+    30.00829
+  ],
+  "lastChecked": "2026-12-24"
+}

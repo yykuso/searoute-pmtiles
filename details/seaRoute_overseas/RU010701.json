@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "サンクトペテルブルク～ペテルゴフ",
+  "portIds": [
+    "RU00019",
+    "RU00021"
+  ],
+  "url": "https://www.fontanka.ru/2026/06/10/76472382/",
+  "freq": 2,
+  "freqInfo": "4月下旬～秋",
+  "durationInfo": "約40分",
+  "bbox": [
+    29.91417,
+    59.89173,
+    30.31452,
+    59.9672
+  ],
+  "lastChecked": "2026-12-24"
+}

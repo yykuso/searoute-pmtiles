@@ -1,0 +1,22 @@
+{
+  "businessName": "고려고속훼리（高麗高速フェリー）",
+  "routeName": "仁川～紫月島～昇鳳島～伊作島",
+  "portIds": [
+    "KR00130",
+    "KR00137",
+    "KR00138",
+    "KR00139"
+  ],
+  "url": "https://www.kefship.com/schedule/content5.php",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "コリアスター・コリアピース",
+  "durationInfo": "紫月島 約50分、昇鳳島 約75分、伊作島 約95分",
+  "bbox": [
+    126.24726,
+    37.16956,
+    126.59954,
+    37.4554
+  ],
+  "lastChecked": "2026-12-24"
+}

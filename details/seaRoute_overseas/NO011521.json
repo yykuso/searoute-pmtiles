@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ハンスネス～レイノイ（ストックヴィーク）",
+  "portIds": [
+    "NO00395",
+    "NO00398"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    19.59948,
+    69.93486,
+    19.63047,
+    69.96593
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "İZDENİZ",
+  "routeName": "ボスタンル～ウチュクユラル",
+  "portIds": [
+    "TR00036",
+    "TR00037"
+  ],
+  "url": "https://www.izdeniz.com.tr/",
+  "freq": 2,
+  "bbox": [
+    27.07019,
+    38.40579,
+    27.09947,
+    38.45261
+  ],
+  "lastChecked": "2026-12-24"
+}

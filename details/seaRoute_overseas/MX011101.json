@@ -1,0 +1,18 @@
+{
+  "businessName": "（渡し船組合）",
+  "routeName": "マサトラン～イスラ・デ・ラ・ピエドラ",
+  "portIds": [
+    "MX00020",
+    "MX00021"
+  ],
+  "url": "https://www.luznoticias.mx/2026-07-15/sinaloa/cuanto-cuesta-viajar-en-lancha-a-la-isla-de-la-piedra-en-mazatlan-tarifas-julio-2026-video/297019",
+  "freq": 2,
+  "freqInfo": "24時間、約10分ごと",
+  "bbox": [
+    -106.41802,
+    23.18638,
+    -106.41305,
+    23.18741
+  ],
+  "lastChecked": "2026-12-24"
+}

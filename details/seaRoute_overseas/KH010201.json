@@ -1,0 +1,19 @@
+{
+  "businessName": "Vireak Buntham Speed Ferry",
+  "routeName": "シアヌークビル～ロン島（ロンセット桟橋・コ・トゥイ桟橋）",
+  "portIds": [
+    "KH00002",
+    "KH00003"
+  ],
+  "url": "https://vireakbunthamspeedferry.com/list-schedule/sihanouk-ville-to-koh-rong/",
+  "freq": 3,
+  "freqInfo": "1日5便（シアヌークビル発）",
+  "durationInfo": "約45分",
+  "bbox": [
+    103.27474,
+    10.64361,
+    103.5008,
+    10.66625
+  ],
+  "lastChecked": "2026-12-24"
+}

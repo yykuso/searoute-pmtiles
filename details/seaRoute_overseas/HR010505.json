@@ -1,0 +1,25 @@
+{
+  "businessName": "Kapetan Luka - Krilo",
+  "routeName": "スプリト～ミルナ（ブラチ島）～フヴァル～コルチュラ～ポメナ（ムリェト島）～ドゥブロヴニク",
+  "portIds": [
+    "HR00001",
+    "HR00089",
+    "HR00056",
+    "HR00086",
+    "HR00090",
+    "HR00075"
+  ],
+  "url": "https://krilo.hr/en/news/krilo-tropic-split-dubrovnik-08-06-2026-polazak-iz-splita-u-",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "shipName": "Krilo Tropic",
+  "bbox": [
+    16.30065,
+    42.6542,
+    18.08547,
+    43.50655
+  ],
+  "lastChecked": "2026-12-24"
+}

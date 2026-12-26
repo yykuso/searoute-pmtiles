@@ -1,0 +1,19 @@
+{
+  "businessName": "Brooklyn Ferry Service",
+  "routeName": "ブルックリン～ダンガー島～リトル・ウォビー",
+  "portIds": [
+    "AU00017",
+    "AU00018",
+    "AU00019"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/brkl/04brk-l",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.23239,
+    -33.54993,
+    151.24939,
+    -33.53541
+  ],
+  "lastChecked": "2026-12-24"
+}

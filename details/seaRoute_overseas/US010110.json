@@ -1,0 +1,19 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ホーマー～コディアック",
+  "portIds": [
+    "US00021",
+    "US00023"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 1,
+  "freqInfo": "夏2026はチェーン便以外で週約2往復（報道）",
+  "durationInfo": "約9時間",
+  "bbox": [
+    -152.40229,
+    57.78719,
+    -151.39844,
+    59.60398
+  ],
+  "lastChecked": "2026-12-24"
+}

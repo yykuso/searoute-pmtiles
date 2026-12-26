@@ -1,0 +1,19 @@
+{
+  "businessName": "Tory Ferry（トーリー島フェリー）",
+  "routeName": "マハラロアティ～トーリー島",
+  "portIds": [
+    "IE00015",
+    "IE00016"
+  ],
+  "url": "https://www.toryferry.com/",
+  "freq": 2,
+  "freqInfo": "毎日複数便",
+  "durationInfo": "約45分",
+  "bbox": [
+    -8.22661,
+    55.14769,
+    -8.17176,
+    55.26388
+  ],
+  "lastChecked": "2026-12-24"
+}

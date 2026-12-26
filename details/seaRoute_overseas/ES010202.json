@@ -1,0 +1,20 @@
+{
+  "businessName": "Trasmapi",
+  "routeName": "アルクディア（マヨルカ島）～シウタデリャ（メノルカ島）",
+  "portIds": [
+    "ES00019",
+    "ES00020"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "info": "夏の運航",
+  "note": "season",
+  "freq": 2,
+  "shipName": "Chenega",
+  "bbox": [
+    3.13767,
+    39.82277,
+    3.82719,
+    39.99291
+  ],
+  "lastChecked": "2026-12-24"
+}

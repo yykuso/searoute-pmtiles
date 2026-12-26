@@ -1,0 +1,18 @@
+{
+  "businessName": "Riviera Lines",
+  "routeName": "カンヌ～サント・マルグリット島",
+  "portIds": [
+    "FR00047",
+    "FR00098"
+  ],
+  "url": "https://en.cannes-france.com//offers/riviera-lines-traversee-en-bateau-vers-lile-sainte-marguerite-a-cannes-cannes-en-3658932/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    7.01441,
+    43.52228,
+    7.03813,
+    43.54675
+  ],
+  "lastChecked": "2026-12-24"
+}

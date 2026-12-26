@@ -1,0 +1,18 @@
+{
+  "businessName": "The Harbour Ferry（ハリッジ港の渡船）",
+  "routeName": "ハリッジ～ショットリー～フェリックストー",
+  "portIds": [
+    "GB00184",
+    "GB00185",
+    "GB00186"
+  ],
+  "url": "https://theharbourferry.co.uk/",
+  "freq": 2,
+  "bbox": [
+    1.27685,
+    51.9373,
+    1.31873,
+    51.95724
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Medmar",
+  "routeName": "ポッツオーリ～イスキア",
+  "portIds": [
+    "IT00056",
+    "IT00053"
+  ],
+  "url": "https://www2.medmargroup.it/en",
+  "freq": 2,
+  "bbox": [
+    13.93926,
+    40.74421,
+    14.11793,
+    40.82425
+  ],
+  "lastChecked": "2026-12-24"
+}

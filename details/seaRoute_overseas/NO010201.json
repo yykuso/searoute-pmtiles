@@ -1,0 +1,17 @@
+{
+  "businessName": "Sørlandets Maritime（セールランデッツ・マリタイム）",
+  "routeName": "サンドイキレン～ボロイ（サンドイヤ）",
+  "portIds": [
+    "NO00010",
+    "NO00011"
+  ],
+  "url": "https://www.akt.no/planlegg-reisen/rutetabeller-agder/",
+  "freq": 2,
+  "bbox": [
+    9.03605,
+    58.58918,
+    9.05846,
+    58.5992
+  ],
+  "lastChecked": "2026-12-24"
+}

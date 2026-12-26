@@ -1,0 +1,20 @@
+{
+  "businessName": "Chuen Kee Ferry（全記渡）",
+  "routeName": "香港仔～模達～索罟湾（南丫島）",
+  "portIds": [
+    "HK00013",
+    "HK00015",
+    "HK00012"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "約35分",
+  "bbox": [
+    114.13109,
+    22.20643,
+    114.1523,
+    22.24727
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "River Navigation Department（ゴア州）",
+  "routeName": "オールドゴア～ピエダーデ（ディワール島）",
+  "portIds": [
+    "IN00068",
+    "IN00069"
+  ],
+  "url": "https://rnd.goa.gov.in/ferry-routes/",
+  "freq": 2,
+  "freqInfo": "6:00～翌2:15",
+  "bbox": [
+    73.91253,
+    15.5068,
+    73.91345,
+    15.50902
+  ],
+  "lastChecked": "2026-12-24"
+}

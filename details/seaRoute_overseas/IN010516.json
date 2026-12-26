@@ -1,0 +1,18 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア（チャタム）～バンブーフラット",
+  "portIds": [
+    "IN00023",
+    "IN00024"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/harbour-services.html",
+  "freq": 3,
+  "freqInfo": "旅客船は1日15便、車載は30分おき",
+  "bbox": [
+    92.71604,
+    11.68843,
+    92.72202,
+    11.70465
+  ],
+  "lastChecked": "2026-12-24"
+}

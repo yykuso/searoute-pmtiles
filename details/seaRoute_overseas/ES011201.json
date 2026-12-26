@@ -1,0 +1,18 @@
+{
+  "businessName": "Biosfera Express",
+  "routeName": "オルソラ（ランサローテ島）～カレタ・デル・セボ（ラ・グラシオーサ島）",
+  "portIds": [
+    "ES00040",
+    "ES00041"
+  ],
+  "url": "https://biosferaexpress.com/precios-horarios/",
+  "freq": 3,
+  "freqInfo": "1日6～8便",
+  "bbox": [
+    -13.5025,
+    29.22369,
+    -13.45117,
+    29.24176
+  ],
+  "lastChecked": "2026-12-24"
+}

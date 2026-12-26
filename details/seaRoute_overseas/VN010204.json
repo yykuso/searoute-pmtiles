@@ -1,0 +1,17 @@
+{
+  "businessName": "Superdong（スーパードン）",
+  "routeName": "ハーティエン～ナムズー島（アンソン）",
+  "portIds": [
+    "VN00002",
+    "VN00005"
+  ],
+  "url": "https://online.superdong.com.vn/",
+  "freq": 2,
+  "bbox": [
+    104.3612,
+    9.6927,
+    104.4886,
+    10.37869
+  ],
+  "lastChecked": "2026-12-24"
+}

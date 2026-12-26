@@ -1,0 +1,17 @@
+{
+  "businessName": "Destination Gotland",
+  "routeName": "オスカシュハムン～ヴィスビー",
+  "portIds": [
+    "SE00151",
+    "SE00150"
+  ],
+  "url": "https://www.destinationgotland.se/turlista/",
+  "freq": 2,
+  "bbox": [
+    16.45818,
+    57.25568,
+    18.27836,
+    57.63582
+  ],
+  "lastChecked": "2026-12-24"
+}

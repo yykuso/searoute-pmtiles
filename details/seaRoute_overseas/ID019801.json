@@ -1,0 +1,24 @@
+{
+  "businessName": "PELNI（KM Nggapulu）",
+  "routeName": "ジャカルタ～スラバヤ～マカッサル～バウバウ～ナムレア～アンボン～テルナテ～ビトゥン",
+  "portIds": [
+    "ID00335",
+    "ID00147",
+    "ID00148",
+    "ID00149",
+    "ID00097",
+    "ID00242",
+    "ID00152",
+    "ID00151"
+  ],
+  "url": "https://zonautara.com/2026/11/04/jadwal-dan-rute-kapal-pelni-km-nggapulu-untuk-25-november-2026-hingga-4-januari-2027/",
+  "freq": 2,
+  "shipName": "KM Nggapulu",
+  "bbox": [
+    106.88239,
+    -7.19641,
+    128.17521,
+    1.43849
+  ],
+  "lastChecked": "2026-12-24"
+}

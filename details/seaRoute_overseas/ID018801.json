@@ -1,0 +1,20 @@
+{
+  "businessName": "Cantika Lestari",
+  "routeName": "マナド～ギタ～ソフィフィ～テルナテ",
+  "portIds": [
+    "ID00344",
+    "ID00345",
+    "ID00076",
+    "ID00152"
+  ],
+  "url": "https://manado.tribunnews.com/manado/1883913/jadwal-kapal-yang-akan-berangkat-dari-pelabuhan-manado-hari-ini-senin-13-juli-2026-total-ada-10?page=all",
+  "freq": 2,
+  "shipName": "KM Cantika Lestari 9F",
+  "bbox": [
+    124.79874,
+    0.3721,
+    127.62249,
+    1.963
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "汕頭市交通運輸集団輪渡",
+  "routeName": "汕頭（広場碼頭）～礐石",
+  "portIds": [
+    "CN00122",
+    "CN00123"
+  ],
+  "url": "https://www.shantou.gov.cn/stszcwyh/zwgk/tzgg/content/post_2564560.html",
+  "freq": 2,
+  "bbox": [
+    116.67213,
+    23.34298,
+    116.68129,
+    23.35331
+  ],
+  "lastChecked": "2026-12-24"
+}

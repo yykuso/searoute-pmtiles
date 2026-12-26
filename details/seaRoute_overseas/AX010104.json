@@ -1,0 +1,19 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "オーヴァ（ブレンドー）～オスネス（クスタヴィ）",
+  "portIds": [
+    "AX00011",
+    "FI00127"
+  ],
+  "url": "https://www.brando.ax/kollektivtrafiken-i-brando/",
+  "freq": 2,
+  "shipName": "M/S Ådan",
+  "durationInfo": "約35分",
+  "bbox": [
+    21.05824,
+    60.48635,
+    21.2482,
+    60.50743
+  ],
+  "lastChecked": "2026-12-24"
+}

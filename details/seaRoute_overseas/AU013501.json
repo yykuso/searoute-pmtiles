@@ -1,0 +1,19 @@
+{
+  "businessName": "St Kilda Ferry",
+  "routeName": "ウィリアムズタウン～セント・キルダ",
+  "portIds": [
+    "AU00078",
+    "AU00079"
+  ],
+  "url": "https://stkildaferry.com.au/days-of-operation",
+  "info": "2026/27年夏は1日1往復。通常の便は休み",
+  "freq": 2,
+  "freqInfo": "1日1往復（2026/27年夏）",
+  "bbox": [
+    144.90572,
+    -37.86353,
+    144.96611,
+    -37.85611
+  ],
+  "lastChecked": "2026-12-24"
+}

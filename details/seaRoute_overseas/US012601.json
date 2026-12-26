@@ -1,0 +1,19 @@
+{
+  "businessName": "LabMar（州の運航委託）",
+  "routeName": "キャメロン～ホーリービーチ（カルカシュー水路）",
+  "portIds": [
+    "US00119",
+    "US00120"
+  ],
+  "url": "https://www.kplctv.com/2026/12/09/cameron-parish-residents-say-ferry-running-more-consistently-under-labmar/",
+  "freq": 2,
+  "freqInfo": "毎日1:30～23:15（報道）",
+  "shipName": "M/V Holly Beach ほか",
+  "bbox": [
+    -93.34965,
+    29.8038,
+    -93.34469,
+    29.80382
+  ],
+  "lastChecked": "2026-12-24"
+}

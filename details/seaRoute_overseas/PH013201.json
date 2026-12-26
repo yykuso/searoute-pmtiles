@@ -1,0 +1,19 @@
+{
+  "businessName": "Montenegro Shipping Lines、Philharbor Ferries",
+  "routeName": "ベニット（サン・リカルド）～リパタ（スリガオ）",
+  "portIds": [
+    "PH00084",
+    "PH00083"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "freqInfo": "1日に複数便",
+  "durationInfo": "約1時間",
+  "bbox": [
+    125.29312,
+    9.81584,
+    125.45718,
+    9.91865
+  ],
+  "lastChecked": "2026-12-24"
+}

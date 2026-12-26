@@ -1,0 +1,18 @@
+{
+  "businessName": "Marina South Ferries",
+  "routeName": "セントーサ（セントーサ・コーブ）～ラザルス島",
+  "portIds": [
+    "SG00006",
+    "SG00004"
+  ],
+  "url": "https://marinasouthferries.com/pages/ferry-schedule",
+  "freq": 3,
+  "freqInfo": "週末のみ1日3往復",
+  "bbox": [
+    103.84057,
+    1.22537,
+    103.8506,
+    1.24691
+  ],
+  "lastChecked": "2026-12-24"
+}

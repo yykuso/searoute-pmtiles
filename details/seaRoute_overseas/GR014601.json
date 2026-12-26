@@ -1,0 +1,20 @@
+{
+  "businessName": "（公共サービス契約、船の交代あり）",
+  "routeName": "ヒオス～プサラ",
+  "portIds": [
+    "GR00005",
+    "GR00139"
+  ],
+  "url": "https://chiosin.gr/megalla/",
+  "freq": 1,
+  "freqInfo": "週数便",
+  "shipName": "Παναγία Μεγαλόχαρη ほか",
+  "durationInfo": "約3時間55分",
+  "bbox": [
+    25.56621,
+    38.36992,
+    26.17396,
+    38.61565
+  ],
+  "lastChecked": "2026-12-24"
+}

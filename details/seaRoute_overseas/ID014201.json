@@ -1,0 +1,26 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 90）",
+  "routeName": "クパン～ンダオ～セバ（サブ島）～ライジュア～エンデ～エンデ島～マウンバワ～ワイウォレ～マンボロ～ワインガプ",
+  "portIds": [
+    "ID00048",
+    "ID00120",
+    "ID00122",
+    "ID00121",
+    "ID00196",
+    "ID00263",
+    "ID00264",
+    "ID00265",
+    "ID00266",
+    "ID00058"
+  ],
+  "url": "https://www.metrotvnews.com/read/kpLCQ0Zv-jadwal-kapal-pelni-dari-pelabuhan-tenau-kupang-selama-juli-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 90",
+  "bbox": [
+    119.6515,
+    -10.81032,
+    123.52688,
+    -8.84155
+  ],
+  "lastChecked": "2026-12-24"
+}

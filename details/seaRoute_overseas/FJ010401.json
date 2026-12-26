@@ -1,0 +1,20 @@
+{
+  "businessName": "Interlink Shipping",
+  "routeName": "スバ～サブサブ～タベウニ島",
+  "portIds": [
+    "FJ00006",
+    "FJ00007",
+    "FJ00008"
+  ],
+  "url": "https://www.fbcnews.com.fj/news/1government-assures-taveuni-resi-1dents-of-continued-fuel-supply/",
+  "freq": 1,
+  "freqInfo": "週2便（2026年7月時点）",
+  "shipName": "MV Ohana",
+  "bbox": [
+    -180,
+    -18.202,
+    180,
+    -16.7755
+  ],
+  "lastChecked": "2026-12-24"
+}

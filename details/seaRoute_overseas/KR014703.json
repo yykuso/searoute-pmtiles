@@ -1,0 +1,20 @@
+{
+  "businessName": "삼보해운（三宝海運）",
+  "routeName": "下里～弥法島～西検島",
+  "portIds": [
+    "KR00158",
+    "KR00159",
+    "KR00160"
+  ],
+  "url": "http://www.kangwha-sambo.co.kr/hari/timetable.asp",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "江華フェリー",
+  "bbox": [
+    126.23758,
+    37.72174,
+    126.28642,
+    37.73091
+  ],
+  "lastChecked": "2026-12-24"
+}

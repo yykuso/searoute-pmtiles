@@ -1,0 +1,18 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "スタヴスネース～ネムデー～メルトー",
+  "portIds": [
+    "SE00090",
+    "SE00093",
+    "SE00094"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.62894,
+    59.162,
+    18.7577,
+    59.28633
+  ],
+  "lastChecked": "2026-12-24"
+}

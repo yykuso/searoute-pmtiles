@@ -1,0 +1,17 @@
+{
+  "businessName": "Dentur Avrasya",
+  "routeName": "ベシクタシュ～カドゥキョイ",
+  "portIds": [
+    "TR00029",
+    "TR00026"
+  ],
+  "url": "https://www.denturavrasya.com/tr-TR/hatlarimiz/besiktas-kadikoy",
+  "freq": 2,
+  "bbox": [
+    29.00082,
+    40.99183,
+    29.02155,
+    41.03999
+  ],
+  "lastChecked": "2026-12-24"
+}

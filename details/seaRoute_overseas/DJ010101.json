@@ -1,0 +1,19 @@
+{
+  "businessName": "（公営の渡船、運航者名は未確認）",
+  "routeName": "ジブチ～タジュラ（タジュラ湾）",
+  "portIds": [
+    "DJ00001",
+    "DJ00002"
+  ],
+  "url": "https://www.lanation.dj/tadjourah-malgre-le-khamsin-la-route-et-la-mer-maintiennent-le-lien/",
+  "info": "毎年7月中旬～8月末は季節風で運休",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    42.88121,
+    11.60106,
+    43.13785,
+    11.7832
+  ],
+  "lastChecked": "2026-12-24"
+}

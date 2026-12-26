@@ -1,0 +1,17 @@
+{
+  "businessName": "Cokaliong Shipping Lines、Lapu-Lapu Shipping Lines",
+  "routeName": "セブ～ウバイ",
+  "portIds": [
+    "PH00002",
+    "PH00127"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.89708,
+    10.06444,
+    124.47491,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

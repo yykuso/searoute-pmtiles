@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ハンメルフェスト～マーソイ～ハヴォイスン（MåsøyXpressen）",
+  "portIds": [
+    "NO00373",
+    "NO00375",
+    "NO00376"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    23.55775,
+    70.66405,
+    25.0315,
+    71.09851
+  ],
+  "lastChecked": "2026-12-24"
+}

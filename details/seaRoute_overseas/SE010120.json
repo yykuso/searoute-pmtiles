@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "スロッツホルメン～ノルクローグ（ステーゲボリ）",
+  "portIds": [
+    "SE00055",
+    "SE00056"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/stegeborgsleden/",
+  "freq": 2,
+  "durationInfo": "約3分",
+  "bbox": [
+    16.59741,
+    58.442,
+    16.59929,
+    58.4439
+  ],
+  "lastChecked": "2026-12-24"
+}

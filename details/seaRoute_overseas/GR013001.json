@@ -1,0 +1,17 @@
+{
+  "businessName": "Ferries Glyfa",
+  "routeName": "グリファ～アギオカンボス",
+  "portIds": [
+    "GR00119",
+    "GR00120"
+  ],
+  "url": "https://www.ferriesglyfa.gr/timetable-gr.php",
+  "freq": 2,
+  "bbox": [
+    22.96924,
+    38.93428,
+    23.03452,
+    38.95218
+  ],
+  "lastChecked": "2026-12-24"
+}

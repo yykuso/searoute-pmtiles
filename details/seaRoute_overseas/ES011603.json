@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "カンガス～シエス諸島",
+  "portIds": [
+    "ES00051",
+    "ES00053"
+  ],
+  "url": "https://www.mardeons.es/precios-y-horarios/",
+  "info": "夏が中心の運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.89977,
+    42.226,
+    -8.77284,
+    42.26131
+  ],
+  "lastChecked": "2026-12-24"
+}

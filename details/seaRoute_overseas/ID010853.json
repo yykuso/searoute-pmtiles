@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "カラバヒ（アロール島）～ララントゥカ（フローレス島）",
+  "portIds": [
+    "ID00054",
+    "ID00056"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    122.94886,
+    -8.43432,
+    124.51232,
+    -8.1573
+  ],
+  "lastChecked": "2026-12-24"
+}

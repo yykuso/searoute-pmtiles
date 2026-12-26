@@ -1,0 +1,18 @@
+{
+  "businessName": "MDK／VLOOT（フランデレン海事沿岸サービス庁）",
+  "routeName": "オーステンデ中心部～東岸（オーステルウーフェル）",
+  "portIds": [
+    "BE00001",
+    "BE00002"
+  ],
+  "url": "https://www.agentschapmdk.be/nl/veerdiensten/veerdienst-oostende",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    2.92308,
+    51.23221,
+    2.92696,
+    51.23417
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "マリ・ロシニ（ロシニ島）～ヴェレ・スラカネ～ウニイェ～スサク",
+  "portIds": [
+    "HR00004",
+    "HR00008",
+    "HR00009",
+    "HR00010"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/mali_losinj_–_srakane_vele_–_unije_–_susak_–_mali_losinj",
+  "freq": 2,
+  "freqInfo": "平日・土曜1日2便、日祝1便",
+  "bbox": [
+    14.21529,
+    44.5118,
+    14.46604,
+    44.64293
+  ],
+  "lastChecked": "2026-12-24"
+}

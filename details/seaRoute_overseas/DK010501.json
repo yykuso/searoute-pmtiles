@@ -1,0 +1,21 @@
+{
+  "businessName": "Ø-færgen（フォーボー・ミッドフュン市）",
+  "routeName": "フォーボー～リュー島～アヴァーナクー島",
+  "portIds": [
+    "DK00024",
+    "DK00025",
+    "DK00026"
+  ],
+  "url": "https://oefaergen.fmk.dk/sejlplan",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Faaborg III",
+  "durationInfo": "フォーボーからリュー島まで約40分、アヴァーナクー島まで約30分（直行時）",
+  "bbox": [
+    10.15833,
+    55.03982,
+    10.25099,
+    55.09307
+  ],
+  "lastChecked": "2026-12-24"
+}

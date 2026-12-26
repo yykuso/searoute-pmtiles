@@ -1,0 +1,17 @@
+{
+  "businessName": "Delcomar",
+  "routeName": "カルロフォルテ～カラゼッタ",
+  "portIds": [
+    "IT00047",
+    "IT00049"
+  ],
+  "url": "https://delcomar.it/carloforte-calasetta/",
+  "freq": 2,
+  "bbox": [
+    8.30783,
+    39.11208,
+    8.37708,
+    39.14488
+  ],
+  "lastChecked": "2026-12-24"
+}

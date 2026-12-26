@@ -1,0 +1,26 @@
+{
+  "businessName": "Fast Ferries／Zante Ferries",
+  "routeName": "ピレウス～セリフォス～シフノス～ミロス～キモロス～フォレガンドロス～シキノス～イオス～サントリーニ",
+  "portIds": [
+    "GR00016",
+    "GR00053",
+    "GR00054",
+    "GR00019",
+    "GR00055",
+    "GR00056",
+    "GR00057",
+    "GR00022",
+    "GR00023"
+  ],
+  "url": "https://fastferries.com.gr/dromologia/",
+  "freq": 1,
+  "freqInfo": "週3～4便（夏6便）",
+  "shipName": "Dionisios Solomos",
+  "bbox": [
+    23.61058,
+    36.3866,
+    25.42932,
+    37.94532
+  ],
+  "lastChecked": "2026-12-24"
+}

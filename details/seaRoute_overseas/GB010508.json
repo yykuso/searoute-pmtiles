@@ -1,0 +1,18 @@
+{
+  "businessName": "Orkney Ferries（オークニー・フェリーズ）",
+  "routeName": "ストロムネス～グレムセイ島～モーアネス（ホイ島）",
+  "portIds": [
+    "GB00068",
+    "GB00093",
+    "GB00094"
+  ],
+  "url": "https://www.orkneyferries.co.uk/timetables",
+  "freq": 2,
+  "bbox": [
+    -3.31223,
+    58.91625,
+    -3.26293,
+    58.96362
+  ],
+  "lastChecked": "2026-12-24"
+}

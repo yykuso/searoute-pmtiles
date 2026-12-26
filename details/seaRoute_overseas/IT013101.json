@@ -1,0 +1,19 @@
+{
+  "businessName": "ACTV（5.1・5.2番）",
+  "routeName": "リド～サン・ザッカリーア～ローマ広場～フォンダメンテ・ノーヴェ～リド（環状）",
+  "portIds": [
+    "IT00074",
+    "IT00075",
+    "IT00071",
+    "IT00080"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.3192,
+    45.4177,
+    12.37048,
+    45.443
+  ],
+  "lastChecked": "2026-12-24"
+}

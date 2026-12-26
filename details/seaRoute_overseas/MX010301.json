@@ -1,0 +1,17 @@
+{
+  "businessName": "Ultramar",
+  "routeName": "プエルト・フアレス（カンクン）～イスラ・ムヘーレス",
+  "portIds": [
+    "MX00007",
+    "MX00008"
+  ],
+  "url": "https://www.ultramarferry.com/es",
+  "freq": 2,
+  "bbox": [
+    -86.80695,
+    21.18362,
+    -86.74674,
+    21.25415
+  ],
+  "lastChecked": "2026-12-24"
+}

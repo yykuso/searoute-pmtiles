@@ -1,0 +1,20 @@
+{
+  "businessName": "NYC Ferry（ニューヨーク市）",
+  "routeName": "ウォール街～ガバナーズ島（直行シャトル）",
+  "portIds": [
+    "US00139",
+    "US00149"
+  ],
+  "url": "https://www.ferry.nyc/routes-and-schedules/governors-island/",
+  "info": "夏の週末と祝日のみ運航",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "夏の週末と祝日",
+  "bbox": [
+    -74.0165,
+    40.68677,
+    -74.0055,
+    40.70245
+  ],
+  "lastChecked": "2026-12-24"
+}

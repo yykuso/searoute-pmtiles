@@ -1,0 +1,18 @@
+{
+  "businessName": "FRS Reederei Hiddensee",
+  "routeName": "シャプローデ～ノイエンドルフ（ヒッデンゼー島）",
+  "portIds": [
+    "DE00041",
+    "DE00042"
+  ],
+  "url": "https://www.frs-reederei-hiddensee.de/en/timetable/schaprode",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    13.09251,
+    54.51334,
+    13.16283,
+    54.52416
+  ],
+  "lastChecked": "2026-12-24"
+}

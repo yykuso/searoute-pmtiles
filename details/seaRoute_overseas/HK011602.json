@@ -1,0 +1,18 @@
+{
+  "businessName": "Park Island Transport（珀麗湾客運）",
+  "routeName": "馬湾～荃湾",
+  "portIds": [
+    "HK00052",
+    "HK00053"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 2,
+  "durationInfo": "約12分",
+  "bbox": [
+    114.06474,
+    22.35243,
+    114.11037,
+    22.36656
+  ],
+  "lastChecked": "2026-12-24"
+}

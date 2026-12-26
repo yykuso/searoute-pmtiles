@@ -1,0 +1,25 @@
+{
+  "businessName": "Small Cyclades Lines",
+  "routeName": "カタポラ～エギアリ～ドヌサ～クフォニシ～スヒヌサ～イラクリア～ナクソス",
+  "portIds": [
+    "GR00030",
+    "GR00032",
+    "GR00031",
+    "GR00029",
+    "GR00028",
+    "GR00027",
+    "GR00021"
+  ],
+  "url": "https://www.smallcycladeslines.gr/el/%ce%b4%cf%81%ce%bf%ce%bc%ce%bf%ce%bb%cf%8c%ce%b3%ce%b9%ce%b1/",
+  "freq": 1,
+  "freqInfo": "週6日",
+  "shipName": "Express Skopelitis",
+  "durationInfo": "約6時間",
+  "bbox": [
+    25.31101,
+    36.82745,
+    25.97523,
+    37.10619
+  ],
+  "lastChecked": "2026-12-24"
+}

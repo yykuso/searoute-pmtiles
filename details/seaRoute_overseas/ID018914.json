@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バラヌサ～バカラン（パンタール島）",
+  "portIds": [
+    "ID00068",
+    "ID00065"
+  ],
+  "url": "https://www.metrotvnews.com/read/NA0CroZx-asdp-buka-lagi-layanan-penyeberangan-perintis-di-ntt-mulai-hari-ini",
+  "freq": 2,
+  "bbox": [
+    124.09366,
+    -8.36361,
+    124.33823,
+    -8.1573
+  ],
+  "lastChecked": "2026-12-24"
+}

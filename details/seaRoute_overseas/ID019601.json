@@ -1,0 +1,23 @@
+{
+  "businessName": "PELNI（KM Kelimutu）",
+  "routeName": "ジャカルタ（タンジュン・プリオク）～タンジュン・パンダン～ポンティアナック～スマラン～クマイ～スラバヤ～バトゥリチン",
+  "portIds": [
+    "ID00335",
+    "ID00047",
+    "ID00093",
+    "ID00329",
+    "ID00333",
+    "ID00147",
+    "ID00271"
+  ],
+  "url": "https://zonautara.com/2026/11/04/jadwal-dan-rute-kapal-pelni-km-kelimutu-untuk-november-desember-2026/",
+  "freq": 2,
+  "shipName": "KM Kelimutu",
+  "bbox": [
+    106.88194,
+    -7.19641,
+    116.02666,
+    0.08344
+  ],
+  "lastChecked": "2026-12-24"
+}

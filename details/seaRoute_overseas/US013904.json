@@ -1,0 +1,20 @@
+{
+  "businessName": "Seastreak",
+  "routeName": "プロビデンス～ニューポート（季節便）",
+  "portIds": [
+    "US00204",
+    "US00203"
+  ],
+  "url": "https://seastreak.com/ferry-routes-and-schedules/between-providence-newport-ri/",
+  "info": "夏季のみ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026年夏の運航",
+  "bbox": [
+    -71.39813,
+    41.48084,
+    -71.29054,
+    41.81607
+  ],
+  "lastChecked": "2026-12-24"
+}

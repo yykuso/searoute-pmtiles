@@ -1,0 +1,17 @@
+{
+  "businessName": "Archipelago（FastCat）、Philharbor Ferries、GT Express Shipping、Peñafrancia ほか",
+  "routeName": "リロアン（レイテ島）～リパタ（スリガオ）",
+  "portIds": [
+    "PH00082",
+    "PH00083"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    125.10501,
+    9.81594,
+    125.4565,
+    10.16439
+  ],
+  "lastChecked": "2026-12-24"
+}

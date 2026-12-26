@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "オスロ（アーケル・ブリッゲ）～オスロフィヨルドの島々（B1）",
+  "portIds": [
+    "NO00063",
+    "NO00239"
+  ],
+  "url": "https://ruter.no/planlegg-reise/rutetabeller-og-linjekart/baat",
+  "freq": 2,
+  "bbox": [
+    10.70605,
+    59.89011,
+    10.73148,
+    59.91073
+  ],
+  "lastChecked": "2026-12-24"
+}

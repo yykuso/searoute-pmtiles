@@ -1,0 +1,19 @@
+{
+  "businessName": "Heir Island Ferry（ヘア島フェリー）",
+  "routeName": "カナモア～ヘア島",
+  "portIds": [
+    "IE00025",
+    "IE00026"
+  ],
+  "url": "https://heirislandferry.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "durationInfo": "約4分",
+  "bbox": [
+    -9.4248,
+    51.50014,
+    -9.4234,
+    51.50391
+  ],
+  "lastChecked": "2026-12-24"
+}

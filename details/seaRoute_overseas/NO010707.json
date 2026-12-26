@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "ボルガン～ラムスタランデット",
+  "portIds": [
+    "NO00054",
+    "NO00055"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    10.90924,
+    64.95802,
+    10.99271,
+    64.96708
+  ],
+  "lastChecked": "2026-12-24"
+}

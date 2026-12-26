@@ -1,0 +1,19 @@
+{
+  "businessName": "先駆航路（KM Sultan Hasanuddin）",
+  "routeName": "マカッサル～ベンテン（スラヤール島）～ジャンペア",
+  "portIds": [
+    "ID00148",
+    "ID00171",
+    "ID00106"
+  ],
+  "url": "https://pipmakassar.ac.id/e-tiketing/tiket-kapal-selayar-ke-jampea",
+  "freq": 2,
+  "shipName": "KM Sultan Hasanuddin",
+  "bbox": [
+    119.32516,
+    -7.05953,
+    120.61087,
+    -5.11785
+  ],
+  "lastChecked": "2026-12-24"
+}

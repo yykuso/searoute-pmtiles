@@ -1,0 +1,19 @@
+{
+  "businessName": "Comino Ferries Co-Op",
+  "routeName": "コミノ島（ブルーラグーン）～ゴゾ島",
+  "portIds": [
+    "MT00010",
+    "MT00003"
+  ],
+  "url": "https://cominoferries.com/schedule/",
+  "freq": 2,
+  "freqInfo": "11～16時に1時間ごと",
+  "durationInfo": "約20分",
+  "bbox": [
+    14.29791,
+    36.01409,
+    14.32394,
+    36.02449
+  ],
+  "lastChecked": "2026-12-24"
+}

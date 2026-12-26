@@ -1,0 +1,20 @@
+{
+  "businessName": "Marina South Ferries",
+  "routeName": "マリーナサウス桟橋～セントジョンズ島・ラザルス島～クス島",
+  "portIds": [
+    "SG00003",
+    "SG00004",
+    "SG00005"
+  ],
+  "url": "https://marinasouthferries.com/pages/ferry-schedule",
+  "info": "セントジョンズ島は桟橋工事でラザルス島側を利用",
+  "freq": 3,
+  "freqInfo": "1日5便（9:00・11:00・13:00・15:00・17:00発）",
+  "bbox": [
+    103.84422,
+    1.22368,
+    103.86898,
+    1.27148
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "UBA（アルカション船頭組合）",
+  "routeName": "アルカション～キャップ・フェレ",
+  "portIds": [
+    "FR00088",
+    "FR00089"
+  ],
+  "url": "https://bateliers-arcachon.com/navettes/arcachon-cap-ferret-2/",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -1.23686,
+    44.65622,
+    -1.16879,
+    44.66856
+  ],
+  "lastChecked": "2026-12-24"
+}

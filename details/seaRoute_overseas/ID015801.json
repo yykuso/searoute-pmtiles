@@ -1,0 +1,20 @@
+{
+  "businessName": "先駆航路（KM Maloli）",
+  "routeName": "レオ～マラポコット～マウロレ～マウメレ",
+  "portIds": [
+    "ID00197",
+    "ID00164",
+    "ID00208",
+    "ID00172"
+  ],
+  "url": "https://tribratanewsmanggarai.com/kp3-laut-reo-laksanakan-pengamanan-kedatangan-kapal-penumpang-km-maloli-di-pelabuhan-reo-10290",
+  "freq": 2,
+  "shipName": "KM Maloli",
+  "bbox": [
+    120.45366,
+    -8.6174,
+    122.22152,
+    -8.23616
+  ],
+  "lastChecked": "2026-12-24"
+}

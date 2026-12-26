@@ -1,0 +1,18 @@
+{
+  "businessName": "Transportes Puelche",
+  "routeName": "チュルチュイ（レムイ島）～ウイチャ（チロエ島）",
+  "portIds": [
+    "CL00029",
+    "CL00030"
+  ],
+  "url": "https://transportespuelche.cl/chulchuy-huicha/",
+  "freq": 3,
+  "freqInfo": "毎日15分おき前後",
+  "bbox": [
+    -73.73501,
+    -42.64988,
+    -73.72106,
+    -42.63823
+  ],
+  "lastChecked": "2026-12-24"
+}

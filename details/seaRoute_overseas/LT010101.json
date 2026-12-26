@@ -1,0 +1,18 @@
+{
+  "businessName": "AB Smiltynės perkėla",
+  "routeName": "クライペダ旧フェリーターミナル～スミルティネ",
+  "portIds": [
+    "LT00002",
+    "LT00003"
+  ],
+  "url": "https://klaipedon.lt/en/transport/ferry-to-smiltyne/",
+  "freq": 2,
+  "freqInfo": "冬は1時間ごと、夏は増便",
+  "bbox": [
+    21.11295,
+    55.70576,
+    21.12298,
+    55.70623
+  ],
+  "lastChecked": "2026-12-24"
+}

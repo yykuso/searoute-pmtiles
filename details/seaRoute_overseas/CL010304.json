@@ -1,0 +1,18 @@
+{
+  "businessName": "Transportes Puelche",
+  "routeName": "エル・パサヘ（ダルカウエ水道）～コジュンベ（キンチャオ島）",
+  "portIds": [
+    "CL00031",
+    "CL00032"
+  ],
+  "url": "https://transportespuelche.cl/canal-dalcahue/",
+  "freq": 3,
+  "freqInfo": "24時間、10分おき",
+  "bbox": [
+    -73.65594,
+    -42.38818,
+    -73.65549,
+    -42.38203
+  ],
+  "lastChecked": "2026-12-24"
+}

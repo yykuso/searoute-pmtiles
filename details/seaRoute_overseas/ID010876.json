@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ララントゥカ（フローレス島）～ワイウェラン（アドナラ島）",
+  "portIds": [
+    "ID00056",
+    "ID00124"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    122.95059,
+    -8.42,
+    123.16286,
+    -8.34533
+  ],
+  "lastChecked": "2026-12-24"
+}

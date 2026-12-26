@@ -1,0 +1,17 @@
+{
+  "businessName": "Yeu Continent",
+  "routeName": "フロマンティーヌ～ポール・ジョアンヴィル（ユー島）",
+  "portIds": [
+    "FR00030",
+    "FR00031"
+  ],
+  "url": "https://www.yeu-continent.fr/traversee-ile-yeu/horaire-bateau/",
+  "freq": 2,
+  "bbox": [
+    -2.34827,
+    46.72575,
+    -2.13943,
+    46.89357
+  ],
+  "lastChecked": "2026-12-24"
+}

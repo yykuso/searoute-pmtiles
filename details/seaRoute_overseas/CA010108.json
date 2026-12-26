@@ -1,0 +1,19 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "ラメア～バージオ",
+  "portIds": [
+    "CA00028",
+    "CA00029"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/l-ramea/",
+  "freq": 2,
+  "shipName": "MV Sound of Islay（511NL）",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    -57.60958,
+    47.5076,
+    -57.38316,
+    47.60881
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Sistema Aquaviário（Ceturb-ES）",
+  "routeName": "ポルト・デ・サンタナ（カリアシカ）～ロドヴィアリア～プラサ・ド・パパ（ヴィトーリア）",
+  "portIds": [
+    "BR00038",
+    "BR00039",
+    "BR00040"
+  ],
+  "url": "https://www.es.gov.br/linha-402-do-sistema-aquaviario-tera-viagens-extras-no-feriado-do-dia-da-consciencia-negra-e-no-fim-de-semana",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -40.36389,
+    -20.3247,
+    -40.29423,
+    -20.30976
+  ],
+  "lastChecked": "2026-12-24"
+}

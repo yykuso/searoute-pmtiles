@@ -1,0 +1,26 @@
+{
+  "businessName": "태평양해운（太平洋海運）",
+  "routeName": "麗水～白也～蓋島～下花島～上花島～沙島～狼島～屯兵",
+  "portIds": [
+    "KR00296",
+    "KR00302",
+    "KR00300",
+    "KR00307",
+    "KR00308",
+    "KR00309",
+    "KR00310",
+    "KR00311"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 2,
+  "freqInfo": "週4日前後、1日1往復",
+  "shipName": "太平洋1号",
+  "durationInfo": "約2時間",
+  "bbox": [
+    127.51775,
+    34.58025,
+    127.74796,
+    34.73826
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,24 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ベリンハム（ワシントン州）～ケチカン～ランゲル～ピーターズバーグ～ジュノー～ヘインズ～スキャグウェイ",
+  "portIds": [
+    "US00007",
+    "US00008",
+    "US00009",
+    "US00010",
+    "US00011",
+    "US00012",
+    "US00013"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 1,
+  "freqInfo": "冬は週1便前後（2027年1月の公式時刻表）",
+  "durationInfo": "ベリンハム～ケチカン約38時間",
+  "bbox": [
+    -135.46188,
+    48.62349,
+    -122.51225,
+    59.44879
+  ],
+  "lastChecked": "2026-12-24"
+}

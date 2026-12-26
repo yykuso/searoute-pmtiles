@@ -1,0 +1,18 @@
+{
+  "businessName": "ジロンド県（Bacs girondins）",
+  "routeName": "ル・ヴェルドン・シュル・メール～ロワイヤン",
+  "portIds": [
+    "FR00084",
+    "FR00085"
+  ],
+  "url": "https://www.gironde.fr/les-mobilites/les-bacs-girondins-ferries",
+  "freq": 3,
+  "freqInfo": "冬1日8往復、夏18往復以上",
+  "bbox": [
+    -1.06403,
+    45.56749,
+    -1.02925,
+    45.61734
+  ],
+  "lastChecked": "2026-12-24"
+}

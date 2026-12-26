@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "コルスフィヨルド～ニヴォル",
+  "portIds": [
+    "NO00367",
+    "NO00368"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    23.3808,
+    70.2267,
+    23.40261,
+    70.24659
+  ],
+  "lastChecked": "2026-12-24"
+}

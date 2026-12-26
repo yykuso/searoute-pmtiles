@@ -1,0 +1,19 @@
+{
+  "businessName": "Izenah Croisières",
+  "routeName": "ポール・ブラン（バダン）～イル・オー・モワーヌ",
+  "portIds": [
+    "FR00069",
+    "FR00070"
+  ],
+  "url": "https://www.izenah-croisieres.com/liaisons-regulieres/traversee-ile-aux-moines-au-depart-de-baden",
+  "freq": 2,
+  "freqInfo": "30分ごと（7・8月は15分ごと）",
+  "durationInfo": "約5分",
+  "bbox": [
+    -2.85994,
+    47.60134,
+    -2.85199,
+    47.60292
+  ],
+  "lastChecked": "2026-12-24"
+}

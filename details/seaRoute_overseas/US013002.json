@@ -1,0 +1,18 @@
+{
+  "businessName": "（NPS認可の車両フェリー）",
+  "routeName": "アトランティック～ロングポイント（ノースコア・バンクス）",
+  "portIds": [
+    "US00130",
+    "US00131"
+  ],
+  "url": "https://www.nps.gov/calo/planyourvisit/conditions.htm",
+  "freq": 2,
+  "durationInfo": "約1時間",
+  "bbox": [
+    -76.32353,
+    34.89457,
+    -76.25763,
+    34.90631
+  ],
+  "lastChecked": "2026-12-24"
+}

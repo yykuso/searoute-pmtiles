@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "蓬莱～長島",
+  "portIds": [
+    "CN00054",
+    "CN00055"
+  ],
+  "url": "https://news.qq.com/rain/a/20260210A05SGT00",
+  "freq": 2,
+  "durationInfo": "約1時間",
+  "bbox": [
+    120.71401,
+    37.83139,
+    120.74013,
+    37.9259
+  ],
+  "lastChecked": "2026-12-24"
+}

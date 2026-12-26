@@ -1,0 +1,21 @@
+{
+  "businessName": "FRS Finland（エスポー市の群島航路）",
+  "routeName": "スオメノヤ～イソ・ヴァシッカサーリ～ハウキラハティ～ノッカラ",
+  "portIds": [
+    "FI00130",
+    "FI00129",
+    "FI00117",
+    "FI00118"
+  ],
+  "url": "https://www.visitespoo.fi/en/visitor/see-do/seaside-archipelago/public-boats-espoo-islands/direct-boat-line-iso-vasikkasaari",
+  "freq": 2,
+  "freqInfo": "5/14～9/13（時期で曜日が違う）",
+  "shipName": "m/s Wellamo",
+  "bbox": [
+    24.71973,
+    60.14011,
+    24.77211,
+    60.15519
+  ],
+  "lastChecked": "2026-12-24"
+}

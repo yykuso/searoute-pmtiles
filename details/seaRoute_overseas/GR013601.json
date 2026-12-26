@@ -1,0 +1,19 @@
+{
+  "businessName": "Thirasia（Kato Nisi）",
+  "routeName": "サントリーニ（アティニオス／フィラ）～ティラシア",
+  "portIds": [
+    "GR00023",
+    "GR00125"
+  ],
+  "url": "https://thirasia.eu/schedule/",
+  "freq": 1,
+  "freqInfo": "週6日",
+  "shipName": "Kato Nisi",
+  "bbox": [
+    25.34419,
+    36.3866,
+    25.42932,
+    36.45735
+  ],
+  "lastChecked": "2026-12-24"
+}

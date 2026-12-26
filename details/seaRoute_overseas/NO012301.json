@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten（トルハッテン）",
+  "routeName": "ハルイェム～サンドヴィークヴォーグ",
+  "portIds": [
+    "NO00246",
+    "NO00247"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.33367,
+    59.96848,
+    5.42858,
+    60.14559
+  ],
+  "lastChecked": "2026-12-24"
+}

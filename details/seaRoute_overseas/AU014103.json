@@ -1,0 +1,18 @@
+{
+  "businessName": "Rottnest Express",
+  "routeName": "パース（バラック・ストリート）～ロットネスト島",
+  "portIds": [
+    "AU00095",
+    "AU00093"
+  ],
+  "url": "https://www.rottnestexpress.com.au/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    115.54353,
+    -32.05618,
+    115.85862,
+    -31.96036
+  ],
+  "lastChecked": "2026-12-24"
+}

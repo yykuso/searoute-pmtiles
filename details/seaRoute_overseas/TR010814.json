@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "サルイェル～エミノニュ",
+  "portIds": [
+    "TR00078",
+    "TR00024"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-da-sis-bogaz-gemi-trafigine-kapatildi-bazi-vapur-seferleri-iptal-edildi-699962",
+  "freq": 2,
+  "bbox": [
+    28.97347,
+    41.0184,
+    29.07499,
+    41.16608
+  ],
+  "lastChecked": "2026-12-24"
+}

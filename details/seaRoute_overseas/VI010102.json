@@ -1,0 +1,17 @@
+{
+  "businessName": "Transportation Services／Varlack Ventures（複数社）",
+  "routeName": "シャーロット・アマリー～クルーズ・ベイ（セント・ジョン島）",
+  "portIds": [
+    "VI00004",
+    "VI00003"
+  ],
+  "url": "https://www.viport.com/schedules-ferrycargoschedules",
+  "freq": 2,
+  "bbox": [
+    -64.95164,
+    18.29906,
+    -64.79382,
+    18.3341
+  ],
+  "lastChecked": "2026-12-24"
+}

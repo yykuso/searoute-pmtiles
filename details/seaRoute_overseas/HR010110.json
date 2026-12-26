@@ -1,0 +1,20 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "プレコ（ウグリャン島）～オシュリャク～ザダル（ガジェニツァ）",
+  "portIds": [
+    "HR00028",
+    "HR00030",
+    "HR00023"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar_gazenica_-_osljak_-_preko_ugljan",
+  "freq": 2,
+  "freqInfo": "1日多数",
+  "durationInfo": "約25分",
+  "bbox": [
+    15.19443,
+    44.0759,
+    15.25621,
+    44.09371
+  ],
+  "lastChecked": "2026-12-24"
+}

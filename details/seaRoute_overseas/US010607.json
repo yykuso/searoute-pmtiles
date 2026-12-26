@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "フォントルロイ～ヴァション島",
+  "portIds": [
+    "US00054",
+    "US00055"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.46384,
+    47.51091,
+    -122.39649,
+    47.52318
+  ],
+  "lastChecked": "2026-12-24"
+}

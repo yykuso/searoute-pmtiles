@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Nabia",
+  "routeName": "カンガス～オンス島",
+  "portIds": [
+    "ES00051",
+    "ES00057"
+  ],
+  "url": "https://www.piratasdenabia.com/horarios-y-tarifas/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.92951,
+    42.239,
+    -8.77769,
+    42.37689
+  ],
+  "lastChecked": "2026-12-24"
+}

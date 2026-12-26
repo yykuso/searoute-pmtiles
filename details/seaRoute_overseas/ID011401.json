@@ -1,0 +1,24 @@
+{
+  "businessName": "PELNI（KM Tilongkabila）",
+  "routeName": "マカッサル～バウバウ～ラハ～クンダリ～ルウク～ゴロンタロ～ビトゥン",
+  "portIds": [
+    "ID00148",
+    "ID00149",
+    "ID00158",
+    "ID00159",
+    "ID00160",
+    "ID00161",
+    "ID00151"
+  ],
+  "url": "https://dishub.banggaikab.go.id/wp-content/uploads/2025/12/Jadwal-Kapal.pdf",
+  "freq": 1,
+  "freqInfo": "約2週間で1往復",
+  "shipName": "KM Tilongkabila",
+  "bbox": [
+    119.32189,
+    -5.75264,
+    125.19156,
+    1.43849
+  ],
+  "lastChecked": "2026-12-24"
+}

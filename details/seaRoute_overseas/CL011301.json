@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0009）",
+  "routeName": "チャナ～アチャオ／チャイテン",
+  "portIds": [
+    "CL00048",
+    "CL00046"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.49004,
+    -42.75439,
+    -72.83915,
+    -42.46315
+  ],
+  "lastChecked": "2026-12-24"
+}

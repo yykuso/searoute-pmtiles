@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Linea（コルシカ・リネア）",
+  "routeName": "マルセイユ～アジャクシオ",
+  "portIds": [
+    "FR00018",
+    "FR00017"
+  ],
+  "url": "https://www.corsicalinea.com/traversees/traversee-marseille-ajaccio/",
+  "freq": 2,
+  "bbox": [
+    5.30885,
+    41.82172,
+    8.75412,
+    43.31226
+  ],
+  "lastChecked": "2026-12-24"
+}

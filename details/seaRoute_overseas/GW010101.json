@@ -1,0 +1,20 @@
+{
+  "businessName": "Consulmar（コンスルマル）",
+  "routeName": "ビサウ～エンシュデ",
+  "portIds": [
+    "GW00001",
+    "GW00002"
+  ],
+  "url": "https://consulmarbissau.com/en/ferry-routes-bissau-bijagos-bubaque-orango/",
+  "freq": 2,
+  "freqInfo": "月～土 1日1往復（ビサウ8:00発、エンシュデ10:00発）",
+  "shipName": "Bijagos I",
+  "durationInfo": "約45分",
+  "bbox": [
+    -15.57467,
+    11.83636,
+    -15.42551,
+    11.86497
+  ],
+  "lastChecked": "2026-12-24"
+}

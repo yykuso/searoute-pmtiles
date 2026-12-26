@@ -1,0 +1,19 @@
+{
+  "businessName": "Caribbean Cruisin'（TCI Ferry）",
+  "routeName": "プロビデンシアレス（ヒービング・ダウン・ロック）～ベルフィールド（ノース・カイコス）",
+  "portIds": [
+    "TC00001",
+    "TC00002"
+  ],
+  "url": "https://www.visittci.com/north-caicos-middle-caicos/getting-here/north-caicos-ferry",
+  "freq": 2,
+  "freqInfo": "月～土5往復、日祝3往復",
+  "durationInfo": "約25分",
+  "bbox": [
+    -72.15654,
+    21.81527,
+    -72.04508,
+    21.93784
+  ],
+  "lastChecked": "2026-12-24"
+}

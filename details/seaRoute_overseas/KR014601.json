@@ -1,0 +1,19 @@
+{
+  "businessName": "세종해운（世宗海運）",
+  "routeName": "三木～長峰島",
+  "portIds": [
+    "KR00149",
+    "KR00150"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 3,
+  "freqInfo": "1日13往復",
+  "shipName": "世宗7号・世宗9号",
+  "bbox": [
+    126.38472,
+    37.50001,
+    126.45257,
+    37.53035
+  ],
+  "lastChecked": "2026-12-24"
+}

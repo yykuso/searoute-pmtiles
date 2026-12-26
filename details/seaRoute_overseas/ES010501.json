@@ -1,0 +1,17 @@
+{
+  "businessName": "Menorca Lines",
+  "routeName": "アルクディア（マヨルカ島）～シウタデリャ（メノルカ島）",
+  "portIds": [
+    "ES00019",
+    "ES00020"
+  ],
+  "url": "https://www.menorcalines.com/horarios-ferry-mallorca-menorca/",
+  "freq": 2,
+  "bbox": [
+    3.13767,
+    39.82277,
+    3.82719,
+    39.99291
+  ],
+  "lastChecked": "2026-12-24"
+}

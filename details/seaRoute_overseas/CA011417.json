@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ヘリオット・ベイ（クアドラ島）～ウェールタウン（コルテス島）",
+  "portIds": [
+    "CA00115",
+    "CA00116"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -125.21371,
+    50.10062,
+    -125.05386,
+    50.11072
+  ],
+  "lastChecked": "2026-12-24"
+}

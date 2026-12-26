@@ -1,0 +1,18 @@
+{
+  "businessName": "G&L Ferry",
+  "routeName": "マーシュ・ハーバー～ホープ・タウン（エルボー礁島）",
+  "portIds": [
+    "BS00007",
+    "BS00008"
+  ],
+  "url": "https://gandlferry.com/",
+  "freq": 3,
+  "freqInfo": "1日10便前後（片道）",
+  "bbox": [
+    -77.03789,
+    26.53982,
+    -76.9599,
+    26.55207
+  ],
+  "lastChecked": "2026-12-24"
+}

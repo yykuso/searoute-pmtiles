@@ -1,0 +1,19 @@
+{
+  "businessName": "Toremar",
+  "routeName": "リヴォルノ～カプライア",
+  "portIds": [
+    "IT00005",
+    "IT00033"
+  ],
+  "url": "https://www.toremar.it/it/tratte/tratte.html",
+  "freq": 1,
+  "freqInfo": "週数回",
+  "durationInfo": "2時間45分",
+  "bbox": [
+    9.83821,
+    43.0517,
+    10.30185,
+    43.55056
+  ],
+  "lastChecked": "2026-12-24"
+}

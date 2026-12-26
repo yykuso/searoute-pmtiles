@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "モルデ～セッケン",
+  "portIds": [
+    "NO00079",
+    "NO00080"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    7.16616,
+    62.67533,
+    7.30295,
+    62.73689
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Abu Dhabi Maritime",
+  "routeName": "ヤス・ベイ～ヤス・マリーナ～アル・バンダル（水上タクシー）",
+  "portIds": [
+    "AE00018",
+    "AE00019",
+    "AE00020"
+  ],
+  "url": "https://gulfnews.com/uae/transport/water-taxis-and-ferries-in-abu-dhabi-transport-700000-passengers-since-2021-1.500357338",
+  "freq": 2,
+  "freqInfo": "毎日、約1時間おき",
+  "bbox": [
+    54.59936,
+    24.45179,
+    54.61104,
+    24.46668
+  ],
+  "lastChecked": "2026-12-24"
+}

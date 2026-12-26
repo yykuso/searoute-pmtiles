@@ -1,0 +1,17 @@
+{
+  "businessName": "Gulen Skyssbåtservice（グーレン旅客船）",
+  "routeName": "ヘッレソイ～ヘルナール",
+  "portIds": [
+    "NO00326",
+    "NO00327"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    4.7434,
+    60.66192,
+    4.79016,
+    60.68699
+  ],
+  "lastChecked": "2026-12-24"
+}

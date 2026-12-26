@@ -1,0 +1,22 @@
+{
+  "businessName": "SNA Tuhaa Pae",
+  "routeName": "パペーテ（タヒチ島）～リマタラ島～ルルツ島～トゥブアイ島～ライババエ島～パペーテ",
+  "portIds": [
+    "PF00002",
+    "PF00009",
+    "PF00010",
+    "PF00011",
+    "PF00012"
+  ],
+  "url": "https://tapao.snathp.com/schedule/ship/1",
+  "freq": 2,
+  "shipName": "Tuhaa Pae IV（後継 Na Hiro e Pae）",
+  "durationInfo": "約8日（周回）",
+  "bbox": [
+    -152.80143,
+    -23.86778,
+    -147.67561,
+    -17.53216
+  ],
+  "lastChecked": "2026-12-24"
+}

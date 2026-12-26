@@ -1,0 +1,19 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "ニース～プロプリアーノ",
+  "portIds": [
+    "FR00022",
+    "FR00020"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "info": "夏中心の季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    7.28595,
+    41.647,
+    8.89889,
+    43.69365
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Geitanger Transport（ガイタンゲル運輸）",
+  "routeName": "クナップスコグ～ガイタンゲル",
+  "portIds": [
+    "NO00324",
+    "NO00325"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.05901,
+    60.38101,
+    5.0687,
+    60.39364
+  ],
+  "lastChecked": "2026-12-24"
+}

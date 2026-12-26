@@ -1,0 +1,17 @@
+{
+  "businessName": "Kerkyra Lines",
+  "routeName": "イグメニツァ～パクシ",
+  "portIds": [
+    "GR00098",
+    "GR00099"
+  ],
+  "url": "https://kerkyralines.com/route/",
+  "freq": 2,
+  "bbox": [
+    20.18703,
+    39.20319,
+    20.263,
+    39.49902
+  ],
+  "lastChecked": "2026-12-24"
+}

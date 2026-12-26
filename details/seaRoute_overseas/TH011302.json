@@ -1,0 +1,22 @@
+{
+  "businessName": "Ao Nang Travel & Tour（アオナン・プリンセス）",
+  "routeName": "アオナン～ライレイ～ランタ島",
+  "portIds": [
+    "TH00030",
+    "TH00037",
+    "TH00029"
+  ],
+  "url": "https://www.aonangtravel.co.th/en",
+  "info": "雨季は毎日運航ではない",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "Ao Nang Princess",
+  "durationInfo": "約2時間～2時間15分",
+  "bbox": [
+    98.79468,
+    7.64875,
+    99.04116,
+    8.04758
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "ゴールトワ～ハーミテージ",
+  "portIds": [
+    "CA00034",
+    "CA00033"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/n-mcallum/",
+  "freq": 2,
+  "shipName": "MV Marine Eagle",
+  "durationInfo": "約20分",
+  "bbox": [
+    -55.92878,
+    47.56035,
+    -55.89977,
+    47.60677
+  ],
+  "lastChecked": "2026-12-24"
+}

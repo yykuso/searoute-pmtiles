@@ -1,0 +1,18 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "アスクヴォル～フーレ～イェルヴィーク",
+  "portIds": [
+    "NO00311",
+    "NO00312",
+    "NO00313"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.01604,
+    61.2981,
+    5.09129,
+    61.34847
+  ],
+  "lastChecked": "2026-12-24"
+}

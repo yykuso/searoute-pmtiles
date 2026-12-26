@@ -1,0 +1,17 @@
+{
+  "businessName": "Guerreiro & Guadiana",
+  "routeName": "オリャン～アルモナ島",
+  "portIds": [
+    "PT00018",
+    "PT00019"
+  ],
+  "url": "https://echoboomer.pt/ligacao-fluvial-olhao-ilhas-cobra-animas-carrinhos/",
+  "freq": 2,
+  "bbox": [
+    -7.83714,
+    37.02208,
+    -7.80602,
+    37.02785
+  ],
+  "lastChecked": "2026-12-24"
+}

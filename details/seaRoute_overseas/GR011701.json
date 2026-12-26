@@ -1,0 +1,17 @@
+{
+  "businessName": "Dodekanisos Seaways",
+  "routeName": "ロドス～シミ（パノルミティス）",
+  "portIds": [
+    "GR00006",
+    "GR00085"
+  ],
+  "url": "https://www.12ne.gr/en/destinations",
+  "freq": 2,
+  "bbox": [
+    27.82525,
+    36.445,
+    28.23201,
+    36.55328
+  ],
+  "lastChecked": "2026-12-24"
+}

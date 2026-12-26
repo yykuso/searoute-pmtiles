@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "デンマン島東（グラベリー・ベイ）～シングル・スピット（ホーンビー島）",
+  "portIds": [
+    "CA00111",
+    "CA00112"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -124.70913,
+    49.49407,
+    -124.70423,
+    49.51125
+  ],
+  "lastChecked": "2026-12-24"
+}

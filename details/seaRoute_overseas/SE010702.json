@@ -1,0 +1,19 @@
+{
+  "businessName": "Västtrafik（運航会社は要確認）",
+  "routeName": "ヘーレーン島～ヒルケスンド",
+  "portIds": [
+    "SE00138",
+    "SE00139"
+  ],
+  "url": "https://www.vastsverige.com/en/orust/things-to-do/boating/ferry-lines/",
+  "freq": 2,
+  "freqInfo": "毎日運航",
+  "durationInfo": "約5分",
+  "bbox": [
+    11.51335,
+    58.01507,
+    11.51421,
+    58.01591
+  ],
+  "lastChecked": "2026-12-24"
+}

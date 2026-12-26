@@ -1,0 +1,19 @@
+{
+  "businessName": "Weesam Express",
+  "routeName": "サンボアンガ～イサベラ（バシラン島）",
+  "portIds": [
+    "PH00001",
+    "PH00146"
+  ],
+  "url": "https://pamasahe.com/posts/weesam-express-revises-zamboanga-isabela-ferry-schedule-from-december-13",
+  "freq": 3,
+  "freqInfo": "毎日3往復",
+  "durationInfo": "約1時間",
+  "bbox": [
+    121.97079,
+    6.70845,
+    122.0779,
+    6.90061
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Lovundskyss（ロヴンドシュス）",
+  "routeName": "ネスナ～ネスナ諸島（旅客船）",
+  "portIds": [
+    "NO00150",
+    "NO00158"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.8572,
+    66.20046,
+    13.01032,
+    66.23478
+  ],
+  "lastChecked": "2026-12-24"
+}

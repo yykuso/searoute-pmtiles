@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～ラブアン・バジョ",
+  "portIds": [
+    "ID00147",
+    "ID00035"
+  ],
+  "url": "https://rri.co.id/ende/regional/2188964/dharma-lautan-utama-labuan-bajo-siap-layani-arus-mudik-lebaran-2026",
+  "freq": 2,
+  "shipName": "KM Dharma Rucitra 7",
+  "bbox": [
+    112.73307,
+    -8.49209,
+    119.87508,
+    -7.1893
+  ],
+  "lastChecked": "2026-12-24"
+}

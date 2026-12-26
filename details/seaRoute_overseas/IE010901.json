@@ -1,0 +1,18 @@
+{
+  "businessName": "Cape Clear Ferries（ケープ・クリア・フェリーズ）",
+  "routeName": "ボルティモア～ケープ・クリア島",
+  "portIds": [
+    "IE00021",
+    "IE00022"
+  ],
+  "url": "https://www.capeclearferries.com/timetables/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -9.50434,
+    51.44067,
+    -9.37482,
+    51.48321
+  ],
+  "lastChecked": "2026-12-24"
+}

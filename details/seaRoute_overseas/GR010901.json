@@ -1,0 +1,23 @@
+{
+  "businessName": "Aegean Flying Dolphins",
+  "routeName": "ヴォロス～スキアトス～グロッサ～スコペロス～アロニソス",
+  "portIds": [
+    "GR00066",
+    "GR00067",
+    "GR00068",
+    "GR00069",
+    "GR00070"
+  ],
+  "url": "https://www.aegeanflyingdolphins.gr/timetables-sporades/",
+  "freq": 2,
+  "freqInfo": "夏季は毎日",
+  "shipName": "Erato、XIX",
+  "durationInfo": "約3時間",
+  "bbox": [
+    22.93976,
+    39.06582,
+    23.87579,
+    39.3572
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "中遠海運客運（海南海峡航運の子会社）",
+  "routeName": "大連（大連湾総合交通枢紐）～烟台（烟台港客運北站）",
+  "portIds": [
+    "CN00037",
+    "CN00038"
+  ],
+  "url": "https://www.cnfin.com/cmjj-lb/detail/20260701/4434094_1.html",
+  "freq": 2,
+  "freqInfo": "1日2往復（2026年7月）",
+  "shipName": "畅龙海、顺龙海 など",
+  "durationInfo": "約6時間30分",
+  "bbox": [
+    121.37698,
+    37.55837,
+    121.76278,
+    39.0264
+  ],
+  "lastChecked": "2026-12-24"
+}

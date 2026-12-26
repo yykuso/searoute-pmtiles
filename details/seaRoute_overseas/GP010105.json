@@ -1,0 +1,19 @@
+{
+  "businessName": "FRS Express des Îles",
+  "routeName": "ポワンタピートル～グラン・ブール（マリー・ガラント）",
+  "portIds": [
+    "GP00001",
+    "GP00005"
+  ],
+  "url": "https://www.frs-express.com/en/boat-tickets-for-marie-galante-1",
+  "freq": 3,
+  "freqInfo": "1日2～3往復",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -61.54274,
+    15.88008,
+    -61.31714,
+    16.24093
+  ],
+  "lastChecked": "2026-12-24"
+}

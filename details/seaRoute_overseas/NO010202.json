@@ -1,0 +1,17 @@
+{
+  "businessName": "Sørlandets Maritime（セールランデッツ・マリタイム）",
+  "routeName": "リュンゴール～ヤイヴィング",
+  "portIds": [
+    "NO00012",
+    "NO00013"
+  ],
+  "url": "https://www.akt.no/planlegg-reisen/rutetabeller-agder/",
+  "freq": 2,
+  "bbox": [
+    9.12001,
+    58.6329,
+    9.13204,
+    58.64398
+  ],
+  "lastChecked": "2026-12-24"
+}

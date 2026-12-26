@@ -1,0 +1,20 @@
+{
+  "businessName": "Blue Star Ferries（Attica）",
+  "routeName": "ピレウス～パトモス～レロス～コス～ロドス",
+  "portIds": [
+    "GR00016",
+    "GR00014",
+    "GR00034",
+    "GR00007",
+    "GR00006"
+  ],
+  "url": "https://www.bluestarferries.com/en-gb/informations/2026/3-1-26-13-1-26-previous-itineraries-modifications-due-to-adverse-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    23.61118,
+    36.445,
+    28.23201,
+    37.94733
+  ],
+  "lastChecked": "2026-12-24"
+}

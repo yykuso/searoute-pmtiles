@@ -1,0 +1,23 @@
+{
+  "businessName": "해광운수（海光運輸）",
+  "routeName": "莞島～毛黄島～徳牛島～生日島（龍出）～黄済島",
+  "portIds": [
+    "KR00022",
+    "KR00270",
+    "KR00271",
+    "KR00272",
+    "KR00273"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=370",
+  "freq": 2,
+  "freqInfo": "1日2便",
+  "shipName": "ソムサラン5号",
+  "durationInfo": "約1時間30分～2時間",
+  "bbox": [
+    126.76228,
+    34.1925,
+    127.08157,
+    34.3192
+  ],
+  "lastChecked": "2026-12-24"
+}

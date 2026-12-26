@@ -1,0 +1,19 @@
+{
+  "businessName": "Western Isles Cruises（ノイダート・フェリー）",
+  "routeName": "マレーグ～インヴァリー（ノイダート半島）～ターベット",
+  "portIds": [
+    "GB00057",
+    "GB00125",
+    "GB00126"
+  ],
+  "url": "https://westernislescruises.co.uk/ferry-timetable/",
+  "freq": 2,
+  "durationInfo": "約30～45分",
+  "bbox": [
+    -5.82784,
+    56.97013,
+    -5.63513,
+    57.03811
+  ],
+  "lastChecked": "2026-12-24"
+}

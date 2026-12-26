@@ -1,0 +1,17 @@
+{
+  "businessName": "MEI Paldo C-Ferry Lines",
+  "routeName": "マンダウエ～ピトゴ（カルロス・P・ガルシア島）",
+  "portIds": [
+    "PH00122",
+    "PH00128"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.94804,
+    10.12334,
+    124.55075,
+    10.3418
+  ],
+  "lastChecked": "2026-12-24"
+}

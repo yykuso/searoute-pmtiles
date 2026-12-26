@@ -1,0 +1,20 @@
+{
+  "businessName": "Steamship Authority（ウッズホール・マーサズヴィニヤード・ナンタケット汽船公社）",
+  "routeName": "ウッズホール～オークブラフス",
+  "portIds": [
+    "US00209",
+    "US00211"
+  ],
+  "url": "https://www.mvtimes.com/2026/05/14/oak-bluffs-welcomes-first-ferry-of-the-summer/",
+  "info": "季節運航（10月下旬～5月中旬は休み）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    -70.67231,
+    41.45844,
+    -70.5529,
+    41.52296
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Dentur Avrasya",
+  "routeName": "ベシクタシュ～カバタシュ～シルケジ～ヘイベリアダ島～ビュユクアダ島",
+  "portIds": [
+    "TR00029",
+    "TR00030",
+    "TR00031",
+    "TR00032",
+    "TR00028"
+  ],
+  "url": "https://www.denturavrasya.com/tr-TR/hatlarimiz/adalar",
+  "freq": 2,
+  "bbox": [
+    28.97773,
+    40.87473,
+    29.12556,
+    41.04083
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "BreizhGo Île d'Arz（Bateaux-bus du Golfe）",
+  "routeName": "ヴァンヌ～セネ～アルズ島",
+  "portIds": [
+    "FR00072",
+    "FR00073",
+    "FR00071"
+  ],
+  "url": "https://morbihan.com/a-voir-a-faire/activites-et-loisirs/breizh-go-ile-darz-vannes-fr-4411999/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "bbox": [
+    -2.79333,
+    47.6067,
+    -2.76158,
+    47.63815
+  ],
+  "lastChecked": "2026-12-24"
+}

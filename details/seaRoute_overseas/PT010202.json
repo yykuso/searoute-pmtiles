@@ -1,0 +1,19 @@
+{
+  "businessName": "Atlantic Ferries",
+  "routeName": "セトゥーバル～トロイア・マリーナ",
+  "portIds": [
+    "PT00013",
+    "PT00015"
+  ],
+  "url": "https://www.atlanticferries.pt/",
+  "freq": 2,
+  "shipName": "高速船（カタマラン）",
+  "durationInfo": "約15分",
+  "bbox": [
+    -8.90097,
+    38.49482,
+    -8.88928,
+    38.52036
+  ],
+  "lastChecked": "2026-12-24"
+}

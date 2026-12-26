@@ -1,0 +1,18 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "イェクトヴィーク～ロドイ～ノールネスオイ",
+  "portIds": [
+    "NO00164",
+    "NO00162",
+    "NO00165"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.65962,
+    66.55978,
+    13.28515,
+    66.65617
+  ],
+  "lastChecked": "2026-12-24"
+}

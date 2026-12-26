@@ -1,0 +1,18 @@
+{
+  "businessName": "ACTV（11番）",
+  "routeName": "リド～ペッレストリーナ～キオッジャ",
+  "portIds": [
+    "IT00074",
+    "IT00086",
+    "IT00087"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.28081,
+    45.22349,
+    12.36807,
+    45.4178
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Boston Harbor City Cruises",
+  "routeName": "ボストン～プロビンスタウン",
+  "portIds": [
+    "US00221",
+    "US00220"
+  ],
+  "url": "https://citycruises.com/tickets/boston/bostons-provincetown-cape-cod-fast-ferry",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026-05-16からの季節運航",
+  "shipName": "Salacia",
+  "durationInfo": "約90分",
+  "bbox": [
+    -71.05046,
+    42.01731,
+    -70.16271,
+    42.35997
+  ],
+  "lastChecked": "2026-12-24"
+}

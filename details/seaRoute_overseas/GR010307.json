@@ -1,0 +1,23 @@
+{
+  "businessName": "Hellenic Seaways（Attica）",
+  "routeName": "ミロス～キモロス～フォレガンドロス～シキノス～イオス～ナクソス～パロス～シロス",
+  "portIds": [
+    "GR00019",
+    "GR00055",
+    "GR00056",
+    "GR00057",
+    "GR00022",
+    "GR00021",
+    "GR00020",
+    "GR00024"
+  ],
+  "url": "https://www.bluestarferries.com/en-gb/informations/2026/3-1-26-13-1-26-previous-itineraries-modifications-due-to-adverse-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    24.39668,
+    36.60429,
+    25.37144,
+    37.4409
+  ],
+  "lastChecked": "2026-12-24"
+}

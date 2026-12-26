@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "シャイ～グートヴィーク",
+  "portIds": [
+    "NO00047",
+    "NO00048"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    11.73812,
+    65.08333,
+    11.82983,
+    65.08781
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "サンネスショーエン～ヘロイ諸島（サンドヴァール）",
+  "portIds": [
+    "NO00140",
+    "NO00145"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    11.9965,
+    65.89513,
+    12.63915,
+    66.02697
+  ],
+  "lastChecked": "2026-12-24"
+}

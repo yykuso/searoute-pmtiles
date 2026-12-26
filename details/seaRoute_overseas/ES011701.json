@@ -1,0 +1,18 @@
+{
+  "businessName": "Naviera Nabia",
+  "routeName": "ビーゴ～モアーニャ",
+  "portIds": [
+    "ES00050",
+    "ES00052"
+  ],
+  "url": "https://www.piratasdenabia.com/linea-regular-moana-vigo/",
+  "freq": 3,
+  "freqInfo": "1日約19往復（平日、2026年12月）",
+  "bbox": [
+    -8.73869,
+    42.24184,
+    -8.72392,
+    42.27552
+  ],
+  "lastChecked": "2026-12-24"
+}

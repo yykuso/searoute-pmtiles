@@ -1,0 +1,19 @@
+{
+  "businessName": "Hydra Lines",
+  "routeName": "イドラ～メトヒ",
+  "portIds": [
+    "GR00049",
+    "GR00124"
+  ],
+  "url": "https://www.hydralines.gr/",
+  "info": "年末年始は運休（2027年1月5日まで）",
+  "note": "suspend",
+  "freq": 2,
+  "bbox": [
+    23.41738,
+    37.3508,
+    23.46673,
+    37.40619
+  ],
+  "lastChecked": "2026-12-24"
+}

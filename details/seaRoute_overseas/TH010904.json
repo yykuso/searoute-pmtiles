@@ -1,0 +1,19 @@
+{
+  "businessName": "Andaman Wave Master",
+  "routeName": "ピピ島（トンサイ）～ピピ島（レムトン）",
+  "portIds": [
+    "TH00027",
+    "TH00042"
+  ],
+  "url": "https://www.andamanwavemaster.com/ferry/",
+  "freq": 2,
+  "shipName": "Phi Phi Island Shuttle",
+  "durationInfo": "約1時間",
+  "bbox": [
+    98.77086,
+    7.7285,
+    98.78686,
+    7.73741
+  ],
+  "lastChecked": "2026-12-24"
+}

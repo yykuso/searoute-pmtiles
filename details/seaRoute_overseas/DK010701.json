@@ -1,0 +1,19 @@
+{
+  "businessName": "Barsøfærgen（オーベンロー市）",
+  "routeName": "バルスー・ラネン～バルスー島",
+  "portIds": [
+    "DK00029",
+    "DK00030"
+  ],
+  "url": "https://aabenraa.dk/borger/trafik-og-groenne-omraader/barsoefaergen/",
+  "freq": 2,
+  "freqInfo": "1日数便",
+  "durationInfo": "約20分",
+  "bbox": [
+    9.5143,
+    55.10996,
+    9.5499,
+    55.11944
+  ],
+  "lastChecked": "2026-12-24"
+}

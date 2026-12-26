@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ヨンダール～トルヴィークビグド",
+  "portIds": [
+    "NO00259",
+    "NO00260"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    6.17191,
+    60.27571,
+    6.25128,
+    60.30077
+  ],
+  "lastChecked": "2026-12-24"
+}

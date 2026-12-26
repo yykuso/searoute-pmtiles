@@ -1,0 +1,21 @@
+{
+  "businessName": "Ionian Sea Ferries",
+  "routeName": "ペサダ～アギオス・ニコラオス（ザキントス）",
+  "portIds": [
+    "GR00105",
+    "GR00106"
+  ],
+  "url": "https://www.ionianseaferries.gr/el/",
+  "info": "5～10月の運航（冬季運休）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "5月～10月",
+  "shipName": "Vassos K",
+  "bbox": [
+    20.58976,
+    37.90805,
+    20.71342,
+    38.10734
+  ],
+  "lastChecked": "2026-12-24"
+}

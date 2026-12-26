@@ -1,0 +1,19 @@
+{
+  "businessName": "Kona Winds Yacht Charters（BC Ferriesの委託）",
+  "routeName": "ラングデール～キーツ・ランディング（キーツ島）～ニュー・ブライトン（ガンビア島）",
+  "portIds": [
+    "CA00092",
+    "CA00140",
+    "CA00141"
+  ],
+  "url": "https://www.bcferries.com/travel-boarding/terminal-directions-parking-food/keats-island-keats-landing/KTS",
+  "freq": 2,
+  "freqInfo": "一部は呼び出し制",
+  "bbox": [
+    -123.4846,
+    49.39447,
+    -123.43958,
+    49.44999
+  ],
+  "lastChecked": "2026-12-24"
+}

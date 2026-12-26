@@ -1,0 +1,18 @@
+{
+  "businessName": "GNV",
+  "routeName": "バルセロナ～イビサ",
+  "portIds": [
+    "ES00003",
+    "ES00016"
+  ],
+  "url": "https://www.gnv.it/es/destinos-ferris/baleares/barcelona-ibiza",
+  "freq": 2,
+  "durationInfo": "約8時間30分～9時間45分",
+  "bbox": [
+    1.44661,
+    38.89602,
+    2.18486,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

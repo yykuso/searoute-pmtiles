@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ムイゴック（モンカイ）～ヴィントゥック島",
+  "portIds": [
+    "VN00034",
+    "VN00035"
+  ],
+  "url": "https://daibieunhandan.vn/dao-vinh-thuc-vien-ngoc-tho-noi-dia-dau-dong-bac-10428695.html",
+  "freq": 2,
+  "durationInfo": "約10分（高速艇）",
+  "bbox": [
+    107.94538,
+    21.39299,
+    107.96556,
+    21.43522
+  ],
+  "lastChecked": "2026-12-24"
+}

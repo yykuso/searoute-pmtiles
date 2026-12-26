@@ -1,0 +1,19 @@
+{
+  "businessName": "Cranberry Cove Ferry",
+  "routeName": "サウスウェストハーバー・マンセット～クランベリー諸島",
+  "portIds": [
+    "US00259",
+    "US00257"
+  ],
+  "url": "https://downeastwindjammer.com/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -68.30848,
+    44.2593,
+    -68.26983,
+    44.27259
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Seastreak",
+  "routeName": "アトランティック・ハイランズ（NJ）～マンハッタン（ピア11・東35丁目）",
+  "portIds": [
+    "US00171",
+    "US00139"
+  ],
+  "url": "https://seastreak.com/ferry-routes-and-schedules/between-new-jersey-and-new-york-city/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -74.04588,
+    40.41923,
+    -74.00999,
+    40.70055
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "BUDO",
+  "routeName": "ムダニヤ～アルムトル（イフラス）～カバタシュ",
+  "portIds": [
+    "TR00066",
+    "TR00063",
+    "TR00030"
+  ],
+  "url": "https://www.haberturk.com/bilgi/foto/budo-iptal-seferler-listesi-6-aralik-2026-budo-hangi-seferler-iptal-edildi-3932669",
+  "freq": 2,
+  "bbox": [
+    28.77326,
+    40.3744,
+    28.99743,
+    41.0332
+  ],
+  "lastChecked": "2026-12-24"
+}

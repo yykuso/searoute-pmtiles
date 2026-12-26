@@ -1,0 +1,17 @@
+{
+  "businessName": "FRS Express des Îles",
+  "routeName": "テール・ド・オー～テール・ド・バ（レ・サント）",
+  "portIds": [
+    "GP00003",
+    "GP00004"
+  ],
+  "url": "https://www.frs-express.com/en/timetable-rates/les-saintes-from-trois-rivieres-timetables-fares",
+  "freq": 2,
+  "bbox": [
+    -61.61641,
+    15.85254,
+    -61.58353,
+    15.86912
+  ],
+  "lastChecked": "2026-12-24"
+}

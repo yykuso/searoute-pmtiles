@@ -1,0 +1,19 @@
+{
+  "businessName": "Atienza Inter-Island Ferries",
+  "routeName": "マニラ～コロン",
+  "portIds": [
+    "PH00055",
+    "PH00053"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 1,
+  "freqInfo": "週1往復（水曜発）",
+  "shipName": "MV Island Star-M",
+  "bbox": [
+    120.21147,
+    11.97191,
+    120.96324,
+    14.59576
+  ],
+  "lastChecked": "2026-12-24"
+}

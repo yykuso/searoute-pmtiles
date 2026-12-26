@@ -1,0 +1,18 @@
+{
+  "businessName": "NCDOT Ferry Division（州フェリー局）",
+  "routeName": "シーダーアイランド～オクラコーク",
+  "portIds": [
+    "US00104",
+    "US00105"
+  ],
+  "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-05-18-pamlico-sound-routes-summer.aspx",
+  "freq": 3,
+  "freqInfo": "夏は各方向1日4便",
+  "bbox": [
+    -76.31405,
+    35.01871,
+    -75.98642,
+    35.11542
+  ],
+  "lastChecked": "2026-12-24"
+}

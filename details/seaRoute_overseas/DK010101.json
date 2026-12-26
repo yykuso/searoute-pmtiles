@@ -1,0 +1,19 @@
+{
+  "businessName": "Aarøfærgen（ハーダスレウ市）",
+  "routeName": "オーレスン～オー島",
+  "portIds": [
+    "DK00013",
+    "DK00014"
+  ],
+  "url": "https://www.haderslev.dk/en/aaroe-ferry",
+  "freq": 2,
+  "freqInfo": "毎日 6時台～23時台",
+  "durationInfo": "約7分",
+  "bbox": [
+    9.71289,
+    55.26014,
+    9.7306,
+    55.26216
+  ],
+  "lastChecked": "2026-12-24"
+}

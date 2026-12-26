@@ -1,0 +1,21 @@
+{
+  "businessName": "Alicost",
+  "routeName": "イスキア～カプリ",
+  "portIds": [
+    "IT00053",
+    "IT00051"
+  ],
+  "url": "https://www.alilauro.it/en/tratte/ischia-capri-capri-ischia/",
+  "info": "季節運航。冬は休み、2027年に再開",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約50分",
+  "bbox": [
+    13.93938,
+    40.55604,
+    14.24456,
+    40.74838
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Tigerline Ferry / Siri Lanta（タイガーライン）",
+  "routeName": "ランタ島～ジャム島～クラビ（アオナムマオ）～ヤオノイ島～ヤオヤイ島",
+  "portIds": [
+    "TH00029",
+    "TH00038",
+    "TH00040",
+    "TH00036",
+    "TH00035"
+  ],
+  "url": "https://www.tigerlineferry.com/time-table",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "durationInfo": "約2時間15分",
+  "bbox": [
+    98.56457,
+    7.64885,
+    99.04136,
+    8.09351
+  ],
+  "lastChecked": "2026-12-24"
+}

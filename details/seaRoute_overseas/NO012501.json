@@ -1,0 +1,17 @@
+{
+  "businessName": "Osterøy Ferjeselskap（オステロイ・フェリー）",
+  "routeName": "ヴァーレストランドフォッセン～ブライスタイン",
+  "portIds": [
+    "NO00284",
+    "NO00285"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.3998,
+    60.49022,
+    5.42692,
+    60.50497
+  ],
+  "lastChecked": "2026-12-24"
+}

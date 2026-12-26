@@ -1,0 +1,18 @@
+{
+  "businessName": "Karu'Ferry",
+  "routeName": "ポワンタピートル～サン・ルイ（マリー・ガラント）",
+  "portIds": [
+    "GP00001",
+    "GP00006"
+  ],
+  "url": "https://www.karuferry.com/",
+  "freq": 2,
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    -61.5426,
+    15.95392,
+    -61.32065,
+    16.24093
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "ニース～アジャクシオ",
+  "portIds": [
+    "FR00022",
+    "FR00017"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "freq": 2,
+  "bbox": [
+    7.28485,
+    41.82265,
+    8.75287,
+    43.69346
+  ],
+  "lastChecked": "2026-12-24"
+}

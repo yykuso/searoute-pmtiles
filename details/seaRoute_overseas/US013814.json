@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ポートインペリアル（ウィーホーケン）～ブルックフィールド・プレイス",
+  "portIds": [
+    "US00167",
+    "US00161"
+  ],
+  "url": "https://www.nywaterway.com/PortImpWee-WFCRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.02252,
+    40.71516,
+    -74.008,
+    40.77656
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "GNV",
+  "routeName": "ジェノヴァ～オルビア",
+  "portIds": [
+    "IT00001",
+    "IT00067"
+  ],
+  "url": "https://www.gnv.it/it/destinazioni-traghetti/sardegna/genova-olbia",
+  "freq": 2,
+  "bbox": [
+    8.91326,
+    40.92268,
+    9.69248,
+    44.41289
+  ],
+  "lastChecked": "2026-12-24"
+}

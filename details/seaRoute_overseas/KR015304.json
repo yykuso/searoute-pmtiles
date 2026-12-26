@@ -1,0 +1,24 @@
+{
+  "businessName": "해광운수（海光運輸）",
+  "routeName": "木浦～珍島（シミ）～加沙島～倉柔～観梅島～西巨次島",
+  "portIds": [
+    "KR00025",
+    "KR00261",
+    "KR00262",
+    "KR00252",
+    "KR00253",
+    "KR00255"
+  ],
+  "url": "https://www.jindo.go.kr/tour/sub.cs?m=81",
+  "freq": 2,
+  "freqInfo": "1日1便（2隻で交互に往復）",
+  "shipName": "ソムサラン10号・13号",
+  "durationInfo": "約9時間30分",
+  "bbox": [
+    125.91631,
+    34.2396,
+    126.38292,
+    34.7888
+  ],
+  "lastChecked": "2026-12-24"
+}

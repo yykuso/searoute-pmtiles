@@ -1,0 +1,19 @@
+{
+  "businessName": "Rottnest Fast Ferries",
+  "routeName": "ヒラリーズ～ロットネスト島",
+  "portIds": [
+    "AU00096",
+    "AU00093"
+  ],
+  "url": "https://www.rottnestfastferries.com.au/ferry-booking/rottnest-ferry-timetable",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約45分",
+  "bbox": [
+    115.54353,
+    -31.99604,
+    115.73898,
+    -31.82194
+  ],
+  "lastChecked": "2026-12-24"
+}

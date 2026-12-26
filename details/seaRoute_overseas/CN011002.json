@@ -1,0 +1,17 @@
+{
+  "businessName": "（各社）",
+  "routeName": "杏樹屯（金州）～広鹿島（北小圏）",
+  "portIds": [
+    "CN00071",
+    "CN00072"
+  ],
+  "url": "https://dalian.runsky.com/2026-03/15/content_6271439.html",
+  "freq": 2,
+  "bbox": [
+    122.19945,
+    39.20384,
+    122.33474,
+    39.25733
+  ],
+  "lastChecked": "2026-12-24"
+}

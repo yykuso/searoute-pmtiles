@@ -1,0 +1,21 @@
+{
+  "businessName": "신한해운（新韓海運）",
+  "routeName": "大川～孝子島～元山島（仙村）",
+  "portIds": [
+    "KR00161",
+    "KR00165",
+    "KR00166"
+  ],
+  "url": "http://www.shinhanhewoon.com/timer/index.jsp",
+  "freq": 2,
+  "freqInfo": "冬は1日2往復、夏は3往復",
+  "shipName": "新韓高速フェリー・ヘラン",
+  "durationInfo": "約35～40分",
+  "bbox": [
+    126.43508,
+    36.32838,
+    126.51248,
+    36.3836
+  ],
+  "lastChecked": "2026-12-24"
+}

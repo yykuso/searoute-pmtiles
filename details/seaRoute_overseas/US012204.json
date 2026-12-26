@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Packers（国立公園の島への定期船）",
+  "routeName": "ベンチュラ～サンミゲル島",
+  "portIds": [
+    "US00094",
+    "US00098"
+  ],
+  "url": "https://islandpackers.com/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -120.35868,
+    34.05051,
+    -119.26399,
+    34.24992
+  ],
+  "lastChecked": "2026-12-24"
+}

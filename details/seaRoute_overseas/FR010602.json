@@ -1,0 +1,19 @@
+{
+  "businessName": "Compagnie Vendéenne",
+  "routeName": "サン・ジル・クロワ・ド・ヴィ～ポール・ジョアンヴィル（ユー島）",
+  "portIds": [
+    "FR00032",
+    "FR00031"
+  ],
+  "url": "https://www.compagnie-vendeenne.com/fr/tarifs",
+  "info": "冬は運休（2027年は3/26から）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -2.34842,
+    46.68531,
+    -1.94742,
+    46.72924
+  ],
+  "lastChecked": "2026-12-24"
+}

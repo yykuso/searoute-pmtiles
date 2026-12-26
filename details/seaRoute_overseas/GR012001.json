@@ -1,0 +1,19 @@
+{
+  "businessName": "Kerkyra Lines",
+  "routeName": "イグメニツァ～コルフ",
+  "portIds": [
+    "GR00098",
+    "GR00003"
+  ],
+  "url": "https://kerkyralines.com/route/",
+  "freq": 2,
+  "freqInfo": "毎日多数",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    19.9105,
+    39.49753,
+    20.263,
+    39.63276
+  ],
+  "lastChecked": "2026-12-24"
+}

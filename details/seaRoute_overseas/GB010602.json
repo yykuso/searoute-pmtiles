@@ -1,0 +1,18 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "ガッチャー（イェル島）～ベルモント（アンスト島）",
+  "portIds": [
+    "GB00097",
+    "GB00098"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "freq": 2,
+  "durationInfo": "約10分",
+  "bbox": [
+    -0.99636,
+    60.67311,
+    -0.96679,
+    60.68369
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Connections（グルート・アイランド）",
+  "routeName": "グルート・アイランド～ビッカートン島～ヌンブルワー",
+  "portIds": [
+    "AU00102",
+    "AU00103",
+    "AU00104"
+  ],
+  "url": "https://www.islandconnections.com.au/groote-eylandt/ferry-information/timetable/",
+  "freq": 2,
+  "freqInfo": "平日のみ",
+  "bbox": [
+    135.72516,
+    -14.286,
+    136.41812,
+    -13.82359
+  ],
+  "lastChecked": "2026-12-24"
+}

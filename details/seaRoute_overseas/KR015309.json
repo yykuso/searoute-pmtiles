@@ -1,0 +1,21 @@
+{
+  "businessName": "해광운수（海光運輸）",
+  "routeName": "蘆花島（梨木）～所安島～唐寺島",
+  "portIds": [
+    "KR00280",
+    "KR00266",
+    "KR00281"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=368",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "ソムサラン1号",
+  "durationInfo": "約50分",
+  "bbox": [
+    126.57288,
+    34.10601,
+    126.63439,
+    34.1796
+  ],
+  "lastChecked": "2026-12-24"
+}

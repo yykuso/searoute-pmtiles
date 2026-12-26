@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "トゥーロン～アジャクシオ",
+  "portIds": [
+    "FR00016",
+    "FR00017"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "freq": 2,
+  "bbox": [
+    5.9191,
+    41.82218,
+    8.75348,
+    43.11722
+  ],
+  "lastChecked": "2026-12-24"
+}

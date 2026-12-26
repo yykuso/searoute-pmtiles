@@ -1,0 +1,18 @@
+{
+  "businessName": "Kitsap Transit",
+  "routeName": "キングストン～シアトル（高速旅客船）",
+  "portIds": [
+    "US00050",
+    "US00051"
+  ],
+  "url": "https://www.kitsaptransit.com/service/fast-ferry",
+  "freq": 2,
+  "durationInfo": "約40分",
+  "bbox": [
+    -122.49544,
+    47.60116,
+    -122.3392,
+    47.79398
+  ],
+  "lastChecked": "2026-12-24"
+}

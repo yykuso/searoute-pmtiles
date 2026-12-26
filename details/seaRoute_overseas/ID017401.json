@@ -1,0 +1,25 @@
+{
+  "businessName": "PELNI（KM Gunung Dempo）",
+  "routeName": "ジャカルタ～スラバヤ～マカッサル～アンボン～ソロン～マノクワリ～ワシオル～ナビレ～ジャヤプラ",
+  "portIds": [
+    "ID00335",
+    "ID00147",
+    "ID00148",
+    "ID00242",
+    "ID00154",
+    "ID00155",
+    "ID00249",
+    "ID00085",
+    "ID00157"
+  ],
+  "url": "https://travel.tribunnews.com/ticketing/149377/jadwal-km-gunung-dempo-desember-2026-januari-2027-cek-rute",
+  "freq": 2,
+  "shipName": "KM Gunung Dempo",
+  "bbox": [
+    106.88239,
+    -7.19641,
+    140.76532,
+    -0.31296
+  ],
+  "lastChecked": "2026-12-24"
+}

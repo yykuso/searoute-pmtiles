@@ -1,0 +1,19 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ボスタンジュ～モダ～カラキョイ～カバタシュ",
+  "portIds": [
+    "TR00033",
+    "TR00088",
+    "TR00025",
+    "TR00030"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-sehir-hatlari-vapur-ucret-tarifesi-2026-guncel-654761",
+  "freq": 2,
+  "bbox": [
+    28.97667,
+    40.9496,
+    29.09456,
+    41.0332
+  ],
+  "lastChecked": "2026-12-24"
+}

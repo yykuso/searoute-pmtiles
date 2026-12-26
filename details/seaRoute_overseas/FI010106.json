@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "イニオー（カンヴィーク）～クスタヴィ（ヘポニエミ）",
+  "portIds": [
+    "FI00020",
+    "FI00021"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/inio-kustavi.html",
+  "freq": 2,
+  "bbox": [
+    21.39611,
+    60.43943,
+    21.43464,
+    60.48603
+  ],
+  "lastChecked": "2026-12-24"
+}

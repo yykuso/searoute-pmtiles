@@ -1,0 +1,22 @@
+{
+  "businessName": "해광운수（海光運輸）",
+  "routeName": "巽竹島～小巨文島～平島～広島",
+  "portIds": [
+    "KR00298",
+    "KR00313",
+    "KR00314",
+    "KR00315"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "ソムサラン",
+  "durationInfo": "約1時間",
+  "bbox": [
+    127.35933,
+    34.24554,
+    127.52948,
+    34.2942
+  ],
+  "lastChecked": "2026-12-24"
+}

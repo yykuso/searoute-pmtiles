@@ -1,0 +1,19 @@
+{
+  "businessName": "Arini e Pugliese",
+  "routeName": "マルサーラ（スタニョーネの船着場）～モツィア島",
+  "portIds": [
+    "IT00125",
+    "IT00126"
+  ],
+  "url": "https://www.ariniepugliese.com/tariffe-e-orari.asp",
+  "freq": 3,
+  "freqInfo": "30分おき（4～10月は09:15～18:30、11～3月は09:00～15:00）",
+  "durationInfo": "約8～10分",
+  "bbox": [
+    12.47178,
+    37.85685,
+    12.47786,
+    37.86586
+  ],
+  "lastChecked": "2026-12-24"
+}

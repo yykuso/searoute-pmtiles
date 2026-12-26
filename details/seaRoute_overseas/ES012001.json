@@ -1,0 +1,18 @@
+{
+  "businessName": "Itxaszerbi",
+  "routeName": "パサイア・ドニバネ～パサイア・サン・ペドロ",
+  "portIds": [
+    "ES00063",
+    "ES00064"
+  ],
+  "url": "https://www.pasaia.eus/es/paseos-barco",
+  "freq": 2,
+  "freqInfo": "毎日・通年",
+  "bbox": [
+    -1.92162,
+    43.32628,
+    -1.92019,
+    43.32639
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "スラットパンジャン～ドゥマイ",
+  "portIds": [
+    "ID00011",
+    "ID00012"
+  ],
+  "url": "https://www.riautime.com/news/detail/10933/tarif-tiket-kapal-dari-selatpanjang-naik-mulai-1-februari-2026",
+  "freq": 2,
+  "bbox": [
+    101.45877,
+    1.0038,
+    102.71368,
+    1.695
+  ],
+  "lastChecked": "2026-12-24"
+}

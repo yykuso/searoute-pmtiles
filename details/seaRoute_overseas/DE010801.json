@@ -1,0 +1,19 @@
+{
+  "businessName": "NPDG（ノイエ・ペルヴォルマー）",
+  "routeName": "シュトルックラーヌングスヘルン（ノルトシュトラント）～ペルヴォルム島",
+  "portIds": [
+    "DE00029",
+    "DE00030"
+  ],
+  "url": "https://www.faehre-pellworm.de/faehrfahrten/fahrplan-download",
+  "freq": 2,
+  "freqInfo": "潮により時刻が変わる",
+  "shipName": "MS PELLWORM I",
+  "bbox": [
+    8.70227,
+    54.48437,
+    8.80698,
+    54.50109
+  ],
+  "lastChecked": "2026-12-24"
+}

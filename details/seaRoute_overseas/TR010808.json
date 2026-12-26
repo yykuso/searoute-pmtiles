@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ベイコズ～サルイェル",
+  "portIds": [
+    "TR00077",
+    "TR00078"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-sehir-hatlari-vapur-ucret-tarifesi-2026-guncel-654761",
+  "freq": 2,
+  "bbox": [
+    29.05759,
+    41.13434,
+    29.09024,
+    41.16628
+  ],
+  "lastChecked": "2026-12-24"
+}

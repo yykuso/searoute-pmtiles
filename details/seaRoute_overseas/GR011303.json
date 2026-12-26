@@ -1,0 +1,21 @@
+{
+  "businessName": "Triton Ferries",
+  "routeName": "ネアポリ～キティラ～アンティキティラ",
+  "portIds": [
+    "GR00073",
+    "GR00074",
+    "GR00075"
+  ],
+  "url": "https://tritonferries.gr/dromologia/dromologia-f-b-porfyrousa/",
+  "freq": 1,
+  "freqInfo": "週6日",
+  "shipName": "Porfyrousa",
+  "durationInfo": "約1時間30分（キティラまで）",
+  "bbox": [
+    23.02858,
+    35.8824,
+    23.29201,
+    36.50766
+  ],
+  "lastChecked": "2026-12-24"
+}

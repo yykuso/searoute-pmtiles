@@ -1,0 +1,19 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "ヌーク～カピシッリト",
+  "portIds": [
+    "GL00006",
+    "GL00023"
+  ],
+  "url": "https://diskoline.gl/timetable/92",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "durationInfo": "約2時間15分",
+  "bbox": [
+    -51.76817,
+    64.1581,
+    -50.27331,
+    64.4545
+  ],
+  "lastChecked": "2026-12-24"
+}

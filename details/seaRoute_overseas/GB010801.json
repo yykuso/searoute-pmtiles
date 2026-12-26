@@ -1,0 +1,19 @@
+{
+  "businessName": "Highland Council（ハイランド州）",
+  "routeName": "コラン～アードガウア（コラン・フェリー）",
+  "portIds": [
+    "GB00119",
+    "GB00120"
+  ],
+  "url": "https://www.highland.gov.uk/corran-ferry/corran-ferry-timetable",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "durationInfo": "約5分",
+  "bbox": [
+    -5.2431,
+    56.7215,
+    -5.2355,
+    56.72304
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Hellenic Seaways（Attica）",
+  "routeName": "ピレウス～シロス～ティノス～ミコノス",
+  "portIds": [
+    "GR00016",
+    "GR00024",
+    "GR00025",
+    "GR00026"
+  ],
+  "url": "https://www.hellenicseaways.gr/en-gb/cqs-content/strike-on-30-10-2026-itineraries-modifications",
+  "freq": 2,
+  "bbox": [
+    23.61075,
+    37.39033,
+    25.32474,
+    37.9427
+  ],
+  "lastChecked": "2026-12-24"
+}

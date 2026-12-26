@@ -1,0 +1,17 @@
+{
+  "businessName": "Department of Marine and Ports（バミューダ政府）",
+  "routeName": "ハミルトン～ロッカウェイ（グリーン航路）",
+  "portIds": [
+    "BM00001",
+    "BM00003"
+  ],
+  "url": "https://www.gov.bm/news/department-of-marine-and-ports-announces-2026-winter-ferry-schedule",
+  "freq": 2,
+  "bbox": [
+    -64.86419,
+    32.26422,
+    -64.78613,
+    32.29112
+  ],
+  "lastChecked": "2026-12-24"
+}

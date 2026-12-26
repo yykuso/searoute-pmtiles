@@ -1,0 +1,18 @@
+{
+  "businessName": "Cataferry",
+  "routeName": "メルシン～ティオマン島",
+  "portIds": [
+    "MY00017",
+    "MY00018"
+  ],
+  "url": "https://www.cataferry.com/",
+  "freq": 2,
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    103.83881,
+    2.43459,
+    104.17845,
+    2.82056
+  ],
+  "lastChecked": "2026-12-24"
+}

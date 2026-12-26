@@ -1,0 +1,18 @@
+{
+  "businessName": "GNV",
+  "routeName": "バレンシア～イビサ",
+  "portIds": [
+    "ES00015",
+    "ES00016"
+  ],
+  "url": "https://www.gnv.it/es/destinos-ferris/baleares/valencia-ibiza",
+  "freq": 2,
+  "durationInfo": "約5時間15分",
+  "bbox": [
+    -0.32563,
+    38.80517,
+    1.45172,
+    39.45641
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Björgvin ehf.",
+  "routeName": "ネスコイプスタズル（ノルズフィヨルズル）～ミョウイフィヨルズル",
+  "portIds": [
+    "IS00011",
+    "IS00012"
+  ],
+  "url": "https://www.fjardabyggd.is/ibuar/samgongur/mjoifjordur",
+  "info": "冬だけの運航（10/1～5/31）。週2日",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "週2日（10月1日～5月31日）",
+  "shipName": "Björgvin",
+  "bbox": [
+    -13.79543,
+    65.14333,
+    -13.59573,
+    65.20283
+  ],
+  "lastChecked": "2026-12-24"
+}

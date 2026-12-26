@@ -1,0 +1,25 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ウスキュダル～カラキョイ～カスムパシャ～フェネル～バラト～ハスキョイ～アイヴァンサライ～シュトリュジェ～エユップスルタン",
+  "portIds": [
+    "TR00027",
+    "TR00025",
+    "TR00092",
+    "TR00093",
+    "TR00094",
+    "TR00095",
+    "TR00096",
+    "TR00097",
+    "TR00098"
+  ],
+  "url": "https://www.turkiyegazetesi.com.tr/haberler/19-20-mayis-iptal-olan-vapur-seferleri-sehir-hatlari-tarafindan-duyuruldu-1791308",
+  "freq": 2,
+  "durationInfo": "約55分",
+  "bbox": [
+    28.93798,
+    41.018,
+    29.01479,
+    41.0473
+  ],
+  "lastChecked": "2026-12-24"
+}

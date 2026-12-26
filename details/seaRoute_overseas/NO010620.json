@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "スタヴァンゲル～リフュルケ諸島（高速船526）",
+  "portIds": [
+    "NO00215",
+    "NO00212"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.97298,
+    5.88692,
+    59.22864
+  ],
+  "lastChecked": "2026-12-24"
+}

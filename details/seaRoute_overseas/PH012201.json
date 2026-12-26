@@ -1,0 +1,18 @@
+{
+  "businessName": "Kho Shipping Lines",
+  "routeName": "モボ（マスバテ島）～サン・ハシント（ティカオ島）～ピラール",
+  "portIds": [
+    "PH00062",
+    "PH00063",
+    "PH00059"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.65303,
+    12.334,
+    123.806,
+    12.92124
+  ],
+  "lastChecked": "2026-12-24"
+}

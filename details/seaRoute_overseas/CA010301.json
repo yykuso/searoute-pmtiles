@@ -1,0 +1,19 @@
+{
+  "businessName": "Société des traversiers du Québec（STQ・ケベック州フェリー公社）",
+  "routeName": "マタン～ゴドブー",
+  "portIds": [
+    "CA00040",
+    "CA00041"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-matane-baie-comeau-godbout/horaire",
+  "freq": 2,
+  "shipName": "NM F.-A.-Gauthier",
+  "durationInfo": "約2時間20分",
+  "bbox": [
+    -67.59283,
+    48.84445,
+    -67.5732,
+    49.32283
+  ],
+  "lastChecked": "2026-12-24"
+}

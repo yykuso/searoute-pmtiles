@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "パルネース～マットネース～ストゥンシェール～シルヤイス（ナウヴォ横断）",
+  "portIds": [
+    "FI00031",
+    "FI00086",
+    "FI00087",
+    "FI00078"
+  ],
+  "url": "https://yhteysalus.fi/nauvo-poikittainen-reitti/",
+  "freq": 2,
+  "bbox": [
+    21.68762,
+    60.07109,
+    22.04867,
+    60.16443
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,26 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 82）",
+  "routeName": "クンダリ～ランガラ～ワオデブリ～パサルワジョ～ワンチ～カレドゥパ～トミア～ビノンコ～カラバヒ～レウォレバ",
+  "portIds": [
+    "ID00159",
+    "ID00118",
+    "ID00250",
+    "ID00176",
+    "ID00177",
+    "ID00251",
+    "ID00252",
+    "ID00253",
+    "ID00054",
+    "ID00109"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/986827/jadwal-kapal-tol-laut-sabuk-nusantara-82-periode-12-20-november-2026-sore-ini-kendari-langara",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 82",
+  "bbox": [
+    122.611,
+    -8.39345,
+    124.51428,
+    -3.95918
+  ],
+  "lastChecked": "2026-12-24"
+}

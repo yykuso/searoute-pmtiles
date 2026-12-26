@@ -1,0 +1,19 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "ジュパラ～カリムンジャワ",
+  "portIds": [
+    "ID00040",
+    "ID00041"
+  ],
+  "url": "https://expressbahari.com/",
+  "freq": 2,
+  "freqInfo": "1日1～2便（曜日で変わる）",
+  "durationInfo": "約2時間15分",
+  "bbox": [
+    110.43958,
+    -6.59512,
+    110.64776,
+    -5.8846
+  ],
+  "lastChecked": "2026-12-24"
+}

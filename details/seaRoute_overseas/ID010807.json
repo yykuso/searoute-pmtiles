@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ババン（バチャン島）～バスティオン（テルナテ島）",
+  "portIds": [
+    "ID00061",
+    "ID00062"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    127.33306,
+    -0.62121,
+    127.71797,
+    0.7638
+  ],
+  "lastChecked": "2026-12-24"
+}

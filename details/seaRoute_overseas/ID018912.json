@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ソロール島～レウォレバ（レンバタ島）",
+  "portIds": [
+    "ID00112",
+    "ID00109"
+  ],
+  "url": "https://www.metrotvnews.com/read/NA0CroZx-asdp-buka-lagi-layanan-penyeberangan-perintis-di-ntt-mulai-hari-ini",
+  "freq": 2,
+  "bbox": [
+    123.05806,
+    -8.43432,
+    123.35063,
+    -8.38691
+  ],
+  "lastChecked": "2026-12-24"
+}

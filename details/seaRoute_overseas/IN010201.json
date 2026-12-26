@@ -1,0 +1,20 @@
+{
+  "businessName": "Makruzz",
+  "routeName": "ポートブレア～ハブロック島～ニール島",
+  "portIds": [
+    "IN00002",
+    "IN00003",
+    "IN00004"
+  ],
+  "url": "https://www.makruzz.com/web/home",
+  "freq": 3,
+  "freqInfo": "3島で1日10便以上",
+  "shipName": "Makruzz",
+  "bbox": [
+    92.7321,
+    11.67397,
+    93.06252,
+    12.05333
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "MV Oceanna",
+  "routeName": "カリムン島～バタム島（ハーバーベイ）",
+  "portIds": [
+    "ID00141",
+    "ID00006"
+  ],
+  "url": "https://batam.tribunnews.com/karimun/676088/jadwal-kapal-ferry-karimun-hari-ini-senin-16-februari-2026-kapal-terakhir-ke-batam-1700-wib",
+  "freq": 3,
+  "freqInfo": "1日6便",
+  "bbox": [
+    103.43606,
+    0.98807,
+    103.99673,
+    1.1758
+  ],
+  "lastChecked": "2026-12-24"
+}

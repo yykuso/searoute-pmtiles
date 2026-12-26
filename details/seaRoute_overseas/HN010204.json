@@ -1,0 +1,20 @@
+{
+  "businessName": "Dream Ferries",
+  "routeName": "ロアタン島～グアナハ島",
+  "portIds": [
+    "HN00002",
+    "HN00003"
+  ],
+  "url": "https://hondurasferry.com/en/horarios-y-precios-en/",
+  "freq": 2,
+  "freqInfo": "月・水・金と土曜発（帰りは月・水・金・日）",
+  "shipName": "Utila Dream",
+  "durationInfo": "約1時間20分～1時間30分",
+  "bbox": [
+    -86.49931,
+    16.313,
+    -85.88815,
+    16.44069
+  ],
+  "lastChecked": "2026-12-24"
+}

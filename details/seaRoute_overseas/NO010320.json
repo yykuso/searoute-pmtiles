@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "オクスフィヨルド～ハスヴィーク",
+  "portIds": [
+    "NO00362",
+    "NO00363"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    22.16051,
+    70.23318,
+    22.35762,
+    70.48367
+  ],
+  "lastChecked": "2026-12-24"
+}

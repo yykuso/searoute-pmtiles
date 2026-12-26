@@ -1,0 +1,22 @@
+{
+  "businessName": "신진해운（新進海運）",
+  "routeName": "木浦～達里島～栗島～長佐島～外達島",
+  "portIds": [
+    "KR00025",
+    "KR00248",
+    "KR00249",
+    "KR00250",
+    "KR00251"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 3,
+  "freqInfo": "1日4便",
+  "shipName": "牛島ランド1号",
+  "bbox": [
+    126.28407,
+    34.77697,
+    126.38533,
+    34.79465
+  ],
+  "lastChecked": "2026-12-24"
+}

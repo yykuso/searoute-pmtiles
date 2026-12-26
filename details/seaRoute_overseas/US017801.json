@@ -1,0 +1,20 @@
+{
+  "businessName": "Ship Island Excursions",
+  "routeName": "ガルフポート～ウェストシップ島",
+  "portIds": [
+    "US00279",
+    "US00280"
+  ],
+  "url": "https://msshipisland.com/round-trip-ferry/",
+  "info": "季節運航（3～10月）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "1日1～2往復",
+  "bbox": [
+    -89.08782,
+    30.21472,
+    -88.97145,
+    30.36409
+  ],
+  "lastChecked": "2026-12-24"
+}

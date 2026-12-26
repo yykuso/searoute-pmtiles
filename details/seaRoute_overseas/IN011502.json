@@ -1,0 +1,18 @@
+{
+  "businessName": "（地元の事業者）",
+  "routeName": "ボリヴリ～ゴライ",
+  "portIds": [
+    "IN00058",
+    "IN00059"
+  ],
+  "url": "https://www.freepressjournal.in/mumbai/mumbai-safety-concerns-raised-over-borivligorai-ro-ro-jetty-as-commuters-flag-narrow-access-missing-staff",
+  "freq": 2,
+  "freqInfo": "日中随時",
+  "bbox": [
+    72.81872,
+    19.23368,
+    72.82339,
+    19.23641
+  ],
+  "lastChecked": "2026-12-24"
+}

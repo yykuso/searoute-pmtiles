@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社のスピードボート）",
+  "routeName": "コックスバザール（6番ガート）～モヘシュカリ島（ゴラクガタ）",
+  "portIds": [
+    "BD00001",
+    "BD00007"
+  ],
+  "url": "https://bangla.bdnews24.com/samagrabangladesh/cd6b8f58a686",
+  "freq": 2,
+  "freqInfo": "随時",
+  "bbox": [
+    91.96849,
+    21.45034,
+    91.98288,
+    21.52469
+  ],
+  "lastChecked": "2026-12-24"
+}

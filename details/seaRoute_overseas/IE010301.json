@@ -1,0 +1,19 @@
+{
+  "businessName": "Inishbofin Ferry（The Island Discovery）",
+  "routeName": "クレガン～イニシュボフィン島",
+  "portIds": [
+    "IE00010",
+    "IE00011"
+  ],
+  "url": "https://inishbofinferry.ie/",
+  "freq": 2,
+  "shipName": "The Island Discovery",
+  "durationInfo": "約30分",
+  "bbox": [
+    -10.22419,
+    53.55738,
+    -10.10602,
+    53.61273
+  ],
+  "lastChecked": "2026-12-24"
+}

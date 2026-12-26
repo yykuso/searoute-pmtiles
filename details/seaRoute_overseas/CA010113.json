@@ -1,0 +1,18 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "ゴールトワ～マッカラム",
+  "portIds": [
+    "CA00034",
+    "CA00032"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/n-mcallum/",
+  "freq": 2,
+  "shipName": "MV Marine Eagle",
+  "bbox": [
+    -56.22676,
+    47.59501,
+    -55.89977,
+    47.63128
+  ],
+  "lastChecked": "2026-12-24"
+}

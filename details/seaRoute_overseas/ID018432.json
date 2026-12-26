@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ジャゴ（シンケップ島）～プナリック（リンガ島）",
+  "portIds": [
+    "ID00092",
+    "ID00393"
+  ],
+  "url": "https://www.liputankeprinews.com/2026/04/dari-keluhan-jadi-perubahan-pasien.html",
+  "freq": 2,
+  "shipName": "KMP Paray",
+  "bbox": [
+    104.46508,
+    -0.3398,
+    104.52093,
+    -0.27593
+  ],
+  "lastChecked": "2026-12-24"
+}

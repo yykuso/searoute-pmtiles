@@ -1,0 +1,20 @@
+{
+  "businessName": "ルレオ市の群島船（M/S Stella Marina・Symfoni）",
+  "routeName": "ルレオ南港～クルッブヴィーケン（サンドン島）",
+  "portIds": [
+    "SE00174",
+    "SE00211"
+  ],
+  "url": "https://ranea.lulea.se/uppleva--gora/lulea-skargard/archipelago/timetable.html",
+  "freq": 2,
+  "freqInfo": "6/20～8/9は毎日数便",
+  "shipName": "M/S Stella Marina ほか",
+  "durationInfo": "約40分",
+  "bbox": [
+    22.14894,
+    65.50715,
+    22.3526,
+    65.58029
+  ],
+  "lastChecked": "2026-12-24"
+}

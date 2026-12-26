@@ -1,0 +1,20 @@
+{
+  "businessName": "Fitzroy Island（Fitzroy Flyer）",
+  "routeName": "ケアンズ～フィッツロイ島",
+  "portIds": [
+    "AU00062",
+    "AU00063"
+  ],
+  "url": "https://www.fitzroyisland.com/getting-here/",
+  "freq": 3,
+  "freqInfo": "1日4便（往路）",
+  "shipName": "Fitzroy Flyer II",
+  "durationInfo": "約45分",
+  "bbox": [
+    145.78157,
+    -16.93114,
+    145.98825,
+    -16.8566
+  ],
+  "lastChecked": "2026-12-24"
+}

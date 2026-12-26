@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "クヴァルフィヨルド～ストーレコルスネス",
+  "portIds": [
+    "NO00374",
+    "NO00372"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    22.87172,
+    70.21545,
+    23.19196,
+    70.3358
+  ],
+  "lastChecked": "2026-12-24"
+}

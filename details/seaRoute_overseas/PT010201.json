@@ -1,0 +1,19 @@
+{
+  "businessName": "Atlantic Ferries",
+  "routeName": "セトゥーバル（ドカ・ド・コメルシオ）～トロイア（南桟橋）",
+  "portIds": [
+    "PT00013",
+    "PT00014"
+  ],
+  "url": "https://www.atlanticferries.pt/",
+  "freq": 2,
+  "shipName": "フェリー",
+  "durationInfo": "約25分",
+  "bbox": [
+    -8.88773,
+    38.46733,
+    -8.86307,
+    38.52142
+  ],
+  "lastChecked": "2026-12-24"
+}

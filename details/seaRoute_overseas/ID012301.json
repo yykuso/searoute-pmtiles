@@ -1,0 +1,24 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 49）",
+  "routeName": "サブ～ライジュア～エンデ～ワイケロ～ビマ～レオ～ジャンペア～マカッサル",
+  "portIds": [
+    "ID00122",
+    "ID00121",
+    "ID00196",
+    "ID00136",
+    "ID00169",
+    "ID00197",
+    "ID00106",
+    "ID00148"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/966864/jadwal-tol-laut-km-sabuk-nusantara-49-mulai-8-juni-2026-makassar-jampea-waikelo-bima",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 49",
+  "bbox": [
+    118.6948,
+    -10.60069,
+    121.83956,
+    -5.11684
+  ],
+  "lastChecked": "2026-12-24"
+}

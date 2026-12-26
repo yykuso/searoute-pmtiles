@@ -1,0 +1,20 @@
+{
+  "businessName": "Eka Jaya",
+  "routeName": "パダンバイ～ヌサ・ペニダ～レンボンガン島",
+  "portIds": [
+    "ID00016",
+    "ID00022",
+    "ID00023"
+  ],
+  "url": "https://ekajayafastferry.com/schedule.aspx",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "durationInfo": "約30分（ヌサ・ペニダまで）",
+  "bbox": [
+    115.43699,
+    -8.67963,
+    115.51163,
+    -8.53156
+  ],
+  "lastChecked": "2026-12-24"
+}

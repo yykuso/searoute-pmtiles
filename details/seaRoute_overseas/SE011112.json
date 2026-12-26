@@ -1,0 +1,19 @@
+{
+  "businessName": "Blekingetrafiken",
+  "routeName": "カールスハムン～カステレット",
+  "portIds": [
+    "SE00163",
+    "SE00167"
+  ],
+  "url": "https://www.blekingetrafiken.se/reseinformation/skargardstrafik/karlshamn-skargard/",
+  "info": "夏だけ運航（冬は運休。2027年夏に再開予定）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    14.86182,
+    56.16054,
+    14.86401,
+    56.16749
+  ],
+  "lastChecked": "2026-12-24"
+}

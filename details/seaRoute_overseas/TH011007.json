@@ -1,0 +1,22 @@
+{
+  "businessName": "Bundhaya Speed Boat（ブンダヤ）",
+  "routeName": "プーケット～ヤオヤイ島～ヤオノイ島～アオナン",
+  "portIds": [
+    "TH00026",
+    "TH00035",
+    "TH00036",
+    "TH00030"
+  ],
+  "url": "https://www.bundhayaspeedboat.com/routes",
+  "info": "おおむね10月中旬・11月～5月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "プーケット～ヤオノイ島 約1時間",
+  "bbox": [
+    98.41498,
+    7.8615,
+    98.79849,
+    8.124
+  ],
+  "lastChecked": "2026-12-24"
+}

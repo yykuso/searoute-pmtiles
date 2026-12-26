@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "六横島（沙岙）～北侖（峙頭）",
+  "portIds": [
+    "CN00101",
+    "CN00102"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "各方向1日24便（春節）",
+  "bbox": [
+    122.06554,
+    29.76815,
+    122.09498,
+    29.86216
+  ],
+  "lastChecked": "2026-12-24"
+}

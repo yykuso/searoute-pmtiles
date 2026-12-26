@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "ドバイ・フェスティバル・シティ～ドバイ・クリーク・ハーバー（CR9）",
+  "portIds": [
+    "AE00014",
+    "AE00015"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/jeddaf-abra",
+  "freq": 2,
+  "freqInfo": "土日16:00～23:45（20分ごと）",
+  "bbox": [
+    55.34208,
+    25.20543,
+    55.34889,
+    25.22207
+  ],
+  "lastChecked": "2026-12-24"
+}

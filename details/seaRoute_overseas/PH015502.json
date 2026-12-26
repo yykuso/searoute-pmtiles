@@ -1,0 +1,17 @@
+{
+  "businessName": "Medallion Transport",
+  "routeName": "バト（レイテ島）～ウバイ",
+  "portIds": [
+    "PH00129",
+    "PH00127"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    124.47471,
+    10.06434,
+    124.7838,
+    10.32665
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Fjordtours（リンフィヨルドのリヴー航路）",
+  "routeName": "ロンビェア～リヴー島",
+  "portIds": [
+    "DK00092",
+    "DK00093"
+  ],
+  "url": "https://www.fjordtours.dk/livo/",
+  "freq": 2,
+  "freqInfo": "夏季は毎日（冬は自然庁が運航）",
+  "shipName": "Bertha-K・Svanen",
+  "bbox": [
+    9.099,
+    56.88488,
+    9.16486,
+    56.89228
+  ],
+  "lastChecked": "2026-12-24"
+}

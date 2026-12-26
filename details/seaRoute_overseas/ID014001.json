@@ -1,0 +1,19 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 88）",
+  "routeName": "サナナ～ナムレア～アンボン",
+  "portIds": [
+    "ID00258",
+    "ID00097",
+    "ID00242"
+  ],
+  "url": "https://kupang.tribunnews.com/kupang-news/971531/cek-jadwal-tol-laut-km-sabuk-nusantara-88-juli-2026-namlea-ambon-16-juli",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 88",
+  "bbox": [
+    125.98209,
+    -3.79252,
+    128.17521,
+    -2.05693
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "LangelandsLinjen（ランゲラン航路）",
+  "routeName": "スポッツビェア（ランゲラン島）～トースー（ロラン島）",
+  "portIds": [
+    "DK00068",
+    "DK00069"
+  ],
+  "url": "https://www.langelandslinjen.dk/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    10.83312,
+    54.8744,
+    11.0294,
+    54.93502
+  ],
+  "lastChecked": "2026-12-24"
+}

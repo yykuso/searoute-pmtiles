@@ -1,0 +1,18 @@
+{
+  "businessName": "上海市客運輪船",
+  "routeName": "南門（崇明島）～石洞口（宝山）",
+  "portIds": [
+    "CN00105",
+    "CN00112"
+  ],
+  "url": "https://www.shanghai.gov.cn/nw17239/20260807/d5fa9fe6587149eca7b41aa90e72ec33.html",
+  "freq": 3,
+  "freqInfo": "1日13往復",
+  "bbox": [
+    121.3893,
+    31.46876,
+    121.41607,
+    31.61771
+  ],
+  "lastChecked": "2026-12-24"
+}

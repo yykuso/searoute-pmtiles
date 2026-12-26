@@ -1,0 +1,19 @@
+{
+  "businessName": "CV Interilhas（CVインテリリャス）",
+  "routeName": "プライア（サンティアゴ島）～ポルト・イングレス（マイオ島）",
+  "portIds": [
+    "CV00003",
+    "CV00004"
+  ],
+  "url": "https://cvinterilhas.cv/rotas-e-horarios",
+  "freq": 2,
+  "shipName": "Kriola",
+  "durationInfo": "約2時間",
+  "bbox": [
+    -23.50142,
+    14.9051,
+    -23.22021,
+    15.14028
+  ],
+  "lastChecked": "2026-12-24"
+}

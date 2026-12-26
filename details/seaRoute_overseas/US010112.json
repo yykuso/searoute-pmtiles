@@ -1,0 +1,28 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ホーマー～コディアック～チグニック～サンドポイント～キングコーブ～コールドベイ～フォールスパス～アクタン～ダッチハーバー（ウナラスカ）",
+  "portIds": [
+    "US00021",
+    "US00023",
+    "US00026",
+    "US00027",
+    "US00028",
+    "US00029",
+    "US00030",
+    "US00031",
+    "US00032"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "info": "季節運航（冬は休み）",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "2026年は6～9月に5回（KUCBの2026-02-14報道）",
+  "durationInfo": "コディアック～チグニック約18時間45分",
+  "bbox": [
+    -166.52516,
+    53.89426,
+    -151.39844,
+    59.60398
+  ],
+  "lastChecked": "2026-12-24"
+}

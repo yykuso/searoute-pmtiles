@@ -1,0 +1,18 @@
+{
+  "businessName": "Hvalpsund-Sundsøre Færgen",
+  "routeName": "フヴァルプスン～スンスーア",
+  "portIds": [
+    "DK00090",
+    "DK00091"
+  ],
+  "url": "https://hvalpsund-sundsoere.vesthimmerland.dk/sejlplanen",
+  "freq": 2,
+  "freqInfo": "30分ごと",
+  "bbox": [
+    9.17445,
+    56.70032,
+    9.19213,
+    56.70905
+  ],
+  "lastChecked": "2026-12-24"
+}

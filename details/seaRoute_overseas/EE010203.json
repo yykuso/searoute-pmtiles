@@ -1,0 +1,18 @@
+{
+  "businessName": "Kihnu Veeteed",
+  "routeName": "ムナライウ～キフヌ島",
+  "portIds": [
+    "EE00012",
+    "EE00013"
+  ],
+  "url": "https://www.veeteed.com/",
+  "freq": 2,
+  "shipName": "Kihnu Virve",
+  "bbox": [
+    24.0199,
+    58.13837,
+    24.12503,
+    58.2291
+  ],
+  "lastChecked": "2026-12-24"
+}

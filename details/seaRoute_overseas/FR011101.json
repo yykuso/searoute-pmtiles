@@ -1,0 +1,18 @@
+{
+  "businessName": "Planaria（レランス修道院）",
+  "routeName": "カンヌ～サントノラ島",
+  "portIds": [
+    "FR00047",
+    "FR00048"
+  ],
+  "url": "https://www.cannes-ilesdelerins.com/fr/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    7.01441,
+    43.50939,
+    7.04385,
+    43.54675
+  ],
+  "lastChecked": "2026-12-24"
+}

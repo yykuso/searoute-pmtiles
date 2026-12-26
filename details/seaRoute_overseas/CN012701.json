@@ -1,0 +1,18 @@
+{
+  "businessName": "珠海九洲客運港（運航会社は未確認）",
+  "routeName": "珠海（九洲港）～桂山島",
+  "portIds": [
+    "CN00021",
+    "CN00066"
+  ],
+  "url": "https://pub-zhtb.hizh.cn/a/202604/18/AP69e36f23e4b02327df839b0f.html",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    113.58539,
+    22.13771,
+    113.81568,
+    22.24061
+  ],
+  "lastChecked": "2026-12-24"
+}

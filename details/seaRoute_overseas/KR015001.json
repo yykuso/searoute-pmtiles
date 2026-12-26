@@ -1,0 +1,20 @@
+{
+  "businessName": "대원종합선기（大元総合船機）",
+  "routeName": "群山～於青島",
+  "portIds": [
+    "KR00005",
+    "KR00183"
+  ],
+  "url": "https://tour.gunsan.go.kr/tour/m2806",
+  "freq": 2,
+  "freqInfo": "月～木 1往復、金～日 2往復",
+  "shipName": "於青カーフェリー",
+  "durationInfo": "約2時間",
+  "bbox": [
+    125.98413,
+    35.97653,
+    126.62843,
+    36.1172
+  ],
+  "lastChecked": "2026-12-24"
+}

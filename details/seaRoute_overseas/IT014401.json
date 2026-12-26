@@ -1,0 +1,19 @@
+{
+  "businessName": "Delfino Verde（TPL FVG）",
+  "routeName": "トリエステ～ムッジャ",
+  "portIds": [
+    "IT00101",
+    "IT00102"
+  ],
+  "url": "https://tplfvg.it/it/servizi/servizi-marittimi/tplfvg/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "durationInfo": "約30分",
+  "bbox": [
+    13.74271,
+    45.60672,
+    13.76648,
+    45.65045
+  ],
+  "lastChecked": "2026-12-24"
+}

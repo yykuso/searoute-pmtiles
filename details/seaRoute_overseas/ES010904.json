@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "ロス・クリスティアーノス（テネリフェ島）～サン・セバスティアン（ラ・ゴメラ島）",
+  "portIds": [
+    "ES00030",
+    "ES00031"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Benchijigua Express・Bencomo Express",
+  "durationInfo": "約50分",
+  "bbox": [
+    -17.111,
+    28.04091,
+    -16.71595,
+    28.08662
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "O'Malley Ferries（オマリー・フェリーズ）",
+  "routeName": "ルーナ～クレア島",
+  "portIds": [
+    "IE00012",
+    "IE00013"
+  ],
+  "url": "https://www.omalleyferries.com/",
+  "freq": 2,
+  "bbox": [
+    -9.9492,
+    53.76275,
+    -9.90458,
+    53.80085
+  ],
+  "lastChecked": "2026-12-24"
+}

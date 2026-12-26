@@ -1,0 +1,17 @@
+{
+  "businessName": "厦門輪渡",
+  "routeName": "厦門（嵩嶼客運碼頭）～鼓浪嶼（内厝澳碼頭）",
+  "portIds": [
+    "CN00136",
+    "CN00135"
+  ],
+  "url": "https://www.xmferry.com/xwzx/zxgg/32792.htm",
+  "freq": 2,
+  "bbox": [
+    118.04254,
+    24.44924,
+    118.05328,
+    24.45726
+  ],
+  "lastChecked": "2026-12-24"
+}

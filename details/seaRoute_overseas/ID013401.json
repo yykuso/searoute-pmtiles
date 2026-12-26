@@ -1,0 +1,23 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 78）",
+  "routeName": "クンダリ～ボボン～ティコン～バンガイ～ルウク～アンパナ～ゴロンタロ",
+  "portIds": [
+    "ID00159",
+    "ID00202",
+    "ID00239",
+    "ID00150",
+    "ID00160",
+    "ID00240",
+    "ID00161"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987688/jadwal-tol-laut-km-sabuk-nusantara-78-november-2026-kendari-bobong-kamis-26-november",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 78",
+  "bbox": [
+    121.58078,
+    -3.97406,
+    124.53956,
+    0.50883
+  ],
+  "lastChecked": "2026-12-24"
+}

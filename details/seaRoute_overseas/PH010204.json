@@ -1,0 +1,18 @@
+{
+  "businessName": "Starlite Ferries",
+  "routeName": "バタンガス～ロンブロン島",
+  "portIds": [
+    "PH00011",
+    "PH00015"
+  ],
+  "url": "https://starliteferries.com/schedule-and-rates-2025-2/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    121.03137,
+    12.57806,
+    122.26873,
+    13.75288
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "The Seahorse Ferry（シーホース）",
+  "routeName": "バンコク（ラートブラナ）～サムイ島（ナトン）",
+  "portIds": [
+    "TH00045",
+    "TH00011"
+  ],
+  "url": "https://www.theseahorseferry.com/en/faq/",
+  "freq": 2,
+  "shipName": "The Seahorse Ferry",
+  "durationInfo": "約20～22時間",
+  "bbox": [
+    99.90858,
+    9.5381,
+    100.60268,
+    13.68485
+  ],
+  "lastChecked": "2026-12-24"
+}

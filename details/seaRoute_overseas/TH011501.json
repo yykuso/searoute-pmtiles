@@ -1,0 +1,19 @@
+{
+  "businessName": "Seudamgo（スーダムゴー）",
+  "routeName": "トラート（レムソック）～クート島（アオサラット）",
+  "portIds": [
+    "TH00016",
+    "TH00017"
+  ],
+  "url": "https://seudamgo.com/ferry",
+  "freq": 3,
+  "freqInfo": "1日3便（片道）",
+  "durationInfo": "約1時間",
+  "bbox": [
+    102.5695,
+    11.70735,
+    102.58813,
+    12.03629
+  ],
+  "lastChecked": "2026-12-24"
+}

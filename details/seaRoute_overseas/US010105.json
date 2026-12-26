@@ -1,0 +1,17 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ジュノー～アングーン",
+  "portIds": [
+    "US00011",
+    "US00017"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 2,
+  "bbox": [
+    -135.01133,
+    57.46204,
+    -134.56014,
+    58.4334
+  ],
+  "lastChecked": "2026-12-24"
+}

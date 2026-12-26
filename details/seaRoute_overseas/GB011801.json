@@ -1,0 +1,17 @@
+{
+  "businessName": "Flushing Ferry（フラッシング・フェリー）",
+  "routeName": "ファルマス～フラッシング",
+  "portIds": [
+    "GB00143",
+    "GB00145"
+  ],
+  "url": "https://www.falriver.co.uk/ferries/flushing-ferry",
+  "freq": 2,
+  "bbox": [
+    -5.07064,
+    50.15658,
+    -5.06709,
+    50.16294
+  ],
+  "lastChecked": "2026-12-24"
+}

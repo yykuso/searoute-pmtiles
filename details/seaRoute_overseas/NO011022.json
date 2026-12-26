@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "スタヴァンゲル～ホンメルソーク（高速船）",
+  "portIds": [
+    "NO00215",
+    "NO00230"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.93037,
+    5.84836,
+    58.9745
+  ],
+  "lastChecked": "2026-12-24"
+}

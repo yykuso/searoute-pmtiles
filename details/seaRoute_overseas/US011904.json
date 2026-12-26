@@ -1,0 +1,18 @@
+{
+  "businessName": "Catalina Express",
+  "routeName": "サンペドロ～ツーハーバーズ（サンタカタリナ島）",
+  "portIds": [
+    "US00088",
+    "US00090"
+  ],
+  "url": "https://catalinaexpress.com/schedule-fares/",
+  "freq": 2,
+  "freqInfo": "通年運航",
+  "bbox": [
+    -118.4979,
+    33.44206,
+    -118.24886,
+    33.74955
+  ],
+  "lastChecked": "2026-12-24"
+}

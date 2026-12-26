@@ -1,0 +1,21 @@
+{
+  "businessName": "Haines-Skagway Fast Ferry",
+  "routeName": "ヘインズ～スキャグウェイ",
+  "portIds": [
+    "US00038",
+    "US00013"
+  ],
+  "url": "https://hainesskagwayfastferry.com/",
+  "info": "季節運航（冬は休み）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航、1日複数便",
+  "durationInfo": "約45分",
+  "bbox": [
+    -135.43773,
+    59.2292,
+    -135.32165,
+    59.44921
+  ],
+  "lastChecked": "2026-12-24"
+}

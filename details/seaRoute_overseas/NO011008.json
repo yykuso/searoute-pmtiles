@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "マーゲルホルム～シュッキルヴェン",
+  "portIds": [
+    "NO00089",
+    "NO00090"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.49663,
+    62.41022,
+    6.5474,
+    62.43216
+  ],
+  "lastChecked": "2026-12-24"
+}

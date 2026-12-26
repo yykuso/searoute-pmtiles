@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "ドバイ・オールド・スーク～バニヤス（CR3）",
+  "portIds": [
+    "AE00007",
+    "AE00008"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/dubai-creek-abra",
+  "freq": 2,
+  "freqInfo": "月～土7:00～23:45、日10:00～23:45",
+  "bbox": [
+    55.29334,
+    25.26252,
+    55.31141,
+    25.26648
+  ],
+  "lastChecked": "2026-12-24"
+}

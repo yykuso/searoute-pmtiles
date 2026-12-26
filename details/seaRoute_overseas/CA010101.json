@@ -1,0 +1,19 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "ポルチュガル・コーブ～ベル島",
+  "portIds": [
+    "CA00006",
+    "CA00007"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/a-bipc/",
+  "freq": 2,
+  "shipName": "MV Legionnaire・MV Flanders",
+  "durationInfo": "約20分",
+  "bbox": [
+    -52.92467,
+    47.6256,
+    -52.85766,
+    47.63036
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "フォーレースンド（ゴットランド島）～ブロア（フォーレー島）",
+  "portIds": [
+    "SE00026",
+    "SE00027"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/farosundsleden/",
+  "freq": 2,
+  "durationInfo": "約6分",
+  "bbox": [
+    19.05841,
+    57.86506,
+    19.07985,
+    57.86838
+  ],
+  "lastChecked": "2026-12-24"
+}

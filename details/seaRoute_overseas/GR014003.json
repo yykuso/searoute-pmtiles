@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "リオ～アンディリオ",
+  "portIds": [
+    "GR00140",
+    "GR00141"
+  ],
+  "url": "https://www.tanea.gr/2026/11/30/greece/rio-antirrio-paramenei-kleisti-i-porthmeiaki-grammi-logo-isxyron-anemon-demena-ta-feri-mpot/",
+  "freq": 2,
+  "freqInfo": "毎日（夜間も）",
+  "bbox": [
+    21.76348,
+    38.30857,
+    21.77818,
+    38.3283
+  ],
+  "lastChecked": "2026-12-24"
+}

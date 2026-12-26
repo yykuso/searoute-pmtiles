@@ -1,0 +1,21 @@
+{
+  "businessName": "Västtrafik（847番線）",
+  "routeName": "リューセヒル～フィスケベックスシール～エステシーダン（スカフトー島）",
+  "portIds": [
+    "SE00182",
+    "SE00183",
+    "SE00184"
+  ],
+  "url": "https://www.vasttrafik.se/en/travel-planning/Timetables/line/9011014484700000/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "shipName": "Elise ほか",
+  "durationInfo": "約15分",
+  "bbox": [
+    11.43744,
+    58.24963,
+    11.46376,
+    58.27304
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "先駆航路（KM Maloli）",
+  "routeName": "レオ～ボネラテ～ベンテン（スラヤール島）～マカッサル",
+  "portIds": [
+    "ID00197",
+    "ID00170",
+    "ID00171",
+    "ID00148"
+  ],
+  "url": "https://tribratanewsmanggarai.com/kp3-laut-reo-laksanakan-pengamanan-kedatangan-kapal-penumpang-km-maloli-di-pelabuhan-reo-10290",
+  "freq": 2,
+  "shipName": "KM Maloli",
+  "bbox": [
+    119.32516,
+    -8.28427,
+    121.07759,
+    -5.11785
+  ],
+  "lastChecked": "2026-12-24"
+}

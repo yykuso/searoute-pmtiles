@@ -1,0 +1,20 @@
+{
+  "businessName": "東琉線交通客船聯營處",
+  "routeName": "東港～小琉球（白沙）",
+  "portIds": [
+    "TW00024",
+    "TW00025"
+  ],
+  "url": "https://www.tungliu.com/",
+  "freq": 3,
+  "freqInfo": "1日7～8往復",
+  "shipName": "翔信・光輝",
+  "durationInfo": "約30分",
+  "bbox": [
+    120.38294,
+    22.35272,
+    120.44438,
+    22.46956
+  ],
+  "lastChecked": "2026-12-24"
+}

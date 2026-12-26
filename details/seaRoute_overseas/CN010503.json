@@ -1,0 +1,19 @@
+{
+  "businessName": "海通客運",
+  "routeName": "六横島（大岙）～桃花島～普陀山",
+  "portIds": [
+    "CN00062",
+    "CN00063",
+    "CN00043"
+  ],
+  "url": "https://www.sina.cn/weibo/detail/5364321850753356.html",
+  "freq": 2,
+  "shipName": "新海华21",
+  "bbox": [
+    122.13342,
+    29.77141,
+    122.37594,
+    29.97642
+  ],
+  "lastChecked": "2026-12-24"
+}

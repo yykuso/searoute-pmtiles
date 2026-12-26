@@ -1,0 +1,17 @@
+{
+  "businessName": "Caronte & Tourist",
+  "routeName": "メッシーナ～ヴィッラ・サン・ジョヴァンニ",
+  "portIds": [
+    "IT00028",
+    "IT00029"
+  ],
+  "url": "https://www.carontetourist.it/it/stretto-messina/orari",
+  "freq": 2,
+  "bbox": [
+    15.56047,
+    38.18836,
+    15.6336,
+    38.22041
+  ],
+  "lastChecked": "2026-12-24"
+}

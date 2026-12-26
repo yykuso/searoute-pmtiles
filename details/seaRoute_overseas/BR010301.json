@@ -1,0 +1,19 @@
+{
+  "businessName": "Internacional Travessias Salvador（ITS）",
+  "routeName": "サルヴァドール（サン・ジョアキン）～ボン・デスパショ（イタパリカ島）",
+  "portIds": [
+    "BR00030",
+    "BR00031"
+  ],
+  "url": "https://atarde.com.br/bahia/ferry-boat-tem-espera-de-mais-de-4-horas-em-salvador-veja-situacao-1410038",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Maria Bethânia・Ivete Sangalo ほか",
+  "bbox": [
+    -38.61992,
+    -12.95211,
+    -38.50358,
+    -12.92168
+  ],
+  "lastChecked": "2026-12-24"
+}

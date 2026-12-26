@@ -1,0 +1,18 @@
+{
+  "businessName": "East by West（イースト・バイ・ウェスト）",
+  "routeName": "ウェリントン（クイーンズ・ワーフ）～デイズ・ベイ～マティウ／サムズ島",
+  "portIds": [
+    "NZ00004",
+    "NZ00005",
+    "NZ00006"
+  ],
+  "url": "https://eastbywest.co.nz/ferry-services/matiu-somes-island/",
+  "freq": 2,
+  "bbox": [
+    174.77935,
+    -41.28354,
+    174.90541,
+    -41.25521
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Fast Ferries／Zante Ferries",
+  "routeName": "アレクサンドルーポリ～サモトラキ～リムノス～アギオス・エフストラティオス",
+  "portIds": [
+    "GR00063",
+    "GR00064",
+    "GR00043",
+    "GR00065"
+  ],
+  "url": "https://fastferries.com.gr/dromologia/",
+  "freq": 1,
+  "freqInfo": "サモトラキは毎日、リムノス週3、アギオス・エフストラティオス週1",
+  "shipName": "Adamantios Korais",
+  "bbox": [
+    24.9772,
+    39.53794,
+    25.90552,
+    40.84242
+  ],
+  "lastChecked": "2026-12-24"
+}

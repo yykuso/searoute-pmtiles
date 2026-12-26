@@ -1,0 +1,19 @@
+{
+  "businessName": "Havnebussen（Movia／Go Collective）",
+  "routeName": "オリエントカイ～ニューハウン～テールホルメン（港内バス991）",
+  "portIds": [
+    "DK00094",
+    "DK00095",
+    "DK00096"
+  ],
+  "url": "https://www.kk.dk/dagsordener-og-referater/%C3%98konomiudvalget/m%C3%B8de-21012026/referat/punkt-5",
+  "freq": 2,
+  "freqInfo": "冬は平日45分ごと・通年運航",
+  "bbox": [
+    12.55132,
+    55.64711,
+    12.60713,
+    55.71167
+  ],
+  "lastChecked": "2026-12-24"
+}

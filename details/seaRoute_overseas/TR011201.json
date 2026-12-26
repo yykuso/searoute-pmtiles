@@ -1,0 +1,19 @@
+{
+  "businessName": "Negmar",
+  "routeName": "エスキヒサル～タヴシャンル（ヤロワ）",
+  "portIds": [
+    "TR00067",
+    "TR00068"
+  ],
+  "url": "https://www.negmar.com/duyuru/eskihisar-yalova-feribot-otomobil-gecis-kampanyasi/",
+  "freq": 2,
+  "freqInfo": "終日運航",
+  "durationInfo": "約30分",
+  "bbox": [
+    29.42466,
+    40.69446,
+    29.4461,
+    40.76762
+  ],
+  "lastChecked": "2026-12-24"
+}

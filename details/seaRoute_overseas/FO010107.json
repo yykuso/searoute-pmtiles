@@ -1,0 +1,20 @@
+{
+  "businessName": "Strandfaraskip Landsins（フェロー公共交通公社）",
+  "routeName": "トースハウン～ノルソイ島",
+  "portIds": [
+    "FO00001",
+    "FO00015"
+  ],
+  "url": "https://www.ssl.fo/en/timetable/ferry/90-torshavn-nolsoy",
+  "freq": 2,
+  "freqInfo": "1日数往復（毎日）",
+  "shipName": "M/F Ternan",
+  "durationInfo": "約30分",
+  "bbox": [
+    -6.77036,
+    61.99806,
+    -6.6725,
+    62.00846
+  ],
+  "lastChecked": "2026-12-24"
+}

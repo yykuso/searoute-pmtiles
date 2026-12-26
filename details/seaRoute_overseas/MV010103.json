@@ -1,0 +1,17 @@
+{
+  "businessName": "MTCC（RTL）",
+  "routeName": "マーレ～ティラフシ",
+  "portIds": [
+    "MV00001",
+    "MV00005"
+  ],
+  "url": "https://raajje.mv/177365",
+  "freq": 2,
+  "bbox": [
+    73.45708,
+    4.17154,
+    73.50148,
+    4.1934
+  ],
+  "lastChecked": "2026-12-24"
+}

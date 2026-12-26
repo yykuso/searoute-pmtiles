@@ -1,0 +1,20 @@
+{
+  "businessName": "Archipelago Lines（国の群島交通）",
+  "routeName": "ヴェルカン（コルポー）～ベルグハムン～シェーレー～ブルンシェール～エステルシェール",
+  "portIds": [
+    "FI00073",
+    "FI00074",
+    "FI00075",
+    "FI00076",
+    "FI00077"
+  ],
+  "url": "https://yhteysalus.fi/korppoon-reitti/",
+  "freq": 2,
+  "bbox": [
+    21.29155,
+    59.97899,
+    21.55655,
+    60.1953
+  ],
+  "lastChecked": "2026-12-24"
+}

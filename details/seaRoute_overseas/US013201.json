@@ -1,0 +1,21 @@
+{
+  "businessName": "Tangier Island Cruises",
+  "routeName": "クリスフィールド～タンジール島",
+  "portIds": [
+    "US00134",
+    "US00135"
+  ],
+  "url": "https://tangierislandcruises.com/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航、1日1往復（クリスフィールド12:30発）",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    -75.99098,
+    37.82893,
+    -75.8641,
+    37.97748
+  ],
+  "lastChecked": "2026-12-24"
+}

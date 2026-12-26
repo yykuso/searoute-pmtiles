@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "セート～イル・ルッス",
+  "portIds": [
+    "FR00011",
+    "FR00019"
+  ],
+  "url": "https://www.corsenetinfos.corsica/Corsica-Ferries-renforce-son-offre-depuis-Sete-nouvelles-lignes-vers-la-Corse-et-la-Sardaigne_a90414.html",
+  "freq": 2,
+  "bbox": [
+    3.70291,
+    42.64145,
+    8.93817,
+    43.40004
+  ],
+  "lastChecked": "2026-12-24"
+}

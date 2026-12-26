@@ -1,0 +1,17 @@
+{
+  "businessName": "Lovundskyss（ロヴンドシュス）",
+  "routeName": "ミーレ～ウクスネス西部の島々",
+  "portIds": [
+    "NO00206",
+    "NO00207"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    14.73378,
+    68.8362,
+    15.0678,
+    68.91446
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Elías Alberto Gutiérrez Aragón",
+  "routeName": "コスタ・デ・パハロス～チラ島",
+  "portIds": [
+    "CR00006",
+    "CR00005"
+  ],
+  "url": "https://aresep.go.cr/cabotaje/tarifas-lanchas/",
+  "freq": 2,
+  "bbox": [
+    -85.10424,
+    10.07185,
+    -84.97825,
+    10.10733
+  ],
+  "lastChecked": "2026-12-24"
+}

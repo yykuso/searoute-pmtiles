@@ -1,0 +1,19 @@
+{
+  "businessName": "South Sea Cruises",
+  "routeName": "ポート・デナラウ～ママヌザ諸島",
+  "portIds": [
+    "FJ00001",
+    "FJ00002",
+    "FJ00003"
+  ],
+  "url": "https://southseacruisesfiji.com/resort-transfers/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    177.10566,
+    -17.77187,
+    177.38859,
+    -17.67606
+  ],
+  "lastChecked": "2026-12-24"
+}

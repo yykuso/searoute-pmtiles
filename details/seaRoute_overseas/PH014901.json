@@ -1,0 +1,18 @@
+{
+  "businessName": "Lite Ferries",
+  "routeName": "ラレナ（シキホール島）～タグビララン",
+  "portIds": [
+    "PH00109",
+    "PH00003"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "Lite Ferry 15",
+  "bbox": [
+    123.5821,
+    9.25129,
+    123.84592,
+    9.65776
+  ],
+  "lastChecked": "2026-12-24"
+}

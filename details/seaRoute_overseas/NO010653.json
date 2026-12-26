@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "トロムソ～シェルヴォイ",
+  "portIds": [
+    "NO00411",
+    "NO00414"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-hurtigbat/",
+  "freq": 2,
+  "bbox": [
+    18.95758,
+    69.6462,
+    21.03318,
+    70.0683
+  ],
+  "lastChecked": "2026-12-24"
+}

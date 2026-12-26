@@ -1,0 +1,20 @@
+{
+  "businessName": "SNAV",
+  "routeName": "ナポリ～エオリエ諸島（ストロンボリ・パナレーア・サリーナ・ヴルカーノ・リーパリ）",
+  "portIds": [
+    "IT00064",
+    "IT00020"
+  ],
+  "url": "https://magazine.snav.it/isole-eolie-2026-snav-napoli-mergellina/",
+  "info": "夏の運航（2027年は5/29～9/12）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季毎日",
+  "bbox": [
+    14.22271,
+    38.47138,
+    15.25452,
+    40.8277
+  ],
+  "lastChecked": "2026-12-24"
+}

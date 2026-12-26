@@ -1,0 +1,17 @@
+{
+  "businessName": "MBTA（ボストン交通局）",
+  "routeName": "イーストボストン（ルイス・モール）～ボストン（ロング・ワーフ）",
+  "portIds": [
+    "US00229",
+    "US00221"
+  ],
+  "url": "https://www.mbta.com/schedules/Boat-EastBoston",
+  "freq": 2,
+  "bbox": [
+    -71.04996,
+    42.3608,
+    -71.04212,
+    42.36561
+  ],
+  "lastChecked": "2026-12-24"
+}

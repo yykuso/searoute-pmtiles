@@ -1,0 +1,18 @@
+{
+  "businessName": "Havnebussen（Movia／Go Collective）",
+  "routeName": "リフスハーレウーエン～ニューハウン～テールホルメン（港内バス992）",
+  "portIds": [
+    "DK00097",
+    "DK00095",
+    "DK00096"
+  ],
+  "url": "https://www.kk.dk/dagsordener-og-referater/%C3%98konomiudvalget/m%C3%B8de-21012026/referat/punkt-5",
+  "freq": 2,
+  "bbox": [
+    12.55132,
+    55.64711,
+    12.60713,
+    55.69092
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "イスティニエ～チュブクル",
+  "portIds": [
+    "TR00079",
+    "TR00080"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-sehir-hatlari-vapur-ucret-tarifesi-2026-guncel-654761",
+  "freq": 2,
+  "bbox": [
+    29.05756,
+    41.10852,
+    29.08189,
+    41.11343
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ヴァングスネス～ヘッラ～ドラーグスヴィーク",
+  "portIds": [
+    "NO00302",
+    "NO00303",
+    "NO00304"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    6.56691,
+    61.17512,
+    6.63868,
+    61.21452
+  ],
+  "lastChecked": "2026-12-24"
+}

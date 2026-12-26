@@ -1,0 +1,18 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "シメイナス～プリーディー・ハーバー（セティス島）～テレグラフ・ハーバー（ペネラクト島）",
+  "portIds": [
+    "CA00106",
+    "CA00107",
+    "CA00108"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.7142,
+    48.92553,
+    -123.66127,
+    48.98042
+  ],
+  "lastChecked": "2026-12-24"
+}

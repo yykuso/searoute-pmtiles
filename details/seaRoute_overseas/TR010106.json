@@ -1,0 +1,18 @@
+{
+  "businessName": "GDU（GESTAŞ）",
+  "routeName": "ラプセキ～ゲリボル",
+  "portIds": [
+    "TR00022",
+    "TR00023"
+  ],
+  "url": "https://gdu.com.tr/gduonline/sefer-tarifeleri",
+  "freq": 3,
+  "freqInfo": "1日40便（各港発）",
+  "bbox": [
+    26.65841,
+    40.34903,
+    26.68592,
+    40.40599
+  ],
+  "lastChecked": "2026-12-24"
+}

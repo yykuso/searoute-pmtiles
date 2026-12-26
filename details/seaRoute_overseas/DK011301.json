@@ -1,0 +1,20 @@
+{
+  "businessName": "Fursund Færgeri（スキーヴェ市）",
+  "routeName": "ブランデン～フール島",
+  "portIds": [
+    "DK00041",
+    "DK00042"
+  ],
+  "url": "https://www.skive.dk/borger/trafik-veje-og-havne/havne-og-faerger/fursund-faergeri/",
+  "freq": 2,
+  "freqInfo": "毎日（多数）",
+  "shipName": "M/F Sleipner Fur・M/F Mjølner",
+  "durationInfo": "約5分",
+  "bbox": [
+    9.02155,
+    56.80025,
+    9.02572,
+    56.80387
+  ],
+  "lastChecked": "2026-12-24"
+}

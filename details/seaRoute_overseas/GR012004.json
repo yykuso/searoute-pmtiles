@@ -1,0 +1,21 @@
+{
+  "businessName": "Kerkyra Lines",
+  "routeName": "コルフ～エリクーサ～マトラキ～オトニ",
+  "portIds": [
+    "GR00003",
+    "GR00100",
+    "GR00101",
+    "GR00102"
+  ],
+  "url": "https://kerkyralines.com/kerkyra-paxos-diapontiaislands/diapontia-nisia/",
+  "freq": 2,
+  "shipName": "Evdokia",
+  "durationInfo": "約4時間（オトニまで）",
+  "bbox": [
+    19.40435,
+    39.62862,
+    19.96043,
+    39.87798
+  ],
+  "lastChecked": "2026-12-24"
+}

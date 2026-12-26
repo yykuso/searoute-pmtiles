@@ -1,0 +1,20 @@
+{
+  "businessName": "Starhorse Shipping Lines",
+  "routeName": "レアル（ケソン州）～ポリリオ島",
+  "portIds": [
+    "PH00036",
+    "PH00037"
+  ],
+  "url": "https://pamasahe.com/posts/real-polillo-starhorse-ferry-resumption",
+  "freq": 2,
+  "freqInfo": "毎日2往復",
+  "shipName": "M/V Virgen de Peñafrancia I",
+  "durationInfo": "約2時間",
+  "bbox": [
+    121.61391,
+    14.65405,
+    121.93503,
+    14.74529
+  ],
+  "lastChecked": "2026-12-24"
+}

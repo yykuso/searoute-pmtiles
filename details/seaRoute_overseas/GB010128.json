@@ -1,0 +1,19 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "オーバン～コロンゼー島～ポート・アスケイグ～ケナクレイグ",
+  "portIds": [
+    "GB00041",
+    "GB00060",
+    "GB00033",
+    "GB00032"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/oban-colonsay-port-askaig-kennacraig/",
+  "freq": 2,
+  "bbox": [
+    -6.18494,
+    55.74792,
+    -5.47644,
+    56.4298
+  ],
+  "lastChecked": "2026-12-24"
+}

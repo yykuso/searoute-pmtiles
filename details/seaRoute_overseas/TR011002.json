@@ -1,0 +1,19 @@
+{
+  "businessName": "İDO",
+  "routeName": "ペンディク～ヤロワ",
+  "portIds": [
+    "TR00057",
+    "TR00062"
+  ],
+  "url": "https://www.yalovahayat.com/gundem/ido-2026-kis-tarifesi-satisa-sunuldu-124265",
+  "freq": 2,
+  "freqInfo": "7～22時の毎時",
+  "durationInfo": "約45分",
+  "bbox": [
+    29.23636,
+    40.66083,
+    29.27932,
+    40.87461
+  ],
+  "lastChecked": "2026-12-24"
+}

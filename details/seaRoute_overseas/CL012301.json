@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0049）",
+  "routeName": "ブタチャウケス島～ダルカウエ／キカビ",
+  "portIds": [
+    "CL00058",
+    "CL00059"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.65035,
+    -42.3845,
+    -73.11811,
+    -42.26303
+  ],
+  "lastChecked": "2026-12-24"
+}

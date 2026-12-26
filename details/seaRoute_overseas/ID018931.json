@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ワカイ（トギアン諸島）～トボリ",
+  "portIds": [
+    "ID00099",
+    "ID00415"
+  ],
+  "url": "https://koran-jakarta.com/2026-07-24/asdp-dorong-integrasi-wilayah-banggai-kian-prospektif",
+  "freq": 2,
+  "bbox": [
+    120.09689,
+    -0.70326,
+    121.87172,
+    -0.3831
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Keppel Ferry Co",
+  "routeName": "ロスリン・ベイ（ヤプーン）～グレート・ケッペル島",
+  "portIds": [
+    "AU00058",
+    "AU00059"
+  ],
+  "url": "https://freedomfastcats.com/",
+  "freq": 2,
+  "freqInfo": "毎日（クリスマスを除く）",
+  "durationInfo": "約30分",
+  "bbox": [
+    150.78813,
+    -23.18369,
+    150.93622,
+    -23.15749
+  ],
+  "lastChecked": "2026-12-24"
+}

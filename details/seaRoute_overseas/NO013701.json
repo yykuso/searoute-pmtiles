@@ -1,0 +1,19 @@
+{
+  "businessName": "Kolumbus（800番 旅客船）",
+  "routeName": "スタヴァンゲル～ビーオイ諸島～ホンメルソーク",
+  "portIds": [
+    "NO00215",
+    "NO00231",
+    "NO00230"
+  ],
+  "url": "https://www.kolumbus.no/en/travel/timetables/boats-and-ferries/byoyene/",
+  "freq": 2,
+  "freqInfo": "予約で寄港",
+  "bbox": [
+    5.7402,
+    58.93037,
+    5.84812,
+    58.99209
+  ],
+  "lastChecked": "2026-12-24"
+}

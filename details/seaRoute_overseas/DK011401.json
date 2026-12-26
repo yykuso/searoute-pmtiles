@@ -1,0 +1,20 @@
+{
+  "businessName": "Hjarnø Færgefart（ヘーデンステッド市）",
+  "routeName": "スナップトゥン～ヤルノー島",
+  "portIds": [
+    "DK00039",
+    "DK00043"
+  ],
+  "url": "https://xn--hjarn-zua.dk/sejlplan-hjarnoe-faerge/",
+  "freq": 3,
+  "freqInfo": "1日30便以上",
+  "shipName": "M/F Hjarnø",
+  "durationInfo": "約8分",
+  "bbox": [
+    10.05202,
+    55.82208,
+    10.06408,
+    55.82274
+  ],
+  "lastChecked": "2026-12-24"
+}

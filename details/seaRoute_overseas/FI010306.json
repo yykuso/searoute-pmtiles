@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "ナウヴォ～インナモ～ラヴァルン～オーヴェンソール（ナウヴォ北）",
+  "portIds": [
+    "FI00082",
+    "FI00083",
+    "FI00084",
+    "FI00085"
+  ],
+  "url": "https://yhteysalus.fi/nauvo-pohjoinen-reitti/",
+  "freq": 2,
+  "bbox": [
+    21.57911,
+    60.2047,
+    21.90855,
+    60.29806
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Newcastle Transport（ストックトン・フェリー）",
+  "routeName": "ニューカッスル（クイーンズ・ワーフ）～ストックトン",
+  "portIds": [
+    "AU00013",
+    "AU00014"
+  ],
+  "url": "https://transportnsw.info/routes/details/newcastle-ferries/stkn/73stk-n",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.78025,
+    -32.92527,
+    151.78245,
+    -32.91988
+  ],
+  "lastChecked": "2026-12-24"
+}

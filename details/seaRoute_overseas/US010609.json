@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "サウスワース～ヴァション島",
+  "portIds": [
+    "US00056",
+    "US00055"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.49588,
+    47.51091,
+    -122.46384,
+    47.51579
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "（バムボート各社）",
+  "routeName": "チャンギ・ポイント～ウビン島",
+  "portIds": [
+    "SG00007",
+    "SG00008"
+  ],
+  "url": "https://pulau-ubin.nparks.gov.sg/visitubin/",
+  "freq": 2,
+  "freqInfo": "6:00～19:00、12人そろうと出発",
+  "durationInfo": "約10分",
+  "bbox": [
+    103.96978,
+    1.39134,
+    103.98776,
+    1.40168
+  ],
+  "lastChecked": "2026-12-24"
+}

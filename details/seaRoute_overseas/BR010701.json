@@ -1,0 +1,18 @@
+{
+  "businessName": "（市の渡し、事業者未確認）",
+  "routeName": "リベイラ～プラタフォルマ（サルヴァドール）",
+  "portIds": [
+    "BR00036",
+    "BR00037"
+  ],
+  "url": "https://atarde.com.br/salvador/travessia-ribeira-plataforma-libera-pagamento-com-pix-e-cartoes-1385551",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -38.49414,
+    -12.91174,
+    -38.49095,
+    -12.90362
+  ],
+  "lastChecked": "2026-12-24"
+}

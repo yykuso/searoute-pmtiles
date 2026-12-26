@@ -1,0 +1,18 @@
+{
+  "businessName": "高雄市輪船",
+  "routeName": "棧貳庫～旗津",
+  "portIds": [
+    "TW00044",
+    "TW00032"
+  ],
+  "url": "https://kcs.kcg.gov.tw/Content_List.aspx?n=6DA8A39BB8402A6D",
+  "freq": 2,
+  "freqInfo": "毎日運航（平日12:30～16:15、土日祝12:00～18:45）",
+  "bbox": [
+    120.26766,
+    22.61618,
+    120.27689,
+    22.61872
+  ],
+  "lastChecked": "2026-12-24"
+}

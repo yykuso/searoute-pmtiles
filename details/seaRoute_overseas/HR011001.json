@@ -1,0 +1,18 @@
+{
+  "businessName": "Grad Šibenik（Gradski parking）",
+  "routeName": "クラパニ島～ブロダリツァ",
+  "portIds": [
+    "HR00096",
+    "HR00097"
+  ],
+  "url": "https://agencija-zolpp.hr/linije-2026/",
+  "freq": 2,
+  "durationInfo": "約5分",
+  "bbox": [
+    15.91812,
+    43.67266,
+    15.92023,
+    43.67593
+  ],
+  "lastChecked": "2026-12-24"
+}

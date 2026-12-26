@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ウトネ～クヴァンダール",
+  "portIds": [
+    "NO00256",
+    "NO00257"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    6.61234,
+    60.42409,
+    6.62176,
+    60.47224
+  ],
+  "lastChecked": "2026-12-24"
+}

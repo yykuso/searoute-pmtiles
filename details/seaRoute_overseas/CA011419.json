@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "リトル・リバー（コモックス）～ウエストビュー（パウエル・リバー）",
+  "portIds": [
+    "CA00120",
+    "CA00121"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -124.92389,
+    49.74091,
+    -124.53074,
+    49.83524
+  ],
+  "lastChecked": "2026-12-24"
+}

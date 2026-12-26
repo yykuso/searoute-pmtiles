@@ -1,0 +1,20 @@
+{
+  "businessName": "Clare Island Ferry Co.（クレア島フェリー）",
+  "routeName": "ルーナ～クレア島",
+  "portIds": [
+    "IE00012",
+    "IE00013"
+  ],
+  "url": "https://www.clareislandferry.com/",
+  "freq": 2,
+  "freqInfo": "10～4月は毎日",
+  "shipName": "Sea Sprinter ほか",
+  "durationInfo": "約10分（高速船）",
+  "bbox": [
+    -9.9492,
+    53.76275,
+    -9.90458,
+    53.80085
+  ],
+  "lastChecked": "2026-12-24"
+}

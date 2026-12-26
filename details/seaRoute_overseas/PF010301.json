@@ -1,0 +1,20 @@
+{
+  "businessName": "Vaeara'i",
+  "routeName": "パペーテ（タヒチ島）～ヴァイアレ（モーレア島）",
+  "portIds": [
+    "PF00002",
+    "PF00003"
+  ],
+  "url": "https://www.vaearai.com/en/frequency-and-travel-times/",
+  "freq": 3,
+  "freqInfo": "1日4～5便",
+  "shipName": "Vaeara'i",
+  "durationInfo": "約50分",
+  "bbox": [
+    -149.778,
+    -17.54057,
+    -149.56928,
+    -17.52016
+  ],
+  "lastChecked": "2026-12-24"
+}

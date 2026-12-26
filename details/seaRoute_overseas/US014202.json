@@ -1,0 +1,21 @@
+{
+  "businessName": "Davis Park Ferry",
+  "routeName": "パッチョーグ～ウォッチヒル（ファイアー島）",
+  "portIds": [
+    "US00189",
+    "US00190"
+  ],
+  "url": "https://www.davisparkferry.com/wh-schedule",
+  "info": "季節運航（2027年5月中旬に再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約30分",
+  "bbox": [
+    -73.01926,
+    40.69245,
+    -72.98952,
+    40.75936
+  ],
+  "lastChecked": "2026-12-24"
+}

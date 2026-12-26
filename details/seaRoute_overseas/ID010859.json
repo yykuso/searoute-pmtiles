@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "カリアンゲット（マドゥラ島）～カンゲアン島",
+  "portIds": [
+    "ID00050",
+    "ID00051"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    113.94532,
+    -7.05556,
+    115.22893,
+    -6.84267
+  ],
+  "lastChecked": "2026-12-24"
+}

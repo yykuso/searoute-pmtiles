@@ -1,0 +1,20 @@
+{
+  "businessName": "アメリカ領サモア港湾局",
+  "routeName": "パゴパゴ（ツツイラ島）～マヌア諸島（タウ島・オフ島）",
+  "portIds": [
+    "AS00001",
+    "AS00002"
+  ],
+  "url": "https://portadministration.as.gov/services/water-transportation-wtd",
+  "freq": 1,
+  "freqInfo": "2週に1回（役所の給料週）",
+  "shipName": "MV Manu'atele",
+  "durationInfo": "同日午後着",
+  "bbox": [
+    -170.6883,
+    -14.30443,
+    -169.51404,
+    -14.15963
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "SeaLink（カンガルー島）",
+  "routeName": "ケープ・ジャービス～ペネショー（カンガルー島）",
+  "portIds": [
+    "AU00090",
+    "AU00091"
+  ],
+  "url": "https://www.indailysa.com.au/news/just-in/2026/12/10/new-ki-ferry-and-modra-swings-into-clifftop-golf-course",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "Wanggami、Ruwi",
+  "durationInfo": "約45分",
+  "bbox": [
+    137.94211,
+    -35.71773,
+    138.09441,
+    -35.60608
+  ],
+  "lastChecked": "2026-12-24"
+}

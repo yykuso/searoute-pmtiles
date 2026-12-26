@@ -1,0 +1,20 @@
+{
+  "businessName": "Västtrafik（運航会社は要確認）",
+  "routeName": "トゥーヴェスヴィーク～グルホルメン～シェーリンゲーン",
+  "portIds": [
+    "SE00140",
+    "SE00141",
+    "SE00142"
+  ],
+  "url": "https://www.vastsverige.com/en/orust/things-to-do/boating/ferry-lines/",
+  "freq": 2,
+  "freqInfo": "毎日運航",
+  "durationInfo": "約45分",
+  "bbox": [
+    11.36599,
+    58.11306,
+    11.41482,
+    58.17542
+  ],
+  "lastChecked": "2026-12-24"
+}

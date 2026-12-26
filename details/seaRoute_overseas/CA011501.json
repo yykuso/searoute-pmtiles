@@ -1,0 +1,18 @@
+{
+  "businessName": "Coastal Transport（州の委託）",
+  "routeName": "ブラックス・ハーバー～ノース・ヘッド（グランド・マナン島）",
+  "portIds": [
+    "CA00134",
+    "CA00135"
+  ],
+  "url": "https://chco.tv/grand-manan-renews-call-for-vessel-replacement/",
+  "freq": 2,
+  "shipName": "Grand Manan Adventure・Grand Manan V",
+  "bbox": [
+    -66.81443,
+    44.75591,
+    -66.7269,
+    45.04692
+  ],
+  "lastChecked": "2026-12-24"
+}

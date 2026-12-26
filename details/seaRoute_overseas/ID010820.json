@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バスティオン（テルナテ島）～シダンゴレ（ハルマヘラ島）",
+  "portIds": [
+    "ID00062",
+    "ID00075"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約90分",
+  "bbox": [
+    127.37629,
+    0.7638,
+    127.49943,
+    0.88588
+  ],
+  "lastChecked": "2026-12-24"
+}

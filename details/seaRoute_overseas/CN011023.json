@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "桃花島～北侖（峙頭）",
+  "portIds": [
+    "CN00063",
+    "CN00102"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 2,
+  "freqInfo": "1日2往復（春節）",
+  "bbox": [
+    122.09498,
+    29.84398,
+    122.28367,
+    29.86216
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Maayo Shipping",
+  "routeName": "タンピ（ネグロス島）～リロアン／バト（セブ島）",
+  "portIds": [
+    "PH00105",
+    "PH00106"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.2365,
+    9.4413,
+    123.30099,
+    9.45918
+  ],
+  "lastChecked": "2026-12-24"
+}

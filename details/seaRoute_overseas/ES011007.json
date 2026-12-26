@@ -1,0 +1,18 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "サン・セバスティアン（ラ・ゴメラ島）～サンタ・クルス・デ・ラ・パルマ",
+  "portIds": [
+    "ES00031",
+    "ES00032"
+  ],
+  "url": "https://www.diariodelpuerto.com/maritimo/balearia-canarias-presenta-su-programacion-para-el-verano-NC26179859",
+  "freq": 2,
+  "shipName": "Pepita Castellví・Volcán de Tirajana",
+  "bbox": [
+    -17.76629,
+    28.08018,
+    -17.09446,
+    28.67762
+  ],
+  "lastChecked": "2026-12-24"
+}

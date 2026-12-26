@@ -1,0 +1,18 @@
+{
+  "businessName": "忠湄輪渡",
+  "routeName": "莆田（文甲）～湄洲島",
+  "portIds": [
+    "CN00069",
+    "CN00070"
+  ],
+  "url": "https://m.thepaper.cn/newsDetail_forward_33280377",
+  "freq": 3,
+  "freqInfo": "20分おき（文甲発7:20～18:00、湄洲島発7:00～17:40）、夜は4便",
+  "bbox": [
+    119.14596,
+    25.10115,
+    119.14775,
+    25.12368
+  ],
+  "lastChecked": "2026-12-24"
+}

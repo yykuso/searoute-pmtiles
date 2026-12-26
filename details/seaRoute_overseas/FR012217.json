@@ -1,0 +1,19 @@
+{
+  "businessName": "Navix",
+  "routeName": "ラ・トリニテ・シュル・メール～ウア島",
+  "portIds": [
+    "FR00079",
+    "FR00026"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Houat-Hoedic-P26-31.pdf",
+  "freq": 2,
+  "freqInfo": "7/6～8/28。8:25発、帰り18:35発",
+  "durationInfo": "約1時間20分",
+  "bbox": [
+    -3.02555,
+    47.39301,
+    -2.95541,
+    47.58631
+  ],
+  "lastChecked": "2026-12-24"
+}

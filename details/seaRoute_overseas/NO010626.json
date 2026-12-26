@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "イェルメラン～ネスヴィーク～スキーパヴィーク",
+  "portIds": [
+    "NO00220",
+    "NO00235",
+    "NO00236"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/ryfylke/",
+  "freq": 2,
+  "bbox": [
+    6.09531,
+    59.23437,
+    6.16443,
+    59.26154
+  ],
+  "lastChecked": "2026-12-24"
+}

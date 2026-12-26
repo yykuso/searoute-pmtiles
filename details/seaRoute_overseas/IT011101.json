@@ -1,0 +1,19 @@
+{
+  "businessName": "Ensamar",
+  "routeName": "ポルト・トッレス～アシナーラ島",
+  "portIds": [
+    "IT00004",
+    "IT00050"
+  ],
+  "url": "https://www.ensamar.it/asinara-porto-torres/",
+  "freq": 1,
+  "freqInfo": "冬は週3日2往復、夏は毎日",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    8.29376,
+    40.84138,
+    8.39303,
+    41.06062
+  ],
+  "lastChecked": "2026-12-24"
+}

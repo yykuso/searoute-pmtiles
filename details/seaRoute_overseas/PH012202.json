@@ -1,0 +1,18 @@
+{
+  "businessName": "Kho Shipping Lines",
+  "routeName": "モボ（マスバテ島）～クラベリア（ブリアス島）～ピオ・ドゥラン",
+  "portIds": [
+    "PH00062",
+    "PH00064",
+    "PH00060"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.24575,
+    12.34276,
+    123.65303,
+    13.02773
+  ],
+  "lastChecked": "2026-12-24"
+}

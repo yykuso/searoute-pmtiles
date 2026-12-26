@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "チャラン（スマトラ島）～シナバン（シムルエ島）",
+  "portIds": [
+    "ID00090",
+    "ID00091"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    95.56153,
+    2.4791,
+    96.41327,
+    4.63653
+  ],
+  "lastChecked": "2026-12-24"
+}

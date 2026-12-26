@@ -1,0 +1,18 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ポート・マクニール～ソイントゥラ（マルコム島）～アラート・ベイ（コーモラント島）",
+  "portIds": [
+    "CA00117",
+    "CA00118",
+    "CA00119"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -127.08525,
+    50.58458,
+    -126.93144,
+    50.62678
+  ],
+  "lastChecked": "2026-12-24"
+}

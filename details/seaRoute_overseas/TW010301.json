@@ -1,0 +1,20 @@
+{
+  "businessName": "海有航運（太吉之星）",
+  "routeName": "布袋～馬公",
+  "portIds": [
+    "TW00010",
+    "TW00009"
+  ],
+  "url": "https://www.taijistar.com.tw/",
+  "info": "冬は休航（2026年は10月12日から。2027年3月に再開予定）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏の便数は再開後に確認",
+  "bbox": [
+    119.53775,
+    23.37783,
+    120.1382,
+    23.56185
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "コルドバ～ウィッティア",
+  "portIds": [
+    "US00033",
+    "US00034"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "info": "冬は長期の運休あり",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "2027年4月の公式時刻表で週数便",
+  "bbox": [
+    -148.6831,
+    60.55717,
+    -145.71347,
+    60.81538
+  ],
+  "lastChecked": "2026-12-24"
+}

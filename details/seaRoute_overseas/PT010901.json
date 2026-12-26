@@ -1,0 +1,19 @@
+{
+  "businessName": "Porto Santo Line",
+  "routeName": "フンシャル～ポルト・サント",
+  "portIds": [
+    "PT00033",
+    "PT00034"
+  ],
+  "url": "https://www.portosantoline.pt/",
+  "info": "2027年1月3日の便の後、約6週間の定期整備",
+  "freq": 2,
+  "shipName": "Lobo Marinho",
+  "bbox": [
+    -16.91666,
+    32.62664,
+    -16.31142,
+    33.05895
+  ],
+  "lastChecked": "2026-12-24"
+}

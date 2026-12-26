@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "リュングスアイデ～オルダーダーレン",
+  "portIds": [
+    "NO00401",
+    "NO00402"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    20.224,
+    69.57528,
+    20.53229,
+    69.60289
+  ],
+  "lastChecked": "2026-12-24"
+}

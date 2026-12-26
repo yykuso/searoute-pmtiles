@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "バタム島（スクパン）～ベンカリス～ドゥマイ",
+  "portIds": [
+    "ID00142",
+    "ID00384",
+    "ID00012"
+  ],
+  "url": "https://kepripedia.com/panduan-mudik-nataru-2026-dari-batam-jadwal-kapal-rute-dan-harga-tiket/",
+  "freq": 2,
+  "bbox": [
+    101.45886,
+    1.12392,
+    103.92613,
+    1.73304
+  ],
+  "lastChecked": "2026-12-24"
+}

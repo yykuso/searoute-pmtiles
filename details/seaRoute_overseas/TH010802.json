@@ -1,0 +1,17 @@
+{
+  "businessName": "（定期船）",
+  "routeName": "シーラーチャー～シーチャン島",
+  "portIds": [
+    "TH00024",
+    "TH00025"
+  ],
+  "url": "https://www.naewna.com/local/962039",
+  "freq": 2,
+  "bbox": [
+    100.8093,
+    13.16216,
+    100.91925,
+    13.1752
+  ],
+  "lastChecked": "2026-12-24"
+}

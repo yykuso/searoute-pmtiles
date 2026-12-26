@@ -1,0 +1,19 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 93）",
+  "routeName": "コタバル～マジェネ～ポレワリ（タンジュン・シロポ）",
+  "portIds": [
+    "ID00270",
+    "ID00275",
+    "ID00276"
+  ],
+  "url": "https://sorong.tribunnews.com/lifestyle/31977/jadwal-kapal-pelni-km-sabuk-nusantara-93-juli-2026-terdekat-batulicin-marabatuan-cek-tiba-majene",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 93",
+  "bbox": [
+    116.14721,
+    -3.57758,
+    119.44679,
+    -3.19663
+  ],
+  "lastChecked": "2026-12-24"
+}

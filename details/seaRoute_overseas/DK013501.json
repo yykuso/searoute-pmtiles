@@ -1,0 +1,19 @@
+{
+  "businessName": "Feggesund Færgefart（モルス市）",
+  "routeName": "フェッゲスン（モルス島）～テュー",
+  "portIds": [
+    "DK00082",
+    "DK00083"
+  ],
+  "url": "https://mors.dk/borger/by-og-bolig/veje-havne-og-trafik/feggesundfaergen",
+  "freq": 2,
+  "freqInfo": "20分ごと",
+  "durationInfo": "約5分",
+  "bbox": [
+    8.91638,
+    56.97473,
+    8.92303,
+    56.98143
+  ],
+  "lastChecked": "2026-12-24"
+}

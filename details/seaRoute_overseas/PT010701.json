@@ -1,0 +1,18 @@
+{
+  "businessName": "（事業者未確認）",
+  "routeName": "カバナス・デ・タヴィラ～カバナス島",
+  "portIds": [
+    "PT00027",
+    "PT00028"
+  ],
+  "url": "https://postal.pt/algarve/nunca-vi-isto-assim-banhista-que-frequenta-ha-varios-anos-esta-praia-no-algarve-expoe-filas-surreais-para-apanhar-o-barco/",
+  "freq": 2,
+  "durationInfo": "5分未満",
+  "bbox": [
+    -7.59511,
+    37.13631,
+    -7.59191,
+    37.13669
+  ],
+  "lastChecked": "2026-12-24"
+}

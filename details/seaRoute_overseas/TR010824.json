@@ -1,0 +1,23 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ベシクタシュ～カバタシュ～カラキョイ～カスムパシャ～ハスキョイ～シュトリュジェ～エユップスルタン",
+  "portIds": [
+    "TR00029",
+    "TR00030",
+    "TR00025",
+    "TR00092",
+    "TR00095",
+    "TR00097",
+    "TR00098"
+  ],
+  "url": "https://www.turkiyegazetesi.com.tr/haberler/19-20-mayis-iptal-olan-vapur-seferleri-sehir-hatlari-tarafindan-duyuruldu-1791308",
+  "freq": 2,
+  "durationInfo": "約45～50分",
+  "bbox": [
+    28.93798,
+    41.0209,
+    29.00742,
+    41.0473
+  ],
+  "lastChecked": "2026-12-24"
+}

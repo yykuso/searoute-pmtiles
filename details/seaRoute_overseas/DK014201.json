@@ -1,0 +1,17 @@
+{
+  "businessName": "Randers Færgefart（ラナース市）",
+  "routeName": "ウドビュホイ南岸～ウドビュホイ北岸",
+  "portIds": [
+    "DK00098",
+    "DK00099"
+  ],
+  "url": "https://www.randers.dk/om-os/organisering/udvikling-miljoe-og-teknik/plan-by-og-natur/randers-faergefart-og-flyveplads/",
+  "freq": 2,
+  "bbox": [
+    10.30027,
+    56.60712,
+    10.30232,
+    56.60938
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Haadrin Queen Ferry",
+  "routeName": "サムイ島（ビッグブッダ）～パンガン島（ハートリン）",
+  "portIds": [
+    "TH00043",
+    "TH00044"
+  ],
+  "url": "https://www.haadrinqueen.com/Schedule",
+  "freq": 2,
+  "freqInfo": "客船 1日2往復程度、高速艇 1日2往復程度",
+  "durationInfo": "客船 約50分、高速艇 約25分",
+  "bbox": [
+    100.04952,
+    9.5596,
+    100.06324,
+    9.67389
+  ],
+  "lastChecked": "2026-12-24"
+}

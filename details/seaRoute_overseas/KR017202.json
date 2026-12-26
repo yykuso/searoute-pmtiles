@@ -1,0 +1,23 @@
+{
+  "businessName": "태평양해운（太平洋海運）",
+  "routeName": "白也～諸島～蓋島～下花島～上花島",
+  "portIds": [
+    "KR00302",
+    "KR00299",
+    "KR00300",
+    "KR00307",
+    "KR00308"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 3,
+  "freqInfo": "1日3往復（蓋島までの便も3往復）",
+  "shipName": "太平洋3号",
+  "durationInfo": "約50分",
+  "bbox": [
+    127.60476,
+    34.58025,
+    127.67325,
+    34.6181
+  ],
+  "lastChecked": "2026-12-24"
+}

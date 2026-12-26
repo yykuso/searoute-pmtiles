@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ポート・リバティ（ジャージーシティ）～バッテリー・マリタイム・ビルディング（マンハッタン）",
+  "portIds": [
+    "US00284",
+    "US00164"
+  ],
+  "url": "https://www.nywaterway.com/PortLiberte-BMBRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.07474,
+    40.6839,
+    -74.01382,
+    40.70045
+  ],
+  "lastChecked": "2026-12-24"
+}

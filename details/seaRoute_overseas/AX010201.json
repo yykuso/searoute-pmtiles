@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "トーシュホルマ（ブレンドー）～ロスラクス（ホウツカリ）",
+  "portIds": [
+    "AX00010",
+    "FI00069"
+  ],
+  "url": "https://www.brando.ax/kollektivtrafiken-i-brando/",
+  "freq": 2,
+  "shipName": "M/S Finnö",
+  "durationInfo": "約2時間10分（最長）",
+  "bbox": [
+    21.03788,
+    60.2215,
+    21.33537,
+    60.35638
+  ],
+  "lastChecked": "2026-12-24"
+}

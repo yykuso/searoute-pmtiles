@@ -1,0 +1,19 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "バンダ・アチェ～サバン（ウェー島）",
+  "portIds": [
+    "ID00038",
+    "ID00039"
+  ],
+  "url": "https://expressbahari.com/",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "durationInfo": "約45分",
+  "bbox": [
+    95.29456,
+    5.56534,
+    95.35257,
+    5.82668
+  ],
+  "lastChecked": "2026-12-24"
+}

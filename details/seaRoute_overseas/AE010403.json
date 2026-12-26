@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "アル・ファヒディ～デイラ・オールド・スーク（CR5）",
+  "portIds": [
+    "AE00010",
+    "AE00011"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/dubai-creek-abra",
+  "freq": 2,
+  "freqInfo": "毎日（8:00ごろ～23:30以降）",
+  "bbox": [
+    55.29799,
+    25.26558,
+    55.30077,
+    25.26714
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "ゴツカ・サンドン国立公園の旅客船",
+  "routeName": "フォーレースンド～ゴツカ・サンドン島",
+  "portIds": [
+    "SE00026",
+    "SE00209"
+  ],
+  "url": "https://www.sverigesnationalparker.se/en/parks/gotska-sandon-national-park/visit-the-park/tips-and-guides/passenger-boat-to-gotska-sandon",
+  "freq": 1,
+  "freqInfo": "週3日（2026-05-29～08-30）",
+  "durationInfo": "約2時間15分",
+  "bbox": [
+    19.02695,
+    57.86594,
+    19.33758,
+    58.39039
+  ],
+  "lastChecked": "2026-12-24"
+}

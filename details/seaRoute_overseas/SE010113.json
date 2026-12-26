@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "エスターノー～ユステレー島",
+  "portIds": [
+    "SE00039",
+    "SE00040"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/ljusteroleden/",
+  "freq": 2,
+  "durationInfo": "約7分",
+  "bbox": [
+    18.57551,
+    59.54181,
+    18.59145,
+    59.54814
+  ],
+  "lastChecked": "2026-12-24"
+}

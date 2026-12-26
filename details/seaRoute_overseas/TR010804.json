@@ -1,0 +1,18 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ウスキュダル～アシヤン",
+  "portIds": [
+    "TR00027",
+    "TR00055"
+  ],
+  "url": "https://www.birgun.net/haber/ibb-sehir-hatlari-kis-tarifesi-belli-oldu-uskudar-asiyan-vapur-sefer-saatleri-735297",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    29.01521,
+    41.02814,
+    29.05504,
+    41.08114
+  ],
+  "lastChecked": "2026-12-24"
+}

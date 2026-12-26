@@ -1,0 +1,18 @@
+{
+  "businessName": "Tamar Crossings（テイマー・クロッシングス）",
+  "routeName": "デボンポート（プリマス）～トーポイント",
+  "portIds": [
+    "GB00146",
+    "GB00147"
+  ],
+  "url": "https://www.tamarcrossings.org.uk/travel-updates/ferry-timetable/",
+  "freq": 2,
+  "freqInfo": "10～30分間隔",
+  "bbox": [
+    -4.19275,
+    50.37526,
+    -4.18386,
+    50.37577
+  ],
+  "lastChecked": "2026-12-24"
+}

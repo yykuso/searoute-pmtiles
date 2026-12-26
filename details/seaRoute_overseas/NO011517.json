@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "レフスネス～フレスネス",
+  "portIds": [
+    "NO00383",
+    "NO00384"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    15.91636,
+    68.67342,
+    16.04729,
+    68.67852
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Nordeste Navegações（州道路局DER-PBの渡し）",
+  "routeName": "カベデロ～コスチーニャ（ルセナ）",
+  "portIds": [
+    "BR00056",
+    "BR00057"
+  ],
+  "url": "https://jornaldaparaiba.com.br/cotidiano/balsa-fica-a-deriva-entre-cabedelo-e-costinha-apos-precisar-de-reparo",
+  "freq": 2,
+  "bbox": [
+    -34.85549,
+    -6.97954,
+    -34.83591,
+    -6.96996
+  ],
+  "lastChecked": "2026-12-24"
+}

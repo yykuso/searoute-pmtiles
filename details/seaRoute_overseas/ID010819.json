@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バスティオン（テルナテ島）～ルム（ティドレ島）",
+  "portIds": [
+    "ID00062",
+    "ID00074"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約15分",
+  "bbox": [
+    127.37629,
+    0.73701,
+    127.38561,
+    0.7638
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "キュチュクス～イスティニエ",
+  "portIds": [
+    "TR00081",
+    "TR00079"
+  ],
+  "url": "https://www.birgun.net/haber/istanbul-da-bazi-vapur-seferleri-iptal-edildi-747415",
+  "freq": 2,
+  "bbox": [
+    29.06117,
+    41.07968,
+    29.06487,
+    41.11325
+  ],
+  "lastChecked": "2026-12-24"
+}

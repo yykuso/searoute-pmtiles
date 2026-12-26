@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "アラプール～ストーノウェー（ルイス島）",
+  "portIds": [
+    "GB00055",
+    "GB00056"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/stornoway-ullapool/",
+  "freq": 2,
+  "bbox": [
+    -6.38877,
+    57.88931,
+    -5.15915,
+    58.20627
+  ],
+  "lastChecked": "2026-12-24"
+}

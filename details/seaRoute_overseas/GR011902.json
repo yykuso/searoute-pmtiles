@@ -1,0 +1,18 @@
+{
+  "businessName": "Levante Ferries",
+  "routeName": "キリニ～ポロス（ケファロニア）",
+  "portIds": [
+    "GR00092",
+    "GR00094"
+  ],
+  "url": "https://www.levanteferries.com/routes/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    20.78145,
+    37.93477,
+    21.15901,
+    38.15749
+  ],
+  "lastChecked": "2026-12-24"
+}

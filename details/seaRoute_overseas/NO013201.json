@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ガイランゲル～ヘッレシルト",
+  "portIds": [
+    "NO00426",
+    "NO00427"
+  ],
+  "url": "https://www.norwaysbest.com/en/geiranger/things-to-do/fjord-cruise-geirangerfjord",
+  "info": "冬は運休",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    6.87041,
+    62.08744,
+    7.20261,
+    62.12071
+  ],
+  "lastChecked": "2026-12-24"
+}

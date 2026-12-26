@@ -1,0 +1,20 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "北竿（橋仔）～大坵",
+  "portIds": [
+    "TW00041",
+    "TW00030"
+  ],
+  "url": "https://www.matsu-nsa.gov.tw/zh-TW/transport/island",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "大坵2號・崴盛號・梅花公主號",
+  "durationInfo": "約10分",
+  "bbox": [
+    119.99303,
+    26.2357,
+    119.99556,
+    26.24448
+  ],
+  "lastChecked": "2026-12-24"
+}

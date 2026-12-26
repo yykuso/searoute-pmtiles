@@ -1,0 +1,18 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "サン・アグスティン（タブラス島）～ロンブロン～マグディワン（シブヤン島）",
+  "portIds": [
+    "PH00030",
+    "PH00015",
+    "PH00016"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    122.13683,
+    12.49521,
+    122.48921,
+    12.63142
+  ],
+  "lastChecked": "2026-12-24"
+}

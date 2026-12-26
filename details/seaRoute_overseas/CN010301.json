@@ -1,0 +1,20 @@
+{
+  "businessName": "渤海輪渡",
+  "routeName": "大連～烟台",
+  "portIds": [
+    "CN00001",
+    "CN00036"
+  ],
+  "url": "https://www.bhferry.com/html/guanyuwomen/qiyejianjie/",
+  "freq": 2,
+  "freqInfo": "1日に複数便",
+  "shipName": "中华复兴、渤海翠珠、渤海玛珠 など",
+  "durationInfo": "約6時間30分～7時間",
+  "bbox": [
+    121.37389,
+    37.55644,
+    121.72545,
+    38.9356
+  ],
+  "lastChecked": "2026-12-24"
+}

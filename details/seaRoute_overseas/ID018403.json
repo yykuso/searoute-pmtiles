@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "タラカン～ヌヌカン（高速艇）",
+  "portIds": [
+    "ID00373",
+    "ID00376"
+  ],
+  "url": "https://kaltara.tribunnews.com/kaltara/120607/jadwal-speedboat-rute-nunukan-tarakan-berangkat-jumat-5-juni-2026-tarif-rp280-ribu",
+  "freq": 2,
+  "bbox": [
+    117.50873,
+    3.28969,
+    117.84569,
+    4.14643
+  ],
+  "lastChecked": "2026-12-24"
+}

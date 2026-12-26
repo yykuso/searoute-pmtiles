@@ -1,0 +1,17 @@
+{
+  "businessName": "NLG（Navigazione Libera del Golfo）",
+  "routeName": "ナポリ～アマルフィ",
+  "portIds": [
+    "IT00021",
+    "IT00058"
+  ],
+  "url": "https://www.nlg.it/tratte/linea-napoli-beverello-amalfi/",
+  "freq": 2,
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.60151,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

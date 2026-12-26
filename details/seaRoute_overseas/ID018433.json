@@ -1,0 +1,20 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ジャゴ（シンケップ島）～クアラ・トゥンカル",
+  "portIds": [
+    "ID00092",
+    "ID00119"
+  ],
+  "url": "https://satujuang.com/jadwal-kmp-senangin-lingga-mundur-11-jam-ini-penyebabnya/",
+  "freq": 1,
+  "freqInfo": "週1往復",
+  "shipName": "KMP Senangin",
+  "durationInfo": "約8時間",
+  "bbox": [
+    103.48304,
+    -0.80319,
+    104.46692,
+    -0.294
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Tigerline Ferry / Siri Lanta（タイガーライン）",
+  "routeName": "リボン島～ムック島～クラダン島～ガイ島～ランタ島",
+  "portIds": [
+    "TH00039",
+    "TH00033",
+    "TH00034",
+    "TH00032",
+    "TH00029"
+  ],
+  "url": "https://www.tigerlineferry.com/time-table",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    99.00498,
+    7.26372,
+    99.40006,
+    7.65733
+  ],
+  "lastChecked": "2026-12-24"
+}

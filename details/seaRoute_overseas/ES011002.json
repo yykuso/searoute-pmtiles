@@ -1,0 +1,21 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "モロ・ハブレ（フエルテベントゥラ島）～ラス・パルマス（グラン・カナリア島）～サンタ・クルス・デ・テネリフェ",
+  "portIds": [
+    "ES00027",
+    "ES00026",
+    "ES00025"
+  ],
+  "url": "https://www.diariodelpuerto.com/maritimo/balearia-canarias-presenta-su-programacion-para-el-verano-NC26179859",
+  "freq": 3,
+  "freqInfo": "1日2～3便",
+  "shipName": "Mercedes Pinto",
+  "durationInfo": "約4時間強",
+  "bbox": [
+    -16.24523,
+    28.04837,
+    -14.36094,
+    28.46965
+  ],
+  "lastChecked": "2026-12-24"
+}

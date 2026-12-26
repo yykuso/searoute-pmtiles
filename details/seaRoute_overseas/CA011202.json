@@ -1,0 +1,18 @@
+{
+  "businessName": "Halifax Transit",
+  "routeName": "ハリファックス～ウッドサイド（ダートマス）",
+  "portIds": [
+    "CA00082",
+    "CA00084"
+  ],
+  "url": "https://www.halifax.ca/transportation/halifax-transit/ferry-service",
+  "freq": 2,
+  "freqInfo": "15～30分間隔",
+  "bbox": [
+    -63.57149,
+    44.64823,
+    -63.54952,
+    44.65019
+  ],
+  "lastChecked": "2026-12-24"
+}

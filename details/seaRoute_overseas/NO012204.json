@@ -1,0 +1,18 @@
+{
+  "businessName": "Rødne（ロドネ）",
+  "routeName": "レクステレン～ヴォーゲ～オース",
+  "portIds": [
+    "NO00335",
+    "NO00252",
+    "NO00336"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.43649,
+    60.03769,
+    5.52603,
+    60.18326
+  ],
+  "lastChecked": "2026-12-24"
+}

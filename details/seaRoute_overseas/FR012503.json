@@ -1,0 +1,17 @@
+{
+  "businessName": "UBA（アルカション船頭組合）",
+  "routeName": "アンデルノス～キャップ・フェレ",
+  "portIds": [
+    "FR00090",
+    "FR00089"
+  ],
+  "url": "https://bateliers-arcachon.com/navettes/andernos-cap-ferret-2/",
+  "freq": 2,
+  "bbox": [
+    -1.23686,
+    44.65622,
+    -1.1015,
+    44.74409
+  ],
+  "lastChecked": "2026-12-24"
+}

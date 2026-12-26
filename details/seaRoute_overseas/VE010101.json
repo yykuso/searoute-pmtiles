@@ -1,0 +1,20 @@
+{
+  "businessName": "Conferry",
+  "routeName": "プエルト・ラ・クルス～プンタ・デ・ピエドラス（マルガリータ島）",
+  "portIds": [
+    "VE00001",
+    "VE00002"
+  ],
+  "url": "https://www.conferry.online/itinerario-de-viajes/",
+  "freq": 1,
+  "freqInfo": "週数便（金土など。月ごとの時刻表）",
+  "shipName": "Paraguaná I ほか",
+  "durationInfo": "約5時間",
+  "bbox": [
+    -64.69768,
+    10.2149,
+    -64.09967,
+    10.89786
+  ],
+  "lastChecked": "2026-12-24"
+}

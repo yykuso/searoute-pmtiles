@@ -1,0 +1,18 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "リシェダールスヴィーカ～ルートレダール～クラックヘッラ",
+  "portIds": [
+    "NO00293",
+    "NO00294",
+    "NO00295"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.01884,
+    61.07436,
+    5.28299,
+    61.12921
+  ],
+  "lastChecked": "2026-12-24"
+}

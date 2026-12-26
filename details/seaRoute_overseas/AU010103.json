@@ -1,0 +1,18 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "サーキュラー・キー～パラマタ（F3）",
+  "portIds": [
+    "AU00001",
+    "AU00004"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f3/090f3",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.01071,
+    -33.8606,
+    151.2111,
+    -33.81379
+  ],
+  "lastChecked": "2026-12-24"
+}

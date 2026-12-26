@@ -1,0 +1,19 @@
+{
+  "businessName": "HKKF（港九小輪）",
+  "routeName": "中環～榕樹湾（南丫島）",
+  "portIds": [
+    "HK00004",
+    "HK00011"
+  ],
+  "url": "https://hkkf.com.hk/",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "約27分",
+  "bbox": [
+    114.10172,
+    22.22605,
+    114.15904,
+    22.29372
+  ],
+  "lastChecked": "2026-12-24"
+}

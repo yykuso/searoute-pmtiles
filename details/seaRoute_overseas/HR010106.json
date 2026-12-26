@@ -1,0 +1,24 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "マリ・ロシニ～イロヴィク～スサク～ウニイェ～マルティンシュチツァ（ツレス島）～ツレス～リエカ",
+  "portIds": [
+    "HR00004",
+    "HR00018",
+    "HR00010",
+    "HR00009",
+    "HR00019",
+    "HR00020",
+    "HR00021"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/mali_losinj_-_ilovik_-_susak_-_unije_-_martinscica_-_cres_-_rijeka",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約4時間30分",
+  "bbox": [
+    14.21529,
+    44.46178,
+    14.5493,
+    45.32874
+  ],
+  "lastChecked": "2026-12-24"
+}

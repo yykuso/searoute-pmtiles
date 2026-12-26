@@ -1,0 +1,17 @@
+{
+  "businessName": "ANENDYK",
+  "routeName": "パレオホラ～ガヴドス",
+  "portIds": [
+    "GR00090",
+    "GR00089"
+  ],
+  "url": "https://anendyk.gr/routes/",
+  "freq": 2,
+  "bbox": [
+    23.68396,
+    34.84547,
+    24.12859,
+    35.23014
+  ],
+  "lastChecked": "2026-12-24"
+}

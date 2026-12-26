@@ -1,0 +1,17 @@
+{
+  "businessName": "Sydney Ferries（Transdev）",
+  "routeName": "バランガルー～ブラックワトル・ベイ（F10）",
+  "portIds": [
+    "AU00011",
+    "AU00012"
+  ],
+  "url": "https://transportnsw.info/routes/details/sydney-ferries-network/f10/09f10",
+  "freq": 2,
+  "bbox": [
+    151.18524,
+    -33.87138,
+    151.20007,
+    -33.86098
+  ],
+  "lastChecked": "2026-12-24"
+}

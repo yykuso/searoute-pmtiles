@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0044）",
+  "routeName": "カウカウエ島（ケレル）～ケムチ",
+  "portIds": [
+    "CL00055",
+    "CL00056"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.47248,
+    -42.14838,
+    -73.43544,
+    -42.14504
+  ],
+  "lastChecked": "2026-12-24"
+}

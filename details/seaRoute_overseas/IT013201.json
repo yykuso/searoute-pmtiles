@@ -1,0 +1,19 @@
+{
+  "businessName": "ACTV（6番）",
+  "routeName": "ローマ広場～ザッテレ～サンテーレナ～リド",
+  "portIds": [
+    "IT00071",
+    "IT00081",
+    "IT00082",
+    "IT00074"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.30962,
+    45.4177,
+    12.36821,
+    45.44
+  ],
+  "lastChecked": "2026-12-24"
+}

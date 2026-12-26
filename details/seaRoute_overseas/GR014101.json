@@ -1,0 +1,19 @@
+{
+  "businessName": "Antiparos-Paros Lines",
+  "routeName": "プンダ（パロス）～アンティパロス",
+  "portIds": [
+    "GR00132",
+    "GR00133"
+  ],
+  "url": "https://antiparos-ferries.com/timetable/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約10分",
+  "bbox": [
+    25.08573,
+    37.03755,
+    25.10013,
+    37.03913
+  ],
+  "lastChecked": "2026-12-24"
+}

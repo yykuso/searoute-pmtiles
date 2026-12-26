@@ -1,0 +1,24 @@
+{
+  "businessName": "NYC Ferry（ニューヨーク市）",
+  "routeName": "ロッカウェイ～サンセットパーク～ウォール街～スタイベサント・コーブ～東34丁目～東90丁目～サウンドビュー～スログズネック（Rockaway-Soundview線）",
+  "portIds": [
+    "US00155",
+    "US00156",
+    "US00139",
+    "US00157",
+    "US00145",
+    "US00154",
+    "US00158",
+    "US00159"
+  ],
+  "url": "https://www.ferry.nyc/routes-and-schedules/rockaway-soundview/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -74.04326,
+    40.56228,
+    -73.83174,
+    40.8055
+  ],
+  "lastChecked": "2026-12-24"
+}

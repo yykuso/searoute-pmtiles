@@ -1,0 +1,20 @@
+{
+  "businessName": "Explore Group（エクスプロア）",
+  "routeName": "オークランド（バイアダクト）～ガルフ・ハーバー～ティリティリ・マタンギ島",
+  "portIds": [
+    "NZ00025",
+    "NZ00014",
+    "NZ00026"
+  ],
+  "url": "https://www.exploregroup.co.nz/auckland/tiritiri-matangi-island/",
+  "freq": 2,
+  "freqInfo": "水～日曜に1日1往復",
+  "durationInfo": "約1時間20分",
+  "bbox": [
+    174.76777,
+    -36.84019,
+    174.88797,
+    -36.60583
+  ],
+  "lastChecked": "2026-12-24"
+}

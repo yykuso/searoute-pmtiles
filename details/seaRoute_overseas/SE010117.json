@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "リンデー島～ステンスレッテン（ヴェルムデー）",
+  "portIds": [
+    "SE00049",
+    "SE00050"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/oxdjupsleden/",
+  "freq": 2,
+  "durationInfo": "約3分",
+  "bbox": [
+    18.44095,
+    59.3951,
+    18.44889,
+    59.39672
+  ],
+  "lastChecked": "2026-12-24"
+}

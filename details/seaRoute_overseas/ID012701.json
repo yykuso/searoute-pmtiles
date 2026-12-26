@@ -1,0 +1,19 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 64）",
+  "routeName": "ビアク～サリビ～マノクワリ",
+  "portIds": [
+    "ID00156",
+    "ID00209",
+    "ID00155"
+  ],
+  "url": "https://rri.co.id/biak/regional/2084328/pelabuhan-yanggarbun-dilayani-tiga-kapal-perintis-mulai-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 64",
+  "bbox": [
+    134.07222,
+    -1.20468,
+    136.07594,
+    -0.86922
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "海南海峡航運ほか",
+  "routeName": "海口（秀英港）～徐聞（海安新港）",
+  "portIds": [
+    "CN00033",
+    "CN00034"
+  ],
+  "url": "https://m.thepaper.cn/newsDetail_forward_32546732",
+  "freq": 2,
+  "freqInfo": "1日に十余便",
+  "durationInfo": "約2時間",
+  "bbox": [
+    110.2077,
+    20.02336,
+    110.28069,
+    20.26641
+  ],
+  "lastChecked": "2026-12-24"
+}

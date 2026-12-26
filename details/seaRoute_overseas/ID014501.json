@@ -1,0 +1,21 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 93）",
+  "routeName": "コタバル～バトゥリチン～マラバトゥアン～マラダパン～マタシリ",
+  "portIds": [
+    "ID00270",
+    "ID00271",
+    "ID00272",
+    "ID00273",
+    "ID00274"
+  ],
+  "url": "https://kalimantansmart.info/resmi-rilis-jadwal-lengkap-kapal-pelni-cabang-kotabaru-batulicin-periode-juli-agustus-2026/",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 93",
+  "bbox": [
+    115.73127,
+    -4.77317,
+    116.14721,
+    -3.28866
+  ],
+  "lastChecked": "2026-12-24"
+}

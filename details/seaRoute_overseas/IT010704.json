@@ -1,0 +1,17 @@
+{
+  "businessName": "Liberty Lines",
+  "routeName": "パレルモ～ウスティカ",
+  "portIds": [
+    "IT00003",
+    "IT00027"
+  ],
+  "url": "https://www.libertylines.it/orari-tariffe/",
+  "freq": 2,
+  "bbox": [
+    13.19558,
+    38.12037,
+    13.3918,
+    38.70743
+  ],
+  "lastChecked": "2026-12-24"
+}

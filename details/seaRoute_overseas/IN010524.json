@@ -1,0 +1,19 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "カモルタ島～チャンピン（ナンコウリー島）",
+  "portIds": [
+    "IN00017",
+    "IN00032"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/harbour-services.html",
+  "info": "ニコバルは許可が必要。外国人は行けない",
+  "freq": 3,
+  "freqInfo": "直航は1日3往復、ヒトゥイ・ムナク経由は2往復",
+  "bbox": [
+    93.54361,
+    8.02562,
+    93.54469,
+    8.03589
+  ],
+  "lastChecked": "2026-12-24"
+}

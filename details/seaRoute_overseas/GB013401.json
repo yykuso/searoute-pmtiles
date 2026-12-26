@@ -1,0 +1,18 @@
+{
+  "businessName": "Teignmouth–Shaldon Ferry",
+  "routeName": "ティンマス～シャルドン",
+  "portIds": [
+    "GB00182",
+    "GB00183"
+  ],
+  "url": "https://teignmouthshaldonferry.co.uk/",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "bbox": [
+    -3.50331,
+    50.54025,
+    -3.49893,
+    50.54239
+  ],
+  "lastChecked": "2026-12-24"
+}

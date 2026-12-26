@@ -1,0 +1,18 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "ホルン～イルヴィンゲン～イーゲロイ（ヴェガ）",
+  "portIds": [
+    "NO00135",
+    "NO00136",
+    "NO00137"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.13144,
+    65.58363,
+    12.30483,
+    65.67723
+  ],
+  "lastChecked": "2026-12-24"
+}

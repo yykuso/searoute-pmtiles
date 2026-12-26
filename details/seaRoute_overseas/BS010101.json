@@ -1,0 +1,21 @@
+{
+  "businessName": "Bahamas Ferries（バハマ・フェリーズ）",
+  "routeName": "ナッソー～スパニッシュ・ウェルズ～ハーバー島",
+  "portIds": [
+    "BS00002",
+    "BS00003",
+    "BS00004"
+  ],
+  "url": "https://bahamasferries.com/your-travel/",
+  "freq": 1,
+  "freqInfo": "週3日各1往復（公式は日水金）",
+  "shipName": "Bo Hengy III",
+  "durationInfo": "ハーバー島まで約4時間15分",
+  "bbox": [
+    -77.32372,
+    25.0739,
+    -76.63832,
+    25.56383
+  ],
+  "lastChecked": "2026-12-24"
+}

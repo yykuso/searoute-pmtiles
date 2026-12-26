@@ -1,0 +1,18 @@
+{
+  "businessName": "UBA（アルカション船頭組合）",
+  "routeName": "ル・ムロー～キャップ・フェレ",
+  "portIds": [
+    "FR00092",
+    "FR00089"
+  ],
+  "url": "https://bateliers-arcachon.com/navettes/le-moulleau-cap-ferret/",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    -1.23686,
+    44.64172,
+    -1.20444,
+    44.65634
+  ],
+  "lastChecked": "2026-12-24"
+}

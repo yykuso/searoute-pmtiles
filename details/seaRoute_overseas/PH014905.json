@@ -1,0 +1,18 @@
+{
+  "businessName": "Lite Ferries",
+  "routeName": "ハグナ（ボホール島）～カガヤン・デ・オロ",
+  "portIds": [
+    "PH00114",
+    "PH00050"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "durationInfo": "約5時間",
+  "bbox": [
+    124.3674,
+    8.4976,
+    124.67269,
+    9.64792
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "ロングネース～オーヴェレー～ソットゥンガ～コーカル～ガルトビー（コルポー）",
+  "portIds": [
+    "FI00007",
+    "AX00001",
+    "AX00002",
+    "AX00003",
+    "FI00028"
+  ],
+  "url": "https://visitaland.com/resa/resa-pa-aland/alands-skargard/",
+  "freq": 2,
+  "bbox": [
+    20.29563,
+    59.94531,
+    21.58616,
+    60.19609
+  ],
+  "lastChecked": "2026-12-24"
+}

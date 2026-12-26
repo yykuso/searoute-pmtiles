@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "クタパン（西カリマンタン）～スマラン",
+  "portIds": [
+    "ID00328",
+    "ID00329"
+  ],
+  "url": "https://www.jatengnews.id/2026/12/21/dlu-semarang-siapkan-5-kapal-untuk-angkutan-nataru-2026-2027-harga-tiket-tak-naik/",
+  "freq": 2,
+  "shipName": "KM Dharma Ferry 2",
+  "bbox": [
+    109.87075,
+    -6.94776,
+    110.4241,
+    -1.7563
+  ],
+  "lastChecked": "2026-12-24"
+}

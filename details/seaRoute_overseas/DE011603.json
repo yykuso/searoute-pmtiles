@@ -1,0 +1,21 @@
+{
+  "businessName": "FRS Weiße Flotte（ヴァイセ・フロッテ）",
+  "routeName": "シュトラールズント～アルテフェーア（リューゲン島）",
+  "portIds": [
+    "DE00049",
+    "DE00050"
+  ],
+  "url": "https://www.frs-weisse-flotte.de/fahrplan/stralsund-altefaehr",
+  "info": "季節運航。冬は運休",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約15分",
+  "bbox": [
+    13.1129,
+    54.32225,
+    13.122,
+    54.32909
+  ],
+  "lastChecked": "2026-12-24"
+}

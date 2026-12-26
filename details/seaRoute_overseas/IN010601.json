@@ -1,0 +1,18 @@
+{
+  "businessName": "Kochi Water Metro",
+  "routeName": "コーチ（ハイコート）～フォートコーチ",
+  "portIds": [
+    "IN00033",
+    "IN00034"
+  ],
+  "url": "https://www.onmanorama.com/travel/travel-news/2026/12/21/kochi-water-metro-christmas-services.html",
+  "freq": 3,
+  "freqInfo": "1日99便、ほかにヴァイピン経由13便",
+  "bbox": [
+    76.24308,
+    9.96846,
+    76.2727,
+    9.98386
+  ],
+  "lastChecked": "2026-12-24"
+}

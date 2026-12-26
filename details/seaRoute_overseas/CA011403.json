@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ツワッセン～デパーチャー・ベイ（ナナイモ）",
+  "portIds": [
+    "CA00087",
+    "CA00090"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.95493,
+    49.00311,
+    -123.13729,
+    49.216
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Montenegro Shipping Lines、Aleson Shipping Lines",
+  "routeName": "ドゥマゲテ～シキホール（シキホール島）",
+  "portIds": [
+    "PH00006",
+    "PH00005"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.31141,
+    9.21891,
+    123.51204,
+    9.31315
+  ],
+  "lastChecked": "2026-12-24"
+}

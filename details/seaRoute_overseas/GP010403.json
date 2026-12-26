@@ -1,0 +1,19 @@
+{
+  "businessName": "COMADILE",
+  "routeName": "サン・フランソワ～ラ・デジラード",
+  "portIds": [
+    "GP00007",
+    "GP00008"
+  ],
+  "url": "https://www.comadile.fr/",
+  "freq": 2,
+  "freqInfo": "毎日2往復",
+  "durationInfo": "約45分",
+  "bbox": [
+    -61.27467,
+    16.22968,
+    -61.07124,
+    16.30259
+  ],
+  "lastChecked": "2026-12-24"
+}

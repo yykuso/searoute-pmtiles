@@ -1,0 +1,17 @@
+{
+  "businessName": "Oscarsborgfergen（オスカシュボルグ・フェリー、国防施設庁）",
+  "routeName": "ドロバク～オスカシュボルグ",
+  "portIds": [
+    "NO00075",
+    "NO00076"
+  ],
+  "url": "https://www.forsvarsbygg.no/eiendomsforvaltning/festningene/oscarsborg-festning/oscarsborgfergen",
+  "freq": 2,
+  "bbox": [
+    10.60708,
+    59.67017,
+    10.62265,
+    59.67626
+  ],
+  "lastChecked": "2026-12-24"
+}

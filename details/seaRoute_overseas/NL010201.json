@@ -1,0 +1,18 @@
+{
+  "businessName": "Rederij Doeksen（ドゥクセン）",
+  "routeName": "ハーリンゲン～テルスヘリング島",
+  "portIds": [
+    "NL00006",
+    "NL00007"
+  ],
+  "url": "https://www.rederij-doeksen.nl/dienstregeling/extra-informatie",
+  "freq": 2,
+  "freqInfo": "テルスヘリング行きは1日4回以上",
+  "bbox": [
+    5.15887,
+    53.17475,
+    5.41419,
+    53.35677
+  ],
+  "lastChecked": "2026-12-24"
+}

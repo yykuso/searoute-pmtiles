@@ -1,0 +1,20 @@
+{
+  "businessName": "琉興（公船）",
+  "routeName": "東港～小琉球（大福）",
+  "portIds": [
+    "TW00024",
+    "TW00026"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 3,
+  "freqInfo": "1日1～4往復",
+  "shipName": "琉興",
+  "durationInfo": "約25分",
+  "bbox": [
+    120.37448,
+    22.33435,
+    120.44429,
+    22.46936
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "ウエルバ～サンタ・クルス・デ・テネリフェ",
+  "portIds": [
+    "ES00036",
+    "ES00025"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Buenavista Express",
+  "durationInfo": "約33～40時間",
+  "bbox": [
+    -16.24505,
+    28.46945,
+    -6.82306,
+    37.14883
+  ],
+  "lastChecked": "2026-12-24"
+}

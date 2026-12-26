@@ -1,0 +1,21 @@
+{
+  "businessName": "Bura Line",
+  "routeName": "トロギル～スラティネ（チオヴォ島）～スプリト",
+  "portIds": [
+    "HR00101",
+    "HR00102",
+    "HR00001"
+  ],
+  "url": "https://www.buraline.com/",
+  "info": "季節運航（2026年は10月29日まで）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年は10/29まで）",
+  "bbox": [
+    16.25323,
+    43.4992,
+    16.43823,
+    43.51824
+  ],
+  "lastChecked": "2026-12-24"
+}

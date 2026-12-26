@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ターバート（ロッホ・ファイン）～ポータヴァディー",
+  "portIds": [
+    "GB00021",
+    "GB00028"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/tarbert-loch-fyne-portavadie/",
+  "freq": 2,
+  "bbox": [
+    -5.40339,
+    55.86622,
+    -5.31694,
+    55.87695
+  ],
+  "lastChecked": "2026-12-24"
+}

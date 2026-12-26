@@ -1,0 +1,17 @@
+{
+  "businessName": "GNV",
+  "routeName": "ナポリ～パレルモ",
+  "portIds": [
+    "IT00021",
+    "IT00003"
+  ],
+  "url": "https://www.gnv.it/it/destinazioni-traghetti/sicilia/napoli-palermo",
+  "freq": 2,
+  "bbox": [
+    13.36376,
+    38.12085,
+    14.28128,
+    40.83767
+  ],
+  "lastChecked": "2026-12-24"
+}

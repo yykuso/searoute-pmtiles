@@ -1,0 +1,21 @@
+{
+  "businessName": "Fortune Ferry（富裕小輪）",
+  "routeName": "屯門～東涌～沙螺湾～大澳",
+  "portIds": [
+    "HK00016",
+    "HK00017",
+    "HK00018",
+    "HK00019"
+  ],
+  "url": "https://www.fortuneferry.com.hk/en/",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "高速船 約70分、普通船 約98分",
+  "bbox": [
+    113.84371,
+    22.2506,
+    113.96612,
+    22.37115
+  ],
+  "lastChecked": "2026-12-24"
+}

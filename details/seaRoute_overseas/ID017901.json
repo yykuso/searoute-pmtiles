@@ -1,0 +1,20 @@
+{
+  "businessName": "PELNI（KM Pangrango）",
+  "routeName": "ナムロレ～アンボン～バンダ～サウムラキ",
+  "portIds": [
+    "ID00342",
+    "ID00242",
+    "ID00302",
+    "ID00301"
+  ],
+  "url": "https://travel.tribunnews.com/ticketing/149654/pelni-operasikan-km-pangrango-pada-13-19-desember-2026-rute-ambon-banda",
+  "freq": 2,
+  "shipName": "KM Pangrango",
+  "bbox": [
+    126.72829,
+    -8.10087,
+    131.29048,
+    -3.69397
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,27 @@
+{
+  "businessName": "Aava Lines（エスポー市の群島航路）",
+  "routeName": "キヴェンラハティ～リスティニエミ～ソウッカ～ペンタラ～スイノンサルミ～ゴースグルンド～レーヴァレン～ストーラ・ヘッレー",
+  "portIds": [
+    "FI00134",
+    "FI00135",
+    "FI00136",
+    "FI00137",
+    "FI00138",
+    "FI00133",
+    "FI00132",
+    "FI00131"
+  ],
+  "url": "https://www.visitespoo.fi/en/visitor/see-do/seaside-archipelago/public-boats-espoo-islands/scheduled-boat-route-line-kivenlahti",
+  "info": "夏の運航（2026年は6/2～8/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "6/2～8/30（8月中旬以降は土日）",
+  "shipName": "m/s Merisaraste",
+  "bbox": [
+    24.61907,
+    60.08575,
+    24.76392,
+    60.15661
+  ],
+  "lastChecked": "2026-12-24"
+}

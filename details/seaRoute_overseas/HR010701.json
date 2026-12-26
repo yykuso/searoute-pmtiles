@@ -1,0 +1,20 @@
+{
+  "businessName": "Rapska plovidba（ラプスカ・プロヴィドバ）",
+  "routeName": "ミシュニャク（ラブ島）～スティニツァ",
+  "portIds": [
+    "HR00091",
+    "HR00092"
+  ],
+  "url": "https://rabdanas.hr/rapska-plovidba-red-plovidbe/",
+  "freq": 3,
+  "freqInfo": "冬は1日13往復（地元サイト）",
+  "shipName": "Četiri zvonika、Barbat、Sveti Marin",
+  "durationInfo": "約15～20分",
+  "bbox": [
+    14.86082,
+    44.70316,
+    14.89145,
+    44.72001
+  ],
+  "lastChecked": "2026-12-24"
+}

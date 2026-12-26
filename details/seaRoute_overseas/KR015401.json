@@ -1,0 +1,20 @@
+{
+  "businessName": "신진해운（新進海運）",
+  "routeName": "向化島～松耳島",
+  "portIds": [
+    "KR00198",
+    "KR00199"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "霊光サラン",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    126.14922,
+    35.16786,
+    126.35938,
+    35.27305
+  ],
+  "lastChecked": "2026-12-24"
+}

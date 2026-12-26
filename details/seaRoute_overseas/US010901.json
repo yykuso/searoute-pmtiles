@@ -1,0 +1,19 @@
+{
+  "businessName": "スカジット郡",
+  "routeName": "アナコーテス～グエメス島",
+  "portIds": [
+    "US00062",
+    "US00063"
+  ],
+  "url": "https://www.skagitcountywa.gov/services/roads-and-transportation/",
+  "freq": 2,
+  "freqInfo": "毎日（365日）",
+  "shipName": "M/V Guemes",
+  "bbox": [
+    -122.62472,
+    48.51907,
+    -122.6236,
+    48.52803
+  ],
+  "lastChecked": "2026-12-24"
+}

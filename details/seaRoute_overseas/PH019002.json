@@ -1,0 +1,19 @@
+{
+  "businessName": "Weesam Express",
+  "routeName": "セブ～トゥビゴン（ボホール島）",
+  "portIds": [
+    "PH00002",
+    "PH00121"
+  ],
+  "url": "https://cebudailynews.inquirer.net/694413/list-cancelled-sea-trips-from-cebu-due-to-ts-basyang",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "durationInfo": "約1時間",
+  "bbox": [
+    123.88789,
+    9.95736,
+    123.95671,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

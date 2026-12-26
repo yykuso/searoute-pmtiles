@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ルウク～サイヨン（サラカン）",
+  "portIds": [
+    "ID00160",
+    "ID00419"
+  ],
+  "url": "https://koran-jakarta.com/2026-07-24/asdp-dorong-integrasi-wilayah-banggai-kian-prospektif",
+  "freq": 2,
+  "bbox": [
+    122.79649,
+    -1.37291,
+    123.27027,
+    -0.94855
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Roble Shipping、Lapu-Lapu Shipping Lines",
+  "routeName": "セブ～バイバイ（レイテ島）",
+  "portIds": [
+    "PH00002",
+    "PH00131"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "durationInfo": "約5～7時間",
+  "bbox": [
+    123.91167,
+    10.29653,
+    124.79463,
+    10.67358
+  ],
+  "lastChecked": "2026-12-24"
+}

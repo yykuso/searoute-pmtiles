@@ -1,0 +1,18 @@
+{
+  "businessName": "UBA（アルカション船頭組合）",
+  "routeName": "デュヌ・デュ・ピラ～キャップ・フェレ",
+  "portIds": [
+    "FR00093",
+    "FR00089"
+  ],
+  "url": "https://bateliers-arcachon.com/navettes/dune-du-pilat-cap-ferret/",
+  "freq": 2,
+  "durationInfo": "約40分",
+  "bbox": [
+    -1.23688,
+    44.58704,
+    -1.21887,
+    44.65634
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "澎湖縣政府公共車船管理處",
+  "routeName": "馬公～望安～七美",
+  "portIds": [
+    "TW00011",
+    "TW00012",
+    "TW00013"
+  ],
+  "url": "https://www.phpto.gov.tw/home.jsp?id=106",
+  "freq": 2,
+  "freqInfo": "1日1～2往復",
+  "shipName": "南海之星・南海之星2號",
+  "durationInfo": "馬公～望安 約50分、望安～七美 約45分",
+  "bbox": [
+    119.4023,
+    23.19508,
+    119.57356,
+    23.56626
+  ],
+  "lastChecked": "2026-12-24"
+}

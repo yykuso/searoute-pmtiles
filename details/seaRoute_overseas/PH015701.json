@@ -1,0 +1,17 @@
+{
+  "businessName": "Trans-Asia Shipping Lines、Lite Ferries、Cokaliong Shipping Lines",
+  "routeName": "セブ～カガヤン・デ・オロ",
+  "portIds": [
+    "PH00002",
+    "PH00050"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.67531,
+    8.49791,
+    124.67183,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Best Sonic Industrial",
+  "routeName": "馬料水～荔枝窩",
+  "portIds": [
+    "HK00023",
+    "HK00030"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/kaito_services_map/service_details/index.html",
+  "freq": 2,
+  "freqInfo": "土日祝 1日1往復",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    114.21515,
+    22.41484,
+    114.33879,
+    22.53116
+  ],
+  "lastChecked": "2026-12-24"
+}

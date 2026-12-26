@@ -1,0 +1,19 @@
+{
+  "businessName": "FRS Finland",
+  "routeName": "メリトゥッリントリ～ヴオサーリ（東群島航路）",
+  "portIds": [
+    "FI00056",
+    "FI00119"
+  ],
+  "url": "https://www.hel.fi/en/culture-and-leisure/outdoor-activities-parks-and-nature-destinations/islands/vesiliikenne",
+  "info": "夏の季節運航（一部の島は6～8月のみ）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    24.96033,
+    60.1316,
+    25.19387,
+    60.19952
+  ],
+  "lastChecked": "2026-12-24"
+}

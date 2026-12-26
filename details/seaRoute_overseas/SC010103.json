@@ -1,0 +1,18 @@
+{
+  "businessName": "Cat Cocos（キャット・ココス、Inter Island Boats）",
+  "routeName": "ベ・サント・アンヌ（プララン島）～ラ・ディーグ島",
+  "portIds": [
+    "SC00002",
+    "SC00003"
+  ],
+  "url": "https://catcocos.com/schedule/",
+  "freq": 2,
+  "durationInfo": "約15分",
+  "bbox": [
+    55.76585,
+    -4.34777,
+    55.82862,
+    -4.34706
+  ],
+  "lastChecked": "2026-12-24"
+}

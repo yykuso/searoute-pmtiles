@@ -1,0 +1,17 @@
+{
+  "businessName": "Belaire Ferries（ベレア）",
+  "routeName": "オークランド（ダウンタウン）～ウェスト・ハーバー",
+  "portIds": [
+    "NZ00009",
+    "NZ00021"
+  ],
+  "url": "https://at.govt.nz/bus-train-ferry/ferry-services/ferry-operators",
+  "freq": 2,
+  "bbox": [
+    174.64553,
+    -36.8405,
+    174.76757,
+    -36.8073
+  ],
+  "lastChecked": "2026-12-24"
+}

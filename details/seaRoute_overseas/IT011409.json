@@ -1,0 +1,17 @@
+{
+  "businessName": "NLG（Navigazione Libera del Golfo）",
+  "routeName": "テルモリ～トレーミティ諸島",
+  "portIds": [
+    "IT00061",
+    "IT00062"
+  ],
+  "url": "https://www.nlg.it/tratte/termoli-tremiti-nave/",
+  "freq": 2,
+  "bbox": [
+    15.00296,
+    42.0005,
+    15.50081,
+    42.12099
+  ],
+  "lastChecked": "2026-12-24"
+}

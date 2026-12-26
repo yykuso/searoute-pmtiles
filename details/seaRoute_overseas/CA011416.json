@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "キャンベル・リバー～クアサイアスキ・コーブ（クアドラ島）",
+  "portIds": [
+    "CA00113",
+    "CA00114"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -125.24241,
+    50.02832,
+    -125.21768,
+    50.04323
+  ],
+  "lastChecked": "2026-12-24"
+}

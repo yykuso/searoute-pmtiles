@@ -1,0 +1,18 @@
+{
+  "businessName": "9 Hermanos",
+  "routeName": "チキラ～ホルボックス島",
+  "portIds": [
+    "MX00015",
+    "MX00016"
+  ],
+  "url": "https://9hermanos.com/",
+  "freq": 2,
+  "freqInfo": "5時～21時の毎時",
+  "bbox": [
+    -87.37473,
+    21.43469,
+    -87.33701,
+    21.5188
+  ],
+  "lastChecked": "2026-12-24"
+}

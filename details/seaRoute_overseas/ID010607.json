@@ -1,0 +1,19 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "カリアンゲット（マドゥラ島）～カンゲアン島",
+  "portIds": [
+    "ID00050",
+    "ID00051"
+  ],
+  "url": "https://expressbahari.com/",
+  "freq": 1,
+  "freqInfo": "週3往復ほど",
+  "durationInfo": "約3時間30分",
+  "bbox": [
+    113.94532,
+    -7.05556,
+    115.22893,
+    -6.84267
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Abu Dhabi Maritime",
+  "routeName": "アル・ダンナ～ダルマ島",
+  "portIds": [
+    "AE00001",
+    "AE00002"
+  ],
+  "url": "https://www.mediaoffice.abudhabi/en/transport/hamdan-bin-zayed-inaugurates-al-dhannah-community-harbour-as-abu-dhabis-1st-fully-integrated-solar-powered-community-port/",
+  "freq": 2,
+  "bbox": [
+    52.32145,
+    24.21293,
+    52.59609,
+    24.47195
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "白沙鄉公所",
+  "routeName": "重光～大倉",
+  "portIds": [
+    "TW00036",
+    "TW00037"
+  ],
+  "url": "https://www.penghu-nsa.gov.tw/ChiHoOneLer/transport/Traffic/IslandHoppingTraffic/IHT01.htm",
+  "freq": 2,
+  "shipName": "大倉號",
+  "durationInfo": "約20分",
+  "bbox": [
+    119.56799,
+    23.58502,
+    119.57185,
+    23.61706
+  ],
+  "lastChecked": "2026-12-24"
+}

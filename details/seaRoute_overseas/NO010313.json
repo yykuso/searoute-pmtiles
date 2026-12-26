@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ストックマルクネス～インランデット",
+  "portIds": [
+    "NO00204",
+    "NO00205"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    14.91472,
+    68.47227,
+    15.15658,
+    68.56752
+  ],
+  "lastChecked": "2026-12-24"
+}

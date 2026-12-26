@@ -1,0 +1,19 @@
+{
+  "businessName": "Turyol",
+  "routeName": "エミノニュ～カラキョイ～ウスキュダル",
+  "portIds": [
+    "TR00024",
+    "TR00025",
+    "TR00027"
+  ],
+  "url": "https://www.turyol.com/Home/Tarifeler",
+  "freq": 2,
+  "freqInfo": "約20分ごと",
+  "bbox": [
+    28.97316,
+    41.018,
+    29.01479,
+    41.02791
+  ],
+  "lastChecked": "2026-12-24"
+}

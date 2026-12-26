@@ -1,0 +1,19 @@
+{
+  "businessName": "Finist'mer",
+  "routeName": "ラニルデュ～モレーヌ島",
+  "portIds": [
+    "FR00062",
+    "FR00057"
+  ],
+  "url": "https://www.finist-mer.fr/horaires/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -4.9565,
+    48.4021,
+    -4.75372,
+    48.47042
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Cokaliong Shipping Lines、Medallion Transport、Lite Ferries",
+  "routeName": "セブ～ダピタン",
+  "portIds": [
+    "PH00002",
+    "PH00112"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.32809,
+    8.63681,
+    123.91033,
+    10.29268
+  ],
+  "lastChecked": "2026-12-24"
+}

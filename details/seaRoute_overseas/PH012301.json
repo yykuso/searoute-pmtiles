@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Shipping",
+  "routeName": "カワヤン（マスバテ島）～ハグナヤ（セブ島）",
+  "portIds": [
+    "PH00067",
+    "PH00068"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "MV Maria Angela",
+  "durationInfo": "約5時間",
+  "bbox": [
+    123.75315,
+    11.09375,
+    123.94547,
+    11.91981
+  ],
+  "lastChecked": "2026-12-24"
+}

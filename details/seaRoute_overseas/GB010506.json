@@ -1,0 +1,17 @@
+{
+  "businessName": "Orkney Ferries（オークニー・フェリーズ）",
+  "routeName": "カークウォール～ノース・ロナルドセイ島",
+  "portIds": [
+    "GB00076",
+    "GB00088"
+  ],
+  "url": "https://www.orkneyferries.co.uk/timetables",
+  "freq": 2,
+  "bbox": [
+    -2.96306,
+    58.98656,
+    -2.44102,
+    59.35529
+  ],
+  "lastChecked": "2026-12-24"
+}

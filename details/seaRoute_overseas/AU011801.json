@@ -1,0 +1,19 @@
+{
+  "businessName": "Tangalooma Island Resort",
+  "routeName": "ブリスベン（ホルト・ストリート・ワーフ）～タンガルーマ（モートン島）",
+  "portIds": [
+    "AU00046",
+    "AU00047"
+  ],
+  "url": "https://www.tangalooma.com/location-transport/moreton-island-resort-ferry-schedule",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "durationInfo": "約75分",
+  "bbox": [
+    153.1088,
+    -27.44001,
+    153.37081,
+    -27.17965
+  ],
+  "lastChecked": "2026-12-24"
+}

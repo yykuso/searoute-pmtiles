@@ -1,0 +1,21 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "ストックホルム～ヴァクスホルム～リンダルスンデット",
+  "portIds": [
+    "SE00065",
+    "SE00067",
+    "SE00073",
+    "SE00074",
+    "SE00075",
+    "SE00076"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.08054,
+    59.31843,
+    18.49591,
+    59.42838
+  ],
+  "lastChecked": "2026-12-24"
+}

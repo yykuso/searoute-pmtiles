@@ -1,0 +1,20 @@
+{
+  "businessName": "Viamar",
+  "routeName": "ペニシェ～ベルレンガ島",
+  "portIds": [
+    "PT00031",
+    "PT00032"
+  ],
+  "url": "https://www.viamar-berlenga.com/",
+  "info": "季節運航（2027年の予約受付中）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    -9.50656,
+    39.34679,
+    -9.37417,
+    39.4142
+  ],
+  "lastChecked": "2026-12-24"
+}

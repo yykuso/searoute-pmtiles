@@ -1,0 +1,20 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ヴォディツェ～プルヴィチ・シェプリネ～ズラリン～シベニク",
+  "portIds": [
+    "HR00046",
+    "HR00047",
+    "HR00048",
+    "HR00049"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/sibenik_-_zlarin_-_prvic_luka_-_sepurine_-_vodice",
+  "freq": 2,
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    15.77488,
+    43.69974,
+    15.89364,
+    43.75512
+  ],
+  "lastChecked": "2026-12-24"
+}

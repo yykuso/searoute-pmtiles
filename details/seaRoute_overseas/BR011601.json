@@ -1,0 +1,18 @@
+{
+  "businessName": "Oceânica",
+  "routeName": "サン・フランシスコ・ド・スル（旧市街）～ヴィラ・ダ・グロリア",
+  "portIds": [
+    "BR00054",
+    "BR00055"
+  ],
+  "url": "https://www.nsctotal.com.br/turismo/travessia-em-paraiso-ecologico-ganha-lancha-maior-e-ampliacao-de-horarios-em-sc",
+  "freq": 2,
+  "shipName": "Chalana",
+  "bbox": [
+    -48.66449,
+    -26.24135,
+    -48.64097,
+    -26.22138
+  ],
+  "lastChecked": "2026-12-24"
+}

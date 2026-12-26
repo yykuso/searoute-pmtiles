@@ -1,0 +1,20 @@
+{
+  "businessName": "Hundested-Rørvig Færgefart",
+  "routeName": "フンデステズ～ロアヴィー",
+  "portIds": [
+    "DK00078",
+    "DK00079"
+  ],
+  "url": "https://hundested-roervig.dk/",
+  "freq": 2,
+  "freqInfo": "夏は30分ごと",
+  "shipName": "Isefjord・Nakkehage",
+  "durationInfo": "約25分",
+  "bbox": [
+    11.76737,
+    55.94293,
+    11.84502,
+    55.96597
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Société des traversiers du Québec（STQ・ケベック州フェリー公社）",
+  "routeName": "タドゥサック～ベ・サント・カトリーヌ",
+  "portIds": [
+    "CA00043",
+    "CA00044"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-tadoussac-baie-sainte-catherine/horaire",
+  "freq": 2,
+  "durationInfo": "約10分",
+  "bbox": [
+    -69.73186,
+    48.12647,
+    -69.72659,
+    48.13937
+  ],
+  "lastChecked": "2026-12-24"
+}

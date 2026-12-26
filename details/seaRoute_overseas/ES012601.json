@@ -1,0 +1,21 @@
+{
+  "businessName": "Cruceros Margarita",
+  "routeName": "サン・テルム～サ・ドラゴネラ島",
+  "portIds": [
+    "ES00074",
+    "ES00075"
+  ],
+  "url": "https://crucerosmargarita.com/",
+  "info": "今季は終了（2027年まで閉鎖）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（火～日）",
+  "durationInfo": "約15分",
+  "bbox": [
+    2.32867,
+    39.57877,
+    2.34991,
+    39.5877
+  ],
+  "lastChecked": "2026-12-24"
+}

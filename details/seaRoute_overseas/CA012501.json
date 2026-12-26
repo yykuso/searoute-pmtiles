@@ -1,0 +1,19 @@
+{
+  "businessName": "North Co Corp（Tsimshian Storm）",
+  "routeName": "プリンス・ルパート（メトラカトラ・フェリー桟橋）～キトカトラ",
+  "portIds": [
+    "CA00154",
+    "CA00155"
+  ],
+  "url": "https://gitxaalanation.com/ferries/",
+  "freq": 1,
+  "freqInfo": "週2往復",
+  "shipName": "Tsimshian Storm",
+  "bbox": [
+    -130.43926,
+    53.79515,
+    -130.19898,
+    54.32037
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "（定期船）",
+  "routeName": "パタヤ（バリハイ）～ラーン島",
+  "portIds": [
+    "TH00022",
+    "TH00023"
+  ],
+  "url": "https://travel.trueid.net/detail/WvJemWz0DXya",
+  "freq": 3,
+  "freqInfo": "ナーバーン行き 1日7便、ターウェン行き 1日4便",
+  "durationInfo": "約30～45分",
+  "bbox": [
+    100.79016,
+    12.92208,
+    100.8683,
+    12.93469
+  ],
+  "lastChecked": "2026-12-24"
+}

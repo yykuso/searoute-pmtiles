@@ -1,0 +1,17 @@
+{
+  "businessName": "National Ferries Company",
+  "routeName": "シャンナ～マシーラ島",
+  "portIds": [
+    "OM00001",
+    "OM00002"
+  ],
+  "url": "https://www.omanobserver.om/article/1186679/oman/transport/mwasalat-suspends-bus-routes-due-to-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    58.74667,
+    20.6596,
+    58.86824,
+    20.74299
+  ],
+  "lastChecked": "2026-12-24"
+}

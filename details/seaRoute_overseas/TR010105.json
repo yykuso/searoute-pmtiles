@@ -1,0 +1,18 @@
+{
+  "businessName": "GDU（GESTAŞ）",
+  "routeName": "チャナッカレ～キリトバヒル",
+  "portIds": [
+    "TR00019",
+    "TR00021"
+  ],
+  "url": "https://gdu.com.tr/gduonline/sefer-tarifeleri",
+  "freq": 3,
+  "freqInfo": "1日18便（チャナッカレ発）",
+  "bbox": [
+    26.37921,
+    40.1507,
+    26.40244,
+    40.15214
+  ],
+  "lastChecked": "2026-12-24"
+}

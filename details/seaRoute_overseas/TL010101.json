@@ -1,0 +1,20 @@
+{
+  "businessName": "APORTIL",
+  "routeName": "ディリ～アタウロ島",
+  "portIds": [
+    "TL00001",
+    "TL00002"
+  ],
+  "url": "https://timorleste.tl/plan-your-trip/ferries",
+  "freq": 1,
+  "freqInfo": "週4往復（水・木・土・日）",
+  "shipName": "Berlin Nakroma",
+  "durationInfo": "約2時間15分～3時間",
+  "bbox": [
+    125.5752,
+    -8.5537,
+    125.61277,
+    -8.22228
+  ],
+  "lastChecked": "2026-12-24"
+}

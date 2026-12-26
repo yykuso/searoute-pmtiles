@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ベルゲン～アウステヴォル～スンホルラン（レイルヴィーク）",
+  "portIds": [
+    "NO00007",
+    "NO00333",
+    "NO00334"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.1611,
+    59.74434,
+    5.52263,
+    60.40255
+  ],
+  "lastChecked": "2026-12-24"
+}

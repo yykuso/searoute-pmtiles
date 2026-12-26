@@ -1,0 +1,17 @@
+{
+  "businessName": "GNV",
+  "routeName": "チヴィタヴェッキア～パレルモ",
+  "portIds": [
+    "IT00002",
+    "IT00003"
+  ],
+  "url": "https://www.gnv.it/it/destinazioni-traghetti/sicilia/civitavecchia-palermo",
+  "freq": 2,
+  "bbox": [
+    11.78182,
+    38.12792,
+    13.42733,
+    42.09887
+  ],
+  "lastChecked": "2026-12-24"
+}

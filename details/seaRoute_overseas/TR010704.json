@@ -1,0 +1,17 @@
+{
+  "businessName": "コジャエリ市（UlaşımPark）",
+  "routeName": "カラミュルセル～ヘレケ",
+  "portIds": [
+    "TR00051",
+    "TR00054"
+  ],
+  "url": "https://www.ozgunkocaeli.com.tr/kocaeli-vapur-sefer-saatleri-kis-tarifesi",
+  "freq": 2,
+  "bbox": [
+    29.6115,
+    40.69473,
+    29.61572,
+    40.78217
+  ],
+  "lastChecked": "2026-12-24"
+}

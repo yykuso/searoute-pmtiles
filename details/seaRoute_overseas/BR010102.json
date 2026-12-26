@@ -1,0 +1,17 @@
+{
+  "businessName": "Acquavias（サンパウロ州 Travessias Litorâneas）",
+  "routeName": "サントス～グアルジャ",
+  "portIds": [
+    "BR00011",
+    "BR00012"
+  ],
+  "url": "https://acquavias.com.br/santos-guaruja/",
+  "freq": 2,
+  "bbox": [
+    -46.29379,
+    -23.98832,
+    -46.28944,
+    -23.98692
+  ],
+  "lastChecked": "2026-12-24"
+}

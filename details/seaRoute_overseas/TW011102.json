@@ -1,0 +1,20 @@
+{
+  "businessName": "帆利航運（凱旋客輪）",
+  "routeName": "富岡～蘭嶼",
+  "portIds": [
+    "TW00021",
+    "TW00023"
+  ],
+  "url": "https://www.farnlin.com.tw/info_detial.html?InfoID=384",
+  "freq": 1,
+  "freqInfo": "冬は週数往復",
+  "shipName": "凱旋客輪",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    121.18757,
+    22.05763,
+    121.50814,
+    22.79077
+  ],
+  "lastChecked": "2026-12-24"
+}

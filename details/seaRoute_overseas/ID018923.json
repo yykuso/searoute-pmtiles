@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ブンクル（プラウ・バアイ）～エンガノ島（カヒャプ）",
+  "portIds": [
+    "ID00399",
+    "ID00400"
+  ],
+  "url": "https://rri.co.id/bengkulu/daerah-3t/2598740/galombang-tinggi-transportasi-laut-menuju-pulau-terluar-enggano-terhenti",
+  "freq": 2,
+  "shipName": "KMP Pulo Tello",
+  "bbox": [
+    102.25008,
+    -5.43213,
+    102.42177,
+    -3.89467
+  ],
+  "lastChecked": "2026-12-24"
+}

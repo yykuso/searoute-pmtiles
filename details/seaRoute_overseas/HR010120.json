@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ヴィス～スプリト",
+  "portIds": [
+    "HR00053",
+    "HR00001"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/split_–_vis",
+  "freq": 2,
+  "durationInfo": "約2時間20分",
+  "bbox": [
+    16.18409,
+    43.06098,
+    16.43966,
+    43.50216
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Caronte & Tourist Isole Minori（Siremar）",
+  "routeName": "ポルト・エンペドクレ～ペラージェ諸島（リノーザ・ランペドゥーザ）",
+  "portIds": [
+    "IT00024",
+    "IT00025"
+  ],
+  "url": "https://www.carontetourist.it/it/isole-sicilia/orari",
+  "freq": 2,
+  "bbox": [
+    12.60135,
+    35.489,
+    13.53468,
+    37.28734
+  ],
+  "lastChecked": "2026-12-24"
+}

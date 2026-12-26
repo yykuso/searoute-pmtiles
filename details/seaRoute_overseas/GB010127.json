@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "マレーグ～アーマデール（スカイ島）",
+  "portIds": [
+    "GB00057",
+    "GB00059"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/mallaig-armadale/",
+  "freq": 2,
+  "bbox": [
+    -5.89455,
+    57.00731,
+    -5.82349,
+    57.06614
+  ],
+  "lastChecked": "2026-12-24"
+}

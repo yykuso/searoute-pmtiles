@@ -1,0 +1,18 @@
+{
+  "businessName": "Isle au Haut Boat Services（郵便船）",
+  "routeName": "ストーニントン～アイルオーホー島（タウン・ランディング）",
+  "portIds": [
+    "US00253",
+    "US00254"
+  ],
+  "url": "https://www.isleauhaut.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -68.66544,
+    44.07351,
+    -68.63215,
+    44.15408
+  ],
+  "lastChecked": "2026-12-24"
+}

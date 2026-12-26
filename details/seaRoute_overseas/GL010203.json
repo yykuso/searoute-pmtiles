@@ -1,0 +1,21 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "カコトック～ナルサーク～イティッレク～ナルサルスアーク～カシアルスク",
+  "portIds": [
+    "GL00002",
+    "GL00001",
+    "GL00017",
+    "GL00018",
+    "GL00019"
+  ],
+  "url": "https://diskoline.gl/timetable/91",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "bbox": [
+    -46.2465,
+    60.7006,
+    -45.43427,
+    61.1492
+  ],
+  "lastChecked": "2026-12-24"
+}

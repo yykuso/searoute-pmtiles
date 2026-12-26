@@ -1,0 +1,19 @@
+{
+  "businessName": "E.B. Aznar Shipping",
+  "routeName": "トレド（セブ島）～サン・カルロス（ネグロス島）",
+  "portIds": [
+    "PH00098",
+    "PH00099"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "Aznar Water Taxi ほか",
+  "durationInfo": "高速船 約30分",
+  "bbox": [
+    123.42101,
+    10.37874,
+    123.63366,
+    10.49341
+  ],
+  "lastChecked": "2026-12-24"
+}

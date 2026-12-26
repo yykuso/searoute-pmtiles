@@ -1,0 +1,17 @@
+{
+  "businessName": "Roble Shipping、Lite Ferries",
+  "routeName": "セブ～オルモック",
+  "portIds": [
+    "PH00002",
+    "PH00007"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.90897,
+    10.29266,
+    124.60608,
+    11.00109
+  ],
+  "lastChecked": "2026-12-24"
+}

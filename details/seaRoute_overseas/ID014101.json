@@ -1,0 +1,22 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 89）",
+  "routeName": "ワニ（パル）～ドンガラ～サマリンダ～オゴアマス～トリトリ～タラカン",
+  "portIds": [
+    "ID00259",
+    "ID00260",
+    "ID00261",
+    "ID00262",
+    "ID00140",
+    "ID00014"
+  ],
+  "url": "https://rri.co.id/toli-toli/arus-mudikbalik/2263171/pelabuhan-dedek-tolitoli-siap-sambut-pemudik-dengan-pelayanan-prima",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 89",
+  "bbox": [
+    117.15334,
+    -0.91565,
+    120.80847,
+    3.28106
+  ],
+  "lastChecked": "2026-12-24"
+}

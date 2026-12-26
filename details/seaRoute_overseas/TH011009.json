@@ -1,0 +1,26 @@
+{
+  "businessName": "Bundhaya Speed Boat（ブンダヤ）",
+  "routeName": "アオナン～ライレイ～ジャム島～ランタ島～ガイ島～ムック島～クラダン島～リペ島",
+  "portIds": [
+    "TH00030",
+    "TH00037",
+    "TH00038",
+    "TH00029",
+    "TH00032",
+    "TH00033",
+    "TH00034",
+    "TH00002"
+  ],
+  "url": "https://bundhayaspeedboat.com/routes",
+  "info": "おおむね10月中旬・11月～5月の季節運航",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "アオナン～リペ島 約5時間20分",
+  "bbox": [
+    98.79468,
+    6.4766,
+    99.40478,
+    8.04758
+  ],
+  "lastChecked": "2026-12-24"
+}

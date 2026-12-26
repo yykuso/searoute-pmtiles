@@ -1,0 +1,19 @@
+{
+  "businessName": "Tabarkeras",
+  "routeName": "サンタ・ポラ～タバルカ島",
+  "portIds": [
+    "ES00069",
+    "ES00070"
+  ],
+  "url": "https://tabarkeras.com/",
+  "freq": 3,
+  "freqInfo": "冬1日4往復",
+  "durationInfo": "約25分",
+  "bbox": [
+    -0.56462,
+    38.16748,
+    -0.47865,
+    38.19018
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Lady Rose Marine Services",
+  "routeName": "ポート・アルバーニ～バンフィールド",
+  "portIds": [
+    "CA00146",
+    "CA00147"
+  ],
+  "url": "https://ladyrosemarine.com/",
+  "freq": 2,
+  "freqInfo": "火・木・土曜（通年）",
+  "shipName": "MV Frances Barkley",
+  "durationInfo": "片道約4時間30分",
+  "bbox": [
+    -125.13916,
+    48.8358,
+    -124.80293,
+    49.23623
+  ],
+  "lastChecked": "2026-12-24"
+}

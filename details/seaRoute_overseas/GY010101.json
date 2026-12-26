@@ -1,0 +1,18 @@
+{
+  "businessName": "Transport and Harbours Department",
+  "routeName": "パリカ～スペナーム",
+  "portIds": [
+    "GY00002",
+    "GY00003"
+  ],
+  "url": "https://demerarawaves.com/2026/01/14/north-west-gets-another-ferry-parika-bartica-to-get-more-vessels/",
+  "freq": 2,
+  "shipName": "MV Konawaruk 1899 ほか",
+  "bbox": [
+    -58.51992,
+    6.86221,
+    -58.42509,
+    6.97081
+  ],
+  "lastChecked": "2026-12-24"
+}

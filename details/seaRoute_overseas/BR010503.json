@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ベレン（タマンダレ）～コチジュバ島",
+  "portIds": [
+    "BR00061",
+    "BR00060"
+  ],
+  "url": "https://www.oliberal.com/para/terminal-da-tamandare-soma-900-mil-passageiros-em-um-ano-1.1191788",
+  "freq": 2,
+  "bbox": [
+    -48.5571,
+    -1.4647,
+    -48.50705,
+    -1.27083
+  ],
+  "lastChecked": "2026-12-24"
+}

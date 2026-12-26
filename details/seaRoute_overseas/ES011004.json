@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "ラス・パルマス（グラン・カナリア島）～プエルト・デル・ロサリオ（フエルテベントゥラ島）",
+  "portIds": [
+    "ES00026",
+    "ES00038"
+  ],
+  "url": "https://www.diariodelpuerto.com/maritimo/balearia-canarias-presenta-su-programacion-para-el-verano-NC26179859",
+  "freq": 2,
+  "freqInfo": "1日1往復（夏）",
+  "shipName": "Volcán de Tamadaba",
+  "bbox": [
+    -15.41486,
+    28.026,
+    -13.78276,
+    28.49528
+  ],
+  "lastChecked": "2026-12-24"
+}

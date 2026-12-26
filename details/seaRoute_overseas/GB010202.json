@@ -1,0 +1,18 @@
+{
+  "businessName": "NorthLink Ferries（ノースリンク）",
+  "routeName": "アバディーン～カークウォール（オークニー）～ラーウィック（シェトランド）",
+  "portIds": [
+    "GB00069",
+    "GB00070",
+    "GB00071"
+  ],
+  "url": "https://www.northlinkferries.co.uk/",
+  "freq": 2,
+  "bbox": [
+    -2.97408,
+    57.14145,
+    -1.11562,
+    60.16342
+  ],
+  "lastChecked": "2026-12-24"
+}

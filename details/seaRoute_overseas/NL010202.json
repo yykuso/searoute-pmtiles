@@ -1,0 +1,18 @@
+{
+  "businessName": "Rederij Doeksen（ドゥクセン）",
+  "routeName": "ハーリンゲン～フリーラント島",
+  "portIds": [
+    "NL00006",
+    "NL00008"
+  ],
+  "url": "https://www.rederij-doeksen.nl/dienstregeling/extra-informatie",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    5.07588,
+    53.17418,
+    5.4122,
+    53.31835
+  ],
+  "lastChecked": "2026-12-24"
+}

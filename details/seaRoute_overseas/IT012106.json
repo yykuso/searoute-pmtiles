@@ -1,0 +1,17 @@
+{
+  "businessName": "GNV",
+  "routeName": "ナポリ～テルミニ・イメレーゼ",
+  "portIds": [
+    "IT00021",
+    "IT00068"
+  ],
+  "url": "https://www.gnv.it/it/destinazioni-traghetti/sicilia/napoli-termini-imerese",
+  "freq": 2,
+  "bbox": [
+    13.70475,
+    37.98611,
+    14.26013,
+    40.83747
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ハーレイド～スーレスンド",
+  "portIds": [
+    "NO00111",
+    "NO00112"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.03113,
+    62.37014,
+    6.16424,
+    62.39499
+  ],
+  "lastChecked": "2026-12-24"
+}

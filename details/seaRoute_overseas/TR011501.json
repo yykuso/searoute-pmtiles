@@ -1,0 +1,20 @@
+{
+  "businessName": "Prens Tur",
+  "routeName": "カルタル～ビュユクアダ島～ヘイベリアダ島",
+  "portIds": [
+    "TR00075",
+    "TR00028",
+    "TR00032"
+  ],
+  "url": "https://www.prenstur.net/index3e95.html?option=com_content&view=article&id=75&Itemid=477",
+  "freq": 3,
+  "freqInfo": "1日約15便以上",
+  "durationInfo": "約35分",
+  "bbox": [
+    29.10047,
+    40.87473,
+    29.18693,
+    40.88667
+  ],
+  "lastChecked": "2026-12-24"
+}

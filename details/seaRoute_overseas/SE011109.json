@@ -1,0 +1,20 @@
+{
+  "businessName": "Blekingetrafiken",
+  "routeName": "カールスハムン～テルネー島",
+  "portIds": [
+    "SE00163",
+    "SE00164"
+  ],
+  "url": "https://www.blekingetrafiken.se/reseinformation/skargardstrafik/karlshamn-skargard/",
+  "info": "夏だけ運航（冬は運休。2027年夏に再開予定）",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    14.86205,
+    56.12129,
+    14.96369,
+    56.16729
+  ],
+  "lastChecked": "2026-12-24"
+}

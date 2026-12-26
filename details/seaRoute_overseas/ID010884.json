@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "パダン（スマトラ島）～トゥアペジャット（メンタワイ諸島）",
+  "portIds": [
+    "ID00132",
+    "ID00133"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    99.59272,
+    -2.03166,
+    100.39881,
+    -1.03089
+  ],
+  "lastChecked": "2026-12-24"
+}

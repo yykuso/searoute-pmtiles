@@ -1,0 +1,18 @@
+{
+  "businessName": "Société Navale Guinéenne（SNG）ほか（複数社）",
+  "routeName": "コナクリ～カッサ（ロス諸島）",
+  "portIds": [
+    "GN00001",
+    "GN00002"
+  ],
+  "url": "https://infochrono.org/2026/04/11/reprise-des-traversees-maritimes-vers-lile-de-kassa-la-societe-navale-guineenne-relance-ses-rotations/",
+  "freq": 1,
+  "freqInfo": "平日3便（7:30・14:00・17:00発）、週末1便（9:00）",
+  "bbox": [
+    -13.748,
+    9.47916,
+    -13.71593,
+    9.50363
+  ],
+  "lastChecked": "2026-12-24"
+}

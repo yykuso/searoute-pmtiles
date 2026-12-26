@@ -1,0 +1,17 @@
+{
+  "businessName": "Sayville Ferry Service",
+  "routeName": "セイビル～ファイアーアイランドパインズ（ファイアー島）",
+  "portIds": [
+    "US00182",
+    "US00183"
+  ],
+  "url": "https://www.sayvilleferry.com/",
+  "freq": 2,
+  "bbox": [
+    -73.07154,
+    40.66549,
+    -73.06921,
+    40.72719
+  ],
+  "lastChecked": "2026-12-24"
+}

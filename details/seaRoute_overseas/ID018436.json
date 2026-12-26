@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "プロボリンゴ（タンジュン・トゥンバガ）～ギリ・クタパン島",
+  "portIds": [
+    "ID00125",
+    "ID00403"
+  ],
+  "url": "https://www.pantura7.com/2026/12/18/momentum-nataru-kenaikan-penumpang-kapal-di-pelabuhan-probolinggo-diprediksi-naik-5-persen/",
+  "freq": 3,
+  "freqInfo": "1日5～6往復（2026年3月のレバラン前の1隻の例）",
+  "bbox": [
+    113.21656,
+    -7.72999,
+    113.24927,
+    -7.68355
+  ],
+  "lastChecked": "2026-12-24"
+}

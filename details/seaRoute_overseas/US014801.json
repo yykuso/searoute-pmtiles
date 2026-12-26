@@ -1,0 +1,18 @@
+{
+  "businessName": "Block Island Ferry（Interstate Navigation）",
+  "routeName": "ポイントジュディス～ブロック島（オールドハーバー）",
+  "portIds": [
+    "US00200",
+    "US00201"
+  ],
+  "url": "https://www.blockislandferry.com/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -71.55732,
+    41.17347,
+    -71.51078,
+    41.37963
+  ],
+  "lastChecked": "2026-12-24"
+}

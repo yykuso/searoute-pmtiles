@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "グーロック～キルクレガン",
+  "portIds": [
+    "GB00026",
+    "GB00031"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/gourock-kilcreggan/",
+  "freq": 2,
+  "bbox": [
+    -4.81969,
+    55.96004,
+    -4.81326,
+    55.984
+  ],
+  "lastChecked": "2026-12-24"
+}

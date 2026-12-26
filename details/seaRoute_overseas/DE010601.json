@@ -1,0 +1,19 @@
+{
+  "businessName": "SIW（ヴァンゲローゲの船と島の鉄道）",
+  "routeName": "ハルレジール～ヴァンゲローゲ島",
+  "portIds": [
+    "DE00021",
+    "DE00022"
+  ],
+  "url": "https://www.siw-wangerooge.de/siw-de/Linienverkehr",
+  "freq": 2,
+  "freqInfo": "潮により時刻が変わる",
+  "durationInfo": "インゼル鉄道こみ約90分、高速艇約20分",
+  "bbox": [
+    7.80957,
+    53.7086,
+    7.86735,
+    53.77428
+  ],
+  "lastChecked": "2026-12-24"
+}

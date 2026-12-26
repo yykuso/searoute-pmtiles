@@ -1,0 +1,18 @@
+{
+  "businessName": "Suvarnadurga Shipping & Marine Services、Dighi Jalvahatuk（共同運航）",
+  "routeName": "アガルダンダ～ディギ",
+  "portIds": [
+    "IN00038",
+    "IN00039"
+  ],
+  "url": "https://carferry.in/dighi-agardande/",
+  "freq": 3,
+  "freqInfo": "1日約13便（各方向）",
+  "bbox": [
+    72.97469,
+    18.26322,
+    72.99405,
+    18.27335
+  ],
+  "lastChecked": "2026-12-24"
+}

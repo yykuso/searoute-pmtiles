@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ラブアン・バジョ（フローレス島）～ワインガプ（スンバ島）",
+  "portIds": [
+    "ID00035",
+    "ID00058"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    119.51423,
+    -9.63659,
+    120.2735,
+    -8.49209
+  ],
+  "lastChecked": "2026-12-24"
+}

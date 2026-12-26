@@ -1,0 +1,21 @@
+{
+  "businessName": "NCDOT Ferry Division（州フェリー局）",
+  "routeName": "ハッテラス～オクラコーク村（Ocracoke Express、旅客船）",
+  "portIds": [
+    "US00102",
+    "US00105"
+  ],
+  "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-05-04-ocracoke-express-2026.aspx",
+  "info": "夏季のみ運航（冬は休み）",
+  "note": "season",
+  "freq": 3,
+  "freqInfo": "2026-05-05開始の夏季運航、日曜を除く1日3～4往復",
+  "durationInfo": "約70分",
+  "bbox": [
+    -76.01735,
+    35.10157,
+    -75.70253,
+    35.2358
+  ],
+  "lastChecked": "2026-12-24"
+}

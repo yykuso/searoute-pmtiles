@@ -1,0 +1,19 @@
+{
+  "businessName": "Transtejo Soflusa",
+  "routeName": "トラファリア～ポルト・ブランダン～アルジェス",
+  "portIds": [
+    "PT00009",
+    "PT00010",
+    "PT00012"
+  ],
+  "url": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/porto-brandao-trafaria-alges/",
+  "freq": 2,
+  "durationInfo": "約22分",
+  "bbox": [
+    -9.23088,
+    38.67487,
+    -9.20693,
+    38.69415
+  ],
+  "lastChecked": "2026-12-24"
+}

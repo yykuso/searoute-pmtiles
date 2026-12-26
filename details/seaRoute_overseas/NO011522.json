@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ミッケルヴィーク～ブロムネス",
+  "portIds": [
+    "NO00399",
+    "NO00400"
+  ],
+  "url": "https://svipper.no/meny/reise/rutetabeller-og-kart/rutetabeller-ferge/",
+  "freq": 2,
+  "bbox": [
+    18.98361,
+    70.05658,
+    19.03206,
+    70.07759
+  ],
+  "lastChecked": "2026-12-24"
+}

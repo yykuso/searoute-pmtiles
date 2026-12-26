@@ -1,0 +1,18 @@
+{
+  "businessName": "Maine State Ferry Service（州フェリー局）",
+  "routeName": "バスハーバー～フレンチボロ",
+  "portIds": [
+    "US00239",
+    "US00241"
+  ],
+  "url": "https://www.maine.gov/dot/programs-services/ferry/frenchboro-ferry",
+  "freq": 2,
+  "durationInfo": "約50分",
+  "bbox": [
+    -68.38186,
+    44.12143,
+    -68.34625,
+    44.23486
+  ],
+  "lastChecked": "2026-12-24"
+}

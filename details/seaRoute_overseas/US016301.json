@@ -1,0 +1,18 @@
+{
+  "businessName": "Monhegan Boat Line",
+  "routeName": "ポートクライド～モンヒーガン島",
+  "portIds": [
+    "US00251",
+    "US00252"
+  ],
+  "url": "https://monheganboat.com/schedule/",
+  "freq": 3,
+  "freqInfo": "通年（夏は1日2～3往復）",
+  "bbox": [
+    -69.32182,
+    43.76518,
+    -69.25978,
+    43.92551
+  ],
+  "lastChecked": "2026-12-24"
+}

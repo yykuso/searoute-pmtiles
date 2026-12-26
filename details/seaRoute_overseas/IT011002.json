@@ -1,0 +1,17 @@
+{
+  "businessName": "Delcomar",
+  "routeName": "カルロフォルテ～ポルトヴェスメ",
+  "portIds": [
+    "IT00047",
+    "IT00048"
+  ],
+  "url": "https://delcomar.it/carloforte-portovesme/",
+  "freq": 2,
+  "bbox": [
+    8.30797,
+    39.14477,
+    8.39251,
+    39.19865
+  ],
+  "lastChecked": "2026-12-24"
+}

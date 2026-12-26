@@ -1,0 +1,23 @@
+{
+  "businessName": "Seajets",
+  "routeName": "ラフィナ～アンドロス～ティノス～ミコノス",
+  "portIds": [
+    "GR00062",
+    "GR00061",
+    "GR00025",
+    "GR00026"
+  ],
+  "url": "https://www.naftemporiki.gr/maritime/2139178/seajets-to-superstar-xana-sti-rafina-kathimerina-dromologia-gia-andro-tino-mykono/",
+  "info": "夏季の運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季（火曜を除く毎日）",
+  "shipName": "Superstar",
+  "bbox": [
+    24.01102,
+    37.46145,
+    25.32474,
+    38.02388
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "CTM Deher",
+  "routeName": "トロワ・リヴィエール～テール・ド・オー（レ・サント）",
+  "portIds": [
+    "GP00002",
+    "GP00003"
+  ],
+  "url": "https://www.ctmdeher.com/",
+  "freq": 3,
+  "freqInfo": "毎日4～5便",
+  "bbox": [
+    -61.64701,
+    15.86872,
+    -61.58353,
+    15.9681
+  ],
+  "lastChecked": "2026-12-24"
+}

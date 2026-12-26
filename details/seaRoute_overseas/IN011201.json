@@ -1,0 +1,18 @@
+{
+  "businessName": "KSINC（コーチ市の Ro-Ro 船）",
+  "routeName": "フォートコーチ～ヴァイピン",
+  "portIds": [
+    "IN00034",
+    "IN00037"
+  ],
+  "url": "https://www.onmanorama.com/news/kerala/2026/11/23/sethusagar-3-finally-begins-operations-on-vypin-fort-kochi-route.html",
+  "freq": 2,
+  "shipName": "Sethusagar-2、Sethusagar-3 など",
+  "bbox": [
+    76.24459,
+    9.96871,
+    76.24501,
+    9.97385
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,25 @@
+{
+  "businessName": "Blue Star Ferries（Attica）",
+  "routeName": "ピレウス～シロス～ミコノス～イカリア～フルニ～サモス～ヒオス～ミティリーニ～リムノス～カヴァラ",
+  "portIds": [
+    "GR00016",
+    "GR00024",
+    "GR00026",
+    "GR00040",
+    "GR00041",
+    "GR00042",
+    "GR00005",
+    "GR00039",
+    "GR00043",
+    "GR00044"
+  ],
+  "url": "https://www.hellenicseaways.gr/en-gb/informations/2026/131026-151026-itineraries-modifications-due-to-bad-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    23.61075,
+    37.39033,
+    26.9635,
+    40.93302
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "해진해운（海進海運）",
+  "routeName": "格浦～食島～蝟島",
+  "portIds": [
+    "KR00191",
+    "KR00193",
+    "KR00192"
+  ],
+  "url": "https://www.buan.go.kr/index.buan?menuCd=DOM_000000104007002000",
+  "freq": 2,
+  "freqInfo": "通常1日2往復",
+  "shipName": "天使アイランド3",
+  "bbox": [
+    126.28966,
+    35.61835,
+    126.46943,
+    35.62971
+  ],
+  "lastChecked": "2026-12-24"
+}

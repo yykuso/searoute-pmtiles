@@ -1,0 +1,18 @@
+{
+  "businessName": "M/F Ulvön（エルンシェルツヴィーク港湾）",
+  "routeName": "ショープマンホルメン～ウルヴォー島（ウルヴォーハムン）",
+  "portIds": [
+    "SE00171",
+    "SE00172"
+  ],
+  "url": "https://www.mfulvon.se/turlistor",
+  "freq": 2,
+  "shipName": "M/F Ulvön",
+  "bbox": [
+    18.59423,
+    63.0202,
+    18.71728,
+    63.17046
+  ],
+  "lastChecked": "2026-12-24"
+}

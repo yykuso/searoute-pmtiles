@@ -1,0 +1,17 @@
+{
+  "businessName": "DFDS",
+  "routeName": "ポーツマス～セント・ヘリア（ジャージー島）",
+  "portIds": [
+    "GB00167",
+    "JE00001"
+  ],
+  "url": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-jersey",
+  "freq": 2,
+  "bbox": [
+    -2.27434,
+    49.16361,
+    -1.03126,
+    50.81119
+  ],
+  "lastChecked": "2026-12-24"
+}

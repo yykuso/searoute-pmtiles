@@ -1,0 +1,20 @@
+{
+  "businessName": "Interislander（インターアイランダー）",
+  "routeName": "ウェリントン～ピクトン",
+  "portIds": [
+    "NZ00001",
+    "NZ00002"
+  ],
+  "url": "https://www.interislander.co.nz/plan/ferry-timetable",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "shipName": "Kaitaki、Kaiārahi",
+  "durationInfo": "約3時間30分",
+  "bbox": [
+    174.00536,
+    -41.39029,
+    174.857,
+    -41.2106
+  ],
+  "lastChecked": "2026-12-24"
+}

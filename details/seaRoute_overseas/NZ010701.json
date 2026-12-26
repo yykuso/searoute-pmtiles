@@ -1,0 +1,18 @@
+{
+  "businessName": "SeaLink（シーリンク）",
+  "routeName": "オークランド（ダウンタウン）～パイン・ハーバー",
+  "portIds": [
+    "NZ00009",
+    "NZ00020"
+  ],
+  "url": "https://at.govt.nz/bus-train-ferry/ferry-services/auckland-ferry-destinations",
+  "freq": 2,
+  "durationInfo": "約35分",
+  "bbox": [
+    174.76701,
+    -36.88991,
+    174.9897,
+    -36.83002
+  ],
+  "lastChecked": "2026-12-24"
+}

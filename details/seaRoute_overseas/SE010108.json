@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "フィンスボー（リューセヒル側）～スコール（ウッデヴァラ側）",
+  "portIds": [
+    "SE00030",
+    "SE00031"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/gullmarsleden/",
+  "freq": 2,
+  "durationInfo": "約10分",
+  "bbox": [
+    11.50432,
+    58.30013,
+    11.53495,
+    58.30256
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Evaristo & Sons Sea Transport",
+  "routeName": "スリガオ～ダパ（シアルガオ島）",
+  "portIds": [
+    "PH00086",
+    "PH00087"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    125.50148,
+    9.74266,
+    126.0499,
+    9.81978
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Bornholmslinjen（ボーンホルム航路）",
+  "routeName": "ケーエ～ロネ（ボーンホルム島）",
+  "portIds": [
+    "DK00072",
+    "DK00073"
+  ],
+  "url": "https://www.bornholmslinjen.dk/fartplan",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約5時間30分",
+  "bbox": [
+    12.19494,
+    55.08438,
+    14.68964,
+    55.46582
+  ],
+  "lastChecked": "2026-12-24"
+}

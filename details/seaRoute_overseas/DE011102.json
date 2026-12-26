@@ -1,0 +1,21 @@
+{
+  "businessName": "Reederei Cassen Eils（カッセン・アイルス）",
+  "routeName": "クックスハーフェン～ノイヴェルク島",
+  "portIds": [
+    "DE00032",
+    "DE00040"
+  ],
+  "url": "https://www.cassen-eils.de/insel-neuwerk",
+  "info": "冬は運休。2027年3/22に再開",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "shipName": "MS Flipper",
+  "bbox": [
+    8.48139,
+    53.87575,
+    8.70054,
+    53.91763
+  ],
+  "lastChecked": "2026-12-24"
+}

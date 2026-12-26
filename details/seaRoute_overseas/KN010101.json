@@ -1,0 +1,18 @@
+{
+  "businessName": "（旅客フェリー・複数社）",
+  "routeName": "バセテール（セント・キッツ）～チャールズタウン（ネイビス）",
+  "portIds": [
+    "KN00001",
+    "KN00002"
+  ],
+  "url": "https://www.caribjournal.com/2026/11/08/st-maarten-caribbean-ferries/",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    -62.72636,
+    17.13868,
+    -62.63109,
+    17.29336
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "カリムン島～トゥラガ・プングル（バタム島）",
+  "portIds": [
+    "ID00139",
+    "ID00036"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約8時間",
+  "bbox": [
+    103.34985,
+    0.96847,
+    104.17736,
+    1.2196
+  ],
+  "lastChecked": "2026-12-24"
+}

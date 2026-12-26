@@ -1,0 +1,19 @@
+{
+  "businessName": "（Success の運航会社）",
+  "routeName": "ディリ（コルメラ）～オエクシ",
+  "portIds": [
+    "TL00001",
+    "TL00003"
+  ],
+  "url": "https://timorleste.tl/plan-your-trip/ferries",
+  "freq": 1,
+  "freqInfo": "週2往復",
+  "shipName": "Success",
+  "bbox": [
+    124.39239,
+    -9.18655,
+    125.5752,
+    -8.52967
+  ],
+  "lastChecked": "2026-12-24"
+}

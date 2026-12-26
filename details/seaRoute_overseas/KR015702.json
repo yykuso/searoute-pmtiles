@@ -1,0 +1,21 @@
+{
+  "businessName": "도초농협（都草農協）",
+  "routeName": "岩泰島（南江）～飛禽島（佳山）～都草島",
+  "portIds": [
+    "KR00219",
+    "KR00220",
+    "KR00202"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_09/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日5往復前後",
+  "shipName": "都草カーフェリー",
+  "durationInfo": "約40分",
+  "bbox": [
+    125.93605,
+    34.71575,
+    126.11806,
+    34.79966
+  ],
+  "lastChecked": "2026-12-24"
+}

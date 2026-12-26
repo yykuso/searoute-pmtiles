@@ -1,0 +1,18 @@
+{
+  "businessName": "Seatran Ferry（シートラン）",
+  "routeName": "ドンサック～サムイ島（ナトン）",
+  "portIds": [
+    "TH00012",
+    "TH00011"
+  ],
+  "url": "https://www.seatranferry.com/",
+  "freq": 3,
+  "freqInfo": "1日3往復以上とみられる",
+  "bbox": [
+    99.73423,
+    9.32185,
+    99.93048,
+    9.5381
+  ],
+  "lastChecked": "2026-12-24"
+}

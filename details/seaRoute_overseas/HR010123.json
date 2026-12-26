@@ -1,0 +1,19 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "スペタル（ブラチ島）～スプリト",
+  "portIds": [
+    "HR00060",
+    "HR00001"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/split_-_supetar_brac",
+  "freq": 3,
+  "freqInfo": "通年で1日12便以上（2026年の報道）",
+  "durationInfo": "約50分",
+  "bbox": [
+    16.43462,
+    43.38588,
+    16.55487,
+    43.50259
+  ],
+  "lastChecked": "2026-12-24"
+}

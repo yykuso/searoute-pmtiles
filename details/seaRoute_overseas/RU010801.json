@@ -1,0 +1,20 @@
+{
+  "businessName": "（運航者未確認）",
+  "routeName": "ムルマンスク～オストロヴノイ（クラヴジヤ・エランスカヤ号）",
+  "portIds": [
+    "RU00022",
+    "RU00023"
+  ],
+  "url": "https://www.tv21.ru/news/2026/11/23/izmeneno-raspisanie-reysov-teplohoda-klavdiya-elanskaya",
+  "freq": 2,
+  "freqInfo": "月2回",
+  "shipName": "Клавдия Еланская",
+  "durationInfo": "約16時間",
+  "bbox": [
+    33.04775,
+    68.0551,
+    39.5791,
+    69.463
+  ],
+  "lastChecked": "2026-12-24"
+}

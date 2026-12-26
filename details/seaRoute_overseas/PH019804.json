@@ -1,0 +1,19 @@
+{
+  "businessName": "SeaCat（Grand Ferries）",
+  "routeName": "セブ～バイバイ（レイテ島）",
+  "portIds": [
+    "PH00002",
+    "PH00131"
+  ],
+  "url": "https://pamasahe.com/posts/seacat-announces-updated-fares-for-cebu-leyte-routes-starting-july-2026",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    123.91167,
+    10.29653,
+    124.79463,
+    10.67358
+  ],
+  "lastChecked": "2026-12-24"
+}

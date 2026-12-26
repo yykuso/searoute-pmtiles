@@ -1,0 +1,18 @@
+{
+  "businessName": "（運航会社は未確認）",
+  "routeName": "泉港（肖厝）～惠嶼",
+  "portIds": [
+    "CN00127",
+    "CN00128"
+  ],
+  "url": "https://www.qzwb.com/gb/content/2026-10/22/content_9258066.htm",
+  "freq": 2,
+  "durationInfo": "約12分",
+  "bbox": [
+    118.98099,
+    25.1838,
+    118.9936,
+    25.18421
+  ],
+  "lastChecked": "2026-12-24"
+}

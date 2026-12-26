@@ -1,0 +1,17 @@
+{
+  "businessName": "Farte（ファルテ）",
+  "routeName": "ブレーヴィーク～サンドイヤ",
+  "portIds": [
+    "NO00065",
+    "NO00066"
+  ],
+  "url": "https://www.farte.no/ferge/rutetabeller-og-parkering/",
+  "freq": 2,
+  "bbox": [
+    9.69743,
+    59.04594,
+    9.72873,
+    59.0513
+  ],
+  "lastChecked": "2026-12-24"
+}

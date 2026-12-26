@@ -1,0 +1,20 @@
+{
+  "businessName": "Líneas Salmón",
+  "routeName": "アルギネギン～アンフィ・デル・マル～プエルト・リコ～プエルト・デ・モガン（グラン・カナリア島）",
+  "portIds": [
+    "ES00042",
+    "ES00043",
+    "ES00044",
+    "ES00045"
+  ],
+  "url": "https://lineassalmon.es/",
+  "freq": 3,
+  "freqInfo": "1日48便",
+  "bbox": [
+    -15.76412,
+    27.75727,
+    -15.68536,
+    27.81635
+  ],
+  "lastChecked": "2026-12-24"
+}

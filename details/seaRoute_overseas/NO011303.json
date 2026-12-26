@@ -1,0 +1,18 @@
+{
+  "businessName": "Farte（ファルテ）",
+  "routeName": "クラーゲルー～タートイ～ラングイ（フェリー Jesper）",
+  "portIds": [
+    "NO00067",
+    "NO00069",
+    "NO00070"
+  ],
+  "url": "https://www.farte.no/ferge/rutetabeller-og-parkering/",
+  "freq": 2,
+  "bbox": [
+    9.39933,
+    58.85818,
+    9.48803,
+    58.90246
+  ],
+  "lastChecked": "2026-12-24"
+}

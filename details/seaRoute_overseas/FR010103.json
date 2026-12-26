@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Linea（コルシカ・リネア）",
+  "routeName": "マルセイユ～イル・ルッス",
+  "portIds": [
+    "FR00018",
+    "FR00019"
+  ],
+  "url": "https://www.corsicalinea.com/traversees/traversee-marseille-ile-rousse/",
+  "freq": 2,
+  "bbox": [
+    5.30915,
+    42.64059,
+    8.94468,
+    43.31226
+  ],
+  "lastChecked": "2026-12-24"
+}

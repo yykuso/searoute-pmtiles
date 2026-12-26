@@ -1,0 +1,21 @@
+{
+  "businessName": "ITT Majestic",
+  "routeName": "ハブロック島～ニール島～ポートブレア",
+  "portIds": [
+    "IN00003",
+    "IN00004",
+    "IN00002"
+  ],
+  "url": "https://ittmajestic.com/ferry-services",
+  "freq": 2,
+  "freqInfo": "1日1便（片道）",
+  "shipName": "ITT Majestic",
+  "durationInfo": "ハブロック～ニール 約1時間、ニール～ポートブレア 約1時間20分",
+  "bbox": [
+    92.7321,
+    11.67397,
+    93.06252,
+    12.04334
+  ],
+  "lastChecked": "2026-12-24"
+}

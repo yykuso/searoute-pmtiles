@@ -1,0 +1,23 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 77）",
+  "routeName": "ソロン～ゴロム～ケスイ～ファクファク～カイマナ～ポマコ（ティミカ）～アガッツ",
+  "portIds": [
+    "ID00154",
+    "ID00234",
+    "ID00238",
+    "ID00190",
+    "ID00192",
+    "ID00236",
+    "ID00237"
+  ],
+  "url": "https://rri.co.id/fak-fak/berita-lain/2984565/tiket-murah-km-sabuk-nusantara-77-jadi-pilihan-pemudik",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 77",
+  "bbox": [
+    130.87797,
+    -5.5501,
+    138.13823,
+    -0.87816
+  ],
+  "lastChecked": "2026-12-24"
+}

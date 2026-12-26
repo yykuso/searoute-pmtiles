@@ -1,0 +1,19 @@
+{
+  "businessName": "（運航会社は未確認）",
+  "routeName": "湛江（東南碼頭）～硇洲島",
+  "portIds": [
+    "CN00118",
+    "CN00119"
+  ],
+  "url": "https://www.gdzjdaily.com.cn/p/2947053.html",
+  "freq": 2,
+  "freqInfo": "冬は車渡船がおおむね1時間おき（2024年の資料）",
+  "durationInfo": "車渡船 約30分",
+  "bbox": [
+    110.51428,
+    20.89769,
+    110.55152,
+    20.92341
+  ],
+  "lastChecked": "2026-12-24"
+}

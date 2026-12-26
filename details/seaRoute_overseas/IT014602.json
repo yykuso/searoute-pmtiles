@@ -1,0 +1,20 @@
+{
+  "businessName": "Navigazione Golfo dei Poeti",
+  "routeName": "ラ・スペツィア・レーリチ・ポルトヴェーネレ～チンクエ・テッレ",
+  "portIds": [
+    "IT00112",
+    "IT00115"
+  ],
+  "url": "https://www.navigazionegolfodeipoeti.it/it/cinque-terre",
+  "info": "季節運航。冬は運休",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    9.65448,
+    44.04725,
+    9.85357,
+    44.14486
+  ],
+  "lastChecked": "2026-12-24"
+}

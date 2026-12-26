@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ランゲヴォーグ～ブアヴォーグ",
+  "portIds": [
+    "NO00268",
+    "NO00269"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.23649,
+    59.59815,
+    5.31829,
+    59.6181
+  ],
+  "lastChecked": "2026-12-24"
+}

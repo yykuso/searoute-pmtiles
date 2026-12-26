@@ -1,0 +1,19 @@
+{
+  "businessName": "M/F Ulvön（エルンシェルツヴィーク港湾）",
+  "routeName": "ショープマンホルメン～トリースンダ島",
+  "portIds": [
+    "SE00171",
+    "SE00173"
+  ],
+  "url": "https://www.mfulvon.se/",
+  "info": "2026年12月に運休の告知あり",
+  "freq": 2,
+  "shipName": "M/F Ulvön",
+  "bbox": [
+    18.59423,
+    63.1331,
+    18.78813,
+    63.17046
+  ],
+  "lastChecked": "2026-12-24"
+}

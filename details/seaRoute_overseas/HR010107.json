@@ -1,0 +1,19 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ノヴァリャ（パグ島）～ラブ～リエカ",
+  "portIds": [
+    "HR00007",
+    "HR00022",
+    "HR00021"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/rijeka_-_rab_-_novalja_pag",
+  "freq": 2,
+  "durationInfo": "約2時間40分",
+  "bbox": [
+    14.41542,
+    44.55531,
+    14.88253,
+    45.32363
+  ],
+  "lastChecked": "2026-12-24"
+}

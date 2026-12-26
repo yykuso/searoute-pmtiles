@@ -1,0 +1,20 @@
+{
+  "businessName": "ACTV（12番）",
+  "routeName": "フォンダメンテ・ノーヴェ～ムラーノ～ブラーノ～トレポルティ～プンタ・サッビオーニ",
+  "portIds": [
+    "IT00080",
+    "IT00079",
+    "IT00083",
+    "IT00088",
+    "IT00089"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.33727,
+    45.443,
+    12.4471,
+    45.48968
+  ],
+  "lastChecked": "2026-12-24"
+}

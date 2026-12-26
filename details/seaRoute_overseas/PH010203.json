@@ -1,0 +1,18 @@
+{
+  "businessName": "Starlite Ferries",
+  "routeName": "ロハス（ミンドロ島）～カティクラン",
+  "portIds": [
+    "PH00014",
+    "PH00013"
+  ],
+  "url": "https://starliteferries.com/schedule-and-rates-2025-2/",
+  "freq": 3,
+  "freqInfo": "1日6往復",
+  "bbox": [
+    121.53155,
+    11.92774,
+    121.94867,
+    12.59307
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バンガイ～ボボン",
+  "portIds": [
+    "ID00150",
+    "ID00202"
+  ],
+  "url": "https://koran-jakarta.com/2026-07-24/asdp-dorong-integrasi-wilayah-banggai-kian-prospektif",
+  "freq": 2,
+  "bbox": [
+    123.42322,
+    -1.95105,
+    124.38226,
+    -1.59052
+  ],
+  "lastChecked": "2026-12-24"
+}

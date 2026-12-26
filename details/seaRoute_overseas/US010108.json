@@ -1,0 +1,18 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ケチカン～メトラカトラ",
+  "portIds": [
+    "US00008",
+    "US00020"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    -131.69335,
+    55.1181,
+    -131.54708,
+    55.35384
+  ],
+  "lastChecked": "2026-12-24"
+}

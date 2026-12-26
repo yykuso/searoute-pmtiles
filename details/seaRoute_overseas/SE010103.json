@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ユクスラン島～ブリデー島",
+  "portIds": [
+    "SE00021",
+    "SE00022"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/blidoleden/",
+  "freq": 2,
+  "durationInfo": "約4分",
+  "bbox": [
+    18.92943,
+    59.64895,
+    18.95043,
+    59.6661
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "フェリー Bahtera Nusantara 03",
+  "routeName": "スラサン～スビ～プナギ（ナトゥナ）",
+  "portIds": [
+    "ID00179",
+    "ID00180",
+    "ID00181"
+  ],
+  "url": "https://rri.co.id/ranai/berita-lain/2597580/polres-natuna-pastikan-keamanan-penumpang-kmp-bahtera-nusantara-03-di-subi",
+  "freq": 2,
+  "shipName": "Bahtera Nusantara 03",
+  "bbox": [
+    108.39284,
+    2.44382,
+    109.0135,
+    3.89946
+  ],
+  "lastChecked": "2026-12-24"
+}

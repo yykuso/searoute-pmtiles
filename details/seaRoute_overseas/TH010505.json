@@ -1,0 +1,19 @@
+{
+  "businessName": "Boonsiri（ブンシリ）",
+  "routeName": "トラート（レムソック）～マーク島",
+  "portIds": [
+    "TH00016",
+    "TH00019"
+  ],
+  "url": "https://boonsiriferry.com/en/timetable",
+  "freq": 3,
+  "freqInfo": "1日2～3便",
+  "durationInfo": "約45分",
+  "bbox": [
+    102.48832,
+    11.80368,
+    102.58813,
+    12.03629
+  ],
+  "lastChecked": "2026-12-24"
+}

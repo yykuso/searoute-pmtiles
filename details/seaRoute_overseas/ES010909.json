@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "ウエルバ～ラス・パルマス（グラン・カナリア島）",
+  "portIds": [
+    "ES00036",
+    "ES00026"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Buenavista Express",
+  "durationInfo": "約33～40時間",
+  "bbox": [
+    -15.4152,
+    28.11558,
+    -6.81948,
+    37.14883
+  ],
+  "lastChecked": "2026-12-24"
+}

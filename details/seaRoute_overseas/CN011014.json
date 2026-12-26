@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "朱家尖（西岙）～蝦峙島",
+  "portIds": [
+    "CN00093",
+    "CN00094"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "bbox": [
+    122.21276,
+    29.7782,
+    122.36621,
+    29.8974
+  ],
+  "lastChecked": "2026-12-24"
+}

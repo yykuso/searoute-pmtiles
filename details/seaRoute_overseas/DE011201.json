@@ -1,0 +1,23 @@
+{
+  "businessName": "FRS Helgoline",
+  "routeName": "ハンブルク～ブルンスビュッテル～クックスハーフェン～ヘルゴラント",
+  "portIds": [
+    "DE00034",
+    "DE00035",
+    "DE00032",
+    "DE00033"
+  ],
+  "url": "https://www.helgoland.de/anreise-2/",
+  "info": "3月～11月初めの運航。冬は休み",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "3月～11月初め",
+  "shipName": "Halunder Jet",
+  "bbox": [
+    7.88924,
+    53.541,
+    9.96931,
+    54.17872
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "TABSA（Transbordadora Austral Broom）",
+  "routeName": "プンタ・アレーナス（トレス・プエンテス）～ポルベニール（バイア・チロタ）",
+  "portIds": [
+    "CL00018",
+    "CL00019"
+  ],
+  "url": "https://www.tabsa.cl/ruta/parenas-porvenir/itinerarios",
+  "freq": 2,
+  "freqInfo": "毎日1～2往復（2026年12月の時刻表）",
+  "bbox": [
+    -70.86675,
+    -53.32038,
+    -70.43027,
+    -53.11956
+  ],
+  "lastChecked": "2026-12-24"
+}

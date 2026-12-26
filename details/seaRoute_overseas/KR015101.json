@@ -1,0 +1,21 @@
+{
+  "businessName": "포유디해운（フォーユーディー海運）",
+  "routeName": "格浦～蝟島～食島",
+  "portIds": [
+    "KR00191",
+    "KR00192",
+    "KR00193"
+  ],
+  "url": "https://www.buan.go.kr/index.buan?menuCd=DOM_000000104007002000",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "波長金カーフェリー",
+  "durationInfo": "約50分",
+  "bbox": [
+    126.28966,
+    35.61835,
+    126.46943,
+    35.62971
+  ],
+  "lastChecked": "2026-12-24"
+}

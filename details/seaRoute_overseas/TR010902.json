@@ -1,0 +1,20 @@
+{
+  "businessName": "Marmara RoRo",
+  "routeName": "テキルダー～マルマラ島～アヴシャ島～エルデク",
+  "portIds": [
+    "TR00058",
+    "TR00060",
+    "TR00018",
+    "TR00017"
+  ],
+  "url": "https://www.marmararoro.com/seferlerimiz.html",
+  "freq": 2,
+  "freqInfo": "毎日（アヴシャ島は金・日）",
+  "bbox": [
+    27.47231,
+    40.39537,
+    27.79065,
+    40.96517
+  ],
+  "lastChecked": "2026-12-24"
+}

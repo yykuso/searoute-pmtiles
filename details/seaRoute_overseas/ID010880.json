@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "メンカパン（スマトラ島）～トゥラガ・プングル（バタム島）",
+  "portIds": [
+    "ID00128",
+    "ID00036"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約18時間",
+  "bbox": [
+    102.25043,
+    0.89329,
+    104.17736,
+    1.2196
+  ],
+  "lastChecked": "2026-12-24"
+}

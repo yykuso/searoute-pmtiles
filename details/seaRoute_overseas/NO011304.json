@@ -1,0 +1,18 @@
+{
+  "businessName": "Farte（ファルテ）",
+  "routeName": "クラーゲルー～スコートイ～ヨムフルラン（車載フェリー）",
+  "portIds": [
+    "NO00067",
+    "NO00071",
+    "NO00072"
+  ],
+  "url": "https://www.farte.no/ferge/rutetabeller-og-parkering/",
+  "freq": 2,
+  "bbox": [
+    9.41612,
+    58.85924,
+    9.57369,
+    58.8732
+  ],
+  "lastChecked": "2026-12-24"
+}

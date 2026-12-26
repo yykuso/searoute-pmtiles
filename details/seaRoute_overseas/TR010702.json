@@ -1,0 +1,20 @@
+{
+  "businessName": "コジャエリ市（UlaşımPark）",
+  "routeName": "イズミット～ギョルジュク～デリンジェ～テュテュンチフトリク～デイルメンデレ",
+  "portIds": [
+    "TR00048",
+    "TR00049",
+    "TR00052",
+    "TR00053",
+    "TR00050"
+  ],
+  "url": "https://www.ozgunkocaeli.com.tr/kocaeli-vapur-sefer-saatleri-kis-tarifesi",
+  "freq": 2,
+  "bbox": [
+    29.7843,
+    40.7228,
+    29.9232,
+    40.7596
+  ],
+  "lastChecked": "2026-12-24"
+}

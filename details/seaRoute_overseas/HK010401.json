@@ -1,0 +1,20 @@
+{
+  "businessName": "Tsui Wah Ferry（翠華船務）",
+  "routeName": "香港仔～北角村～榕樹湾（南丫島）",
+  "portIds": [
+    "HK00013",
+    "HK00014",
+    "HK00011"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "約35分",
+  "bbox": [
+    114.09848,
+    22.226,
+    114.1543,
+    22.24693
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Kawau Cruises（カワウ・クルーズ）",
+  "routeName": "サンドスピット～カワウ島",
+  "portIds": [
+    "NZ00041",
+    "NZ00042"
+  ],
+  "url": "https://kawaucruises.co.nz/sandspit-kawau/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    174.7302,
+    -36.42981,
+    174.81853,
+    -36.38875
+  ],
+  "lastChecked": "2026-12-24"
+}

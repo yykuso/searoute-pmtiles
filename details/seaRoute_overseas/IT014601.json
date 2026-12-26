@@ -1,0 +1,21 @@
+{
+  "businessName": "Navigazione Golfo dei Poeti",
+  "routeName": "ラ・スペツィア～レーリチ～ポルトヴェーネレ",
+  "portIds": [
+    "IT00112",
+    "IT00113",
+    "IT00114"
+  ],
+  "url": "https://www.navigazionegolfodeipoeti.it/it/golfo-dei-poeti",
+  "info": "季節運航。冬は減便・運休",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    9.82537,
+    44.05187,
+    9.90908,
+    44.1024
+  ],
+  "lastChecked": "2026-12-24"
+}

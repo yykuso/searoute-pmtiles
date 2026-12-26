@@ -1,0 +1,22 @@
+{
+  "businessName": "Karavakia Thessaloniki",
+  "routeName": "テッサロニキ～ペレア～ネイ・エピヴァテス",
+  "portIds": [
+    "GR00045",
+    "GR00148",
+    "GR00149"
+  ],
+  "url": "https://www.karavakia.gr/en/",
+  "info": "季節運航（冬は休み）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "durationInfo": "約50分～1時間",
+  "bbox": [
+    22.87614,
+    40.50183,
+    22.93446,
+    40.63163
+  ],
+  "lastChecked": "2026-12-24"
+}

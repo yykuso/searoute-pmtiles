@@ -1,0 +1,17 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "オーシュタ～ウーテー",
+  "portIds": [
+    "SE00100",
+    "SE00101"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.1735,
+    58.97049,
+    18.32786,
+    59.08201
+  ],
+  "lastChecked": "2026-12-24"
+}

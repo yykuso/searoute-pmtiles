@@ -1,0 +1,20 @@
+{
+  "businessName": "İZDENİZ",
+  "routeName": "カルシュヤカ～カランティナ～ギョズテペ～ウチュクユラル",
+  "portIds": [
+    "TR00040",
+    "TR00044",
+    "TR00045",
+    "TR00037"
+  ],
+  "url": "https://www.izdeniz.com.tr/sefer-sonuclari?type=1&day=Per%C5%9Fembe&departure=Kar%C5%9F%C4%B1yaka&arrival=%C3%9C%C3%A7kuyular",
+  "freq": 3,
+  "freqInfo": "1日3便（木曜・カルシュヤカ発）",
+  "bbox": [
+    27.07019,
+    38.39967,
+    27.12016,
+    38.45524
+  ],
+  "lastChecked": "2026-12-24"
+}

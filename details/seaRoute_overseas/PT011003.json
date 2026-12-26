@@ -1,0 +1,17 @@
+{
+  "businessName": "Atlânticoline",
+  "routeName": "ヴィラ・ノヴァ（コルヴォ島）～サンタ・クルス（フローレス島）",
+  "portIds": [
+    "PT00039",
+    "PT00040"
+  ],
+  "url": "https://www.atlanticoline.pt/horarios/",
+  "freq": 2,
+  "bbox": [
+    -31.12525,
+    39.45158,
+    -31.10984,
+    39.67257
+  ],
+  "lastChecked": "2026-12-24"
+}

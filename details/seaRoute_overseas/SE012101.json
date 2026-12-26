@@ -1,0 +1,20 @@
+{
+  "businessName": "（M/S Bella）",
+  "routeName": "ロフタハンマル～ローゲー～ハッセレー島",
+  "portIds": [
+    "SE00194",
+    "SE00195",
+    "SE00179"
+  ],
+  "url": "https://www.hasselo.com/om-hasselo/hitta-hit/fran-loftahammar/",
+  "freq": 2,
+  "freqInfo": "2026-06-13～08-16毎日",
+  "shipName": "M/S Bella",
+  "bbox": [
+    16.69228,
+    57.8293,
+    16.73208,
+    57.90081
+  ],
+  "lastChecked": "2026-12-24"
+}

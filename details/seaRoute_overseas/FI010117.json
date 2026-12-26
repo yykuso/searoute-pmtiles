@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "サヴェルケイト～対岸",
+  "portIds": [
+    "FI00041",
+    "FI00042"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/saverkeit.html",
+  "freq": 2,
+  "bbox": [
+    21.39557,
+    60.2168,
+    21.40318,
+    60.21743
+  ],
+  "lastChecked": "2026-12-24"
+}

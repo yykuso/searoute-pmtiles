@@ -1,0 +1,20 @@
+{
+  "businessName": "East Coast Ferries",
+  "routeName": "ディア島～カンポベロ島",
+  "portIds": [
+    "CA00085",
+    "CA00086"
+  ],
+  "url": "https://eastcoastferriesltd.com/",
+  "info": "季節運航（2026年は5/11～11/1）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "30分間隔",
+  "bbox": [
+    -66.98501,
+    44.89335,
+    -66.95822,
+    44.92777
+  ],
+  "lastChecked": "2026-12-24"
+}

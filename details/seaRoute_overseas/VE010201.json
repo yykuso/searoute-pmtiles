@@ -1,0 +1,18 @@
+{
+  "businessName": "Gran Cacique Express",
+  "routeName": "プエルト・ラ・クルス～プンタ・デ・ピエドラス（マルガリータ島）",
+  "portIds": [
+    "VE00001",
+    "VE00002"
+  ],
+  "url": "https://grancacique.com.ve/",
+  "freq": 2,
+  "shipName": "Najibito・Don Nasib",
+  "bbox": [
+    -64.69768,
+    10.2149,
+    -64.09967,
+    10.89786
+  ],
+  "lastChecked": "2026-12-24"
+}

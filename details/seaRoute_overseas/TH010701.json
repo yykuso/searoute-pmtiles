@@ -1,0 +1,19 @@
+{
+  "businessName": "Ferry Koh Chang",
+  "routeName": "トラート（アオ・タマチャート）～チャーン島（アオ・サパロット）",
+  "portIds": [
+    "TH00020",
+    "TH00021"
+  ],
+  "url": "https://www.thaipost.net/district-news/976573/",
+  "freq": 2,
+  "freqInfo": "6:30～18:30 ほぼ1時間ごと",
+  "durationInfo": "約25～35分",
+  "bbox": [
+    102.28044,
+    12.14155,
+    102.30173,
+    12.18713
+  ],
+  "lastChecked": "2026-12-24"
+}

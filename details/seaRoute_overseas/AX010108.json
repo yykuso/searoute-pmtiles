@@ -1,0 +1,17 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "ノッラ・サンデー～シムスカーラ",
+  "portIds": [
+    "AX00016",
+    "AX00017"
+  ],
+  "url": "https://www.vardo.ax/farjtrafik",
+  "freq": 2,
+  "bbox": [
+    20.3654,
+    60.32235,
+    20.37243,
+    60.33121
+  ],
+  "lastChecked": "2026-12-24"
+}

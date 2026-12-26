@@ -1,0 +1,18 @@
+{
+  "businessName": "ACTV（17番）",
+  "routeName": "トロンケット～リド（サン・ニコロ）～プンタ・サッビオーニ",
+  "portIds": [
+    "IT00077",
+    "IT00092",
+    "IT00089"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.30255,
+    45.42061,
+    12.42466,
+    45.44763
+  ],
+  "lastChecked": "2026-12-24"
+}

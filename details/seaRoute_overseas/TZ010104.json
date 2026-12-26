@@ -1,0 +1,17 @@
+{
+  "businessName": "Azam Marine（アザム・マリン／Kilimanjaro Fast Ferries）",
+  "routeName": "ペンバ島～タンガ",
+  "portIds": [
+    "TZ00003",
+    "TZ00004"
+  ],
+  "url": "https://eweb-prod-azmc.carus.com/en/book/booking/journeySearch/",
+  "freq": 2,
+  "bbox": [
+    39.10735,
+    -5.35909,
+    39.64207,
+    -5.0468
+  ],
+  "lastChecked": "2026-12-24"
+}

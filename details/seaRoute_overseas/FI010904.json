@@ -1,0 +1,19 @@
+{
+  "businessName": "FRS Finland",
+  "routeName": "ヘルシンキ本土～ロンナ島",
+  "portIds": [
+    "FI00114",
+    "FI00123"
+  ],
+  "url": "https://www.hel.fi/en/culture-and-leisure/outdoor-activities-parks-and-nature-destinations/islands/vesiliikenne",
+  "info": "夏の季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    24.95527,
+    60.15377,
+    24.98923,
+    60.16688
+  ],
+  "lastChecked": "2026-12-24"
+}

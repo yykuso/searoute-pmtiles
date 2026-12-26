@@ -1,0 +1,18 @@
+{
+  "businessName": "Department of Marine and Ports（バミューダ政府）",
+  "routeName": "ハミルトン～ロイヤル・ネイバル・ドックヤード（ブルー航路）",
+  "portIds": [
+    "BM00001",
+    "BM00002"
+  ],
+  "url": "https://www.gov.bm/news/department-of-marine-and-ports-announces-2026-winter-ferry-schedule",
+  "freq": 2,
+  "durationInfo": "約15～20分",
+  "bbox": [
+    -64.83478,
+    32.28862,
+    -64.78607,
+    32.32612
+  ],
+  "lastChecked": "2026-12-24"
+}

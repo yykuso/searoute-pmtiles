@@ -1,0 +1,18 @@
+{
+  "businessName": "Golfo Paradiso",
+  "routeName": "カモーリ～サン・フルットゥオーゾ",
+  "portIds": [
+    "IT00121",
+    "IT00120"
+  ],
+  "url": "https://www.golfoparadiso.it/linee-e-tours/camogli-san-fruttoso/",
+  "freq": 2,
+  "freqInfo": "通年（11～4月は月曜など運休日あり）",
+  "bbox": [
+    9.14033,
+    44.3097,
+    9.17511,
+    44.35225
+  ],
+  "lastChecked": "2026-12-24"
+}

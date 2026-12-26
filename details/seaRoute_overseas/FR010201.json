@@ -1,0 +1,18 @@
+{
+  "businessName": "La Méridionale（ラ・メリディオナル）",
+  "routeName": "マルセイユ～アジャクシオ",
+  "portIds": [
+    "FR00018",
+    "FR00017"
+  ],
+  "url": "https://www.lameridionale.fr/en/destinations/ferry-corsica",
+  "freq": 1,
+  "freqInfo": "週に数便（夜行）",
+  "bbox": [
+    5.30885,
+    41.82172,
+    8.75412,
+    43.31226
+  ],
+  "lastChecked": "2026-12-24"
+}

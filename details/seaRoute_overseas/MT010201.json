@@ -1,0 +1,19 @@
+{
+  "businessName": "Gozo Highspeed（ゴゾ・ハイスピード）",
+  "routeName": "ヴァレッタ～イムジャール（ゴゾ島）",
+  "portIds": [
+    "MT00004",
+    "MT00003"
+  ],
+  "url": "https://gozohighspeed.com/pages/schedule",
+  "freq": 2,
+  "freqInfo": "毎日（深夜便は季節・曜日で変わる）",
+  "durationInfo": "約45分",
+  "bbox": [
+    14.29808,
+    35.89373,
+    14.5266,
+    36.02562
+  ],
+  "lastChecked": "2026-12-24"
+}

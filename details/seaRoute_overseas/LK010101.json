@@ -1,0 +1,18 @@
+{
+  "businessName": "道路開発庁・海軍",
+  "routeName": "クリカドゥワン～デルフト島",
+  "portIds": [
+    "LK00002",
+    "LK00003"
+  ],
+  "url": "https://www.sundaytimes.lk/260816/news/adrift-on-delft-ferry-and-water-woes-stall-homegrown-tourism-652508.html",
+  "freq": 2,
+  "freqInfo": "1日数便（無料）",
+  "bbox": [
+    79.71674,
+    9.52823,
+    79.79002,
+    9.60053
+  ],
+  "lastChecked": "2026-12-24"
+}

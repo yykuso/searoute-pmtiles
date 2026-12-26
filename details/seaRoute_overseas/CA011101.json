@@ -1,0 +1,19 @@
+{
+  "businessName": "ノバスコシア州政府（州営フェリー）",
+  "routeName": "イングリッシュタウン～ジャージー・コーブ",
+  "portIds": [
+    "CA00075",
+    "CA00076"
+  ],
+  "url": "https://novascotia.ca/tran/hottopics/ferries.asp",
+  "freq": 2,
+  "freqInfo": "24時間・随時",
+  "shipName": "Torquil MacLean",
+  "bbox": [
+    -60.54163,
+    46.28896,
+    -60.53995,
+    46.28985
+  ],
+  "lastChecked": "2026-12-24"
+}

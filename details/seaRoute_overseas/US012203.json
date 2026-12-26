@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Packers（国立公園の島への定期船）",
+  "routeName": "ベンチュラ～サンタローザ島",
+  "portIds": [
+    "US00094",
+    "US00097"
+  ],
+  "url": "https://islandpackers.com/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -120.04693,
+    33.95397,
+    -119.26408,
+    34.24982
+  ],
+  "lastChecked": "2026-12-24"
+}

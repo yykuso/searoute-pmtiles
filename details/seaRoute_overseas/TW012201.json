@@ -1,0 +1,19 @@
+{
+  "businessName": "長杰航運（天王星）",
+  "routeName": "富岡～綠島",
+  "portIds": [
+    "TW00021",
+    "TW00022"
+  ],
+  "url": "https://www.tsang-jai.com.tw/",
+  "freq": 2,
+  "shipName": "天王星21號",
+  "durationInfo": "約50分",
+  "bbox": [
+    121.18884,
+    22.65896,
+    121.47491,
+    22.79077
+  ],
+  "lastChecked": "2026-12-24"
+}

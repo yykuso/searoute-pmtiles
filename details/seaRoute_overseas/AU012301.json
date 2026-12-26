@@ -1,0 +1,18 @@
+{
+  "businessName": "Cruise Whitsundays",
+  "routeName": "エアリー・ビーチ（ポート・オブ・エアリー）～ハミルトン島",
+  "portIds": [
+    "AU00055",
+    "AU00056"
+  ],
+  "url": "https://www.cruisewhitsundays.com/island-transfers-timetable/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    148.72552,
+    -20.35051,
+    148.94801,
+    -20.2307
+  ],
+  "lastChecked": "2026-12-24"
+}

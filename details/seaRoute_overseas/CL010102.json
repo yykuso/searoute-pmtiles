@@ -1,0 +1,20 @@
+{
+  "businessName": "Naviera Austral",
+  "routeName": "カストロ（チロエ島）～チャイテン",
+  "portIds": [
+    "CL00005",
+    "CL00004"
+  ],
+  "url": "https://www.navieraustral.cl/castro-chaiten/",
+  "freq": 1,
+  "freqInfo": "週1往復（日曜）",
+  "shipName": "Agios",
+  "durationInfo": "約6時間",
+  "bbox": [
+    -73.79279,
+    -42.90846,
+    -72.72012,
+    -42.48149
+  ],
+  "lastChecked": "2026-12-24"
+}

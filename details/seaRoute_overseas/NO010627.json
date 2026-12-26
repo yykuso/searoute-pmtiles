@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "シャールハルデン（フヴァーレル諸島）～ヘルフォル",
+  "portIds": [
+    "NO00237",
+    "NO00238"
+  ],
+  "url": "https://www.ostfold-kollektiv.no/hvalerferga",
+  "freq": 2,
+  "bbox": [
+    11.03742,
+    59.002,
+    11.05911,
+    59.02465
+  ],
+  "lastChecked": "2026-12-24"
+}

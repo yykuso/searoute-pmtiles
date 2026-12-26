@@ -1,0 +1,18 @@
+{
+  "businessName": "Kitsap Transit",
+  "routeName": "ポートオーチャード～ブレマートン",
+  "portIds": [
+    "US00059",
+    "US00053"
+  ],
+  "url": "https://www.kitsaptransit.com/service/foot-ferry",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -122.63547,
+    47.54312,
+    -122.62247,
+    47.5613
+  ],
+  "lastChecked": "2026-12-24"
+}

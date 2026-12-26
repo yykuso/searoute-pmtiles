@@ -1,0 +1,25 @@
+{
+  "businessName": "PELNI（KM Tatamailau）",
+  "routeName": "ビトゥン～テルナテ～アンボン～ソロン～ファクファク～カイマナ～トゥアル～ティミカ～メラウケ",
+  "portIds": [
+    "ID00151",
+    "ID00152",
+    "ID00242",
+    "ID00154",
+    "ID00190",
+    "ID00192",
+    "ID00303",
+    "ID00236",
+    "ID00343"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987056/jadwal-kapal-pelni-km-tatamailau-hingga-13-desember-2026-sore-ini-bitung-ke-tidore",
+  "freq": 2,
+  "shipName": "KM Tatamailau",
+  "bbox": [
+    125.14023,
+    -9.00834,
+    140.3904,
+    1.43849
+  ],
+  "lastChecked": "2026-12-24"
+}

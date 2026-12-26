@@ -1,0 +1,18 @@
+{
+  "businessName": "Superdong（スーパードン）",
+  "routeName": "ラックザー～ホンチェ島～ライソン島（ホンソン）",
+  "portIds": [
+    "VN00004",
+    "VN00006",
+    "VN00007"
+  ],
+  "url": "https://online.superdong.com.vn/",
+  "freq": 2,
+  "bbox": [
+    104.62994,
+    9.7869,
+    105.07657,
+    10.01028
+  ],
+  "lastChecked": "2026-12-24"
+}

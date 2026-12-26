@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "コルポー（ガルトビー）～ノルスカータ",
+  "portIds": [
+    "FI00028",
+    "FI00030"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/korpo-norrskata.html",
+  "freq": 2,
+  "bbox": [
+    21.55858,
+    60.18546,
+    21.58577,
+    60.21629
+  ],
+  "lastChecked": "2026-12-24"
+}

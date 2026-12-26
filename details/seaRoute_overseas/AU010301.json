@@ -1,0 +1,18 @@
+{
+  "businessName": "Manly Fast Ferry",
+  "routeName": "サーキュラー・キー～マンリー（高速船）",
+  "portIds": [
+    "AU00001",
+    "AU00002"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/mff/05mff",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.2113,
+    -33.86069,
+    151.28371,
+    -33.80043
+  ],
+  "lastChecked": "2026-12-24"
+}

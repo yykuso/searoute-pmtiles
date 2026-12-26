@@ -1,0 +1,18 @@
+{
+  "businessName": "Puerto Rico Ferry（HMS Ferries／Hornblower）",
+  "routeName": "サン・フアン～カタニョ",
+  "portIds": [
+    "PR00002",
+    "PR00003"
+  ],
+  "url": "https://www.puertoricoferry.com/en/routes-schedules/san-juan-catano/",
+  "freq": 2,
+  "freqInfo": "毎日多数（平日5:30～22:00）",
+  "bbox": [
+    -66.11694,
+    18.44386,
+    -66.11269,
+    18.46277
+  ],
+  "lastChecked": "2026-12-24"
+}

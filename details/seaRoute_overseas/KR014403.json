@@ -1,0 +1,21 @@
+{
+  "businessName": "고려고속훼리（高麗高速フェリー）",
+  "routeName": "仁川～徳積島（鎮里）",
+  "portIds": [
+    "KR00130",
+    "KR00136"
+  ],
+  "url": "https://www.kefship.com/schedule/content4.php",
+  "info": "12月9～31日はカーフェリーが定期検査で休航",
+  "freq": 2,
+  "freqInfo": "1日2往復（高速船）",
+  "shipName": "甕津ファミリー・コリアエクスプレスカーフェリー",
+  "durationInfo": "高速船 約1時間10分、カーフェリー 約1時間50分",
+  "bbox": [
+    126.15625,
+    37.22614,
+    126.59954,
+    37.45534
+  ],
+  "lastChecked": "2026-12-24"
+}

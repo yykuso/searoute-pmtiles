@@ -1,0 +1,19 @@
+{
+  "businessName": "Bethlehem Shipping",
+  "routeName": "エスカランテ（ネグロス島）～サンタフェ（バンタヤン島）",
+  "portIds": [
+    "PH00097",
+    "PH00102"
+  ],
+  "url": "https://pamasahe.com/posts/bethlehem-shipping-to-resume-escalante-santa-fe-ferry-trips-on-december-12",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    123.55948,
+    10.8202,
+    123.81652,
+    11.16612
+  ],
+  "lastChecked": "2026-12-24"
+}

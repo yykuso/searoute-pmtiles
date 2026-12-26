@@ -1,0 +1,19 @@
+{
+  "businessName": "South Sea Cruises（Yasawa Flyer）",
+  "routeName": "ポート・デナラウ～ヤサワ諸島",
+  "portIds": [
+    "FJ00001",
+    "FJ00004"
+  ],
+  "url": "https://southseacruisesfiji.com/resort-transfers/",
+  "freq": 2,
+  "freqInfo": "毎日1往復（デナラウ8:45発）",
+  "shipName": "Yasawa Flyer",
+  "bbox": [
+    177.09469,
+    -17.77187,
+    177.39392,
+    -16.91034
+  ],
+  "lastChecked": "2026-12-24"
+}

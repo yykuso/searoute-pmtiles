@@ -1,0 +1,19 @@
+{
+  "businessName": "Östgötatrafiken（群島交通 775番）",
+  "routeName": "フィルッデン～ブレーヴィークスネース～ボーケー",
+  "portIds": [
+    "SE00199",
+    "SE00200",
+    "SE00201"
+  ],
+  "url": "https://www.ostgotatrafiken.se/res-med-oss/bestallningstrafik/skargardstrafik/tidtabeller-for-skargardstrafik",
+  "freq": 2,
+  "freqInfo": "時刻表制（前日18時までの予約）",
+  "bbox": [
+    16.78143,
+    58.09,
+    16.87358,
+    58.19121
+  ],
+  "lastChecked": "2026-12-24"
+}

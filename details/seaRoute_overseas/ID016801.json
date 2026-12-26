@@ -1,0 +1,23 @@
+{
+  "businessName": "PELNI（KM Awu）",
+  "routeName": "クマイ～スラバヤ～ブノア～ビマ～ワインガプ～エンデ～クパン",
+  "portIds": [
+    "ID00333",
+    "ID00147",
+    "ID00241",
+    "ID00169",
+    "ID00058",
+    "ID00196",
+    "ID00048"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/986877/jadwal-kapal-pelni-km-awu-hingga-13-desember-kumai-kupang-3kali-alor-benoa-surabaya-2kali",
+  "freq": 2,
+  "shipName": "KM Awu",
+  "bbox": [
+    111.57852,
+    -10.19334,
+    123.52688,
+    -2.73964
+  ],
+  "lastChecked": "2026-12-24"
+}

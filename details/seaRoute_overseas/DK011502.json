@@ -1,0 +1,20 @@
+{
+  "businessName": "Sejerøbugtens Færger（カルンボー市）",
+  "routeName": "ハウンスー～ネクセルー島",
+  "portIds": [
+    "DK00044",
+    "DK00046"
+  ],
+  "url": "https://www.kalundborg.dk/service-and-selvbetjening/trafik-veje-and-groenne-omraader/trafik/sejeroebugtens-faerger",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "M/F Nekselø",
+  "durationInfo": "約25分",
+  "bbox": [
+    11.29734,
+    55.75386,
+    11.32642,
+    55.78182
+  ],
+  "lastChecked": "2026-12-24"
+}

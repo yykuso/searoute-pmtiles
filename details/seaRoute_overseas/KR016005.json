@@ -1,0 +1,25 @@
+{
+  "businessName": "신안군（新安郡）",
+  "routeName": "荷衣島（熊谷）～長柄島～玉島～文柄島～介島～大也島～新島",
+  "portIds": [
+    "KR00210",
+    "KR00214",
+    "KR00213",
+    "KR00245",
+    "KR00246",
+    "KR00226",
+    "KR00247"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_46/page.wscms",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "ソムサラン15号",
+  "durationInfo": "約2時間",
+  "bbox": [
+    125.96988,
+    34.60021,
+    126.06429,
+    34.68362
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Curtis Ferry Services",
+  "routeName": "グラッドストーン～カーティス島（サウス・エンド）、フェイシング島",
+  "portIds": [
+    "AU00060",
+    "AU00061"
+  ],
+  "url": "https://www.curtisferryservices.com.au/ferry-timetables",
+  "freq": 2,
+  "freqInfo": "曜日ごとの時刻",
+  "bbox": [
+    151.24032,
+    -23.83398,
+    151.32351,
+    -23.76187
+  ],
+  "lastChecked": "2026-12-24"
+}

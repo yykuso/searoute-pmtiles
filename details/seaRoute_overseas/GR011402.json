@@ -1,0 +1,19 @@
+{
+  "businessName": "Goutos Lines",
+  "routeName": "ラヴリオ～キスノス",
+  "portIds": [
+    "GR00058",
+    "GR00060"
+  ],
+  "url": "https://goutoslines.gr/dromologia/",
+  "info": "年次ドックで運休中（2027年1月1日まで）",
+  "note": "suspend",
+  "freq": 2,
+  "bbox": [
+    24.06273,
+    37.39036,
+    24.39645,
+    37.71209
+  ],
+  "lastChecked": "2026-12-24"
+}

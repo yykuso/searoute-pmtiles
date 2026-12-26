@@ -1,0 +1,17 @@
+{
+  "businessName": "Superdong（スーパードン）",
+  "routeName": "ハーティエン～ティエンハイ島",
+  "portIds": [
+    "VN00002",
+    "VN00023"
+  ],
+  "url": "https://online.superdong.com.vn/",
+  "freq": 2,
+  "bbox": [
+    104.32326,
+    10.3071,
+    104.4886,
+    10.37869
+  ],
+  "lastChecked": "2026-12-24"
+}

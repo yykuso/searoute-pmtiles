@@ -1,0 +1,19 @@
+{
+  "businessName": "East Gippsland Shire",
+  "routeName": "ペインズビル～レイモンド島",
+  "portIds": [
+    "AU00076",
+    "AU00077"
+  ],
+  "url": "https://www.eastgippsland.vic.gov.au/public-notices/raymond-island-ferry-timetable-alterations---28-february-and-1-march",
+  "freq": 2,
+  "freqInfo": "毎日ほぼ随時",
+  "durationInfo": "約5分",
+  "bbox": [
+    147.7256,
+    -37.91983,
+    147.72681,
+    -37.91867
+  ],
+  "lastChecked": "2026-12-24"
+}

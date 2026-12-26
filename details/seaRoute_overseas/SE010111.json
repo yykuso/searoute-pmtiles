@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ノルフィエーデン～ホルメー島",
+  "portIds": [
+    "SE00036",
+    "SE00037"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/holmoleden/",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    20.73877,
+    63.80483,
+    20.8692,
+    63.86302
+  ],
+  "lastChecked": "2026-12-24"
+}

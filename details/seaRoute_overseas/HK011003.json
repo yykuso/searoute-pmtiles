@@ -1,0 +1,22 @@
+{
+  "businessName": "Best Sonic Industrial",
+  "routeName": "沙頭角～荔枝窩～吉澳～鴨洲",
+  "portIds": [
+    "HK00036",
+    "HK00030",
+    "HK00031",
+    "HK00032"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/kaito_services_map/service_details/index.html",
+  "info": "沙頭角側の乗り降りは禁区の許可証が要る場合あり",
+  "freq": 3,
+  "freqInfo": "1日4～5便（火曜は運休、祝日は運航）",
+  "durationInfo": "各島まで約30分",
+  "bbox": [
+    114.22751,
+    22.52964,
+    114.28995,
+    22.55381
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Malinau Express",
+  "routeName": "タラカン～マリナウ",
+  "portIds": [
+    "ID00373",
+    "ID00375"
+  ],
+  "url": "https://rri.co.id/malinau/regional/2702505/speedboat-malinau-express-kandas-ini-kronologi-dan-evakuasi-penumpang",
+  "freq": 2,
+  "bbox": [
+    116.63236,
+    3.28969,
+    117.5846,
+    3.69748
+  ],
+  "lastChecked": "2026-12-24"
+}

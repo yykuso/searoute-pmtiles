@@ -1,0 +1,17 @@
+{
+  "businessName": "Ultramar",
+  "routeName": "プラヤ・カラコル（カンクン）～イスラ・ムヘーレス",
+  "portIds": [
+    "MX00010",
+    "MX00008"
+  ],
+  "url": "https://www.ultramarferry.com/es",
+  "freq": 2,
+  "bbox": [
+    -86.75611,
+    21.1382,
+    -86.74602,
+    21.25415
+  ],
+  "lastChecked": "2026-12-24"
+}

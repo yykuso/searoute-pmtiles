@@ -1,0 +1,18 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "ニーネスハムン～ネッタレー～オーレー",
+  "portIds": [
+    "SE00102",
+    "SE00103",
+    "SE00104"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    17.95306,
+    58.88176,
+    18.19159,
+    58.92027
+  ],
+  "lastChecked": "2026-12-24"
+}

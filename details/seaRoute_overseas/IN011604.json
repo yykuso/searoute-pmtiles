@@ -1,0 +1,18 @@
+{
+  "businessName": "River Navigation Department（ゴア州）",
+  "routeName": "ポンブルパ～チョラオ島",
+  "portIds": [
+    "IN00066",
+    "IN00067"
+  ],
+  "url": "https://rnd.goa.gov.in/ferry-routes/",
+  "freq": 2,
+  "freqInfo": "6:00～翌0:10",
+  "bbox": [
+    73.86837,
+    15.55818,
+    73.8699,
+    15.55842
+  ],
+  "lastChecked": "2026-12-24"
+}

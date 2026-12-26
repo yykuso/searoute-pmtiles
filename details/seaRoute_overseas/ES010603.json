@@ -1,0 +1,19 @@
+{
+  "businessName": "Trasmed",
+  "routeName": "バルセロナ～イビサ",
+  "portIds": [
+    "ES00003",
+    "ES00016"
+  ],
+  "url": "https://www.trasmed.com/rutas/ferry-barcelona-ibiza",
+  "freq": 2,
+  "shipName": "Ciudad de Barcelona",
+  "durationInfo": "約8～9時間",
+  "bbox": [
+    1.44661,
+    38.89602,
+    2.18486,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

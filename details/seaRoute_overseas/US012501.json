@@ -1,0 +1,18 @@
+{
+  "businessName": "Texas Department of Transportation（テキサス州運輸局）",
+  "routeName": "ガルベストン～ポートボリバー",
+  "portIds": [
+    "US00115",
+    "US00116"
+  ],
+  "url": "https://www.txdot.gov/discover/ferry-boat-schedules/galveston-port-bolivar-ferry.html",
+  "freq": 2,
+  "freqInfo": "24時間運航",
+  "bbox": [
+    -94.78577,
+    29.32763,
+    -94.77377,
+    29.36244
+  ],
+  "lastChecked": "2026-12-24"
+}

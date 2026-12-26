@@ -1,0 +1,18 @@
+{
+  "businessName": "OceanJet（オーシャンジェット）",
+  "routeName": "セブ～ヘタフェ（ボホール島）",
+  "portIds": [
+    "PH00002",
+    "PH00004"
+  ],
+  "url": "https://oceanjet.net/news-and-updates/oceanjet-daily-schedule-month-of-february-2026",
+  "freq": 3,
+  "freqInfo": "1日5往復",
+  "bbox": [
+    123.88825,
+    10.15546,
+    124.15902,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

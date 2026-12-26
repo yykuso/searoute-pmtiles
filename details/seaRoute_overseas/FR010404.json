@@ -1,0 +1,18 @@
+{
+  "businessName": "Compagnie Océane（BreizhGo）",
+  "routeName": "キブロン～ウア島～オエディック島",
+  "portIds": [
+    "FR00023",
+    "FR00026",
+    "FR00027"
+  ],
+  "url": "https://oceane.breizhgo.bzh/line/ile-hoedic/",
+  "freq": 2,
+  "bbox": [
+    -3.12364,
+    47.34347,
+    -2.87406,
+    47.47698
+  ],
+  "lastChecked": "2026-12-24"
+}

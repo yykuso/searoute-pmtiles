@@ -1,0 +1,18 @@
+{
+  "businessName": "Makana Ferry Service",
+  "routeName": "フォート・ベイ（サバ）～シント・ユースタティウス（ギャロウズ・ベイ）",
+  "portIds": [
+    "BQ00001",
+    "BQ00003"
+  ],
+  "url": "https://www.sabaferry.com/makana",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    -63.25203,
+    17.47816,
+    -62.98697,
+    17.61621
+  ],
+  "lastChecked": "2026-12-24"
+}

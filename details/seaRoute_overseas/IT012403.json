@@ -1,0 +1,20 @@
+{
+  "businessName": "Grimaldi",
+  "routeName": "チヴィタヴェッキア～オルビア",
+  "portIds": [
+    "IT00002",
+    "IT00067"
+  ],
+  "url": "https://www.civonline.it/news/porto/1259772/grimaldi-lines-e-trenitalia-una-partnership-per-unire-trasporto-marittimo-e-ferroviario.html",
+  "info": "夏季のみの運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季",
+  "bbox": [
+    9.52256,
+    40.92206,
+    11.78254,
+    42.11033
+  ],
+  "lastChecked": "2026-12-24"
+}

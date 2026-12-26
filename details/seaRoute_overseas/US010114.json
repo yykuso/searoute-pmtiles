@@ -1,0 +1,18 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "バルディーズ～ウィッティア",
+  "portIds": [
+    "US00035",
+    "US00034"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 1,
+  "freqInfo": "2027年4月の公式時刻表で週数便",
+  "bbox": [
+    -148.6831,
+    60.76861,
+    -146.36472,
+    61.12386
+  ],
+  "lastChecked": "2026-12-24"
+}

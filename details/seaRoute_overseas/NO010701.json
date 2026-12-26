@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "デュロイ～エイレッケン（高速船）",
+  "portIds": [
+    "NO00030",
+    "NO00031"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    8.46043,
+    63.79927,
+    8.68128,
+    63.84581
+  ],
+  "lastChecked": "2026-12-24"
+}

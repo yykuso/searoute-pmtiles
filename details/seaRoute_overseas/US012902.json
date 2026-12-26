@@ -1,0 +1,18 @@
+{
+  "businessName": "Island Express Ferry Service",
+  "routeName": "ボーフォート～ケープルックアウト灯台・シャクルフォード・バンクス",
+  "portIds": [
+    "US00127",
+    "US00126"
+  ],
+  "url": "https://www.nps.gov/calo/planyourvisit/conditions.htm",
+  "freq": 2,
+  "durationInfo": "約20～40分",
+  "bbox": [
+    -76.67968,
+    34.62489,
+    -76.51637,
+    34.71643
+  ],
+  "lastChecked": "2026-12-24"
+}

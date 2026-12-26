@@ -1,0 +1,19 @@
+{
+  "businessName": "Treasure Island Ferry（Prop SF）",
+  "routeName": "トレジャー島～サンフランシスコ（フェリービル）",
+  "portIds": [
+    "US00084",
+    "US00073"
+  ],
+  "url": "https://www.tisf.com/ferry",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約8分",
+  "bbox": [
+    -122.39315,
+    37.79665,
+    -122.3732,
+    37.81621
+  ],
+  "lastChecked": "2026-12-24"
+}

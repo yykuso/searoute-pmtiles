@@ -1,0 +1,20 @@
+{
+  "businessName": "Laziomar",
+  "routeName": "アンツィオ～ポンツァ",
+  "portIds": [
+    "IT00046",
+    "IT00044"
+  ],
+  "url": "https://www.laziomar.it/en/timetables/anzio-ponza-and-vice-versa",
+  "info": "季節運航（2026年は5/29～9/27）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    12.6309,
+    40.89478,
+    13.00861,
+    41.44509
+  ],
+  "lastChecked": "2026-12-24"
+}

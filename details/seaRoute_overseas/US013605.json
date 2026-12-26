@@ -1,0 +1,22 @@
+{
+  "businessName": "NYC Ferry（ニューヨーク市）",
+  "routeName": "ミッドタウン・ウェスト（ピア79）～バッテリーパーク・シティ～セントジョージ（スタテン島）～ベイリッジ～アトランティック街～ウォール街（St. George線）",
+  "portIds": [
+    "US00160",
+    "US00161",
+    "US00162",
+    "US00163",
+    "US00147",
+    "US00139"
+  ],
+  "url": "https://www.ferry.nyc/routes-and-schedules/st-george/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -74.07417,
+    40.63991,
+    -74.00201,
+    40.76064
+  ],
+  "lastChecked": "2026-12-24"
+}

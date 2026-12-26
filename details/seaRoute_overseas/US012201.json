@@ -1,0 +1,17 @@
+{
+  "businessName": "Island Packers（国立公園の島への定期船）",
+  "routeName": "ベンチュラ～アナカパ島",
+  "portIds": [
+    "US00094",
+    "US00095"
+  ],
+  "url": "https://islandpackers.com/",
+  "freq": 2,
+  "bbox": [
+    -119.36208,
+    34.01656,
+    -119.26417,
+    34.24972
+  ],
+  "lastChecked": "2026-12-24"
+}

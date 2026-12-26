@@ -1,0 +1,18 @@
+{
+  "businessName": "JP Morsko dobro（海洋資産公社、trajekt.me）",
+  "routeName": "カメナリ～レペタネ",
+  "portIds": [
+    "ME00001",
+    "ME00002"
+  ],
+  "url": "https://trajekt.me/red-voznje/",
+  "freq": 2,
+  "freqInfo": "冬（2026年10月12日～2027年5月2日）は06～24時に20分ごと、夏は15～20分ごとで終日",
+  "bbox": [
+    18.67451,
+    42.46579,
+    18.68569,
+    42.46662
+  ],
+  "lastChecked": "2026-12-24"
+}

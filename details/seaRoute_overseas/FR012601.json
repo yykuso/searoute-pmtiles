@@ -1,0 +1,19 @@
+{
+  "businessName": "Paul Ricard（アンビエ島）",
+  "routeName": "ル・ブリュスク～アンビエ島",
+  "portIds": [
+    "FR00094",
+    "FR00095"
+  ],
+  "url": "https://www.iledesembiez.com/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "durationInfo": "約12分",
+  "bbox": [
+    5.78464,
+    43.07625,
+    5.80275,
+    43.08124
+  ],
+  "lastChecked": "2026-12-24"
+}

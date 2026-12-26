@@ -1,0 +1,18 @@
+{
+  "businessName": "Ionion Pelagos",
+  "routeName": "サミ～ピサエトス",
+  "portIds": [
+    "GR00097",
+    "GR00095"
+  ],
+  "url": "https://ionionpelagos.com/",
+  "freq": 2,
+  "freqInfo": "1日2便",
+  "bbox": [
+    20.64594,
+    38.25232,
+    20.68457,
+    38.34801
+  ],
+  "lastChecked": "2026-12-24"
+}

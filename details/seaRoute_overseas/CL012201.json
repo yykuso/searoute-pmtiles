@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0045）",
+  "routeName": "カウカウエ島（エステロ・プネ）～ケムチ",
+  "portIds": [
+    "CL00057",
+    "CL00056"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.47261,
+    -42.16724,
+    -73.39809,
+    -42.14524
+  ],
+  "lastChecked": "2026-12-24"
+}

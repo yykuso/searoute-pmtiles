@@ -1,0 +1,17 @@
+{
+  "businessName": "Azam Marine（アザム・マリン／Kilimanjaro Fast Ferries）",
+  "routeName": "ダルエスサラーム～ザンジバル（ウングジャ島）",
+  "portIds": [
+    "TZ00001",
+    "TZ00002"
+  ],
+  "url": "https://eweb-prod-azmc.carus.com/en/book/booking/journeySearch/",
+  "freq": 2,
+  "bbox": [
+    39.16634,
+    -6.82382,
+    39.31505,
+    -6.15718
+  ],
+  "lastChecked": "2026-12-24"
+}

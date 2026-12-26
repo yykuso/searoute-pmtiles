@@ -1,0 +1,19 @@
+{
+  "businessName": "Pelican Shipping",
+  "routeName": "ホニアラ（ガダルカナル島）～ギゾ",
+  "portIds": [
+    "SB00001",
+    "SB00003"
+  ],
+  "url": "https://www.sima.gov.sb/wp-content/uploads/43.-2026-Domestic-Vessel-Schedule-as-of-21-Dec-to-27-Dec-2026.pdf",
+  "freq": 1,
+  "freqInfo": "週1往復（金曜発・日曜戻り）",
+  "shipName": "Pelican 1",
+  "bbox": [
+    156.84488,
+    -9.42889,
+    159.95552,
+    -7.95003
+  ],
+  "lastChecked": "2026-12-24"
+}

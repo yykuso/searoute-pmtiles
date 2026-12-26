@@ -1,0 +1,18 @@
+{
+  "businessName": "Samui Seaway（サムイシーウェイ）",
+  "routeName": "ドンサック（レムトゥアット）～サムイ島（ナトン）",
+  "portIds": [
+    "TH00010",
+    "TH00011"
+  ],
+  "url": "https://mgronline.com/south/detail/9690000034533",
+  "freq": 2,
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    99.67799,
+    9.34009,
+    99.93204,
+    9.5369
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ポーラスフック（ジャージーシティ）～ウォール街（ピア11）",
+  "portIds": [
+    "US00168",
+    "US00139"
+  ],
+  "url": "https://www.nywaterway.com/PalHo-Pier11WallStRoute.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.03212,
+    40.6978,
+    -74.0055,
+    40.71417
+  ],
+  "lastChecked": "2026-12-24"
+}

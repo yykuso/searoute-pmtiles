@@ -1,0 +1,19 @@
+{
+  "businessName": "Goutos Lines",
+  "routeName": "ラヴリオ～ケア",
+  "portIds": [
+    "GR00058",
+    "GR00059"
+  ],
+  "url": "https://goutoslines.gr/dromologia/",
+  "info": "年次ドックで運休中（2027年1月1日まで）",
+  "note": "suspend",
+  "freq": 2,
+  "bbox": [
+    24.06282,
+    37.63479,
+    24.31561,
+    37.71209
+  ],
+  "lastChecked": "2026-12-24"
+}

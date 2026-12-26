@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ソルタリー・ベイ～アールズ・コーブ",
+  "portIds": [
+    "CA00123",
+    "CA00124"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -124.1771,
+    49.75315,
+    -123.98053,
+    49.79174
+  ],
+  "lastChecked": "2026-12-24"
+}

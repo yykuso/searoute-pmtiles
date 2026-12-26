@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "フールスンド～ユクスラン島",
+  "portIds": [
+    "SE00025",
+    "SE00021"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/furusundsleden/",
+  "freq": 2,
+  "durationInfo": "約4分",
+  "bbox": [
+    18.92547,
+    59.65987,
+    18.93209,
+    59.66308
+  ],
+  "lastChecked": "2026-12-24"
+}

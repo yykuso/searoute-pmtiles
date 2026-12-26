@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "サンシェンショ～オンス島",
+  "portIds": [
+    "ES00055",
+    "ES00057"
+  ],
+  "url": "https://www.mardeons.es/precios-y-horarios/",
+  "info": "聖週間と5/15～9/15の運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.92951,
+    42.37682,
+    -8.80042,
+    42.39732
+  ],
+  "lastChecked": "2026-12-24"
+}

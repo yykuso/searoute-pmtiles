@@ -1,0 +1,21 @@
+{
+  "businessName": "노화농협（蘆花農協）",
+  "routeName": "タンクッ（葛頭）～芿島～西芿島",
+  "portIds": [
+    "KR00274",
+    "KR00276",
+    "KR00277"
+  ],
+  "url": "https://www.wando.go.kr/wando/sub.cs?m=355",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "shipName": "蘆花カーフェリー7号・9号",
+  "durationInfo": "約40分",
+  "bbox": [
+    126.4839,
+    34.17123,
+    126.53276,
+    34.29826
+  ],
+  "lastChecked": "2026-12-24"
+}

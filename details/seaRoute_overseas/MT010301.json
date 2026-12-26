@@ -1,0 +1,18 @@
+{
+  "businessName": "Valletta Ferry Services",
+  "routeName": "スリーマ～ヴァレッタ",
+  "portIds": [
+    "MT00005",
+    "MT00007"
+  ],
+  "url": "https://www.vallettaferryservices.com/",
+  "freq": 2,
+  "freqInfo": "日中15分間隔（冬の時刻）",
+  "bbox": [
+    14.5027,
+    35.90054,
+    14.50973,
+    35.90819
+  ],
+  "lastChecked": "2026-12-24"
+}

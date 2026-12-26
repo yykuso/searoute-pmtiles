@@ -1,0 +1,17 @@
+{
+  "businessName": "Hullo",
+  "routeName": "バンクーバー～ナナイモ（ナナイモ・ハーバー）",
+  "portIds": [
+    "CA00142",
+    "CA00143"
+  ],
+  "url": "https://dailyhive.com/vancouver/hullo-ferries-fare-structure-changes-june-2026",
+  "freq": 2,
+  "bbox": [
+    -123.92249,
+    49.16354,
+    -123.10733,
+    49.31592
+  ],
+  "lastChecked": "2026-12-24"
+}

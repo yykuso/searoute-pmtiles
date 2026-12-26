@@ -1,0 +1,19 @@
+{
+  "businessName": "Finist'mer",
+  "routeName": "ル・コンケ～ウェサン島",
+  "portIds": [
+    "FR00056",
+    "FR00058"
+  ],
+  "url": "https://www.finist-mer.fr/horaires/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -5.05457,
+    48.35699,
+    -4.78023,
+    48.47114
+  ],
+  "lastChecked": "2026-12-24"
+}

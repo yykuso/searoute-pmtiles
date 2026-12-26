@@ -1,0 +1,22 @@
+{
+  "businessName": "Phú Quốc Express（フーコック・エクスプレス）",
+  "routeName": "ブンタウ（カウダー）～コンダオ島（ベンダム）",
+  "portIds": [
+    "VN00012",
+    "VN00011"
+  ],
+  "url": "https://phuquocexpress.com/lich-tau-tuyen-vung-tau-con-dao",
+  "info": "2026年12月～2027年2月12日は運休。2月13日再開",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "火・木・土に行き、水・金・日に帰り",
+  "shipName": "Thăng Long",
+  "durationInfo": "約3時間30分～4時間",
+  "bbox": [
+    106.5308,
+    8.65744,
+    107.07103,
+    10.34181
+  ],
+  "lastChecked": "2026-12-24"
+}

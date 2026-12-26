@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "沈家門（半升洞）～六横島（大岙）",
+  "portIds": [
+    "CN00044",
+    "CN00062"
+  ],
+  "url": "https://news.qq.com/rain/a/20251226A06V7S00",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "bbox": [
+    122.13342,
+    29.77141,
+    122.31716,
+    29.94335
+  ],
+  "lastChecked": "2026-12-24"
+}

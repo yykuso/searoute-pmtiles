@@ -1,0 +1,19 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "トゥーロン～イル・ルッス",
+  "portIds": [
+    "FR00016",
+    "FR00019"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "info": "4～10月の季節運航（冬は休み）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    5.9194,
+    42.64036,
+    8.94528,
+    43.11722
+  ],
+  "lastChecked": "2026-12-24"
+}

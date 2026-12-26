@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ブラットヴォーグ～ドリュナ",
+  "portIds": [
+    "NO00091",
+    "NO00092"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.44863,
+    62.60784,
+    6.52974,
+    62.63972
+  ],
+  "lastChecked": "2026-12-24"
+}

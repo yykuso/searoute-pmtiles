@@ -1,0 +1,19 @@
+{
+  "businessName": "Herjólfur（ヘルヨウルヴル）",
+  "routeName": "ランドエイヤホプン～ヴェストマン諸島（ウェストマンナエイヤル）",
+  "portIds": [
+    "IS00002",
+    "IS00003"
+  ],
+  "url": "https://herjolfur.is/en/schedule/",
+  "freq": 2,
+  "freqInfo": "1日数往復（通年）",
+  "shipName": "Herjólfur IV",
+  "bbox": [
+    -20.27382,
+    63.44409,
+    -20.11488,
+    63.5309
+  ],
+  "lastChecked": "2026-12-24"
+}

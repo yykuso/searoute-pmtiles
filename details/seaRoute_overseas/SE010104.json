@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ロパルバッケン～マルメーン島（ボーヒュース・マルメーン）",
+  "portIds": [
+    "SE00023",
+    "SE00024"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/bohus-malmonleden/",
+  "freq": 2,
+  "durationInfo": "約6分",
+  "bbox": [
+    11.33871,
+    58.35787,
+    11.34488,
+    58.36292
+  ],
+  "lastChecked": "2026-12-24"
+}

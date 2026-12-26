@@ -1,0 +1,18 @@
+{
+  "businessName": "Jacksonville Transportation Authority",
+  "routeName": "メイポート～フォートジョージ島（セントジョンズ川フェリー）",
+  "portIds": [
+    "US00271",
+    "US00272"
+  ],
+  "url": "https://jtafla.com/transit-services/st-johns-river-ferry/",
+  "freq": 2,
+  "freqInfo": "30分ごと",
+  "bbox": [
+    -81.43629,
+    30.39483,
+    -81.42985,
+    30.39585
+  ],
+  "lastChecked": "2026-12-24"
+}

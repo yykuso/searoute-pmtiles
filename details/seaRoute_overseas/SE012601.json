@@ -1,0 +1,24 @@
+{
+  "businessName": "Skärgårdslinjen（Skärgårdskompaniet）",
+  "routeName": "アルケースンド～コッパルホルマルナ～ティーリスレート～グレースマレー～ハルステーナ",
+  "portIds": [
+    "SE00203",
+    "SE00206",
+    "SE00207",
+    "SE00208",
+    "SE00202"
+  ],
+  "url": "https://skargardslinjen.com/tidtabell.php",
+  "info": "夏に運航（2027年は6/23～8/29）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏は毎日1往復",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    16.89735,
+    58.25646,
+    17.06473,
+    58.48908
+  ],
+  "lastChecked": "2026-12-24"
+}

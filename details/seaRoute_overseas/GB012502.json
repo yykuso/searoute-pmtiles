@@ -1,0 +1,20 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "ベルファスト～リヴァプール（バーケンヘッド）",
+  "portIds": [
+    "GB00162",
+    "GB00164"
+  ],
+  "url": "https://www.stenaline.co.uk/routes/liverpool-belfast",
+  "freq": 3,
+  "freqInfo": "1日最大4便",
+  "shipName": "Stena Edda、Stena Embla",
+  "durationInfo": "約8時間",
+  "bbox": [
+    -5.8794,
+    53.40013,
+    -3.00994,
+    54.758
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Wergeland-Halsvik（ヴェルゲラン・ハルスヴィーク）",
+  "routeName": "マスフィヨルドネス～ドゥーエスンド",
+  "portIds": [
+    "NO00248",
+    "NO00249"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.30446,
+    60.80095,
+    5.30845,
+    60.80758
+  ],
+  "lastChecked": "2026-12-24"
+}

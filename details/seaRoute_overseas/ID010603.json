@@ -1,0 +1,19 @@
+{
+  "businessName": "Express Bahari",
+  "routeName": "グレシック～バウェアン島",
+  "portIds": [
+    "ID00042",
+    "ID00043"
+  ],
+  "url": "https://expressbahari.com/",
+  "freq": 1,
+  "freqInfo": "週4往復",
+  "durationInfo": "約4時間",
+  "bbox": [
+    112.63983,
+    -7.15582,
+    112.67582,
+    -5.85371
+  ],
+  "lastChecked": "2026-12-24"
+}

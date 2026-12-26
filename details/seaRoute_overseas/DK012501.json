@@ -1,0 +1,18 @@
+{
+  "businessName": "Læsøfærgen（レス市）",
+  "routeName": "フレゼリクスハウン～ヴェステレー・ハウン（レス島）",
+  "portIds": [
+    "DK00001",
+    "DK00064"
+  ],
+  "url": "https://www.laesoe-line.dk/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    10.53864,
+    57.29662,
+    10.92206,
+    57.43742
+  ],
+  "lastChecked": "2026-12-24"
+}

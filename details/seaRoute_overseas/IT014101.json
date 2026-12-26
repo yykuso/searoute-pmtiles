@@ -1,0 +1,19 @@
+{
+  "businessName": "ACTV（20番）",
+  "routeName": "サン・ザッカリーア～サン・セルヴォロ～サン・ラッザロ～リド",
+  "portIds": [
+    "IT00075",
+    "IT00093",
+    "IT00094",
+    "IT00074"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.34409,
+    45.412,
+    12.36807,
+    45.43349
+  ],
+  "lastChecked": "2026-12-24"
+}

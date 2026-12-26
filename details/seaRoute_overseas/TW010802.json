@@ -1,0 +1,20 @@
+{
+  "businessName": "全港通航業",
+  "routeName": "南竿～東引",
+  "portIds": [
+    "TW00006",
+    "TW00019"
+  ],
+  "url": "https://www.motcmpb.gov.tw/ShipLane?siteId=1&nodeId=611",
+  "freq": 2,
+  "freqInfo": "1日1往復前後",
+  "shipName": "南北之星2號",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    119.94284,
+    26.16026,
+    120.48272,
+    26.36497
+  ],
+  "lastChecked": "2026-12-24"
+}

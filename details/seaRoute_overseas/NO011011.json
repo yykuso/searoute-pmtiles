@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "ソールスネス～オーファルネス",
+  "portIds": [
+    "NO00097",
+    "NO00098"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    7.46453,
+    62.66389,
+    7.50566,
+    62.6848
+  ],
+  "lastChecked": "2026-12-24"
+}

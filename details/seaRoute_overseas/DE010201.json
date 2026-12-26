@@ -1,0 +1,19 @@
+{
+  "businessName": "AG Ems（AGエムス）",
+  "routeName": "エムデン～ボルクム島",
+  "portIds": [
+    "DE00013",
+    "DE00014"
+  ],
+  "url": "https://www.ag-ems.de/fahrplan/",
+  "freq": 2,
+  "freqInfo": "通年",
+  "durationInfo": "フェリー約130分、双胴船約60分",
+  "bbox": [
+    6.70787,
+    53.32388,
+    7.18639,
+    53.56378
+  ],
+  "lastChecked": "2026-12-24"
+}

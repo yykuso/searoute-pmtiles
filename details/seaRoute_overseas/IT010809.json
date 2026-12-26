@@ -1,0 +1,17 @@
+{
+  "businessName": "Toremar",
+  "routeName": "ポルト・サント・ステーファノ～ジャンヌートリ",
+  "portIds": [
+    "IT00040",
+    "IT00042"
+  ],
+  "url": "https://www.toremar.it/it/tratte/tratte.html",
+  "freq": 2,
+  "bbox": [
+    11.07658,
+    42.25027,
+    11.12559,
+    42.44941
+  ],
+  "lastChecked": "2026-12-24"
+}

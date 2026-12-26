@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ツワッセン～デューク・ポイント（ナナイモ）",
+  "portIds": [
+    "CA00087",
+    "CA00089"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.89097,
+    49.00004,
+    -123.13729,
+    49.21965
+  ],
+  "lastChecked": "2026-12-24"
+}

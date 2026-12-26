@@ -1,0 +1,18 @@
+{
+  "businessName": "San Ricardo Shipping Lines",
+  "routeName": "マトノグ～カルビアン（レイテ島）",
+  "portIds": [
+    "PH00080",
+    "PH00160"
+  ],
+  "url": "https://www.gmanetwork.com/news/serbisyopubliko/transportation/994258/canceled-trips-july-9-2026-super-typhoon-inday/story/",
+  "freq": 2,
+  "shipName": "MV Owen Gian 1",
+  "bbox": [
+    124.08717,
+    11.4485,
+    124.42921,
+    12.58372
+  ],
+  "lastChecked": "2026-12-24"
+}

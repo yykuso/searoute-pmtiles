@@ -1,0 +1,17 @@
+{
+  "businessName": "Fosenlinjen（フォーセンリンイェン）",
+  "routeName": "ガルテン～ストルフォスナ",
+  "portIds": [
+    "NO00038",
+    "NO00039"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    9.43666,
+    63.6451,
+    9.5219,
+    63.65887
+  ],
+  "lastChecked": "2026-12-24"
+}

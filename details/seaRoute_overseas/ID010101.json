@@ -1,0 +1,22 @@
+{
+  "businessName": "Eka Jaya",
+  "routeName": "パダンバイ～ギリ・トラワンガン～ギリ・メノ～ギリ・アイル～バンサル（ロンボク島）",
+  "portIds": [
+    "ID00016",
+    "ID00017",
+    "ID00018",
+    "ID00019",
+    "ID00020"
+  ],
+  "url": "https://ekajayafastferry.com/schedule.aspx",
+  "freq": 2,
+  "freqInfo": "1日1～2便",
+  "durationInfo": "約1時間30分（ギリ・トラワンガンまで）",
+  "bbox": [
+    115.50976,
+    -8.53545,
+    116.10038,
+    -8.35237
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Tiwi Islands Regional Council",
+  "routeName": "ウルミヤンガ～パル（アプスリー海峡の渡し）",
+  "portIds": [
+    "AU00101",
+    "AU00105"
+  ],
+  "url": "https://www.tiwiislands.nt.gov.au/community/inter-island-ferry.aspx",
+  "info": "故障で欠航が多い（代わりの小舟は人のみ）",
+  "freq": 2,
+  "freqInfo": "月～金 8:00～17:00（天候と潮による）",
+  "durationInfo": "約5分",
+  "bbox": [
+    130.64017,
+    -11.75354,
+    130.6405,
+    -11.74596
+  ],
+  "lastChecked": "2026-12-24"
+}

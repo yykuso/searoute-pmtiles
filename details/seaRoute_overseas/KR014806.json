@@ -1,0 +1,19 @@
+{
+  "businessName": "신한해운（新韓海運）",
+  "routeName": "旧島～古波島",
+  "portIds": [
+    "KR00179",
+    "KR00180"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "ヘラン2号",
+  "bbox": [
+    126.30891,
+    36.82759,
+    126.35089,
+    36.91326
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "（高速船）",
+  "routeName": "トゥレフ（アンボン島）～アマハイ（セラム島）",
+  "portIds": [
+    "ID00166",
+    "ID00167"
+  ],
+  "url": "https://www.jawapos.com/wisata-dan-kuliner/2605110287/panduan-lengkap-perjalanan-dari-ambon-ke-pulau-seram-berikut-jalur-termudah-termasuk-jadwal-ferry-dan-estimasi-waktu-tempuh",
+  "freq": 2,
+  "freqInfo": "月～土1日2便、日曜1便",
+  "bbox": [
+    128.32921,
+    -3.58474,
+    128.92035,
+    -3.32533
+  ],
+  "lastChecked": "2026-12-24"
+}

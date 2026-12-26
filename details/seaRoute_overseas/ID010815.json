@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バスティオン（テルナテ島）～ビトゥン（スラウェシ島）",
+  "portIds": [
+    "ID00062",
+    "ID00070"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    125.14122,
+    0.74363,
+    127.37695,
+    1.44099
+  ],
+  "lastChecked": "2026-12-24"
+}

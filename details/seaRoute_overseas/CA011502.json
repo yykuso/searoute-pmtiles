@@ -1,0 +1,18 @@
+{
+  "businessName": "Coastal Transport（州の委託）",
+  "routeName": "レテート～ディア島",
+  "portIds": [
+    "CA00136",
+    "CA00137"
+  ],
+  "url": "https://eastcoastferriesltd.com/",
+  "freq": 2,
+  "freqInfo": "毎日7時～22時",
+  "bbox": [
+    -66.93836,
+    45.02423,
+    -66.89487,
+    45.0516
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Reederei Warrings",
+  "routeName": "ヴィルヘルムスハーフェン～エックヴァルダーヘルネ",
+  "portIds": [
+    "DE00037",
+    "DE00068"
+  ],
+  "url": "https://www.reederei-warrings.de/personen-fahrrad-faehre/",
+  "info": "夏の水金土日のみ（2026年は5/29～8/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026年は5月下旬～8月末の水金土日",
+  "shipName": "Harle Kurier",
+  "bbox": [
+    8.14492,
+    53.51227,
+    8.2388,
+    53.54964
+  ],
+  "lastChecked": "2026-12-24"
+}

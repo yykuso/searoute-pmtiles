@@ -1,0 +1,20 @@
+{
+  "businessName": "Vetor",
+  "routeName": "アンツィオ～ポンツァ",
+  "portIds": [
+    "IT00046",
+    "IT00044"
+  ],
+  "url": "https://www.vetor.it/orari-e-tariffe/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    12.6309,
+    40.89478,
+    13.00861,
+    41.44509
+  ],
+  "lastChecked": "2026-12-24"
+}

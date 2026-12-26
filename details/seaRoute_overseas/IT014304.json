@@ -1,0 +1,17 @@
+{
+  "businessName": "Alilaguna",
+  "routeName": "メストレ（サン・ジュリアーノ）～ヴェネツィア（フォンダメンテ・ノーヴェ・サン・ジョッベ）（ピンク線）",
+  "portIds": [
+    "IT00100",
+    "IT00080"
+  ],
+  "url": "https://www.alilaguna.it/linee",
+  "freq": 2,
+  "bbox": [
+    12.28056,
+    45.44502,
+    12.3377,
+    45.4662
+  ],
+  "lastChecked": "2026-12-24"
+}

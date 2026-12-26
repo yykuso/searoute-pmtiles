@@ -1,0 +1,18 @@
+{
+  "businessName": "Hampton Roads Transit",
+  "routeName": "ノーフォーク～ポーツマス（エリザベス川フェリー）",
+  "portIds": [
+    "US00137",
+    "US00138"
+  ],
+  "url": "https://gohrt.com/routes/ferry/",
+  "freq": 2,
+  "freqInfo": "15～30分ごと",
+  "bbox": [
+    -76.29613,
+    36.83514,
+    -76.29068,
+    36.84332
+  ],
+  "lastChecked": "2026-12-24"
+}

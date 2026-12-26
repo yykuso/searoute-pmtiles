@@ -1,0 +1,19 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ストックヴォーゲン～オノイ～スレネセット～ロヴンド",
+  "portIds": [
+    "NO00153",
+    "NO00159",
+    "NO00160",
+    "NO00151"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.37053,
+    66.33938,
+    13.00239,
+    66.40259
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Pangkor Ferry（マリーナ・アイランド）",
+  "routeName": "マリーナ・アイランド～パンコール島",
+  "portIds": [
+    "MY00024",
+    "MY00025"
+  ],
+  "url": "https://www.pangkorferry.com/ota/",
+  "freq": 3,
+  "freqInfo": "定期便は1日11往復（7:15～19:15発）、ほかに臨時便",
+  "shipName": "Pan Silver、Duta Pangkor",
+  "durationInfo": "約10分",
+  "bbox": [
+    100.57684,
+    4.21244,
+    100.60077,
+    4.21317
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Grimaldi",
+  "routeName": "チヴィタヴェッキア～アルバタックス～カリアリ",
+  "portIds": [
+    "IT00002",
+    "IT00069",
+    "IT00070"
+  ],
+  "url": "https://www.ansa.it/sardegna/notizie/2026/09/22/a-grimaldi-due-tratte-in-continuita-marittima-tra-sardegna-e-penisola_138fff2a-8792-4375-9f7a-0d5584748941.html",
+  "freq": 1,
+  "freqInfo": "週3便",
+  "bbox": [
+    9.10733,
+    39.04805,
+    11.78254,
+    42.1101
+  ],
+  "lastChecked": "2026-12-24"
+}

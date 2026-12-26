@@ -1,0 +1,20 @@
+{
+  "businessName": "ポート・オブ・エバレット",
+  "routeName": "エバレット～ジェッティ島",
+  "portIds": [
+    "US00069",
+    "US00070"
+  ],
+  "url": "https://www.portofeverett.com/visit_the_waterfront/jetty_island/index.php",
+  "info": "夏季のみ運航。要予約",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "2026-07-08～09-06の水～日曜、要予約",
+  "bbox": [
+    -122.22647,
+    48.00336,
+    -122.22313,
+    48.00431
+  ],
+  "lastChecked": "2026-12-24"
+}

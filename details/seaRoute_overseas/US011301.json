@@ -1,0 +1,18 @@
+{
+  "businessName": "San Francisco Bay Ferry（WETA）",
+  "routeName": "オークランド～アラメダ（メインストリート）～サンフランシスコ（フェリービル）",
+  "portIds": [
+    "US00071",
+    "US00072",
+    "US00073"
+  ],
+  "url": "https://www.sfbayferry.com/routes-schedules/oakland-alameda/",
+  "freq": 2,
+  "bbox": [
+    -122.39084,
+    37.79112,
+    -122.28019,
+    37.80063
+  ],
+  "lastChecked": "2026-12-24"
+}

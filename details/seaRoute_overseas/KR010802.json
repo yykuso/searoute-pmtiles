@@ -1,0 +1,22 @@
+{
+  "businessName": "남해고속（南海高速）",
+  "routeName": "木浦～都草島～大黒山島～紅島",
+  "portIds": [
+    "KR00025",
+    "KR00202",
+    "KR00203",
+    "KR00204"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_14/page.wscms",
+  "freq": 2,
+  "freqInfo": "冬は1日1～2往復",
+  "shipName": "ニューエンジェル・ニュードルフィン",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    125.19373,
+    34.67707,
+    126.38292,
+    34.829
+  ],
+  "lastChecked": "2026-12-24"
+}

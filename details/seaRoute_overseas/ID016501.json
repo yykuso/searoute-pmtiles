@@ -1,0 +1,19 @@
+{
+  "businessName": "フェリー KMP Kalabia",
+  "routeName": "ソロン～ファクファク～ワハイ",
+  "portIds": [
+    "ID00154",
+    "ID00190",
+    "ID00325"
+  ],
+  "url": "https://papuabarat.tribunnews.com/news/64976/kmp-kalabia-agustus-2026-cek-jadwal-sorong-fakfak-wahai-hingga-bintuni",
+  "freq": 2,
+  "shipName": "KMP Kalabia",
+  "bbox": [
+    129.5153,
+    -2.9984,
+    132.31005,
+    -0.87816
+  ],
+  "lastChecked": "2026-12-24"
+}

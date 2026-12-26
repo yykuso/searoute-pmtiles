@@ -1,0 +1,21 @@
+{
+  "businessName": "Strandfaraskip Landsins（フェロー公共交通公社）",
+  "routeName": "フヴァンナスンド～スヴィノイ～キルキャ（フグロイ島）～ハッタルヴィーク",
+  "portIds": [
+    "FO00007",
+    "FO00008",
+    "FO00009",
+    "FO00010"
+  ],
+  "url": "https://www.ssl.fo/en/timetable/ferry/58-hvannasund-svinoy-fugloy-kirkja-hattarvik",
+  "freq": 3,
+  "freqInfo": "1日2～3便（予約した区間だけ寄港）",
+  "durationInfo": "フヴァンナスンド～スヴィノイ約30分、スヴィノイ～キルキャ15分、キルキャ～ハッタルヴィーク10分",
+  "bbox": [
+    -6.52334,
+    62.27412,
+    -6.2728,
+    62.3274
+  ],
+  "lastChecked": "2026-12-24"
+}

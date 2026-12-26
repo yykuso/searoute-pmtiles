@@ -1,0 +1,19 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "プリズナ～ジグリェン（パグ島）",
+  "portIds": [
+    "HR00015",
+    "HR00016"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/prizna_-_zigljen_pag",
+  "freq": 2,
+  "freqInfo": "夏は増便",
+  "durationInfo": "約20分",
+  "bbox": [
+    14.94872,
+    44.58067,
+    14.9702,
+    44.60214
+  ],
+  "lastChecked": "2026-12-24"
+}

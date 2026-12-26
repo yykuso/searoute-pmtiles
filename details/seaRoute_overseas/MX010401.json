@@ -1,0 +1,18 @@
+{
+  "businessName": "Xcaret Xailing",
+  "routeName": "カンクン（エル・エンバルカデロ）～イスラ・ムヘーレス",
+  "portIds": [
+    "MX00013",
+    "MX00008"
+  ],
+  "url": "https://www.xailing.com/en/routes-schedules/",
+  "freq": 3,
+  "freqInfo": "カンクン発1日10便",
+  "bbox": [
+    -86.78799,
+    21.14451,
+    -86.74674,
+    21.25415
+  ],
+  "lastChecked": "2026-12-24"
+}

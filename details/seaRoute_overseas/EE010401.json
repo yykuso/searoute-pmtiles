@@ -1,0 +1,19 @@
+{
+  "businessName": "Saaremaa valla（サーレマー市の離島航路）",
+  "routeName": "ロームサーレ（クレッサーレ）～アブルカ島",
+  "portIds": [
+    "EE00017",
+    "EE00018"
+  ],
+  "url": "https://abruka.ee/kuidas-abrukale-jouda/",
+  "freq": 1,
+  "freqInfo": "週5日（月・水は運休）",
+  "shipName": "Abro",
+  "bbox": [
+    22.50472,
+    58.16253,
+    22.54977,
+    58.21749
+  ],
+  "lastChecked": "2026-12-24"
+}

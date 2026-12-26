@@ -1,0 +1,18 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ハーレイド～ヴァルデロイヤ～オーレスン",
+  "portIds": [
+    "NO00111",
+    "NO00122",
+    "NO00123"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/hurtigbat/",
+  "freq": 2,
+  "bbox": [
+    6.03113,
+    62.37014,
+    6.15419,
+    62.49578
+  ],
+  "lastChecked": "2026-12-24"
+}

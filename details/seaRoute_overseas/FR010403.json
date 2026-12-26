@@ -1,0 +1,18 @@
+{
+  "businessName": "Compagnie Océane（BreizhGo）",
+  "routeName": "キブロン～ウア島",
+  "portIds": [
+    "FR00023",
+    "FR00026"
+  ],
+  "url": "https://oceane.breizhgo.bzh/line/ile-de-houat/",
+  "freq": 2,
+  "durationInfo": "約40分",
+  "bbox": [
+    -3.12364,
+    47.39255,
+    -2.95524,
+    47.47698
+  ],
+  "lastChecked": "2026-12-24"
+}

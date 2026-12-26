@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バスティオン（テルナテ島）～カヨア島",
+  "portIds": [
+    "ID00062",
+    "ID00071"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    127.33306,
+    0.11953,
+    127.46887,
+    0.7638
+  ],
+  "lastChecked": "2026-12-24"
+}

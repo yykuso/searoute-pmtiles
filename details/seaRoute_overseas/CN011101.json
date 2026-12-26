@@ -1,0 +1,20 @@
+{
+  "businessName": "嵊泗客運服務",
+  "routeName": "上海（沈家湾など）～泗礁島",
+  "portIds": [
+    "CN00056",
+    "CN00057"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 3,
+  "freqInfo": "1日7往復（車客渡4、高速船3）",
+  "shipName": "舟桥2・3・5、碧海5、嵊鹰5",
+  "durationInfo": "高速船 約1時間、車客渡 約1時間50分",
+  "bbox": [
+    122.13222,
+    30.60079,
+    122.42144,
+    30.74501
+  ],
+  "lastChecked": "2026-12-24"
+}

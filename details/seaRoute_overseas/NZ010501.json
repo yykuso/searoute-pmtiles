@@ -1,0 +1,18 @@
+{
+  "businessName": "Fullers360（フラーズ）",
+  "routeName": "オークランド（ダウンタウン）～デボンポート",
+  "portIds": [
+    "NZ00009",
+    "NZ00010"
+  ],
+  "url": "https://www.fullers.co.nz/timetables-and-fares",
+  "freq": 2,
+  "durationInfo": "約12分",
+  "bbox": [
+    174.76692,
+    -36.84244,
+    174.79533,
+    -36.83319
+  ],
+  "lastChecked": "2026-12-24"
+}

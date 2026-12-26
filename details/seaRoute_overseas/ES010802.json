@@ -1,0 +1,19 @@
+{
+  "businessName": "Santa Eulalia Ferry",
+  "routeName": "サンタ・エウラリア～イビサ",
+  "portIds": [
+    "ES00023",
+    "ES00016"
+  ],
+  "url": "https://www.santaeulaliaferry.com/ibiza-ferry/",
+  "info": "4～10月の運航。冬は運休",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    1.45146,
+    38.9056,
+    1.53684,
+    38.98314
+  ],
+  "lastChecked": "2026-12-24"
+}

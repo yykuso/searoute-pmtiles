@@ -1,0 +1,19 @@
+{
+  "businessName": "Port autonome de Dakar（LMDG、ダカール～ゴレ海上連絡）",
+  "routeName": "ダカール～ゴレ島",
+  "portIds": [
+    "SN00003",
+    "SN00004"
+  ],
+  "url": "https://au-senegal.com/goree-reservez-desormais-votre-billet-de-chaloupe-en-ligne,18591.html",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約20分",
+  "bbox": [
+    -17.43054,
+    14.66933,
+    -17.39752,
+    14.67926
+  ],
+  "lastChecked": "2026-12-24"
+}

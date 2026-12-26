@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "バタム島（トゥラガ・プングル）～タジュル・ビル（リンガ諸島）",
+  "portIds": [
+    "ID00036",
+    "ID00379"
+  ],
+  "url": "https://kepripedia.com/panduan-mudik-nataru-2026-dari-batam-jadwal-kapal-rute-dan-harga-tiket/",
+  "freq": 2,
+  "bbox": [
+    104.12683,
+    0.28765,
+    104.60506,
+    1.03337
+  ],
+  "lastChecked": "2026-12-24"
+}

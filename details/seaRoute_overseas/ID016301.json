@@ -1,0 +1,24 @@
+{
+  "businessName": "フェリー KMP Takabonerate",
+  "routeName": "ビラ～パトゥンブカン～カユアディ～ジナト～ジャンペア～ボネラテ～カラオトア",
+  "portIds": [
+    "ID00086",
+    "ID00323",
+    "ID00255",
+    "ID00256",
+    "ID00106",
+    "ID00170",
+    "ID00254"
+  ],
+  "url": "https://www.detik.com/sulsel/berita/d-8481963/jadwal-kapal-feri-rute-bira-lintas-pulau-selayar-mei-2026-dan-harga-tiketnya",
+  "freq": 2,
+  "freqInfo": "月6便（2026年5月）",
+  "shipName": "KMP Takabonerate",
+  "bbox": [
+    120.46575,
+    -7.36261,
+    121.77555,
+    -5.60589
+  ],
+  "lastChecked": "2026-12-24"
+}

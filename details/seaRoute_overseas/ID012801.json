@@ -1,0 +1,21 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 68）",
+  "routeName": "テルク・バユル（パダン）～シカカップ～シオバン～パナサハン～トゥアペジャット",
+  "portIds": [
+    "ID00210",
+    "ID00211",
+    "ID00212",
+    "ID00213",
+    "ID00133"
+  ],
+  "url": "https://www.sumbardaily.com/berita/3017612917/km-sabuk-nusantara-68-layani-rute-mentawai-cek-jadwal-tiap-pelabuhan",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 68",
+  "bbox": [
+    99.59268,
+    -2.77748,
+    100.56667,
+    -1.00443
+  ],
+  "lastChecked": "2026-12-24"
+}

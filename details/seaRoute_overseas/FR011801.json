@@ -1,0 +1,18 @@
+{
+  "businessName": "Vedettes de Chausey（Jolie France）",
+  "routeName": "グランヴィル～ショゼー諸島",
+  "portIds": [
+    "FR00008",
+    "FR00068"
+  ],
+  "url": "https://www.vedettesjoliefrance.com/destinations/granville-les-iles-chausey/",
+  "freq": 1,
+  "freqInfo": "冬は週2日ほど",
+  "bbox": [
+    -1.82302,
+    48.82115,
+    -1.60073,
+    48.87295
+  ],
+  "lastChecked": "2026-12-24"
+}

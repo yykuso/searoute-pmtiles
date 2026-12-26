@@ -1,0 +1,29 @@
+{
+  "businessName": "PELNI（KM Sirimau）",
+  "routeName": "ソロン～アンボン～ワンチ～バウバウ～マウメレ～レウォレバ～クパン～カラバヒ～サウムラキ～トゥアル～ドボ～ティミカ～メラウケ",
+  "portIds": [
+    "ID00154",
+    "ID00242",
+    "ID00177",
+    "ID00149",
+    "ID00172",
+    "ID00109",
+    "ID00048",
+    "ID00054",
+    "ID00301",
+    "ID00303",
+    "ID00336",
+    "ID00236",
+    "ID00343"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987657/jadwal-kapal-pelni-sirimau-hingga-30desember-tual-kupang-maumere-sorong-manokwari-kalabahi-merauke",
+  "freq": 2,
+  "shipName": "KM Sirimau",
+  "bbox": [
+    122.21935,
+    -10.19334,
+    140.3904,
+    -0.86353
+  ],
+  "lastChecked": "2026-12-24"
+}

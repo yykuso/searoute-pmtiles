@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària",
+  "routeName": "アルメリア～メリリャ",
+  "portIds": [
+    "ES00005",
+    "ES00049"
+  ],
+  "url": "https://elfarodemelilla.es/balearia-eleva-el-estandar-de-calidad-en-las-rutas-de-melilla-con-almeria-y-motril-con-el-ferry-bahama-mama/",
+  "freq": 1,
+  "freqInfo": "週4日（月火水土、2026年7月）",
+  "shipName": "Bahama Mama",
+  "bbox": [
+    -2.93121,
+    35.28483,
+    -2.46253,
+    36.83303
+  ],
+  "lastChecked": "2026-12-24"
+}

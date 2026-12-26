@@ -1,0 +1,18 @@
+{
+  "businessName": "Baleària",
+  "routeName": "バルセロナ～パルマ（マヨルカ島）",
+  "portIds": [
+    "ES00003",
+    "ES00014"
+  ],
+  "url": "https://www.portsdebalears.com/es/buques-en-puerto",
+  "freq": 2,
+  "shipName": "Abel Matutes・Martín i Soler・Kerry",
+  "bbox": [
+    2.17707,
+    39.45066,
+    2.64488,
+    41.36957
+  ],
+  "lastChecked": "2026-12-24"
+}

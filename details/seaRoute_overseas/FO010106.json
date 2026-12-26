@@ -1,0 +1,20 @@
+{
+  "businessName": "Strandfaraskip Landsins（フェロー公共交通公社）",
+  "routeName": "サンドゥル～スクーヴォイ島",
+  "portIds": [
+    "FO00013",
+    "FO00014"
+  ],
+  "url": "https://www.ssl.fo/en/timetable/ferry/66-sandur-skuvoy",
+  "info": "掲載の時刻表は4/1～10/31の分",
+  "freq": 2,
+  "shipName": "M/B Sildberin",
+  "durationInfo": "約35分",
+  "bbox": [
+    -6.80943,
+    61.7718,
+    -6.77935,
+    61.8315
+  ],
+  "lastChecked": "2026-12-24"
+}

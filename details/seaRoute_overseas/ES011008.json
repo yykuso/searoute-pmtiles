@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "プラヤ・ブランカ（ランサローテ島）～コラレホ（フエルテベントゥラ島）",
+  "portIds": [
+    "ES00029",
+    "ES00028"
+  ],
+  "url": "https://www.diariodelpuerto.com/maritimo/balearia-canarias-presenta-su-programacion-para-el-verano-NC26179859",
+  "freq": 3,
+  "freqInfo": "1日7往復",
+  "shipName": "Volcán de Tindaya",
+  "bbox": [
+    -13.86247,
+    28.73975,
+    -13.82897,
+    28.85851
+  ],
+  "lastChecked": "2026-12-24"
+}

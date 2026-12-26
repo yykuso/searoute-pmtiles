@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ペラマ・メガリドス～ファネロメニ（サラミス）",
+  "portIds": [
+    "GR00130",
+    "GR00131"
+  ],
+  "url": "https://www.salamina.gr/%ce%ba%ce%b1%ce%b8%ce%bf%cf%81%ce%b9%cf%83%ce%bc%cf%8c%cf%82-%ce%b4%cf%81%ce%bf%ce%bc%ce%bf%ce%bb%ce%bf%ce%b3%ce%af%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%ce%ae%cf%82-%cf%80%ce%b5%cf%81%ce%ac-6/",
+  "freq": 2,
+  "bbox": [
+    23.41396,
+    37.98345,
+    23.41883,
+    37.98775
+  ],
+  "lastChecked": "2026-12-24"
+}

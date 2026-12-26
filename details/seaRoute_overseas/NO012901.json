@@ -1,0 +1,17 @@
+{
+  "businessName": "Sundbåten（スンドボーテン）",
+  "routeName": "シルケランデット～インランデット（クリスチャンスン市内渡船 Sundbåten）",
+  "portIds": [
+    "NO00381",
+    "NO00382"
+  ],
+  "url": "https://www.sundbaten.no/rutetider",
+  "freq": 2,
+  "bbox": [
+    7.73358,
+    63.10793,
+    7.73772,
+    63.11175
+  ],
+  "lastChecked": "2026-12-24"
+}

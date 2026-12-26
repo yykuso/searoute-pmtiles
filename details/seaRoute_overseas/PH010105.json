@@ -1,0 +1,18 @@
+{
+  "businessName": "OceanJet（オーシャンジェット）",
+  "routeName": "シキホール島～ドゥマゲテ",
+  "portIds": [
+    "PH00005",
+    "PH00006"
+  ],
+  "url": "https://oceanjet.net/news-and-updates/oceanjet-daily-schedule-month-of-february-2026",
+  "freq": 3,
+  "freqInfo": "1日6往復",
+  "bbox": [
+    123.31141,
+    9.21891,
+    123.51204,
+    9.31315
+  ],
+  "lastChecked": "2026-12-24"
+}

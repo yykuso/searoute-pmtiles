@@ -1,0 +1,21 @@
+{
+  "businessName": "신안교통재단（新安交通財団）",
+  "routeName": "木浦～長山島（畜江）～新衣島（上苔東里）",
+  "portIds": [
+    "KR00025",
+    "KR00215",
+    "KR00216"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_14/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "shipName": "天使3号",
+  "durationInfo": "約2時間",
+  "bbox": [
+    126.10272,
+    34.6037,
+    126.38292,
+    34.7893
+  ],
+  "lastChecked": "2026-12-24"
+}

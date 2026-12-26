@@ -1,0 +1,18 @@
+{
+  "businessName": "Blekingetrafiken",
+  "routeName": "ヌーゲシュンド～ハーネー島",
+  "portIds": [
+    "SE00161",
+    "SE00162"
+  ],
+  "url": "https://www.blekingetrafiken.se/reseinformation/skargardstrafik/solvesborg-skargard/",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    14.73518,
+    56.00004,
+    14.8351,
+    56.01117
+  ],
+  "lastChecked": "2026-12-24"
+}

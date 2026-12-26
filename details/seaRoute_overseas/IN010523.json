@@ -1,0 +1,18 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ミドルストレート～バラタン島（ニランブール）",
+  "portIds": [
+    "IN00030",
+    "IN00031"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/harbour-services.html",
+  "freq": 2,
+  "freqInfo": "6:00～20:00に随時",
+  "bbox": [
+    92.75571,
+    12.15987,
+    92.76235,
+    12.17035
+  ],
+  "lastChecked": "2026-12-24"
+}

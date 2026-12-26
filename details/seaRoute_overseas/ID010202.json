@@ -1,0 +1,21 @@
+{
+  "businessName": "Semaya One",
+  "routeName": "サヌール～ヌサ・ペニダ～スンギギ～ギリ諸島～バンサル",
+  "portIds": [
+    "ID00025",
+    "ID00022",
+    "ID00021",
+    "ID00017",
+    "ID00020"
+  ],
+  "url": "https://semayaone.com/schedule/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "bbox": [
+    115.26145,
+    -8.67963,
+    116.09868,
+    -8.35424
+  ],
+  "lastChecked": "2026-12-24"
+}

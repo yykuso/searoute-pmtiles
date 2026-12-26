@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "ボグネス～ロディンゲン",
+  "portIds": [
+    "NO00186",
+    "NO00189"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    15.99463,
+    68.22497,
+    16.0896,
+    68.42072
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Cape May–Lewes Ferry（デラウェア川湾庁）",
+  "routeName": "ケープメイ～ルイス（デラウェア湾）",
+  "portIds": [
+    "US00132",
+    "US00133"
+  ],
+  "url": "https://www.cmlf.com/schedules-fares/",
+  "freq": 2,
+  "freqInfo": "通年運航",
+  "bbox": [
+    -75.11936,
+    38.78237,
+    -74.95903,
+    38.96873
+  ],
+  "lastChecked": "2026-12-24"
+}

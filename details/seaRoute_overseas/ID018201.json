@@ -1,0 +1,25 @@
+{
+  "businessName": "PELNI（KM Tidar）",
+  "routeName": "キジャン～ジャカルタ～スラバヤ～マカッサル～バウバウ～マウメレ～ララントゥカ～レウォレバ～クパン",
+  "portIds": [
+    "ID00309",
+    "ID00335",
+    "ID00147",
+    "ID00148",
+    "ID00149",
+    "ID00172",
+    "ID00287",
+    "ID00109",
+    "ID00048"
+  ],
+  "url": "https://travel.tribunnews.com/ticketing/148774/jadwal-km-tidar-november-desember-2026-cek-rute-dan-jam-berangkat",
+  "freq": 2,
+  "shipName": "KM Tidar",
+  "bbox": [
+    104.46166,
+    -10.19334,
+    123.52688,
+    0.85874
+  ],
+  "lastChecked": "2026-12-24"
+}

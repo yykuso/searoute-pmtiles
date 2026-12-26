@@ -1,0 +1,20 @@
+{
+  "businessName": "海南海峡航運",
+  "routeName": "海口～防城港",
+  "portIds": [
+    "CN00031",
+    "CN00049"
+  ],
+  "url": "http://hi.people.com.cn/n2/2026/0314/c228872-41523718.html",
+  "freq": 2,
+  "freqInfo": "毎日1往復（双方向、2026年2月から）",
+  "shipName": "棋子湾、万荣海",
+  "durationInfo": "約13時間",
+  "bbox": [
+    108.31504,
+    20.04795,
+    110.15017,
+    21.61195
+  ],
+  "lastChecked": "2026-12-24"
+}

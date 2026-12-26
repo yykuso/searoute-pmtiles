@@ -1,0 +1,17 @@
+{
+  "businessName": "Rødne（ロドネ）",
+  "routeName": "ベルゲン～ローセンダール（ハダンゲルフィヨルド高速船）",
+  "portIds": [
+    "NO00007",
+    "NO00328"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.1417,
+    59.812,
+    6.00664,
+    60.4017
+  ],
+  "lastChecked": "2026-12-24"
+}

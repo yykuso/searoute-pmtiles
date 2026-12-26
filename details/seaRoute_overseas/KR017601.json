@@ -1,0 +1,19 @@
+{
+  "businessName": "지심도터미널（只心島ターミナル）",
+  "routeName": "長承浦～只心島",
+  "portIds": [
+    "KR00124",
+    "KR00321"
+  ],
+  "url": "https://www.jisimdoro.com/",
+  "freq": 3,
+  "freqInfo": "1日5往復",
+  "durationInfo": "約15分",
+  "bbox": [
+    128.72761,
+    34.81735,
+    128.74729,
+    34.86717
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Poompuhar Shipping Corporation",
+  "routeName": "カニャークマリ～ヴィヴェーカーナンダ岩・ティルヴァッルヴァル像",
+  "portIds": [
+    "IN00047",
+    "IN00048"
+  ],
+  "url": "https://kanniyakumari.nic.in/tspot_vrm/",
+  "freq": 2,
+  "freqInfo": "8:00～16:00に随時",
+  "bbox": [
+    77.55221,
+    8.07856,
+    77.55485,
+    8.08141
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Jaden Sun Fast Ferry",
+  "routeName": "キングスタウン～カヌアン～マイロー～クリフトン（ユニオン島）",
+  "portIds": [
+    "VC00001",
+    "VC00003",
+    "VC00004",
+    "VC00005"
+  ],
+  "url": "https://jadensunferry.com/schedule-and-fares/fast-ferry-schedule/",
+  "freq": 2,
+  "freqInfo": "時刻は公式の画像",
+  "shipName": "Jaden Sun",
+  "bbox": [
+    -61.4167,
+    12.59029,
+    -61.22377,
+    13.14913
+  ],
+  "lastChecked": "2026-12-24"
+}

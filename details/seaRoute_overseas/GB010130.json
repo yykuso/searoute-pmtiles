@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "スコンサー（スカイ島）～ラーセイ島",
+  "portIds": [
+    "GB00062",
+    "GB00063"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/sconser-raasay/",
+  "freq": 2,
+  "bbox": [
+    -6.11122,
+    57.31432,
+    -6.08156,
+    57.34985
+  ],
+  "lastChecked": "2026-12-24"
+}

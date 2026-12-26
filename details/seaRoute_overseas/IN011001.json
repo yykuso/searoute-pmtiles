@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ムンバイ（インド門）～エレファンタ島",
+  "portIds": [
+    "IN00005",
+    "IN00042"
+  ],
+  "url": "https://www.freepressjournal.in/mumbai/maharashtra-minister-nitesh-rane-directs-modernisation-of-passenger-boats-on-gateway-elephanta-alibag-routes-to-enhance-safety-and-services",
+  "freq": 2,
+  "freqInfo": "月曜は休み（旅行サイトの記載）",
+  "durationInfo": "約1時間",
+  "bbox": [
+    72.83472,
+    18.9189,
+    72.93096,
+    18.97255
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "Vallarta Ferry",
+  "routeName": "プエルト・バジャルタ（ロス・ペイネス）～ロス・ムエルトス～ジェラパ",
+  "portIds": [
+    "MX00022",
+    "MX00023",
+    "MX00024"
+  ],
+  "url": "https://theguadalajarareporter.net/index.php/news/news/pacific-coast/64064-new-ferry-sets-sail-for-yelapa",
+  "freq": 1,
+  "freqInfo": "週3日（火・木・土）（2026年1月の就航時）",
+  "shipName": "Playa del Carmen",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    -105.45216,
+    20.48906,
+    -105.23924,
+    20.66283
+  ],
+  "lastChecked": "2026-12-24"
+}

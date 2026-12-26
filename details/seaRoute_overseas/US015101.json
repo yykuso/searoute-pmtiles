@@ -1,0 +1,20 @@
+{
+  "businessName": "Viking Fleet",
+  "routeName": "モントーク～ブロック島",
+  "portIds": [
+    "US00207",
+    "US00208"
+  ],
+  "url": "https://vikingfleet.com/ferry-service/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年夏は毎日。モントーク9:00発・ブロック島17:00発）",
+  "bbox": [
+    -71.93961,
+    41.07263,
+    -71.58156,
+    41.20117
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry（ほかの事業者も運航）",
+  "routeName": "サペ（スンバワ島）～ラブアン・バジョ（フローレス島）",
+  "portIds": [
+    "ID00034",
+    "ID00035"
+  ],
+  "url": "https://www.asdp.id/",
+  "freq": 2,
+  "bbox": [
+    119.02169,
+    -8.57257,
+    119.87508,
+    -8.4187
+  ],
+  "lastChecked": "2026-12-24"
+}

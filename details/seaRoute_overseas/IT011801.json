@@ -1,0 +1,18 @@
+{
+  "businessName": "Alilauro Gruson",
+  "routeName": "ソレント～カプリ",
+  "portIds": [
+    "IT00052",
+    "IT00051"
+  ],
+  "url": "https://www.alilaurogruson.it/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "bbox": [
+    14.24037,
+    40.55604,
+    14.37438,
+    40.64092
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社：Internacional Marítima・Henvil）",
+  "routeName": "ポンタ・ダ・エスペラ（サン・ルイス）～クジュペ（アルカンタラ）",
+  "portIds": [
+    "BR00042",
+    "BR00043"
+  ],
+  "url": "https://m.imirante.com/noticias/sao-luis/2026/11/27/ipolitica-governo-atualiza-grade-horarios-estabelece-novas-regras-ferryboat",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -44.5248,
+    -2.54064,
+    -44.35563,
+    -2.50346
+  ],
+  "lastChecked": "2026-12-24"
+}

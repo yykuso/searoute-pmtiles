@@ -1,0 +1,20 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "フランソワ～グレイ・リバー～バージオ",
+  "portIds": [
+    "CA00031",
+    "CA00030",
+    "CA00029"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/m-francois/",
+  "freq": 2,
+  "shipName": "MV Marine Voyager",
+  "durationInfo": "フランソワ～グレイ・リバー約1時間45分、グレイ・リバー～バージオ約2時間",
+  "bbox": [
+    -57.60942,
+    47.51706,
+    -56.7246,
+    47.61251
+  ],
+  "lastChecked": "2026-12-24"
+}

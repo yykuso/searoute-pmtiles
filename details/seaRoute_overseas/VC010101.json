@@ -1,0 +1,19 @@
+{
+  "businessName": "Bequia Express",
+  "routeName": "キングスタウン～ポート・エリザベス（ベキア）",
+  "portIds": [
+    "VC00001",
+    "VC00002"
+  ],
+  "url": "https://bequiaexpress.com/schedules/",
+  "freq": 3,
+  "freqInfo": "平日・土曜1日5便、日曜3便（片道）",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -61.25214,
+    13.00828,
+    -61.22377,
+    13.14913
+  ],
+  "lastChecked": "2026-12-24"
+}

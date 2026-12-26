@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "ソルフィエルショーエン～ヴァンドヴェ",
+  "portIds": [
+    "NO00148",
+    "NO00149"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.34915,
+    66.10903,
+    12.48473,
+    66.18134
+  ],
+  "lastChecked": "2026-12-24"
+}

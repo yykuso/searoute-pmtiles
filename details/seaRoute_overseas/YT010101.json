@@ -1,0 +1,18 @@
+{
+  "businessName": "STM（マヨット県海上輸送部）",
+  "routeName": "ザウジ（プチット・テール島）～マムズー（バルジュ・アンフィドローム）",
+  "portIds": [
+    "YT00002",
+    "YT00003"
+  ],
+  "url": "https://lejournaldemayotte.yt/articles/les-horaires-de-nuit-des-barges",
+  "freq": 2,
+  "freqInfo": "終日運航（夜は20:00～00:30、金土と祝前日は03:30まで）",
+  "bbox": [
+    45.23284,
+    -12.78169,
+    45.25843,
+    -12.7782
+  ],
+  "lastChecked": "2026-12-24"
+}

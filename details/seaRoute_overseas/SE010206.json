@@ -1,0 +1,22 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "ストックホルム～ヴァクスホルム～サクサレー諸島",
+  "portIds": [
+    "SE00065",
+    "SE00067",
+    "SE00077",
+    "SE00078",
+    "SE00079",
+    "SE00080",
+    "SE00081"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.08054,
+    59.31843,
+    18.48302,
+    59.45492
+  ],
+  "lastChecked": "2026-12-24"
+}

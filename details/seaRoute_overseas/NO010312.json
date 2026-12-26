@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ボードー～スヴォルヴァー（NEX2 高速船）",
+  "portIds": [
+    "NO00177",
+    "NO00194"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    14.36286,
+    67.28433,
+    14.55187,
+    68.23458
+  ],
+  "lastChecked": "2026-12-24"
+}

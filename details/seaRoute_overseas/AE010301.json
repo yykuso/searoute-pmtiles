@@ -1,0 +1,19 @@
+{
+  "businessName": "RTA（ドバイ・フェリー FR1・FR2）",
+  "routeName": "ドバイ・マリーナ・モール・ブルーウォーターズ～ドバイ・ウォーター・カナル～アル・グバイバ",
+  "portIds": [
+    "AE00005",
+    "AE00006",
+    "AE00003"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/journey-through-waterways",
+  "freq": 2,
+  "freqInfo": "1日2便（13:00・18:00）",
+  "bbox": [
+    55.10193,
+    25.07007,
+    55.29487,
+    25.29526
+  ],
+  "lastChecked": "2026-12-24"
+}

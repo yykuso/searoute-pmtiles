@@ -1,0 +1,17 @@
+{
+  "businessName": "Palm Beach～Coasters Retreat Ferry",
+  "routeName": "パーム・ビーチ～コースターズ・リトリート",
+  "portIds": [
+    "AU00024",
+    "AU00026"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/plmb/04plm-b",
+  "freq": 2,
+  "bbox": [
+    151.30023,
+    -33.60304,
+    151.31896,
+    -33.59575
+  ],
+  "lastChecked": "2026-12-24"
+}

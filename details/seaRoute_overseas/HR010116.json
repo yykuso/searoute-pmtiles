@@ -1,0 +1,23 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ブルビニ～ボジャヴァ（ドゥギ島）～ズヴェリナツ～セストルニ～リヴァニ～ザダル",
+  "portIds": [
+    "HR00037",
+    "HR00043",
+    "HR00035",
+    "HR00034",
+    "HR00033",
+    "HR00029"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar_-_rivanj_-_sestrunj_-_zverinac_-_bozava_-_brbinj",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約1時間45分",
+  "bbox": [
+    14.90763,
+    44.08412,
+    15.2269,
+    44.17744
+  ],
+  "lastChecked": "2026-12-24"
+}

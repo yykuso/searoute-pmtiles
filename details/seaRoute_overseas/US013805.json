@@ -1,0 +1,17 @@
+{
+  "businessName": "NY Waterway",
+  "routeName": "ポーラスフック（ジャージーシティ）～ブルックフィールド・プレイス",
+  "portIds": [
+    "US00168",
+    "US00161"
+  ],
+  "url": "https://www.nywaterway.com/PaulusHook-WFCRoute-copy.aspx",
+  "freq": 2,
+  "bbox": [
+    -74.03212,
+    40.71382,
+    -74.01807,
+    40.71518
+  ],
+  "lastChecked": "2026-12-24"
+}

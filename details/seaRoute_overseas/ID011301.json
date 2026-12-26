@@ -1,0 +1,28 @@
+{
+  "businessName": "PELNI（KM Sinabung）",
+  "routeName": "スラバヤ～マカッサル～バウバウ～バンガイ～ビトゥン～テルナテ～バチャン～ソロン～マノクワリ～ビアク～ジャヤプラ",
+  "portIds": [
+    "ID00147",
+    "ID00148",
+    "ID00149",
+    "ID00150",
+    "ID00151",
+    "ID00152",
+    "ID00153",
+    "ID00154",
+    "ID00155",
+    "ID00156",
+    "ID00157"
+  ],
+  "url": "https://dishub.banggaikab.go.id/wp-content/uploads/2025/12/Jadwal-Kapal.pdf",
+  "freq": 1,
+  "freqInfo": "約2週間で1往復",
+  "shipName": "KM Sinabung",
+  "bbox": [
+    112.66897,
+    -7.19641,
+    140.76669,
+    1.43849
+  ],
+  "lastChecked": "2026-12-24"
+}

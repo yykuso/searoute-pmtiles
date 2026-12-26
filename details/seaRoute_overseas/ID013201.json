@@ -1,0 +1,27 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 75）",
+  "routeName": "ソロン～イェル～ブラ～ゲセル～ゴロム～ファクファク～カラス～カイマナ～ロボ～ポマコ（ティミカ）～アガッツ",
+  "portIds": [
+    "ID00154",
+    "ID00231",
+    "ID00232",
+    "ID00233",
+    "ID00234",
+    "ID00190",
+    "ID00191",
+    "ID00192",
+    "ID00235",
+    "ID00236",
+    "ID00237"
+  ],
+  "url": "https://flores.tribunnews.com/travel/64676/jadwal-km-sabuk-nusantara-september-2026-tiba-di-fakfak-5-september",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 75",
+  "bbox": [
+    130.35007,
+    -5.5501,
+    138.13823,
+    -0.716
+  ],
+  "lastChecked": "2026-12-24"
+}

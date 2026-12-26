@@ -1,0 +1,18 @@
+{
+  "businessName": "（NPS認可の車両フェリー）",
+  "routeName": "デービス～グレートアイランド（サウスコア・バンクス）",
+  "portIds": [
+    "US00128",
+    "US00129"
+  ],
+  "url": "https://www.nps.gov/calo/planyourvisit/conditions.htm",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    -76.45605,
+    34.76136,
+    -76.41283,
+    34.79699
+  ],
+  "lastChecked": "2026-12-24"
+}

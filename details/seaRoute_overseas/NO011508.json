@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "フォロイ～オーグスカルデット",
+  "portIds": [
+    "NO00168",
+    "NO00169"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    13.47603,
+    66.72017,
+    13.51374,
+    66.73855
+  ],
+  "lastChecked": "2026-12-24"
+}

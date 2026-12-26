@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "カスネース～ホルマ～ヴェーネー～トゥンハムン（ヒーティス西側）",
+  "portIds": [
+    "FI00050",
+    "FI00062",
+    "FI00063",
+    "FI00064"
+  ],
+  "url": "https://yhteysalus.fi/hiittisten-reitti/",
+  "freq": 2,
+  "bbox": [
+    22.18251,
+    59.86495,
+    22.41296,
+    59.93
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Ionian Blue Wave",
+  "routeName": "コルフ～パクシ",
+  "portIds": [
+    "GR00003",
+    "GR00099"
+  ],
+  "url": "https://ionianbluewave.gr/en/",
+  "freq": 2,
+  "durationInfo": "55～70分",
+  "bbox": [
+    19.91101,
+    39.20329,
+    20.19784,
+    39.63227
+  ],
+  "lastChecked": "2026-12-24"
+}

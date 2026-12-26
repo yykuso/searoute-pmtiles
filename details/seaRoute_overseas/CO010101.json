@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ネコクリ～カプルガナ",
+  "portIds": [
+    "CO00001",
+    "CO00002"
+  ],
+  "url": "https://www.dimar.mil.co/dimar-fortalece-las-medidas-de-seguridad-maritima-para-la-temporada-turistica-de-fin-de-ano-en",
+  "freq": 2,
+  "bbox": [
+    -77.3461,
+    8.41779,
+    -76.78185,
+    8.63817
+  ],
+  "lastChecked": "2026-12-24"
+}

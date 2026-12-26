@@ -1,0 +1,19 @@
+{
+  "businessName": "Ressel Rederi",
+  "routeName": "ヴェステルヴィーク～イデー島",
+  "portIds": [
+    "SE00178",
+    "SE00180"
+  ],
+  "url": "https://ressel.se/en/vastervik-traffic/",
+  "info": "夏だけ運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    16.6424,
+    57.69612,
+    16.74228,
+    57.76042
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ドミンチェ（コルチュラ島）～オレビッチ",
+  "portIds": [
+    "HR00065",
+    "HR00066"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/orebic_-_domince_korcula",
+  "freq": 2,
+  "bbox": [
+    17.14902,
+    42.95232,
+    17.17494,
+    42.97339
+  ],
+  "lastChecked": "2026-12-24"
+}

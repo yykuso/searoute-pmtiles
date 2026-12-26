@@ -1,0 +1,25 @@
+{
+  "businessName": "Satun Pakbara Speed Boat Club（SPC）",
+  "routeName": "プーケット～ピピ島～ランタ島～ガイ島～ムック島～クラダン島～ブロン島～リペ島",
+  "portIds": [
+    "TH00026",
+    "TH00027",
+    "TH00029",
+    "TH00032",
+    "TH00033",
+    "TH00034",
+    "TH00041",
+    "TH00002"
+  ],
+  "url": "https://www.spcthailand.com/schedule/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約5時間～5時間30分",
+  "bbox": [
+    98.41478,
+    6.4735,
+    99.54261,
+    7.87287
+  ],
+  "lastChecked": "2026-12-24"
+}

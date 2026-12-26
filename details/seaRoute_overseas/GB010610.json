@@ -1,0 +1,18 @@
+{
+  "businessName": "Shetland Islands Council（シェトランド諸島評議会フェリー）",
+  "routeName": "ウォールズ（本島）～フーラ島",
+  "portIds": [
+    "GB00108",
+    "GB00109"
+  ],
+  "url": "https://www.shetland.gov.uk/ferries/timetable/2",
+  "freq": 2,
+  "durationInfo": "約120分",
+  "bbox": [
+    -2.04854,
+    60.13346,
+    -1.56673,
+    60.22387
+  ],
+  "lastChecked": "2026-12-24"
+}

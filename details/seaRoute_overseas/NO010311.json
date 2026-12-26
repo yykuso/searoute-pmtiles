@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ボードー～サンネスショーエン（NEX1 高速船）",
+  "portIds": [
+    "NO00177",
+    "NO00140"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller",
+  "freq": 2,
+  "bbox": [
+    12.23767,
+    66.02285,
+    14.37232,
+    67.28433
+  ],
+  "lastChecked": "2026-12-24"
+}

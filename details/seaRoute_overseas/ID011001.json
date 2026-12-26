@@ -1,0 +1,18 @@
+{
+  "businessName": "Miko Natalia",
+  "routeName": "カリムン島～バタム島",
+  "portIds": [
+    "ID00141",
+    "ID00142"
+  ],
+  "url": "https://batam.tribunnews.com/karimun/676088/jadwal-kapal-ferry-karimun-hari-ini-senin-16-februari-2026-kapal-terakhir-ke-batam-1700-wib",
+  "freq": 3,
+  "freqInfo": "1日3便",
+  "bbox": [
+    103.43606,
+    0.9852,
+    103.92613,
+    1.13001
+  ],
+  "lastChecked": "2026-12-24"
+}

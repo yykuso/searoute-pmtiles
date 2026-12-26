@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ハウゲスン～ロヴァール・フェーオイ",
+  "portIds": [
+    "NO00232",
+    "NO00233"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.09162,
+    59.4112,
+    5.26835,
+    59.44637
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "FRS Reederei Hiddensee",
+  "routeName": "シャプローデ～フィッテ～クロスター（ヒッデンゼー島）",
+  "portIds": [
+    "DE00041",
+    "DE00043",
+    "DE00044"
+  ],
+  "url": "https://www.frs-reederei-hiddensee.de/en/timetable/schaprode",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    13.11169,
+    54.51336,
+    13.16283,
+    54.58422
+  ],
+  "lastChecked": "2026-12-24"
+}

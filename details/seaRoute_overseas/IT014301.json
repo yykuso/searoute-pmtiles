@@ -1,0 +1,21 @@
+{
+  "businessName": "Alilaguna",
+  "routeName": "マルコ・ポーロ空港～ムラーノ～リド～サン・マルコ～ジュデッカ～鉄道駅（青線）",
+  "portIds": [
+    "IT00097",
+    "IT00079",
+    "IT00074",
+    "IT00073",
+    "IT00076",
+    "IT00078"
+  ],
+  "url": "https://www.alilaguna.it/linee",
+  "freq": 2,
+  "bbox": [
+    12.32285,
+    45.41737,
+    12.36953,
+    45.5007
+  ],
+  "lastChecked": "2026-12-24"
+}

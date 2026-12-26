@@ -1,0 +1,22 @@
+{
+  "businessName": "대원종합선기（大元総合船機）",
+  "routeName": "都草島～牛耳島～東小牛耳島～西小牛耳島～木浦",
+  "portIds": [
+    "KR00202",
+    "KR00221",
+    "KR00222",
+    "KR00223",
+    "KR00025"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_44/page.wscms",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "ソムサラン6号",
+  "bbox": [
+    125.79716,
+    34.58984,
+    126.38292,
+    34.7888
+  ],
+  "lastChecked": "2026-12-24"
+}

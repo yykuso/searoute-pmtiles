@@ -1,0 +1,20 @@
+{
+  "businessName": "Plymouth Boat Trips（プリマス・ボート・トリップス）",
+  "routeName": "バービカン（プリマス）～ロイヤル・ウィリアム・ヤード～ソルタッシュ",
+  "portIds": [
+    "GB00150",
+    "GB00152",
+    "GB00153"
+  ],
+  "url": "https://www.plymouthboattrips.co.uk/ferries/",
+  "info": "冬（11/2～3/24）は運休。復活祭に再開",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -4.20844,
+    50.35678,
+    -4.13255,
+    50.40944
+  ],
+  "lastChecked": "2026-12-24"
+}

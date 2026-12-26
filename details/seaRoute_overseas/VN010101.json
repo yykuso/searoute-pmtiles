@@ -1,0 +1,19 @@
+{
+  "businessName": "Phú Quốc Express（フーコック・エクスプレス）",
+  "routeName": "ハーティエン～フーコック島（バイボン）",
+  "portIds": [
+    "VN00002",
+    "VN00003"
+  ],
+  "url": "https://phuquocexpress.com/lich-tau-tuyen-ha-tien-phu-quoc",
+  "freq": 3,
+  "freqInfo": "1日2～3往復（2026年12月）。旧正月前後は4往復",
+  "durationInfo": "約1時間20分",
+  "bbox": [
+    104.03874,
+    10.14575,
+    104.4886,
+    10.37853
+  ],
+  "lastChecked": "2026-12-24"
+}

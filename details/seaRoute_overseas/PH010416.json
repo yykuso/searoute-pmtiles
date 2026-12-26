@@ -1,0 +1,20 @@
+{
+  "businessName": "Montenegro Shipping Lines",
+  "routeName": "カティクラン～ルーク（タブラス島）",
+  "portIds": [
+    "PH00013",
+    "PH00154"
+  ],
+  "url": "https://pamasahe.com/posts/montenegro-shipping-lines-new-looc-caticlan-ferry-route",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "shipName": "M/V Reina Quelita",
+  "durationInfo": "約3時間30分",
+  "bbox": [
+    121.87187,
+    11.92774,
+    121.99083,
+    12.25352
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "The Aquabus",
+  "routeName": "グランビル・アイランド～プラザ・オブ・ネイションズ（フォールス・クリークの各桟橋に寄港）",
+  "portIds": [
+    "CA00144",
+    "CA00145"
+  ],
+  "url": "https://theaquabus.com/",
+  "freq": 2,
+  "freqInfo": "15分以内の間隔",
+  "bbox": [
+    -123.13394,
+    49.26942,
+    -123.10982,
+    49.2742
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "RTA（アブラ）",
+  "routeName": "アル・ジャダフ～ドバイ・クリーク・ハーバー（CR11）",
+  "portIds": [
+    "AE00016",
+    "AE00015"
+  ],
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/jeddaf-abra",
+  "freq": 2,
+  "freqInfo": "毎日7:00～23時台",
+  "durationInfo": "約9分",
+  "bbox": [
+    55.34123,
+    25.20543,
+    55.34209,
+    25.21595
+  ],
+  "lastChecked": "2026-12-24"
+}

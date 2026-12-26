@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Ferries（コルシカ・フェリー）",
+  "routeName": "トゥーロン～バスティア",
+  "portIds": [
+    "FR00016",
+    "FR00013"
+  ],
+  "url": "https://www.visit-corsica.com/fr/Mon-sejour/Transporteurs/Tous-les-transporteurs/CORSICA-FERRIES",
+  "freq": 2,
+  "bbox": [
+    5.9197,
+    42.6967,
+    9.57853,
+    43.11722
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "businessName": "Satun Pakbara Speed Boat Club（SPC）",
+  "routeName": "ヤオヤイ島～ヤオノイ島～ライレイ～クラビ～ランタ島",
+  "portIds": [
+    "TH00035",
+    "TH00036",
+    "TH00037",
+    "TH00028",
+    "TH00029"
+  ],
+  "url": "https://www.spcthailand.com/schedule/",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約2時間",
+  "bbox": [
+    98.56457,
+    7.64875,
+    99.04116,
+    8.09351
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "フニムア（アンボン島）～ワイピリット（セラム島）",
+  "portIds": [
+    "ID00104",
+    "ID00105"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約1時間",
+  "bbox": [
+    128.33859,
+    -3.51031,
+    128.34784,
+    -3.3366
+  ],
+  "lastChecked": "2026-12-24"
+}

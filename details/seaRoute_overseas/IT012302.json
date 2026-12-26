@@ -1,0 +1,20 @@
+{
+  "businessName": "Moby",
+  "routeName": "ジェノヴァ～オルビア",
+  "portIds": [
+    "IT00001",
+    "IT00067"
+  ],
+  "url": "https://www.moby.it/rotte/traghetti-sardegna/genova-olbia-genova/",
+  "info": "季節運航（2027年は5/13～9/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航",
+  "bbox": [
+    8.91326,
+    40.92268,
+    9.69248,
+    44.41289
+  ],
+  "lastChecked": "2026-12-24"
+}

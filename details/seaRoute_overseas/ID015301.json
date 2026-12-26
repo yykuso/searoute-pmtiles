@@ -1,0 +1,21 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 95）",
+  "routeName": "タフナ～カワルソ～マトゥトゥアン～カウィオ～マロレ",
+  "portIds": [
+    "ID00221",
+    "ID00305",
+    "ID00306",
+    "ID00307",
+    "ID00308"
+  ],
+  "url": "https://rri.co.id/tahuna/berita-lain/2599485/personil-tni-kodim-1301-sangihe-selamatkan-penumpang-sabuk-nusantara-95",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 95",
+  "bbox": [
+    125.31985,
+    3.602,
+    125.68931,
+    4.729
+  ],
+  "lastChecked": "2026-12-24"
+}

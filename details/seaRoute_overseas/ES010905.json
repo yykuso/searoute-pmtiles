@@ -1,0 +1,19 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "ロス・クリスティアーノス（テネリフェ島）～サンタ・クルス・デ・ラ・パルマ",
+  "portIds": [
+    "ES00030",
+    "ES00032"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Benchijigua Express・Bencomo Express",
+  "durationInfo": "約150分",
+  "bbox": [
+    -17.76618,
+    28.04229,
+    -16.71622,
+    28.67762
+  ],
+  "lastChecked": "2026-12-24"
+}

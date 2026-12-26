@@ -1,0 +1,18 @@
+{
+  "businessName": "BIWTC など（フェリー Mahananda、シートラック）",
+  "routeName": "チェアマンガート～ナルチラ（ハティヤ島）",
+  "portIds": [
+    "BD00003",
+    "BD00004"
+  ],
+  "url": "https://bdnews24.com/bangladesh/1595ff79afaf",
+  "freq": 2,
+  "shipName": "Mahananda",
+  "bbox": [
+    91.07528,
+    22.36756,
+    91.12243,
+    22.5169
+  ],
+  "lastChecked": "2026-12-24"
+}

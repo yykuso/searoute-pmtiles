@@ -1,0 +1,26 @@
+{
+  "businessName": "先駆航路（Laksamana Muda John Lie）",
+  "routeName": "ビトゥン～リクパン～ビアロ～タグランダン～ブヒアス～ウル・シアウ～ペヘ（シアウ島）～マカレヒ～パラ～カハキタン",
+  "portIds": [
+    "ID00151",
+    "ID00224",
+    "ID00316",
+    "ID00223",
+    "ID00317",
+    "ID00318",
+    "ID00319",
+    "ID00225",
+    "ID00226",
+    "ID00320"
+  ],
+  "url": "https://waktu.news/jadwal-km-laksamana-muda-john-lie-22-28-oktober-2026-lengkap-rute-bitung-siau-tagulandang-hingga-biaro/",
+  "freq": 2,
+  "shipName": "Laksamana Muda John Lie",
+  "bbox": [
+    125.01393,
+    1.43569,
+    125.52092,
+    3.20025
+  ],
+  "lastChecked": "2026-12-24"
+}

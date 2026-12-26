@@ -1,0 +1,19 @@
+{
+  "businessName": "Líneas Romero",
+  "routeName": "オルソラ（ランサローテ島）～カレタ・デル・セボ（ラ・グラシオーサ島）",
+  "portIds": [
+    "ES00040",
+    "ES00041"
+  ],
+  "url": "https://www.lineasromero.com/en",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約25～30分",
+  "bbox": [
+    -13.5025,
+    29.22369,
+    -13.45117,
+    29.24176
+  ],
+  "lastChecked": "2026-12-24"
+}

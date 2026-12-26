@@ -1,0 +1,19 @@
+{
+  "businessName": "ANENDYK",
+  "routeName": "スファキア～ルトロ～アギア・ルメリ",
+  "portIds": [
+    "GR00086",
+    "GR00087",
+    "GR00088"
+  ],
+  "url": "https://anendyk.gr/routes/",
+  "freq": 1,
+  "freqInfo": "週数便（冬）",
+  "bbox": [
+    23.96044,
+    35.18976,
+    24.13604,
+    35.22866
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "スタヴァンゲル～ホンメルソーク～ビーオイ諸島（車載フェリー590）",
+  "portIds": [
+    "NO00215",
+    "NO00230",
+    "NO00231"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.7402,
+    58.93037,
+    5.84836,
+    58.99209
+  ],
+  "lastChecked": "2026-12-24"
+}

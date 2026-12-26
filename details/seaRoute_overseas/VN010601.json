@@ -1,0 +1,19 @@
+{
+  "businessName": "（事業者未確認）",
+  "routeName": "トゥアンチャウ～ザールアン（カットバ島）",
+  "portIds": [
+    "VN00019",
+    "VN00020"
+  ],
+  "url": "https://vnexpress.net/tac-ben-pha-du-khach-cho-toi-12-tieng-de-roi-cat-ba-5120063.html",
+  "freq": 3,
+  "freqInfo": "1日5往復（トゥアンチャウ発7:30～15:00、ザールアン発9:00～16:00）",
+  "durationInfo": "約50分～1時間",
+  "bbox": [
+    106.98186,
+    20.85897,
+    107.00061,
+    20.91656
+  ],
+  "lastChecked": "2026-12-24"
+}

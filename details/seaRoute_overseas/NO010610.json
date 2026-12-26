@@ -1,0 +1,18 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "サンネスショーエン～ドンナ（ビョルン）～ロクタ",
+  "portIds": [
+    "NO00140",
+    "NO00146",
+    "NO00147"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.58595,
+    66.02285,
+    12.69733,
+    66.14195
+  ],
+  "lastChecked": "2026-12-24"
+}

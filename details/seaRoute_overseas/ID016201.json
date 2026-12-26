@@ -1,0 +1,20 @@
+{
+  "businessName": "フェリー KMP Bontoharu",
+  "routeName": "ビラ～シケリ～カシプテ",
+  "portIds": [
+    "ID00086",
+    "ID00321",
+    "ID00322"
+  ],
+  "url": "https://www.detik.com/sulsel/berita/d-8657418/jadwal-kapal-feri-rute-bira-sulawesi-tenggara-september-2026-cek-di-sini",
+  "freq": 2,
+  "freqInfo": "月4便（2026年9月）",
+  "shipName": "KMP Bontoharu",
+  "bbox": [
+    120.46575,
+    -5.60863,
+    122.17239,
+    -4.76353
+  ],
+  "lastChecked": "2026-12-24"
+}

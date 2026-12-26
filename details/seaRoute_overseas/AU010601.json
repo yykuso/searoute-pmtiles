@@ -1,0 +1,18 @@
+{
+  "businessName": "Cronulla Ferries（Rogan Holdings）",
+  "routeName": "クロヌラ～バンディーナ",
+  "portIds": [
+    "AU00020",
+    "AU00021"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/bunc/04bun-c",
+  "freq": 2,
+  "freqInfo": "毎日5:30～19:00",
+  "bbox": [
+    151.14103,
+    -34.08272,
+    151.15133,
+    -34.05634
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Elafonisos Ferries",
+  "routeName": "プンダ～エラフォニソス",
+  "portIds": [
+    "GR00121",
+    "GR00122"
+  ],
+  "url": "https://elafonisosferries.gr/jan-feb27/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    22.97936,
+    36.50799,
+    22.98458,
+    36.52008
+  ],
+  "lastChecked": "2026-12-24"
+}

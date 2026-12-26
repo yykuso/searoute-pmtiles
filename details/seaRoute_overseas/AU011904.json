@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Connections（SeaLink）",
+  "routeName": "ダーウィン（カレン・ベイ）～ウルミヤンガ（バサースト島）",
+  "portIds": [
+    "AU00099",
+    "AU00101"
+  ],
+  "url": "https://www.islandconnections.com.au/tiwi-islands/ferry-information/ferry-timetable/",
+  "freq": 2,
+  "freqInfo": "木・金・日",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    130.60495,
+    -12.45197,
+    130.8202,
+    -11.75247
+  ],
+  "lastChecked": "2026-12-24"
+}

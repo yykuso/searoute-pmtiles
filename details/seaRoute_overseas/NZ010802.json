@@ -1,0 +1,17 @@
+{
+  "businessName": "Belaire Ferries（ベレア）",
+  "routeName": "オークランド（ダウンタウン）～ラキノ島",
+  "portIds": [
+    "NZ00009",
+    "NZ00022"
+  ],
+  "url": "https://at.govt.nz/bus-train-ferry/fares-and-discounts/ferry-fares",
+  "freq": 2,
+  "bbox": [
+    174.7668,
+    -36.84275,
+    174.95324,
+    -36.7263
+  ],
+  "lastChecked": "2026-12-24"
+}

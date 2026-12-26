@@ -1,0 +1,19 @@
+{
+  "businessName": "독도크루즈（独島クルーズ）",
+  "routeName": "浦項～鬱陵（沙洞）",
+  "portIds": [
+    "KR00016",
+    "KR00014"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "独島ドリーム",
+  "bbox": [
+    129.37869,
+    36.05096,
+    130.88759,
+    37.4627
+  ],
+  "lastChecked": "2026-12-24"
+}

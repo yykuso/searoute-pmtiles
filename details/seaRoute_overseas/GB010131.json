@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ガラナック～ケレラ島",
+  "portIds": [
+    "GB00064",
+    "GB00065"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/gallanach-kerrera/",
+  "freq": 2,
+  "bbox": [
+    -5.51741,
+    56.39701,
+    -5.51057,
+    56.39984
+  ],
+  "lastChecked": "2026-12-24"
+}

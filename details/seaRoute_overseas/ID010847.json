@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "ジャンカル（ジャワ島）～カリアンゲット（マドゥラ島）",
+  "portIds": [
+    "ID00107",
+    "ID00050"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    113.92818,
+    -7.71447,
+    114.21084,
+    -7.05746
+  ],
+  "lastChecked": "2026-12-24"
+}

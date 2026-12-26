@@ -1,0 +1,18 @@
+{
+  "businessName": "Ærøfærgerne（エーロ市）",
+  "routeName": "フォーボー～スービュー（エーロ島）",
+  "portIds": [
+    "DK00024",
+    "DK00058"
+  ],
+  "url": "https://www.aeroe-ferry.dk/en/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    10.22384,
+    54.94166,
+    10.25972,
+    55.09284
+  ],
+  "lastChecked": "2026-12-24"
+}

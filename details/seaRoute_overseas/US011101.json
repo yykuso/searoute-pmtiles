@@ -1,0 +1,18 @@
+{
+  "businessName": "ワットコム郡",
+  "routeName": "グースベリー・ポイント～ラミ島",
+  "portIds": [
+    "US00067",
+    "US00068"
+  ],
+  "url": "https://whatcom-news.com/lummi-island-ferry-remains-out-of-service-tuesday_236285/",
+  "freq": 2,
+  "shipName": "Whatcom Chief",
+  "bbox": [
+    -122.68131,
+    48.72044,
+    -122.67013,
+    48.73123
+  ],
+  "lastChecked": "2026-12-24"
+}

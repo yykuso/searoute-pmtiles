@@ -1,0 +1,20 @@
+{
+  "businessName": "聲威實業",
+  "routeName": "大水坑～荔枝窩～吉澳～鴨洲",
+  "portIds": [
+    "HK00054",
+    "HK00030",
+    "HK00031",
+    "HK00032"
+  ],
+  "url": "https://www.td.gov.hk/tc/transport_in_hong_kong/public_transport/ferries/kaito_services_map/service_details/index.html",
+  "freq": 2,
+  "freqInfo": "火曜（祝日を除く）に1往復",
+  "bbox": [
+    114.21946,
+    22.41101,
+    114.33815,
+    22.55042
+  ],
+  "lastChecked": "2026-12-24"
+}

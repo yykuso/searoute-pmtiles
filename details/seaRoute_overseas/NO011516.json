@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "クロッカロイ～ヒェッリングホルメン",
+  "portIds": [
+    "NO00369",
+    "NO00370"
+  ],
+  "url": "https://snelandia.no/reise/rutetabeller/",
+  "freq": 2,
+  "bbox": [
+    23.5727,
+    70.57529,
+    23.64313,
+    70.60382
+  ],
+  "lastChecked": "2026-12-24"
+}

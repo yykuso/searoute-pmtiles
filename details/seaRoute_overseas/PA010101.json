@@ -1,0 +1,20 @@
+{
+  "businessName": "Taboga Express",
+  "routeName": "アマドール（パナマ市）～タボガ島",
+  "portIds": [
+    "PA00001",
+    "PA00002"
+  ],
+  "url": "https://tabogaexpress.com/tickets/",
+  "freq": 2,
+  "freqInfo": "平日4～5便",
+  "shipName": "Taboga Express／Island Express II",
+  "durationInfo": "約30分",
+  "bbox": [
+    -79.55423,
+    8.79809,
+    -79.52084,
+    8.91186
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "（事業者未確認）",
+  "routeName": "イコアラシ（ベレン）～コチジュバ島",
+  "portIds": [
+    "BR00052",
+    "BR00060"
+  ],
+  "url": "https://www.oliberal.com/belem/2-turno-transporte-entre-icoaraci-e-cotijuba-sera-gratuito-neste-domingo-25-1.1185452",
+  "freq": 3,
+  "freqInfo": "日に数往復（市の航路は1日3往復）",
+  "durationInfo": "約40分",
+  "bbox": [
+    -48.5571,
+    -1.29873,
+    -48.49102,
+    -1.25353
+  ],
+  "lastChecked": "2026-12-24"
+}

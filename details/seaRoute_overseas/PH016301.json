@@ -1,0 +1,18 @@
+{
+  "businessName": "St. Benedict Ocean Shipping Lines",
+  "routeName": "バリンゴアン～ギンシリバン（カミギン島）",
+  "portIds": [
+    "PH00117",
+    "PH00119"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "durationInfo": "約45分",
+  "bbox": [
+    124.78824,
+    9.00625,
+    124.8468,
+    9.09879
+  ],
+  "lastChecked": "2026-12-24"
+}

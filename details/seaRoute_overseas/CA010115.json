@@ -1,0 +1,19 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "レンコントル・イースト～ベイ・ラルジャン",
+  "portIds": [
+    "CA00035",
+    "CA00036"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/o-rencontr/",
+  "freq": 2,
+  "shipName": "MV Terra Nova",
+  "durationInfo": "約1時間45分",
+  "bbox": [
+    -55.19011,
+    47.54718,
+    -54.87531,
+    47.61007
+  ],
+  "lastChecked": "2026-12-24"
+}

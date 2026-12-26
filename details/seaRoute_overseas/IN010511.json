@@ -1,0 +1,27 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～リトルアンダマン島～カーニコバル島～チョウラ島～テレッサ島～カッチャル島～ナンコウリー～キャンベル湾",
+  "portIds": [
+    "IN00002",
+    "IN00012",
+    "IN00013",
+    "IN00014",
+    "IN00015",
+    "IN00016",
+    "IN00017",
+    "IN00018"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/citizen-charter.html",
+  "info": "ニコバルは許可が必要。外国人は行けない",
+  "freq": 2,
+  "freqInfo": "第2・第4木曜",
+  "shipName": "MV Sentinel",
+  "durationInfo": "約3日",
+  "bbox": [
+    92.55968,
+    6.9857,
+    93.95383,
+    11.68119
+  ],
+  "lastChecked": "2026-12-24"
+}

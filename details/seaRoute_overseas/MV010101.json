@@ -1,0 +1,18 @@
+{
+  "businessName": "MTCC（RTL）",
+  "routeName": "マーレ～ヴィリマレ",
+  "portIds": [
+    "MV00001",
+    "MV00002"
+  ],
+  "url": "https://raajje.mv/177365",
+  "freq": 2,
+  "freqInfo": "24時間運航",
+  "bbox": [
+    73.48744,
+    4.17092,
+    73.50158,
+    4.17519
+  ],
+  "lastChecked": "2026-12-24"
+}

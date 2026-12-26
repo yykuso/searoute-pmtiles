@@ -1,0 +1,19 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "ストックホルム～ヴァクスホルム～ボーダ～ソレンクローカ",
+  "portIds": [
+    "SE00065",
+    "SE00067",
+    "SE00087",
+    "SE00088"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.08054,
+    59.31843,
+    18.69895,
+    59.4432
+  ],
+  "lastChecked": "2026-12-24"
+}

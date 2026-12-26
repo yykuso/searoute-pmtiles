@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社。Jesselton Point ターミナル）",
+  "routeName": "コタキナバル（サウス・ジェティ）～マヌカン島",
+  "portIds": [
+    "MY00037",
+    "MY00038"
+  ],
+  "url": "https://jesseltonpoint.com.my/schedule",
+  "freq": 2,
+  "freqInfo": "毎日、出発8:00～15:00ごろ、戻りの最終16:00",
+  "durationInfo": "約30分",
+  "bbox": [
+    116.00511,
+    5.97198,
+    116.07832,
+    5.99302
+  ],
+  "lastChecked": "2026-12-24"
+}

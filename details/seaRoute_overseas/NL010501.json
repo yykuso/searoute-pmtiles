@@ -1,0 +1,21 @@
+{
+  "businessName": "Fietsveer Tholen - Yerseke（Zeeland.com掲載）",
+  "routeName": "トーレン～イェルセケ",
+  "portIds": [
+    "NL00015",
+    "NL00016"
+  ],
+  "url": "https://www.zeeland.com/en/visit/9710_en/ferry-tholen-yerseke",
+  "info": "季節運航（2026年は6/4～8/28の木・金中心）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "6/4～8/28の木・金が中心",
+  "durationInfo": "約1時間",
+  "bbox": [
+    4.03884,
+    51.49654,
+    4.16906,
+    51.52334
+  ],
+  "lastChecked": "2026-12-24"
+}

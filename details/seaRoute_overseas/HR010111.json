@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "トコン（パシュマン島）～ビオグラード",
+  "portIds": [
+    "HR00031",
+    "HR00032"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/biograd_-_tkon_pasman",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    15.41879,
+    43.9251,
+    15.43973,
+    43.93937
+  ],
+  "lastChecked": "2026-12-24"
+}

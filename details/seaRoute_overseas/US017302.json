@@ -1,0 +1,18 @@
+{
+  "businessName": "Gulf Islands Ferry（マナティー郡）",
+  "routeName": "ブレイデントン～コキーナビーチ（アンナマリア島）",
+  "portIds": [
+    "US00268",
+    "US00270"
+  ],
+  "url": "https://www.mysuncoast.com/2026/09/02/gulf-islands-ferry-adds-coquina-beach-third-stop/",
+  "freq": 2,
+  "freqInfo": "水～日曜、各方向4便（報道）",
+  "bbox": [
+    -82.69619,
+    27.44806,
+    -82.57025,
+    27.5282
+  ],
+  "lastChecked": "2026-12-24"
+}

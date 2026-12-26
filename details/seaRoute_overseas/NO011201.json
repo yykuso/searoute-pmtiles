@@ -1,0 +1,17 @@
+{
+  "businessName": "Bygdøyfergen（ビグドイフェルゲン）",
+  "routeName": "オスロ（市庁舎桟橋）～ビグドイ",
+  "portIds": [
+    "NO00063",
+    "NO00064"
+  ],
+  "url": "https://api.entur.io/journey-planner/v3/graphql",
+  "freq": 2,
+  "bbox": [
+    10.70107,
+    59.90427,
+    10.73148,
+    59.91073
+  ],
+  "lastChecked": "2026-12-24"
+}

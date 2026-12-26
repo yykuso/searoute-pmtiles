@@ -1,0 +1,19 @@
+{
+  "businessName": "Palm Beach Ferries（Fantasea）",
+  "routeName": "パーム・ビーチ～エタロング～ワグスタッフ",
+  "portIds": [
+    "AU00024",
+    "AU00032",
+    "AU00033"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/wage/04wag-e",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    151.31249,
+    -33.59575,
+    151.3437,
+    -33.51701
+  ],
+  "lastChecked": "2026-12-24"
+}

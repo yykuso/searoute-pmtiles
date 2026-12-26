@@ -1,0 +1,18 @@
+{
+  "businessName": "West Coast Launch（Gitxaała Enterprises と提携）",
+  "routeName": "プリンス・ルパート（カウ・ベイ）～キトカトラ",
+  "portIds": [
+    "CA00156",
+    "CA00155"
+  ],
+  "url": "https://gitxaalanation.com/ferries/",
+  "freq": 1,
+  "freqInfo": "週2便（金・日）",
+  "bbox": [
+    -130.43926,
+    53.79515,
+    -130.19898,
+    54.32037
+  ],
+  "lastChecked": "2026-12-24"
+}

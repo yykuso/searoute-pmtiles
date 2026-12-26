@@ -1,0 +1,20 @@
+{
+  "businessName": "Vedettes de Bréhat",
+  "routeName": "エルキー～ブレア島",
+  "portIds": [
+    "FR00065",
+    "FR00064"
+  ],
+  "url": "https://vedettesdebrehat.com/-Brehat-depuis-Erquy-19-?lang=en",
+  "info": "4～10月の指定日のみ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4月～10月の指定日（2026年）",
+  "bbox": [
+    -3.00451,
+    48.63596,
+    -2.47782,
+    48.83797
+  ],
+  "lastChecked": "2026-12-24"
+}

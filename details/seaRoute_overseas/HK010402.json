@@ -1,0 +1,23 @@
+{
+  "businessName": "Tsui Wah Ferry（翠華船務）",
+  "routeName": "馬料水～深涌～荔枝荘～塔門～赤徑～黄石",
+  "portIds": [
+    "HK00023",
+    "HK00024",
+    "HK00025",
+    "HK00026",
+    "HK00027",
+    "HK00028"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/kaito_services_map/service_details/index.html",
+  "freq": 2,
+  "freqInfo": "平日は1日2往復",
+  "durationInfo": "馬料水～塔門 約1時間30分",
+  "bbox": [
+    114.21468,
+    22.41714,
+    114.36048,
+    22.48493
+  ],
+  "lastChecked": "2026-12-24"
+}

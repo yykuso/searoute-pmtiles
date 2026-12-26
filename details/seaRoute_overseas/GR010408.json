@@ -1,0 +1,25 @@
+{
+  "businessName": "Blue Star Ferries（Attica）",
+  "routeName": "テッサロニキ～リムノス～ミティリーニ～ヒオス～サモス～フルニ～イカリア～ミコノス～シロス～ピレウス",
+  "portIds": [
+    "GR00045",
+    "GR00043",
+    "GR00039",
+    "GR00005",
+    "GR00042",
+    "GR00041",
+    "GR00040",
+    "GR00026",
+    "GR00024",
+    "GR00016"
+  ],
+  "url": "https://www.bluestarferries.com/en-gb/informations/2026/01-5-26-09-5-26-itineraries-modifications-due-to-bad-weather-conditions",
+  "freq": 2,
+  "bbox": [
+    22.74666,
+    37.39033,
+    26.9635,
+    40.63522
+  ],
+  "lastChecked": "2026-12-24"
+}

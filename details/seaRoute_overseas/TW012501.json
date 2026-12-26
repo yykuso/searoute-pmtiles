@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "岐頭～鳥嶼",
+  "portIds": [
+    "TW00034",
+    "TW00035"
+  ],
+  "url": "https://www.penghu-nsa.gov.tw/ChiHoOneLer/transport/Traffic/IslandHoppingTraffic/IHT01.htm",
+  "freq": 2,
+  "shipName": "鳥嶼號ほか",
+  "durationInfo": "約20分",
+  "bbox": [
+    119.60937,
+    23.64673,
+    119.65649,
+    23.65991
+  ],
+  "lastChecked": "2026-12-24"
+}

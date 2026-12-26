@@ -1,0 +1,25 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 85）",
+  "routeName": "マウメレ～カラオトア～ボネラテ～ジャンペア～カユアディ～ジナト～ベンテン（スラヤール島）～バンタエン～マカッサル",
+  "portIds": [
+    "ID00172",
+    "ID00254",
+    "ID00170",
+    "ID00106",
+    "ID00255",
+    "ID00256",
+    "ID00171",
+    "ID00257",
+    "ID00148"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/965732/jadwal-tol-laut-km-sabuk-nusantara-85-mulai-1-juni-2026-benteng-selayar-jinatotiba-makassar-8-juni",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 85",
+  "bbox": [
+    119.31537,
+    -8.61461,
+    122.22111,
+    -5.11722
+  ],
+  "lastChecked": "2026-12-24"
+}

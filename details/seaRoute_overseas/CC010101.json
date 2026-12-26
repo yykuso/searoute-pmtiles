@@ -1,0 +1,18 @@
+{
+  "businessName": "ココス諸島の公共フェリー",
+  "routeName": "ウェスト島～ホーム島",
+  "portIds": [
+    "CC00001",
+    "CC00002"
+  ],
+  "url": "https://cocoskeelingislands.com.au/what-to-know-before-you-come/ferry-timetable/",
+  "freq": 2,
+  "freqInfo": "月～土",
+  "bbox": [
+    96.83007,
+    -12.15671,
+    96.8924,
+    -12.11696
+  ],
+  "lastChecked": "2026-12-24"
+}

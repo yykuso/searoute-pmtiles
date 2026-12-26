@@ -1,0 +1,20 @@
+{
+  "businessName": "Marine Atlantic",
+  "routeName": "アルジェンシア～ノース・シドニー",
+  "portIds": [
+    "CA00070",
+    "CA00069"
+  ],
+  "url": "https://vocm.com/2026/06/26/marine-atlantic-extends-argentia-run-until-october-3/",
+  "info": "夏の季節運航（2026年は6/19～10/3）",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "2026年は6月19日～10月3日に週3便（検索で得た公式ページの記載）",
+  "bbox": [
+    -60.24562,
+    46.2074,
+    -53.95955,
+    47.34108
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "モーロイ～シルダ",
+  "portIds": [
+    "NO00290",
+    "NO00321"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-bat/",
+  "freq": 2,
+  "bbox": [
+    5.11624,
+    61.93343,
+    5.20611,
+    62.01311
+  ],
+  "lastChecked": "2026-12-24"
+}

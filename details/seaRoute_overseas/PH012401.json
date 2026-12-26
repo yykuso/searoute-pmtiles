@@ -1,0 +1,17 @@
+{
+  "businessName": "Trans-Asia Shipping Lines、Cokaliong Shipping Lines",
+  "routeName": "セブ～マスバテ",
+  "portIds": [
+    "PH00002",
+    "PH00045"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.61217,
+    10.29266,
+    124.18872,
+    12.38592
+  ],
+  "lastChecked": "2026-12-24"
+}

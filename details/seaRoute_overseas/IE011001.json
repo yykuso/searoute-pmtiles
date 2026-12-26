@@ -1,0 +1,19 @@
+{
+  "businessName": "Sherkin Island Ferry（Carbery Isle Ferries）",
+  "routeName": "ボルティモア～シャーキン島",
+  "portIds": [
+    "IE00021",
+    "IE00024"
+  ],
+  "url": "https://www.discoverireland.ie/cork/sherkin-island-ferry",
+  "freq": 2,
+  "freqInfo": "通年・毎日",
+  "durationInfo": "約10分",
+  "bbox": [
+    -9.39899,
+    51.47664,
+    -9.37481,
+    51.48324
+  ],
+  "lastChecked": "2026-12-24"
+}

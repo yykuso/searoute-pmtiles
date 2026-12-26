@@ -1,0 +1,17 @@
+{
+  "businessName": "海通客運",
+  "routeName": "沈家門（半升洞）～普陀山",
+  "portIds": [
+    "CN00044",
+    "CN00043"
+  ],
+  "url": "https://www.sina.cn/weibo/detail/5373744237249967.html",
+  "freq": 2,
+  "bbox": [
+    122.31716,
+    29.94335,
+    122.37594,
+    29.97642
+  ],
+  "lastChecked": "2026-12-24"
+}

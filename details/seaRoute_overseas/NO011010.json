@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "アウクラ～ホッリングスホルメン",
+  "portIds": [
+    "NO00095",
+    "NO00096"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.91745,
+    62.77516,
+    6.97311,
+    62.78049
+  ],
+  "lastChecked": "2026-12-24"
+}

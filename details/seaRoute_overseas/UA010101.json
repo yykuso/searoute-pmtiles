@@ -1,0 +1,19 @@
+{
+  "businessName": "セヴァストポリ市の海上公共交通",
+  "routeName": "セヴァストポリ（アルチレリースカヤ湾）～北側（セーヴェルナヤ）",
+  "portIds": [
+    "UA00001",
+    "UA00002"
+  ],
+  "url": "https://www.ridus.ru/shtorm-v-sevastopole-narushit-grafik-paromov-7-dekabrya-1007862.html",
+  "info": "空襲警報の時は運休",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    33.51877,
+    44.61378,
+    33.53557,
+    44.62589
+  ],
+  "lastChecked": "2026-12-24"
+}

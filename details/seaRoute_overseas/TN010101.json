@@ -1,0 +1,17 @@
+{
+  "businessName": "Sonotrak（ソノトラック）",
+  "routeName": "スファックス～シディ・ユーセフ（ケルケナ諸島）",
+  "portIds": [
+    "TN00002",
+    "TN00003"
+  ],
+  "url": "https://www.lapresse.tn/2026/12/22/sfax-kerkennah-deux-traversees-annulees-en-raison-du-mauvais-temps/",
+  "freq": 2,
+  "bbox": [
+    10.76396,
+    34.6577,
+    10.97058,
+    34.7277
+  ],
+  "lastChecked": "2026-12-24"
+}

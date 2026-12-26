@@ -1,0 +1,18 @@
+{
+  "businessName": "Waxholmsbolaget（ヴァクスホルム汽船）",
+  "routeName": "フールスンド～ヘーグマシェー～セーデレング（ヘンマレー）",
+  "portIds": [
+    "SE00025",
+    "SE00106",
+    "SE00107"
+  ],
+  "url": "https://waxholmsbolaget.linjetidtabeller.se/",
+  "freq": 2,
+  "bbox": [
+    18.79074,
+    59.64202,
+    18.92547,
+    59.66278
+  ],
+  "lastChecked": "2026-12-24"
+}

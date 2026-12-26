@@ -1,0 +1,18 @@
+{
+  "businessName": "Central Coast Ferries",
+  "routeName": "ウォイウォイ～エンパイア・ベイ",
+  "portIds": [
+    "AU00030",
+    "AU00031"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/empb/04emp-b",
+  "freq": 2,
+  "freqInfo": "毎日6:30～19:20",
+  "bbox": [
+    151.32506,
+    -33.49316,
+    151.36411,
+    -33.48137
+  ],
+  "lastChecked": "2026-12-24"
+}

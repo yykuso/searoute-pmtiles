@@ -1,0 +1,18 @@
+{
+  "businessName": "ANENDYK",
+  "routeName": "スファキア～ガヴドス",
+  "portIds": [
+    "GR00086",
+    "GR00089"
+  ],
+  "url": "https://anendyk.gr/routes/",
+  "freq": 1,
+  "freqInfo": "週数便（冬）",
+  "bbox": [
+    24.11785,
+    34.84529,
+    24.13604,
+    35.1998
+  ],
+  "lastChecked": "2026-12-24"
+}

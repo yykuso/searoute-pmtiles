@@ -1,0 +1,20 @@
+{
+  "businessName": "帆利航運（凱旋客輪）",
+  "routeName": "成功～綠島",
+  "portIds": [
+    "TW00033",
+    "TW00022"
+  ],
+  "url": "https://www.storm.mg/lifestyle/11150244",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4～8月の木・金",
+  "durationInfo": "約75～90分",
+  "bbox": [
+    121.37379,
+    22.65895,
+    121.47496,
+    23.09771
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "エーレグルンド～グレーセー島",
+  "portIds": [
+    "SE00028",
+    "SE00029"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/grasoleden/",
+  "freq": 2,
+  "durationInfo": "約5分",
+  "bbox": [
+    18.44679,
+    60.34079,
+    18.4617,
+    60.34616
+  ],
+  "lastChecked": "2026-12-24"
+}

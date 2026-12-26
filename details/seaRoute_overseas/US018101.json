@@ -1,0 +1,18 @@
+{
+  "businessName": "Chebeague Transportation Company",
+  "routeName": "カズンズ島～シェビーグ島",
+  "portIds": [
+    "US00287",
+    "US00249"
+  ],
+  "url": "https://www.ctcferry.org/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -70.14128,
+    43.71627,
+    -70.12665,
+    43.75176
+  ],
+  "lastChecked": "2026-12-24"
+}

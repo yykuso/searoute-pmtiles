@@ -1,0 +1,21 @@
+{
+  "businessName": "FRS Express des Îles",
+  "routeName": "ポワンタピートル～テール・ド・オー（レ・サント）",
+  "portIds": [
+    "GP00001",
+    "GP00003"
+  ],
+  "url": "https://www.frs-express.com/en/boat-tickets-for-les-saintes",
+  "info": "12/4～5/10と7～8月の季節運航（月金土日）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "月金土日（季節運航）",
+  "durationInfo": "約1時間",
+  "bbox": [
+    -61.58988,
+    15.86872,
+    -61.49648,
+    16.24094
+  ],
+  "lastChecked": "2026-12-24"
+}

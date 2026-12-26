@@ -1,0 +1,17 @@
+{
+  "businessName": "ハバナ湾の渡船（市営）",
+  "routeName": "ハバナ（ルス桟橋）～カサブランカ",
+  "portIds": [
+    "CU00003",
+    "CU00005"
+  ],
+  "url": "https://www.directoriocubano.info/cuba/lancha-casablanca-disputa-muelle-luz/",
+  "freq": 2,
+  "bbox": [
+    -82.34655,
+    23.13379,
+    -82.34276,
+    23.14193
+  ],
+  "lastChecked": "2026-12-24"
+}

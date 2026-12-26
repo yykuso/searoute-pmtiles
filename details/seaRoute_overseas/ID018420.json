@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "スラットパンジャン～タンジュン・ピナン",
+  "portIds": [
+    "ID00011",
+    "ID00052"
+  ],
+  "url": "https://www.riautime.com/news/detail/10933/tarif-tiket-kapal-dari-selatpanjang-naik-mulai-1-februari-2026",
+  "freq": 2,
+  "bbox": [
+    102.61711,
+    0.93203,
+    104.43829,
+    1.267
+  ],
+  "lastChecked": "2026-12-24"
+}

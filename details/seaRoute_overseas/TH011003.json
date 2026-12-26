@@ -1,0 +1,18 @@
+{
+  "businessName": "Bundhaya Speed Boat（ブンダヤ）",
+  "routeName": "プーケット～アオナン",
+  "portIds": [
+    "TH00026",
+    "TH00030"
+  ],
+  "url": "https://www.bundhayaspeedboat.com/routes",
+  "freq": 2,
+  "durationInfo": "約1時間～1時間10分",
+  "bbox": [
+    98.41478,
+    7.85812,
+    98.79849,
+    8.04758
+  ],
+  "lastChecked": "2026-12-24"
+}

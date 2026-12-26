@@ -1,0 +1,19 @@
+{
+  "businessName": "Nexus（シールズ・フェリー）",
+  "routeName": "サウス・シールズ～ノース・シールズ",
+  "portIds": [
+    "GB00156",
+    "GB00157"
+  ],
+  "url": "https://travelnortheast.uk/ways-to-travel/ferry/",
+  "freq": 2,
+  "freqInfo": "30分間隔",
+  "durationInfo": "約7分",
+  "bbox": [
+    -1.4439,
+    54.99729,
+    -1.44139,
+    55.00386
+  ],
+  "lastChecked": "2026-12-24"
+}

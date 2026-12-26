@@ -1,0 +1,18 @@
+{
+  "businessName": "Société des traversiers du Québec（STQ・ケベック州フェリー公社）",
+  "routeName": "サン・ジョゼフ・ド・ラ・リーヴ～イル・オー・クードル",
+  "portIds": [
+    "CA00045",
+    "CA00046"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-lisle-aux-coudres-saint-joseph-de-la-rive/horaire",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    -70.39276,
+    47.42064,
+    -70.36538,
+    47.44879
+  ],
+  "lastChecked": "2026-12-24"
+}

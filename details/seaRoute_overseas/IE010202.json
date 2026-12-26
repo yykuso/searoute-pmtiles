@@ -1,0 +1,20 @@
+{
+  "businessName": "Doolin Ferry Co.（ドゥーリン・フェリー）",
+  "routeName": "ドゥーリン～イニシュマーン島",
+  "portIds": [
+    "IE00009",
+    "IE00007"
+  ],
+  "url": "https://doolinferry.com/aran-islands-ferry-sailing-times/",
+  "info": "季節運航（2027年は2/28～11/1）",
+  "note": "season",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    -9.57976,
+    53.01539,
+    -9.40615,
+    53.10829
+  ],
+  "lastChecked": "2026-12-24"
+}

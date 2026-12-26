@@ -1,0 +1,22 @@
+{
+  "businessName": "普陀区東極海運",
+  "routeName": "嵊泗（沈家湾）～東極島（庙子湖）",
+  "portIds": [
+    "CN00056",
+    "CN00064"
+  ],
+  "url": "https://tidenews.com.cn/news.html?id=3419722",
+  "info": "5月1日～10月31日だけ運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "1日1往復（5月1日～10月31日）",
+  "shipName": "舟山群岛昌盛・富强",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    122.13222,
+    30.1886,
+    122.68394,
+    30.60079
+  ],
+  "lastChecked": "2026-12-24"
+}

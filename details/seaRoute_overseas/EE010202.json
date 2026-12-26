@@ -1,0 +1,17 @@
+{
+  "businessName": "Kihnu Veeteed",
+  "routeName": "ソル（ヒーウマー島）～トリーギ（サーレマー島）",
+  "portIds": [
+    "EE00010",
+    "EE00011"
+  ],
+  "url": "https://www.veeteed.com/",
+  "freq": 2,
+  "bbox": [
+    22.52064,
+    58.59175,
+    22.72375,
+    58.69119
+  ],
+  "lastChecked": "2026-12-24"
+}

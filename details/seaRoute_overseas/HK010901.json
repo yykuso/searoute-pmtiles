@@ -1,0 +1,18 @@
+{
+  "businessName": "翠華旅遊",
+  "routeName": "馬料水～東平洲",
+  "portIds": [
+    "HK00023",
+    "HK00029"
+  ],
+  "url": "https://www.traway.com.hk/",
+  "freq": 2,
+  "freqInfo": "主に週末・祝日。1日1往復",
+  "bbox": [
+    114.21468,
+    22.41714,
+    114.43517,
+    22.55566
+  ],
+  "lastChecked": "2026-12-24"
+}

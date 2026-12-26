@@ -1,0 +1,18 @@
+{
+  "businessName": "（各社）",
+  "routeName": "沈家門～大岙（六横島）",
+  "portIds": [
+    "CN00096",
+    "CN00062"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "各方向1日6便",
+  "bbox": [
+    122.13342,
+    29.77141,
+    122.27669,
+    29.9434
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "ホースシュー・ベイ～スナッグ・コーブ（ボウエン島）",
+  "portIds": [
+    "CA00091",
+    "CA00093"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.33135,
+    49.37932,
+    -123.27128,
+    49.38605
+  ],
+  "lastChecked": "2026-12-24"
+}

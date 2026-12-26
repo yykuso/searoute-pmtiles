@@ -1,0 +1,27 @@
+{
+  "businessName": "PELNI（KM Ciremai）",
+  "routeName": "ジャカルタ～スラバヤ～マカッサル～バウバウ～アンボン～ソロン～マノクワリ～ナビレ～ビアク～セルイ～ジャヤプラ",
+  "portIds": [
+    "ID00335",
+    "ID00147",
+    "ID00148",
+    "ID00149",
+    "ID00242",
+    "ID00154",
+    "ID00155",
+    "ID00085",
+    "ID00156",
+    "ID00247",
+    "ID00157"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987520/jadwal-kapal-pelni-km-ciremai-hingga-24-desember-tambah-rute-manowarifakfaksorong-jayapura-serui",
+  "freq": 2,
+  "shipName": "KM Ciremai",
+  "bbox": [
+    106.88239,
+    -7.19641,
+    140.76606,
+    -0.31296
+  ],
+  "lastChecked": "2026-12-24"
+}

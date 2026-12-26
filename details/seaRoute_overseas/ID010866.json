@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "クパン（ティモール島）～ナイクリウ（ティモール島）",
+  "portIds": [
+    "ID00055",
+    "ID00110"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    123.51897,
+    -10.21737,
+    123.81381,
+    -9.47174
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "トラン（ハートヤーオ）～リボン島",
+  "portIds": [
+    "TH00051",
+    "TH00039"
+  ],
+  "url": "https://www.nationtv.tv/news/current-issue/378975360",
+  "freq": 2,
+  "durationInfo": "約20分",
+  "bbox": [
+    99.39771,
+    7.25952,
+    99.40489,
+    7.31105
+  ],
+  "lastChecked": "2026-12-24"
+}

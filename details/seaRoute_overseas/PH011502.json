@@ -1,0 +1,18 @@
+{
+  "businessName": "Atienza Inter-Island Ferries",
+  "routeName": "マニラ～ティリック（ルバング島）",
+  "portIds": [
+    "PH00055",
+    "PH00025"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "shipName": "MV June Aster",
+  "bbox": [
+    120.20192,
+    13.8158,
+    120.96314,
+    14.5954
+  ],
+  "lastChecked": "2026-12-24"
+}

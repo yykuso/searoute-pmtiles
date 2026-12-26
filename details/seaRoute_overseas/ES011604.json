@@ -1,0 +1,19 @@
+{
+  "businessName": "Naviera Mar de Ons",
+  "routeName": "バイオーナ～シエス諸島",
+  "portIds": [
+    "ES00054",
+    "ES00053"
+  ],
+  "url": "https://www.mardeons.es/precios-y-horarios/",
+  "info": "聖週間と5/15～9/15の運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -8.89984,
+    42.12045,
+    -8.84034,
+    42.22628
+  ],
+  "lastChecked": "2026-12-24"
+}

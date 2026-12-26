@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "イーゲロイ～ショッタ",
+  "portIds": [
+    "NO00137",
+    "NO00139"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.13144,
+    65.67723,
+    12.43218,
+    65.82191
+  ],
+  "lastChecked": "2026-12-24"
+}

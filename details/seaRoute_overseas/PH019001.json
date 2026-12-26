@@ -1,0 +1,19 @@
+{
+  "businessName": "Weesam Express",
+  "routeName": "バコロド～イロイロ",
+  "portIds": [
+    "PH00009",
+    "PH00010"
+  ],
+  "url": "https://pamasahe.com/posts/weesam-express-releases-holy-week-2026-travel-advisory-for-bacolod-iloilo-route",
+  "freq": 2,
+  "freqInfo": "1日数便",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    122.57387,
+    10.67662,
+    122.9406,
+    10.75803
+  ],
+  "lastChecked": "2026-12-24"
+}

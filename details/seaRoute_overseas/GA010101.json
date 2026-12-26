@@ -1,0 +1,17 @@
+{
+  "businessName": "（複数社。Logimar 241、NGV ほか民間各社）",
+  "routeName": "リーブルヴィル（ポール・モール）～ポールジャンティ",
+  "portIds": [
+    "GA00001",
+    "GA00002"
+  ],
+  "url": "https://gabonmediatime.com/tarifs-maritimes-libreville-port-gentil-les-voyageurs-abandonnes-au-diktat-des-compagnies-par-le-ministere-des-transports/",
+  "freq": 2,
+  "bbox": [
+    8.78777,
+    -0.71445,
+    9.43318,
+    0.40203
+  ],
+  "lastChecked": "2026-12-24"
+}

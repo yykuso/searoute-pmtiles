@@ -1,0 +1,19 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "コトカ～キルコンマー～ランッキ～ハーパサーリ",
+  "portIds": [
+    "FI00108",
+    "FI00109",
+    "FI00110",
+    "FI00111"
+  ],
+  "url": "https://yhteysalus.fi/kotka-pyhtaan-reitti/",
+  "freq": 2,
+  "bbox": [
+    26.95592,
+    60.28599,
+    27.18564,
+    60.45992
+  ],
+  "lastChecked": "2026-12-24"
+}

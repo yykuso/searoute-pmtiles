@@ -1,0 +1,20 @@
+{
+  "businessName": "Gozo Channel（ゴゾ・チャンネル）",
+  "routeName": "チェルケウワ～イムジャール（ゴゾ島）",
+  "portIds": [
+    "MT00002",
+    "MT00003"
+  ],
+  "url": "https://www.gozochannel.com/ferry/schedule/",
+  "freq": 2,
+  "freqInfo": "通年・終日（12月25日と1月1日の昼は運休）",
+  "shipName": "Ta' Pinu、Gaudos、Malita",
+  "durationInfo": "約25分",
+  "bbox": [
+    14.29884,
+    35.98909,
+    14.33106,
+    36.0254
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Songserm（ソンサーム）",
+  "routeName": "サムイ島～パンガン島",
+  "portIds": [
+    "TH00011",
+    "TH00008"
+  ],
+  "url": "https://songserm.com/discover/787/koh-samui-to-koh-phangan-ferry-with-songserm-timetable-boat-types-and-departure-piers",
+  "freq": 3,
+  "freqInfo": "1日6便（2026年12月の例）",
+  "durationInfo": "客船 約50分、高速艇 約20分",
+  "bbox": [
+    99.91076,
+    9.5381,
+    99.98345,
+    9.7086
+  ],
+  "lastChecked": "2026-12-24"
+}

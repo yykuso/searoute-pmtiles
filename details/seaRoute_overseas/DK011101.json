@@ -1,0 +1,19 @@
+{
+  "businessName": "Egholmfærgen（オールボー市）",
+  "routeName": "オールボー～エーホルム島",
+  "portIds": [
+    "DK00037",
+    "DK00038"
+  ],
+  "url": "https://www.aalborg.dk/mit-liv/trafik-og-parkering/trafik-og-veje/faerger-og-broer/egholmfaergen",
+  "freq": 2,
+  "freqInfo": "30分ごと",
+  "durationInfo": "約5分",
+  "bbox": [
+    9.87617,
+    57.05877,
+    9.88201,
+    57.06127
+  ],
+  "lastChecked": "2026-12-24"
+}

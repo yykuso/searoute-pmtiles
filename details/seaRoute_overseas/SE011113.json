@@ -1,0 +1,19 @@
+{
+  "businessName": "Blekingetrafiken",
+  "routeName": "ロンネビー・マリーナ～シェーレー島",
+  "portIds": [
+    "SE00168",
+    "SE00166"
+  ],
+  "url": "https://www.blekingetrafiken.se/reseinformation/skargardstrafik/ronneby-skargard/",
+  "info": "夏だけ運航（冬は運休。2027年夏に再開予定）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    15.0509,
+    56.13826,
+    15.30191,
+    56.1746
+  ],
+  "lastChecked": "2026-12-24"
+}

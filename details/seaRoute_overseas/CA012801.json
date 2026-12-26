@@ -1,0 +1,18 @@
+{
+  "businessName": "Lund Water Taxi",
+  "routeName": "ランド～サバリー島",
+  "portIds": [
+    "CA00159",
+    "CA00160"
+  ],
+  "url": "https://www.lundwatertaxi.com/schedule",
+  "freq": 2,
+  "freqInfo": "通年（7～8月はおおむね毎時、ほかの時期は本数少。要予約）",
+  "bbox": [
+    -124.78026,
+    49.94573,
+    -124.76253,
+    49.98126
+  ],
+  "lastChecked": "2026-12-24"
+}

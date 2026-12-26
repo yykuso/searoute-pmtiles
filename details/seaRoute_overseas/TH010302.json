@@ -1,0 +1,18 @@
+{
+  "businessName": "Raja Ferry（ラチャー）",
+  "routeName": "ドンサック～パンガン島（トンサラ）",
+  "portIds": [
+    "TH00013",
+    "TH00008"
+  ],
+  "url": "https://www.rajaferryport.com/",
+  "freq": 2,
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    99.74331,
+    9.32916,
+    99.98411,
+    9.70883
+  ],
+  "lastChecked": "2026-12-24"
+}

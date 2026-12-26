@@ -1,0 +1,18 @@
+{
+  "businessName": "Finferries（国の群島交通）",
+  "routeName": "テールサロ～サラヴァイネン～リエッティネン（ヴェルクア群島、ハッケンパー延長あり）",
+  "portIds": [
+    "FI00035",
+    "FI00099",
+    "FI00100"
+  ],
+  "url": "https://yhteysalus.fi/velkuan-reitti/",
+  "freq": 2,
+  "bbox": [
+    21.69359,
+    60.42366,
+    21.75456,
+    60.46722
+  ],
+  "lastChecked": "2026-12-24"
+}

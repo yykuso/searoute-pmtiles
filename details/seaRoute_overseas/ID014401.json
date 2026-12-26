@@ -1,0 +1,20 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 92）",
+  "routeName": "スラバヤ～マサレンボ～クラマイアン～マサレンボ～カリアンゲット",
+  "portIds": [
+    "ID00147",
+    "ID00268",
+    "ID00269",
+    "ID00050"
+  ],
+  "url": "https://koran-jakarta.com/2026-02-11/info-mudik-lebaran-2026-pt-pelni-siapkan-15-armada-kapal-untuk-wilayah-jawa-timur/amp",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 92",
+  "bbox": [
+    112.66568,
+    -7.19641,
+    114.60223,
+    -5.03463
+  ],
+  "lastChecked": "2026-12-24"
+}

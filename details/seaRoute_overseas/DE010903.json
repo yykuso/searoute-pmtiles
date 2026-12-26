@@ -1,0 +1,21 @@
+{
+  "businessName": "Adler-Schiffe（アドラー）",
+  "routeName": "ヴィスマール～キルヒドルフ（ポール島）",
+  "portIds": [
+    "DE00053",
+    "DE00054"
+  ],
+  "url": "https://www.adler-schiffe.de/wp-content/uploads/2025/08/Broschuere_Ostkueste_2026_web.pdf",
+  "info": "4～10月の運航。冬は休み",
+  "note": "season",
+  "freq": 3,
+  "freqInfo": "4～10月 毎日3往復。ヴィスマール11:00・14:00・16:30発、ポール島9:30・12:30・15:30発",
+  "durationInfo": "約1時間",
+  "bbox": [
+    11.43368,
+    53.89753,
+    11.4597,
+    53.99501
+  ],
+  "lastChecked": "2026-12-24"
+}

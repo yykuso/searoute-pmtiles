@@ -1,0 +1,19 @@
+{
+  "businessName": "Northland Ferries（ノースランド・フェリーズ）",
+  "routeName": "オプア～オキアト（車両フェリー）",
+  "portIds": [
+    "NZ00032",
+    "NZ00033"
+  ],
+  "url": "https://northlandferries.co.nz/bay-of-islands-ferry/",
+  "freq": 2,
+  "freqInfo": "約10分間隔",
+  "durationInfo": "約10分",
+  "bbox": [
+    174.11824,
+    -35.31242,
+    174.12033,
+    -35.305
+  ],
+  "lastChecked": "2026-12-24"
+}

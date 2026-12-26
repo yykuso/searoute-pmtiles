@@ -1,0 +1,18 @@
+{
+  "businessName": "Franjti Shipping（Auki Express）",
+  "routeName": "ホニアラ（ガダルカナル島）～アウキ（マライタ島）",
+  "portIds": [
+    "SB00001",
+    "SB00002"
+  ],
+  "url": "https://www.sima.gov.sb/wp-content/uploads/16.-2026-Domestic-Vessel-Schedule-as-of-15-to-21-June-2026.pdf",
+  "freq": 2,
+  "shipName": "Auki Express",
+  "bbox": [
+    159.95552,
+    -9.42889,
+    160.696,
+    -8.77423
+  ],
+  "lastChecked": "2026-12-24"
+}

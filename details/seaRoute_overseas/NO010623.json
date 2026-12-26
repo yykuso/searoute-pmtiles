@@ -1,0 +1,19 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "ネッツトランド～フォルドイ～ヘブネス～イェルサ（リフュルケ地区フェリー580）",
+  "portIds": [
+    "NO00221",
+    "NO00228",
+    "NO00229",
+    "NO00224"
+  ],
+  "url": "https://www.kolumbus.no/reise/rutetabeller/bat-og-ferje/",
+  "freq": 2,
+  "bbox": [
+    5.85801,
+    59.32896,
+    6.03621,
+    59.35357
+  ],
+  "lastChecked": "2026-12-24"
+}

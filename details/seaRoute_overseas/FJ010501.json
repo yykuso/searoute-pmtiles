@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ナトビ～ナブワル",
+  "portIds": [
+    "FJ00009",
+    "FJ00010"
+  ],
+  "url": "https://www.fbcnews.com.fj/news/300000-passengers-use-natovi-nabouwalu-jetties-annually/",
+  "freq": 2,
+  "freqInfo": "24時間体制で複数便",
+  "bbox": [
+    178.58687,
+    -17.67607,
+    178.68529,
+    -16.99297
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "Saronic Ferries",
+  "routeName": "ピレウス～アギストリ",
+  "portIds": [
+    "GR00016",
+    "GR00047"
+  ],
+  "url": "https://www.sf.gr/en",
+  "freq": 2,
+  "freqInfo": "1日1～2便",
+  "shipName": "Poseidonas",
+  "durationInfo": "約1時間40分",
+  "bbox": [
+    23.36867,
+    37.70815,
+    23.64152,
+    37.94733
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Angel Island Tiburon Ferry",
+  "routeName": "ティブロン～エンジェル島",
+  "portIds": [
+    "US00081",
+    "US00082"
+  ],
+  "url": "https://angelislandferry.com/",
+  "freq": 2,
+  "durationInfo": "約15分",
+  "bbox": [
+    -122.45549,
+    37.86867,
+    -122.4353,
+    37.87274
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Finferries（国の道路フェリー）",
+  "routeName": "ナウヴォ～コルポー（パルネース）",
+  "portIds": [
+    "FI00031",
+    "FI00032"
+  ],
+  "url": "https://www.finferries.fi/en/ferry-traffic/ferries-and-schedules/nagu-korpo.html",
+  "freq": 2,
+  "bbox": [
+    21.69152,
+    60.16382,
+    21.70453,
+    60.16589
+  ],
+  "lastChecked": "2026-12-24"
+}

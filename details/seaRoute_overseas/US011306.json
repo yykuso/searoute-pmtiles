@@ -1,0 +1,17 @@
+{
+  "businessName": "San Francisco Bay Ferry（WETA）",
+  "routeName": "サウスサンフランシスコ～オークランド・アラメダ",
+  "portIds": [
+    "US00078",
+    "US00071"
+  ],
+  "url": "https://www.sfbayferry.com/routes-schedules/south-san-francisco/",
+  "freq": 2,
+  "bbox": [
+    -122.37721,
+    37.66373,
+    -122.28019,
+    37.80034
+  ],
+  "lastChecked": "2026-12-24"
+}

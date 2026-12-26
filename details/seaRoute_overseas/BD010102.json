@@ -1,0 +1,17 @@
+{
+  "businessName": "（各社）",
+  "routeName": "クミラ～グプトチョラ（サンドウィップ島）",
+  "portIds": [
+    "BD00005",
+    "BD00006"
+  ],
+  "url": "https://www.prothomalo.com/bangladesh/district/1gduztmsyh",
+  "freq": 2,
+  "bbox": [
+    91.54357,
+    22.50463,
+    91.69233,
+    22.51477
+  ],
+  "lastChecked": "2026-12-24"
+}

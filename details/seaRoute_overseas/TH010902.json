@@ -1,0 +1,19 @@
+{
+  "businessName": "Andaman Wave Master",
+  "routeName": "クラビ（クロンジラード）～ピピ島（トンサイ）",
+  "portIds": [
+    "TH00028",
+    "TH00027"
+  ],
+  "url": "https://www.andamanwavemaster.com/ferry/",
+  "freq": 2,
+  "shipName": "Nautica Express",
+  "durationInfo": "約2時間",
+  "bbox": [
+    98.77086,
+    7.72113,
+    98.90586,
+    8.04585
+  ],
+  "lastChecked": "2026-12-24"
+}

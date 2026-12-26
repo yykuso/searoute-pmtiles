@@ -1,0 +1,19 @@
+{
+  "businessName": "Barcas Rio",
+  "routeName": "プラサ・キンゼ（リオ）～ココタ（イーリャ・ド・ゴヴェルナドール）",
+  "portIds": [
+    "BR00022",
+    "BR00025"
+  ],
+  "url": "https://diariodotransporte.com.br/2026/06/24/barcas-do-rio-de-janeiro-tem-reforco-na-operacao-e-mudancas-de-horarios-nesta-quarta-feira-24-para-jogo-da-selecao-brasileira/",
+  "freq": 2,
+  "freqInfo": "平日中心",
+  "durationInfo": "約55分",
+  "bbox": [
+    -43.17766,
+    -22.90204,
+    -43.15445,
+    -22.80407
+  ],
+  "lastChecked": "2026-12-24"
+}

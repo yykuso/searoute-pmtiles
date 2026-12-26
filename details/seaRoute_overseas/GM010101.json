@@ -1,0 +1,19 @@
+{
+  "businessName": "Gambia Ferry Services（ガンビア港湾公社）",
+  "routeName": "バンジュール～バラ",
+  "portIds": [
+    "GM00001",
+    "GM00002"
+  ],
+  "url": "https://allafrica.com/stories/202603250682.html",
+  "freq": 2,
+  "shipName": "Barra ほか",
+  "durationInfo": "約30分（就航式の航行は28分）",
+  "bbox": [
+    -16.5721,
+    13.44653,
+    -16.54729,
+    13.48348
+  ],
+  "lastChecked": "2026-12-24"
+}

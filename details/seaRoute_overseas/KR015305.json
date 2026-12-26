@@ -1,0 +1,20 @@
+{
+  "businessName": "해광운수（海光運輸）",
+  "routeName": "莞島～青山島～麗瑞島",
+  "portIds": [
+    "KR00022",
+    "KR00263",
+    "KR00267"
+  ],
+  "url": "https://www.komsa.or.kr/prog/pssgCurState/kor/sub03_0202/list.do",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "ソムサラン7号",
+  "bbox": [
+    126.75947,
+    33.98783,
+    126.92319,
+    34.32165
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Boreal（ボレアル）",
+  "routeName": "ストックヴォーゲン～トレーナ",
+  "portIds": [
+    "NO00153",
+    "NO00152"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.10249,
+    66.33938,
+    13.00239,
+    66.50764
+  ],
+  "lastChecked": "2026-12-24"
+}

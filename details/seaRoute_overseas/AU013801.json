@@ -1,0 +1,21 @@
+{
+  "businessName": "Bass Strait Freight",
+  "routeName": "ブリッドポート～フリンダース島（レディ・バロン）",
+  "portIds": [
+    "AU00086",
+    "AU00087"
+  ],
+  "url": "https://bassstraitfreight.com.au/schedule/",
+  "info": "旅客と車は火曜の便だけ予約できる",
+  "freq": 2,
+  "freqInfo": "旅客は火曜便のみ",
+  "shipName": "Matthew Flinders III・IV",
+  "durationInfo": "約8時間",
+  "bbox": [
+    147.39678,
+    -41.00992,
+    148.27663,
+    -40.21496
+  ],
+  "lastChecked": "2026-12-24"
+}

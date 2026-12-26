@@ -1,0 +1,19 @@
+{
+  "businessName": "Yélo（ラ・ロシェル公共交通）",
+  "routeName": "ラ・ロシェル旧港～メディアテーク",
+  "portIds": [
+    "FR00099",
+    "FR00101"
+  ],
+  "url": "https://www.yelo-larochelle.fr/services/passeur-bus-de-mer/",
+  "freq": 2,
+  "freqInfo": "呼び出し制",
+  "durationInfo": "約3分",
+  "bbox": [
+    -1.15425,
+    46.15415,
+    -1.15354,
+    46.15609
+  ],
+  "lastChecked": "2026-12-24"
+}

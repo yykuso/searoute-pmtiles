@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària",
+  "routeName": "マラガ～メリリャ",
+  "portIds": [
+    "ES00048",
+    "ES00049"
+  ],
+  "url": "https://elfarodemelilla.es/la-ope-2026-registra-en-melilla-un-aumento-del-193-de-vehiculos-y-del-185-de-pasajeros-frente-al-descenso-general/",
+  "freq": 1,
+  "freqInfo": "週6往復",
+  "shipName": "Rusadir",
+  "bbox": [
+    -4.41812,
+    35.28563,
+    -2.92104,
+    36.71607
+  ],
+  "lastChecked": "2026-12-24"
+}

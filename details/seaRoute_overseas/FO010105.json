@@ -1,0 +1,19 @@
+{
+  "businessName": "Strandfaraskip Landsins（フェロー公共交通公社）",
+  "routeName": "ガムララット～ヘストゥル島",
+  "portIds": [
+    "FO00011",
+    "FO00012"
+  ],
+  "url": "https://www.ssl.fo/en/timetable/ferry/61-gamlaraett-hestur",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "shipName": "HSC Erla Kongsdóttir",
+  "bbox": [
+    -6.88288,
+    61.95653,
+    -6.81679,
+    61.96243
+  ],
+  "lastChecked": "2026-12-24"
+}

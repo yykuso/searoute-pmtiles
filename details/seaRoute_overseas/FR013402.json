@@ -1,0 +1,18 @@
+{
+  "businessName": "IZILO（ロリアン都市圏の船バス）",
+  "routeName": "ロリアン（ケ・デ・ザンド）～ポール・ルイ（ラ・ポワント）",
+  "portIds": [
+    "FR00111",
+    "FR00113"
+  ],
+  "url": "https://www.lorientbretagnesudtourisme.fr/fr/pratique/se-deplacer/bus-batobus",
+  "freq": 2,
+  "freqInfo": "通年",
+  "bbox": [
+    -3.35782,
+    47.71162,
+    -3.34747,
+    47.744
+  ],
+  "lastChecked": "2026-12-24"
+}

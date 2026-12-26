@@ -1,0 +1,18 @@
+{
+  "businessName": "ANEM Ferries",
+  "routeName": "カリムノス～プセリモス～コス",
+  "portIds": [
+    "GR00012",
+    "GR00078",
+    "GR00007"
+  ],
+  "url": "https://anemferries.gr/dromologia/",
+  "freq": 2,
+  "bbox": [
+    26.98726,
+    36.89866,
+    27.2907,
+    36.94872
+  ],
+  "lastChecked": "2026-12-24"
+}

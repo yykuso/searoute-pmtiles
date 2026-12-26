@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バウバウ（ブトン島）～ワアラ（ムナ島）",
+  "portIds": [
+    "ID00080",
+    "ID00081"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    122.60037,
+    -5.45622,
+    122.61551,
+    -5.42573
+  ],
+  "lastChecked": "2026-12-24"
+}

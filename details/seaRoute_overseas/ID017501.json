@@ -1,0 +1,20 @@
+{
+  "businessName": "PELNI（KM Kelud）",
+  "routeName": "ジャカルタ～バタム～タンジュン・バライ・カリムン～ベラワン",
+  "portIds": [
+    "ID00335",
+    "ID00338",
+    "ID00339",
+    "ID00340"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/987655/jadwal-kapal-pelni-km-kelud-hingga-28-desember-voyage-42-47-jakarta-batam-tj-karimun-medan-5kali",
+  "freq": 2,
+  "shipName": "KM Kelud",
+  "bbox": [
+    98.67895,
+    -6.10378,
+    106.97518,
+    3.91137
+  ],
+  "lastChecked": "2026-12-24"
+}

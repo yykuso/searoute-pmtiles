@@ -1,0 +1,19 @@
+{
+  "businessName": "Somarco（Barcazas Somarco）",
+  "routeName": "オルノピレン～レプテプ",
+  "portIds": [
+    "CL00037",
+    "CL00038"
+  ],
+  "url": "https://www.barcazas.cl/informacion-de-ruta/",
+  "freq": 2,
+  "freqInfo": "両方向に運航",
+  "shipName": "Kotaix ほか",
+  "bbox": [
+    -72.48413,
+    -42.48855,
+    -72.43102,
+    -41.97156
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Aremiti",
+  "routeName": "パペーテ（タヒチ島）～ヴァイアレ（モーレア島）",
+  "portIds": [
+    "PF00002",
+    "PF00003"
+  ],
+  "url": "https://www.aremitiexpress.com/en/home/",
+  "freq": 2,
+  "shipName": "Aremiti 5・6",
+  "bbox": [
+    -149.778,
+    -17.54057,
+    -149.56928,
+    -17.52016
+  ],
+  "lastChecked": "2026-12-24"
+}

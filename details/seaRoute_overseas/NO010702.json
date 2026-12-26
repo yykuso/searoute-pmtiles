@@ -1,0 +1,18 @@
+{
+  "businessName": "Fosen Namsos Sjø（フォーセン・ナムソス・ショー）",
+  "routeName": "デュロイ～マウスンドヴァール～スーラ",
+  "portIds": [
+    "NO00030",
+    "NO00032",
+    "NO00033"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    8.50077,
+    63.79927,
+    8.68241,
+    63.87337
+  ],
+  "lastChecked": "2026-12-24"
+}

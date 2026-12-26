@@ -1,0 +1,18 @@
+{
+  "businessName": "Passage East Ferry（パッセージ・イースト・フェリー）",
+  "routeName": "パッセージ・イースト～バリーハック",
+  "portIds": [
+    "IE00033",
+    "IE00034"
+  ],
+  "url": "https://passageferry.ie/",
+  "freq": 2,
+  "freqInfo": "随時運航",
+  "bbox": [
+    -6.97304,
+    52.24019,
+    -6.96855,
+    52.24465
+  ],
+  "lastChecked": "2026-12-24"
+}

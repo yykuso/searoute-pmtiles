@@ -1,0 +1,18 @@
+{
+  "businessName": "DFDS",
+  "routeName": "プール～セント・ヘリア（ジャージー島）",
+  "portIds": [
+    "GB00015",
+    "JE00001"
+  ],
+  "url": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-jersey",
+  "freq": 2,
+  "durationInfo": "約4時間30分～",
+  "bbox": [
+    -2.2821,
+    49.16255,
+    -1.87898,
+    50.70753
+  ],
+  "lastChecked": "2026-12-24"
+}

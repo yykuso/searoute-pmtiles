@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "リアビグダ～ストランダ",
+  "portIds": [
+    "NO00085",
+    "NO00086"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    6.94943,
+    62.30755,
+    7.00574,
+    62.30972
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Kihnu Veeteed",
+  "routeName": "ロフキュラ～スヴィビ（ヴォルムシ島）",
+  "portIds": [
+    "EE00007",
+    "EE00009"
+  ],
+  "url": "https://www.veeteed.com/",
+  "freq": 2,
+  "bbox": [
+    23.31269,
+    58.90483,
+    23.42476,
+    58.97046
+  ],
+  "lastChecked": "2026-12-24"
+}

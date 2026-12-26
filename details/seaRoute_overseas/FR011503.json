@@ -1,0 +1,19 @@
+{
+  "businessName": "Finist'mer",
+  "routeName": "ラニルデュ～ウェサン島",
+  "portIds": [
+    "FR00062",
+    "FR00058"
+  ],
+  "url": "https://www.finist-mer.fr/horaires/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -5.05475,
+    48.46905,
+    -4.75372,
+    48.4715
+  ],
+  "lastChecked": "2026-12-24"
+}

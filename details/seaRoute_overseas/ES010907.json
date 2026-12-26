@@ -1,0 +1,20 @@
+{
+  "businessName": "Fred. Olsen Express",
+  "routeName": "サン・セバスティアン～プラヤ・サンティアゴ～バジェ・グラン・レイ（ラ・ゴメラ島）",
+  "portIds": [
+    "ES00031",
+    "ES00034",
+    "ES00035"
+  ],
+  "url": "https://www.fredolsen.es/es/comprar/rutas",
+  "freq": 2,
+  "shipName": "Benchi Express",
+  "durationInfo": "約70分",
+  "bbox": [
+    -17.33283,
+    28.0155,
+    -17.108,
+    28.08652
+  ],
+  "lastChecked": "2026-12-24"
+}

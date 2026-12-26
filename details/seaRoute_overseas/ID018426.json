@@ -1,0 +1,19 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ドゥマイ～ルパット島",
+  "portIds": [
+    "ID00387",
+    "ID00388"
+  ],
+  "url": "https://www.riaunews.com/2026/10/06/dishub-riau-tambah-armada-roro-dumai-rupat-antrean-kendaraan-diharapkan-berkurang/",
+  "freq": 2,
+  "freqInfo": "平日12往復相当（12 trip）、土日13 trip",
+  "shipName": "KMP Muria、KMP Kakap、KMP Swarna Dharma、KMP Persada Nusantara",
+  "bbox": [
+    101.41811,
+    1.69685,
+    101.45939,
+    1.72379
+  ],
+  "lastChecked": "2026-12-24"
+}

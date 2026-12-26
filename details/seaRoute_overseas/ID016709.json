@@ -1,0 +1,20 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "クパン～ワインガプ～レンバル（ロンボク島）～スラバヤ",
+  "portIds": [
+    "ID00048",
+    "ID00058",
+    "ID00027",
+    "ID00147"
+  ],
+  "url": "https://ntt.viva.co.id/news/4373-penumpang-nataru-di-waingapu-naik-3-persen-dlu-siapkan-dua-kapal-sekaligus",
+  "freq": 2,
+  "shipName": "KM Dharma Kartika 5",
+  "bbox": [
+    112.65909,
+    -10.72252,
+    123.52688,
+    -6.8086
+  ],
+  "lastChecked": "2026-12-24"
+}

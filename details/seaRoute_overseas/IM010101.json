@@ -1,0 +1,18 @@
+{
+  "businessName": "Isle of Man Steam Packet Company（マン島汽船）",
+  "routeName": "ダグラス～ヒーシャム",
+  "portIds": [
+    "IM00001",
+    "GB00165"
+  ],
+  "url": "https://www.steam-packet.com/news/isle-of-man-steam-packet-company-reveal-enhanced-ireland-liverpool-and-heysham-schedule-for-2026-and-2027",
+  "freq": 2,
+  "shipName": "Manxman",
+  "bbox": [
+    -4.47278,
+    53.93347,
+    -2.91354,
+    54.15075
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Star Philippines Shipping Lines",
+  "routeName": "セブ～ナバル（ビリラン島）～カトバロガン（サマール島）",
+  "portIds": [
+    "PH00018",
+    "PH00133",
+    "PH00134"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.91402,
+    10.174,
+    124.87738,
+    11.77471
+  ],
+  "lastChecked": "2026-12-24"
+}

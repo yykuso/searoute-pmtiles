@@ -1,0 +1,17 @@
+{
+  "businessName": "San Francisco Bay Ferry（WETA）",
+  "routeName": "リッチモンド～サンフランシスコ（フェリービル）",
+  "portIds": [
+    "US00076",
+    "US00073"
+  ],
+  "url": "https://www.sfbayferry.com/routes-schedules/richmond/",
+  "freq": 2,
+  "bbox": [
+    -122.41648,
+    37.79522,
+    -122.35948,
+    37.90902
+  ],
+  "lastChecked": "2026-12-24"
+}

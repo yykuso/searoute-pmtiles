@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "クヴァンネ～リッキエム",
+  "portIds": [
+    "NO00099",
+    "NO00100"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    8.487,
+    62.87899,
+    8.53134,
+    62.88843
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,19 @@
+{
+  "businessName": "Discovery Bay Transportation（愉景湾航運）",
+  "routeName": "中環～愉景湾",
+  "portIds": [
+    "HK00020",
+    "HK00021"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "約25分",
+  "bbox": [
+    114.01796,
+    22.28819,
+    114.15742,
+    22.30142
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "トロンハイム～ブレクスタ",
+  "portIds": [
+    "NO00026",
+    "NO00027"
+  ],
+  "url": "https://www.atb.no/reiseinformasjon/",
+  "freq": 2,
+  "bbox": [
+    9.6678,
+    63.43673,
+    10.39688,
+    63.6864
+  ],
+  "lastChecked": "2026-12-24"
+}

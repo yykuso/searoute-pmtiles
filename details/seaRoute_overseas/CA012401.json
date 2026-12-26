@@ -1,0 +1,21 @@
+{
+  "businessName": "Compagnie de navigation des Basques",
+  "routeName": "トロワ・ピストル～レ・ゼスクーマン",
+  "portIds": [
+    "CA00152",
+    "CA00153"
+  ],
+  "url": "https://traversiercnb.ca/",
+  "info": "季節運航（2027年春に再開）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（2026年は10月18日まで）",
+  "shipName": "L'Héritage I",
+  "bbox": [
+    -69.38834,
+    48.13397,
+    -69.18674,
+    48.34596
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "詠傑海運科技",
+  "routeName": "台南（安平）～馬公",
+  "portIds": [
+    "TW00045",
+    "TW00009"
+  ],
+  "url": "https://news.ltn.com.tw/news/Tainan/paper/1760954",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏だけ。火・金に1往復",
+  "shipName": "雙吉福氣",
+  "durationInfo": "約2時間30分",
+  "bbox": [
+    119.53689,
+    22.95488,
+    120.17408,
+    23.56201
+  ],
+  "lastChecked": "2026-12-24"
+}

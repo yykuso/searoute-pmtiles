@@ -1,0 +1,18 @@
+{
+  "businessName": "South Ferry",
+  "routeName": "ノースヘブン（サグハーバー側）～シェルター島",
+  "portIds": [
+    "US00193",
+    "US00194"
+  ],
+  "url": "https://www.southferry.com/",
+  "freq": 2,
+  "freqInfo": "10～15分ごと、通年365日",
+  "bbox": [
+    -72.31734,
+    41.03962,
+    -72.31548,
+    41.04444
+  ],
+  "lastChecked": "2026-12-24"
+}

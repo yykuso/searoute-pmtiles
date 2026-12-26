@@ -1,0 +1,20 @@
+{
+  "businessName": "Stena Line（ステナライン）",
+  "routeName": "ベルファスト～ケアンライアン",
+  "portIds": [
+    "GB00162",
+    "GB00163"
+  ],
+  "url": "https://www.stenaline.co.uk/routes/cairnryan-belfast",
+  "freq": 3,
+  "freqInfo": "1日多数（公式は1日12便の選択肢）",
+  "shipName": "Stena Superfast VII、VIII",
+  "durationInfo": "約2時間15分",
+  "bbox": [
+    -5.8794,
+    54.63656,
+    -5.03679,
+    55.03421
+  ],
+  "lastChecked": "2026-12-24"
+}

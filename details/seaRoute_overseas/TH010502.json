@@ -1,0 +1,19 @@
+{
+  "businessName": "Boonsiri（ブンシリ）",
+  "routeName": "トラート（レムソック）～クート島",
+  "portIds": [
+    "TH00016",
+    "TH00017"
+  ],
+  "url": "https://boonsiriferry.com/en/timetable",
+  "freq": 3,
+  "freqInfo": "1日3往復",
+  "durationInfo": "約1時間",
+  "bbox": [
+    102.5695,
+    11.70735,
+    102.58813,
+    12.03629
+  ],
+  "lastChecked": "2026-12-24"
+}

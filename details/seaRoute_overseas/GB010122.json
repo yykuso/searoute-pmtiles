@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ウイグ（スカイ島）～ロックマディ（ノース・ユイスト島）",
+  "portIds": [
+    "GB00052",
+    "GB00053"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/uig-lochmaddy/",
+  "freq": 2,
+  "bbox": [
+    -7.15739,
+    57.58076,
+    -6.371,
+    57.61958
+  ],
+  "lastChecked": "2026-12-24"
+}

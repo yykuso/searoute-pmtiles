@@ -1,0 +1,17 @@
+{
+  "businessName": "Coonatramar",
+  "routeName": "プンタレナス～プラヤ・ナランホ",
+  "portIds": [
+    "CR00001",
+    "CR00003"
+  ],
+  "url": "https://coonatramar.com/181212-2/",
+  "freq": 2,
+  "bbox": [
+    -84.97072,
+    9.94234,
+    -84.84883,
+    9.97824
+  ],
+  "lastChecked": "2026-12-24"
+}

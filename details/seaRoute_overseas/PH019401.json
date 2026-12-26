@@ -1,0 +1,20 @@
+{
+  "businessName": "OceanJet",
+  "routeName": "タグビララン～ラジ（シキホール島）～プラリデル",
+  "portIds": [
+    "PH00003",
+    "PH00157",
+    "PH00110"
+  ],
+  "url": "https://pamasahe.com/posts/oceanjet-opens-bookings-for-tagbilaran-lazi-and-plaridel-ferry-route",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "durationInfo": "約4時間",
+  "bbox": [
+    123.63822,
+    8.60761,
+    123.84658,
+    9.64959
+  ],
+  "lastChecked": "2026-12-24"
+}

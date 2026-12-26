@@ -1,0 +1,17 @@
+{
+  "businessName": "Corsica Linea（コルシカ・リネア）",
+  "routeName": "マルセイユ～プロプリアーノ",
+  "portIds": [
+    "FR00018",
+    "FR00020"
+  ],
+  "url": "https://www.corsicalinea.com/traversees/traversee-marseille-propriano/",
+  "freq": 2,
+  "bbox": [
+    5.30854,
+    41.67726,
+    8.90038,
+    43.31226
+  ],
+  "lastChecked": "2026-12-24"
+}

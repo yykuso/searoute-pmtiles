@@ -1,0 +1,21 @@
+{
+  "businessName": "Navix",
+  "routeName": "ヴァンヌ～ウア島",
+  "portIds": [
+    "FR00072",
+    "FR00026"
+  ],
+  "url": "https://www.navix.fr/wp-content/uploads/2026/03/2026-DOC-INDIV-Houat-Hoedic-P26-31.pdf",
+  "info": "季節運航（2026年は4/4～9/30）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "7/6～8/28が夏ダイヤ、4/4～7/5・8/29～9/30は計画による。夏はヴァンヌ9:05発、帰り18:45発",
+  "durationInfo": "約2時間",
+  "bbox": [
+    -2.95777,
+    47.39301,
+    -2.76169,
+    47.63805
+  ],
+  "lastChecked": "2026-12-24"
+}

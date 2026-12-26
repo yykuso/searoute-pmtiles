@@ -1,0 +1,21 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 27）",
+  "routeName": "ビマ～ラブアン・バジョ～ボネラテ～ベンテン（スラヤール島）～マカッサル",
+  "portIds": [
+    "ID00169",
+    "ID00035",
+    "ID00170",
+    "ID00171",
+    "ID00148"
+  ],
+  "url": "https://kupang.tribunnews.com/bisnis/964737/jadwal-tol-laut-km-sabuk-nusantara-27-bulan-mei-juni-2026-sore-ini-dari-bima-tiba-makassar-27-mei",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 27",
+  "bbox": [
+    118.69503,
+    -8.50096,
+    121.07759,
+    -5.11785
+  ],
+  "lastChecked": "2026-12-24"
+}

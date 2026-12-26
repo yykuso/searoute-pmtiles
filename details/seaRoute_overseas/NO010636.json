@@ -1,0 +1,17 @@
+{
+  "businessName": "Norled（ノールレッド）",
+  "routeName": "カウパンゲル～フロンニンゲン",
+  "portIds": [
+    "NO00309",
+    "NO00310"
+  ],
+  "url": "https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/",
+  "freq": 2,
+  "bbox": [
+    7.07939,
+    61.10779,
+    7.25149,
+    61.1829
+  ],
+  "lastChecked": "2026-12-24"
+}

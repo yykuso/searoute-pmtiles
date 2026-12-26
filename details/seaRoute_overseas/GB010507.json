@@ -1,0 +1,19 @@
+{
+  "businessName": "Orkney Ferries（オークニー・フェリーズ）",
+  "routeName": "ホートン～ライネス（ホイ島）～フロッタ島～ロングホープ",
+  "portIds": [
+    "GB00089",
+    "GB00090",
+    "GB00091",
+    "GB00092"
+  ],
+  "url": "https://www.orkneyferries.co.uk/timetables",
+  "freq": 2,
+  "bbox": [
+    -3.20559,
+    58.80107,
+    -3.13077,
+    58.91689
+  ],
+  "lastChecked": "2026-12-24"
+}

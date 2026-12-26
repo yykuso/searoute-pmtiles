@@ -1,0 +1,17 @@
+{
+  "businessName": "GNV",
+  "routeName": "ジェノヴァ～ポルト・トッレス",
+  "portIds": [
+    "IT00001",
+    "IT00004"
+  ],
+  "url": "https://www.gnv.it/it/destinazioni-traghetti/sardegna/genova-porto-torres",
+  "freq": 2,
+  "bbox": [
+    8.39277,
+    40.84128,
+    8.94074,
+    44.41237
+  ],
+  "lastChecked": "2026-12-24"
+}

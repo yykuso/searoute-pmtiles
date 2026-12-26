@@ -1,0 +1,19 @@
+{
+  "businessName": "（各社）",
+  "routeName": "桃花島～登歩島～蚂蚁島",
+  "portIds": [
+    "CN00063",
+    "CN00103",
+    "CN00104"
+  ],
+  "url": "https://news.qq.com/rain/a/20260207A03SMW00",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "bbox": [
+    122.25772,
+    29.84398,
+    122.28995,
+    29.86471
+  ],
+  "lastChecked": "2026-12-24"
+}

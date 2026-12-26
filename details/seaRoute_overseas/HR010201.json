@@ -1,0 +1,19 @@
+{
+  "businessName": "TP Line",
+  "routeName": "オリブ～シルバ～プレムダ～ザダル",
+  "portIds": [
+    "HR00025",
+    "HR00026",
+    "HR00027",
+    "HR00029"
+  ],
+  "url": "https://tp-line.hr/hr/plovidbeni-red/9401",
+  "freq": 2,
+  "bbox": [
+    14.57255,
+    44.11763,
+    15.22587,
+    44.38065
+  ],
+  "lastChecked": "2026-12-24"
+}

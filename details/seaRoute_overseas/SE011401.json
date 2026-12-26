@@ -1,0 +1,17 @@
+{
+  "businessName": "Ressel Rederi",
+  "routeName": "ヴェステルヴィーク～ハッセレー島",
+  "portIds": [
+    "SE00178",
+    "SE00179"
+  ],
+  "url": "https://www.hasselo.com/om-hasselo/hitta-hit/fran-vastervik/",
+  "freq": 2,
+  "bbox": [
+    16.6424,
+    57.7286,
+    16.74328,
+    57.83116
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "businessName": "Fullers360（フラーズ）",
+  "routeName": "オークランド（ダウンタウン）～ガルフ・ハーバー",
+  "portIds": [
+    "NZ00009",
+    "NZ00014"
+  ],
+  "url": "https://www.fullers.co.nz/timetables-and-fares",
+  "freq": 2,
+  "bbox": [
+    174.76777,
+    -36.84019,
+    174.83185,
+    -36.62436
+  ],
+  "lastChecked": "2026-12-24"
+}

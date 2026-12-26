@@ -1,0 +1,18 @@
+{
+  "businessName": "SeaLink（タウンズビル）",
+  "routeName": "タウンズビル～パーム島",
+  "portIds": [
+    "AU00052",
+    "AU00054"
+  ],
+  "url": "https://www.palmcouncil.qld.gov.au/Explore/Getting-to-Palm",
+  "freq": 1,
+  "freqInfo": "週最大6往復",
+  "bbox": [
+    146.55715,
+    -19.25491,
+    146.82649,
+    -18.74177
+  ],
+  "lastChecked": "2026-12-24"
+}

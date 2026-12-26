@@ -1,0 +1,19 @@
+{
+  "businessName": "Star Ferry（天星小輪）",
+  "routeName": "湾仔～尖沙咀",
+  "portIds": [
+    "HK00006",
+    "HK00005"
+  ],
+  "url": "https://www.starferry.com.hk/en/service",
+  "freq": 3,
+  "freqInfo": "1日3往復以上（多数）",
+  "durationInfo": "約8分",
+  "bbox": [
+    114.16807,
+    22.28334,
+    114.17609,
+    22.29324
+  ],
+  "lastChecked": "2026-12-24"
+}

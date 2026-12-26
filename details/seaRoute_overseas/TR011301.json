@@ -1,0 +1,21 @@
+{
+  "businessName": "ムーラ市",
+  "routeName": "ギュルリュク～クユクシュラジュク",
+  "portIds": [
+    "TR00069",
+    "TR00070"
+  ],
+  "url": "https://www.hamlegazetesi.com.tr/muglada-deniz-ulasiminda-yaz-sezonu-basladi",
+  "info": "夏だけ運航",
+  "note": "season",
+  "freq": 3,
+  "freqInfo": "夏季（約150日、1日3便）",
+  "durationInfo": "約30分",
+  "bbox": [
+    27.58473,
+    37.23799,
+    27.59682,
+    37.2737
+  ],
+  "lastChecked": "2026-12-24"
+}

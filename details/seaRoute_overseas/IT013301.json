@@ -1,0 +1,17 @@
+{
+  "businessName": "ACTV（9番）",
+  "routeName": "ブラーノ～トルチェッロ",
+  "portIds": [
+    "IT00083",
+    "IT00084"
+  ],
+  "url": "https://actv.avmspa.it/it/content/orari-servizio-di-navigazione-0",
+  "freq": 2,
+  "bbox": [
+    12.41164,
+    45.48758,
+    12.4167,
+    45.49506
+  ],
+  "lastChecked": "2026-12-24"
+}

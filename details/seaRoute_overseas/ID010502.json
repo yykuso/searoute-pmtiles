@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry（ほかの事業者も運航）",
+  "routeName": "メラク～バカウヘニ（スマトラ島）",
+  "portIds": [
+    "ID00028",
+    "ID00029"
+  ],
+  "url": "https://www.asdp.id/",
+  "freq": 2,
+  "bbox": [
+    105.75443,
+    -5.93204,
+    105.99576,
+    -5.86795
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "River Navigation Department（ゴア州）",
+  "routeName": "リバンダール～チョラオ島",
+  "portIds": [
+    "IN00060",
+    "IN00061"
+  ],
+  "url": "https://rnd.goa.gov.in/ferry-routes/",
+  "freq": 2,
+  "freqInfo": "6:00～翌2:00",
+  "shipName": "ロロ船 Gangotri、Dwarka ほか",
+  "durationInfo": "約5～7分",
+  "bbox": [
+    73.86426,
+    15.50604,
+    73.87095,
+    15.51312
+  ],
+  "lastChecked": "2026-12-24"
+}

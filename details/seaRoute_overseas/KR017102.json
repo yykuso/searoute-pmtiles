@@ -1,0 +1,22 @@
+{
+  "businessName": "한림해운（翰林海運）",
+  "routeName": "麗水～金鰲島（余泉・牛鶴）～安島～鳶島（駅浦）",
+  "portIds": [
+    "KR00296",
+    "KR00304",
+    "KR00305",
+    "KR00306"
+  ],
+  "url": "https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "shipName": "金鰲高速フェリー",
+  "durationInfo": "約1時間40分",
+  "bbox": [
+    127.70453,
+    34.45307,
+    127.83616,
+    34.73816
+  ],
+  "lastChecked": "2026-12-24"
+}

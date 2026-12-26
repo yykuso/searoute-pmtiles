@@ -1,0 +1,18 @@
+{
+  "businessName": "Torghatten Nord（トルハッテン・ノール）",
+  "routeName": "スヴォルヴァー～スクローヴァ～スクートヴィーク",
+  "portIds": [
+    "NO00194",
+    "NO00195",
+    "NO00196"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    14.54037,
+    68.00716,
+    15.34346,
+    68.23458
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,23 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 106）",
+  "routeName": "アンボン～バンダ～ゲセル～ゴロム～ケスイ～テオル～トゥアル",
+  "portIds": [
+    "ID00242",
+    "ID00302",
+    "ID00233",
+    "ID00234",
+    "ID00238",
+    "ID00243",
+    "ID00303"
+  ],
+  "url": "https://papuabarat.tribunnews.com/news/64563/update-jadwal-km-sabuk-nusantara-106-voyage-14-22-juli-4-agustus-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 106",
+  "bbox": [
+    128.07345,
+    -5.63356,
+    132.74127,
+    -3.69431
+  ],
+  "lastChecked": "2026-12-24"
+}

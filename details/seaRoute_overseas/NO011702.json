@@ -1,0 +1,17 @@
+{
+  "businessName": "Torghatten Midt（トルハッテン・ミット）",
+  "routeName": "ヴェンネスンド～ホルム",
+  "portIds": [
+    "NO00131",
+    "NO00132"
+  ],
+  "url": "https://www.reisnordland.no/rutetabeller-ferge",
+  "freq": 2,
+  "bbox": [
+    12.04073,
+    65.1802,
+    12.11336,
+    65.21601
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Spiekeroog（スピーケローグ島の船）",
+  "routeName": "ノイハーリンガージール～シュピーカーオーク島",
+  "portIds": [
+    "DE00019",
+    "DE00020"
+  ],
+  "url": "https://www.spiekeroog.de/buchen/faehre",
+  "freq": 2,
+  "freqInfo": "毎日数便",
+  "bbox": [
+    7.68832,
+    53.70187,
+    7.71113,
+    53.76565
+  ],
+  "lastChecked": "2026-12-24"
+}

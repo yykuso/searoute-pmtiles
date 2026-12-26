@@ -1,0 +1,17 @@
+{
+  "businessName": "Laziomar",
+  "routeName": "フォルミア～ヴェントテーネ",
+  "portIds": [
+    "IT00043",
+    "IT00045"
+  ],
+  "url": "https://www.laziomar.it/en/timetables/formia-ventotene-and-vice-versa",
+  "freq": 2,
+  "bbox": [
+    13.43269,
+    40.79903,
+    13.61823,
+    41.25613
+  ],
+  "lastChecked": "2026-12-24"
+}

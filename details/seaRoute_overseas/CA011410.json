@@ -1,0 +1,17 @@
+{
+  "businessName": "BC Ferries",
+  "routeName": "クロフトン～ヴェスヴィアス・ベイ（ソルトスプリング島）",
+  "portIds": [
+    "CA00100",
+    "CA00101"
+  ],
+  "url": "https://www.bcferries.com/current-conditions",
+  "freq": 2,
+  "bbox": [
+    -123.63764,
+    48.86554,
+    -123.57339,
+    48.88142
+  ],
+  "lastChecked": "2026-12-24"
+}

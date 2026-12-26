@@ -1,0 +1,19 @@
+{
+  "businessName": "Comino Ferries Co-Op",
+  "routeName": "マルファ～コミノ島（ブルーラグーン）",
+  "portIds": [
+    "MT00009",
+    "MT00010"
+  ],
+  "url": "https://cominoferries.com/schedule/",
+  "freq": 2,
+  "freqInfo": "30分ごと（08:30～16:00発）",
+  "durationInfo": "約20分",
+  "bbox": [
+    14.32279,
+    35.98732,
+    14.34479,
+    36.01419
+  ],
+  "lastChecked": "2026-12-24"
+}

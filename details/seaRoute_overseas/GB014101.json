@@ -1,0 +1,19 @@
+{
+  "businessName": "（地元の渡船）",
+  "routeName": "エクスマス～スタークロス",
+  "portIds": [
+    "GB00196",
+    "GB00197"
+  ],
+  "url": "https://starcrossexmouthferry.co.uk/",
+  "info": "4月～10/31の季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -3.44538,
+    50.61204,
+    -3.42423,
+    50.62686
+  ],
+  "lastChecked": "2026-12-24"
+}

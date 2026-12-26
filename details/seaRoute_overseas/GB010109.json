@@ -1,0 +1,17 @@
+{
+  "businessName": "CalMac Ferries（カレドニアン・マクブレイン）",
+  "routeName": "ラーグス～カンブレー島（ミルポート行き船着き場）",
+  "portIds": [
+    "GB00029",
+    "GB00030"
+  ],
+  "url": "https://www.calmac.co.uk/en-gb/route-information/largs-cumbrae-slip-millport/",
+  "freq": 2,
+  "bbox": [
+    -4.89772,
+    55.78674,
+    -4.8712,
+    55.79591
+  ],
+  "lastChecked": "2026-12-24"
+}

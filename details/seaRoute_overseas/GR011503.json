@@ -1,0 +1,17 @@
+{
+  "businessName": "ANEM Ferries",
+  "routeName": "コス～ニシロス",
+  "portIds": [
+    "GR00007",
+    "GR00077"
+  ],
+  "url": "https://anemferries.gr/dromologia/",
+  "freq": 2,
+  "bbox": [
+    27.139,
+    36.6138,
+    27.37453,
+    36.90041
+  ],
+  "lastChecked": "2026-12-24"
+}

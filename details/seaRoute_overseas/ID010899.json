@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "クワパンテ（マウメレ）～プマナ島",
+  "portIds": [
+    "ID00162",
+    "ID00165"
+  ],
+  "url": "https://www.metrotvnews.com/read/NA0CroZx-asdp-buka-lagi-layanan-penyeberangan-perintis-di-ntt-mulai-hari-ini",
+  "freq": 2,
+  "bbox": [
+    122.29467,
+    -8.64094,
+    122.32037,
+    -8.35407
+  ],
+  "lastChecked": "2026-12-24"
+}

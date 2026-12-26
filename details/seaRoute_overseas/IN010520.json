@@ -1,0 +1,18 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "アエリアル湾（ディグリプール）～スミス島",
+  "portIds": [
+    "IN00011",
+    "IN00027"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/services/passenger-services/harbour-services.html",
+  "freq": 2,
+  "freqInfo": "1日2往復",
+  "bbox": [
+    93.02422,
+    13.28061,
+    93.03984,
+    13.33646
+  ],
+  "lastChecked": "2026-12-24"
+}

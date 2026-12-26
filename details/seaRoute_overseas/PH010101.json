@@ -1,0 +1,19 @@
+{
+  "businessName": "OceanJet（オーシャンジェット）",
+  "routeName": "セブ～タグビララン（ボホール島）",
+  "portIds": [
+    "PH00002",
+    "PH00003"
+  ],
+  "url": "https://oceanjet.net/news-and-updates/oceanjet-daily-schedule-month-of-february-2026",
+  "freq": 3,
+  "freqInfo": "1日14往復ほど",
+  "durationInfo": "約2時間",
+  "bbox": [
+    123.75058,
+    9.64979,
+    123.90999,
+    10.29266
+  ],
+  "lastChecked": "2026-12-24"
+}

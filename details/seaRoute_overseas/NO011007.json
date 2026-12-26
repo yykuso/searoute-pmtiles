@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "アイツダール～リンゲ",
+  "portIds": [
+    "NO00087",
+    "NO00088"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    7.16954,
+    62.26289,
+    7.18699,
+    62.28423
+  ],
+  "lastChecked": "2026-12-24"
+}

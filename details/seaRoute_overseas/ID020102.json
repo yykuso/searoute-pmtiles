@@ -1,0 +1,18 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 39）",
+  "routeName": "トゥアル～ドボ",
+  "portIds": [
+    "ID00303",
+    "ID00336"
+  ],
+  "url": "https://www.kliksaja.id/lokal/98316985675/info-jadwal-kapal-km-sabuk-nusantara-39-periode-9-18-april-2026-rute-tual-toyando-kaimer-gorom-geser-pulau-kaimer",
+  "info": "年末はポマコ（ティミカ）にも寄港",
+  "freq": 2,
+  "bbox": [
+    132.73853,
+    -5.75647,
+    134.23941,
+    -5.24814
+  ],
+  "lastChecked": "2026-12-24"
+}

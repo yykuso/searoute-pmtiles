@@ -1,0 +1,18 @@
+{
+  "businessName": "Operation Dawn",
+  "routeName": "西貢～火頭墳洲（伙頭墳洲、晨曦島）",
+  "portIds": [
+    "HK00037",
+    "HK00040"
+  ],
+  "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/kaito_services_map/service_details/index.html",
+  "freq": 2,
+  "freqInfo": "月～土 1日2往復",
+  "bbox": [
+    114.27583,
+    22.31965,
+    114.36071,
+    22.38115
+  ],
+  "lastChecked": "2026-12-24"
+}

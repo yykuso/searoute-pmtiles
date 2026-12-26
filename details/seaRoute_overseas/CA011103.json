@@ -1,0 +1,20 @@
+{
+  "businessName": "ノバスコシア州政府（州営フェリー）",
+  "routeName": "チェスター～リトル・タンクック島～ビッグ・タンクック島",
+  "portIds": [
+    "CA00079",
+    "CA00080",
+    "CA00081"
+  ],
+  "url": "https://novascotia.ca/tran/hottopics/ferries.asp",
+  "freq": 3,
+  "freqInfo": "1日4往復",
+  "shipName": "William G. Ernst",
+  "bbox": [
+    -64.2382,
+    44.46441,
+    -64.14089,
+    44.53746
+  ],
+  "lastChecked": "2026-12-24"
+}

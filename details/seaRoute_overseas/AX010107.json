@@ -1,0 +1,18 @@
+{
+  "businessName": "Ålandstrafiken（オーランド自治政府の群島交通）",
+  "routeName": "プレステー（スンド）～テフテー（ヴォールドー）",
+  "portIds": [
+    "AX00014",
+    "AX00015"
+  ],
+  "url": "https://www.vardo.ax/farjtrafik",
+  "freq": 2,
+  "durationInfo": "約3～5分",
+  "bbox": [
+    20.2723,
+    60.2057,
+    20.2776,
+    60.20789
+  ],
+  "lastChecked": "2026-12-24"
+}

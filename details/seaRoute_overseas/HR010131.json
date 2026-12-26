@@ -1,0 +1,20 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "スジュラジ（シパン島）～ロプド～ドゥブロヴニク",
+  "portIds": [
+    "HR00073",
+    "HR00074",
+    "HR00075"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/dubrovnik_-_lopud_-sudjuradj_sipan",
+  "freq": 2,
+  "freqInfo": "通年",
+  "durationInfo": "ロプドまで約1時間、スジュラジまで約1時間20分",
+  "bbox": [
+    17.91142,
+    42.65788,
+    18.08574,
+    42.71003
+  ],
+  "lastChecked": "2026-12-24"
+}

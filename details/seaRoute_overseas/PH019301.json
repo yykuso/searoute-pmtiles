@@ -1,0 +1,19 @@
+{
+  "businessName": "Super Shuttle Ferry",
+  "routeName": "ドゥマゲテ～ラレナ（シキホール島）～オスロブ",
+  "portIds": [
+    "PH00006",
+    "PH00109",
+    "PH00111"
+  ],
+  "url": "https://pamasahe.com/posts/super-shuttle-ferry-launches-new-routes-linking-oslob-larena-and-dumaguete",
+  "freq": 2,
+  "freqInfo": "毎日1往復",
+  "bbox": [
+    123.31141,
+    9.25129,
+    123.59042,
+    9.4313
+  ],
+  "lastChecked": "2026-12-24"
+}

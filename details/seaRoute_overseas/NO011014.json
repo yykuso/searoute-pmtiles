@@ -1,0 +1,17 @@
+{
+  "businessName": "Fjord1（フィヨルド・ワン）",
+  "routeName": "サイヴィーカ～トンメルヴォーグ",
+  "portIds": [
+    "NO00103",
+    "NO00104"
+  ],
+  "url": "https://frammr.no/reise/rutetabellar-og-linjekart/ferje/",
+  "freq": 2,
+  "bbox": [
+    7.87028,
+    63.11183,
+    7.95485,
+    63.1531
+  ],
+  "lastChecked": "2026-12-24"
+}

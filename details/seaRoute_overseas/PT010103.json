@@ -1,0 +1,18 @@
+{
+  "businessName": "Transtejo Soflusa",
+  "routeName": "モンティージョ～カイス・ド・ソドレ（リスボン）",
+  "portIds": [
+    "PT00007",
+    "PT00006"
+  ],
+  "url": "https://ttsl.pt/passageiros/horarios-de-ligacoes-fluviais/ligacao-montijo-cais-do-sodre/",
+  "freq": 2,
+  "durationInfo": "約25分",
+  "bbox": [
+    -9.14667,
+    38.68337,
+    -9.00637,
+    38.70423
+  ],
+  "lastChecked": "2026-12-24"
+}

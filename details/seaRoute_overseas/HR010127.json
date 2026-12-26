@@ -1,0 +1,18 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "スタリ・グラード（フヴァル島）～スプリト",
+  "portIds": [
+    "HR00067",
+    "HR00001"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/split_-_stari_grad_hvar",
+  "freq": 2,
+  "durationInfo": "約2時間",
+  "bbox": [
+    16.40327,
+    43.18136,
+    16.57612,
+    43.50333
+  ],
+  "lastChecked": "2026-12-24"
+}

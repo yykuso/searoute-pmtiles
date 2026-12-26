@@ -1,0 +1,17 @@
+{
+  "businessName": "Alaska Marine Highway System（アラスカ州営フェリー）",
+  "routeName": "ジュノー～ケイク",
+  "portIds": [
+    "US00011",
+    "US00018"
+  ],
+  "url": "https://dot.alaska.gov/amhs/route.shtml",
+  "freq": 2,
+  "bbox": [
+    -134.72234,
+    56.96051,
+    -133.7388,
+    58.38141
+  ],
+  "lastChecked": "2026-12-24"
+}

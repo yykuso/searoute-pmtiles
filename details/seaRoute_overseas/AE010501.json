@@ -1,0 +1,18 @@
+{
+  "businessName": "RTA（水上タクシー）",
+  "routeName": "ドバイ・マリーナ・モール南～ブルーウォーターズ（BM3）",
+  "portIds": [
+    "AE00005",
+    "AE00017"
+  ],
+  "url": "https://rta.ae/wps/portal/rta/ae/home/promotion/marine-service",
+  "freq": 2,
+  "freqInfo": "月～木17:05～22:30、金～日16:15～23:25",
+  "bbox": [
+    55.12507,
+    25.07589,
+    55.13788,
+    25.07644
+  ],
+  "lastChecked": "2026-12-24"
+}

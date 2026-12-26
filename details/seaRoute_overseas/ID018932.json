@@ -1,0 +1,19 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "アンパナ～パソカン～ドロン～マリサ",
+  "portIds": [
+    "ID00240",
+    "ID00416",
+    "ID00417",
+    "ID00418"
+  ],
+  "url": "https://koran-jakarta.com/2026-07-24/asdp-dorong-integrasi-wilayah-banggai-kian-prospektif",
+  "freq": 2,
+  "bbox": [
+    121.58211,
+    -0.86685,
+    122.34365,
+    0.48219
+  ],
+  "lastChecked": "2026-12-24"
+}

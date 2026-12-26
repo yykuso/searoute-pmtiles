@@ -1,0 +1,18 @@
+{
+  "businessName": "Fullers360（フラーズ）",
+  "routeName": "オークランド（ダウンタウン）～ホブソンビル・ポイント",
+  "portIds": [
+    "NZ00009",
+    "NZ00011"
+  ],
+  "url": "https://www.fullers.co.nz/timetables-and-fares",
+  "freq": 2,
+  "durationInfo": "約35分",
+  "bbox": [
+    174.67238,
+    -36.84047,
+    174.7679,
+    -36.78767
+  ],
+  "lastChecked": "2026-12-24"
+}

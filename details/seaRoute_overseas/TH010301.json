@@ -1,0 +1,19 @@
+{
+  "businessName": "Raja Ferry（ラチャー）",
+  "routeName": "ドンサック～サムイ島（リパノイ）",
+  "portIds": [
+    "TH00013",
+    "TH00014"
+  ],
+  "url": "https://www.rajaferryport.com/sailing-schedule",
+  "freq": 3,
+  "freqInfo": "1日16往復（4:00～19:00 の毎時）",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    99.74496,
+    9.32916,
+    99.92541,
+    9.48167
+  ],
+  "lastChecked": "2026-12-24"
+}

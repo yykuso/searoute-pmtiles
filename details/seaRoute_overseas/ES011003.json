@@ -1,0 +1,19 @@
+{
+  "businessName": "Baleària Canarias",
+  "routeName": "ラス・パルマス（グラン・カナリア島）～アレシフェ（ランサローテ島）",
+  "portIds": [
+    "ES00026",
+    "ES00037"
+  ],
+  "url": "https://www.diariodelpuerto.com/maritimo/balearia-canarias-presenta-su-programacion-para-el-verano-NC26179859",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "Sicilia",
+  "bbox": [
+    -15.41486,
+    28.1358,
+    -13.52457,
+    28.97145
+  ],
+  "lastChecked": "2026-12-24"
+}

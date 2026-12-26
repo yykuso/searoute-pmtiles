@@ -1,0 +1,19 @@
+{
+  "businessName": "Terminal Fusina",
+  "routeName": "フジーナ～ヴェネツィア（ザッテレ）",
+  "portIds": [
+    "IT00123",
+    "IT00081"
+  ],
+  "url": "https://www.terminalfusina.it/linee/fusina-venezia/",
+  "freq": 2,
+  "freqInfo": "通年毎日",
+  "durationInfo": "約25～30分",
+  "bbox": [
+    12.25872,
+    45.418,
+    12.32733,
+    45.42991
+  ],
+  "lastChecked": "2026-12-24"
+}

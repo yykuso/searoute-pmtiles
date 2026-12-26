@@ -1,0 +1,19 @@
+{
+  "businessName": "Samsø Rederi（サムス海運）",
+  "routeName": "ホウ～セルヴィグ（サムス島）",
+  "portIds": [
+    "DK00053",
+    "DK00060"
+  ],
+  "url": "https://www.tilsamsoe.dk/en/ferry-to-samso/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "durationInfo": "約60分",
+  "bbox": [
+    10.25911,
+    55.86433,
+    10.54939,
+    55.92736
+  ],
+  "lastChecked": "2026-12-24"
+}

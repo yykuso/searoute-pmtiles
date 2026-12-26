@@ -1,0 +1,21 @@
+{
+  "businessName": "Disko Line（ディスコ・ライン）",
+  "routeName": "イルリサット～サッカク",
+  "portIds": [
+    "GL00012",
+    "GL00034"
+  ],
+  "url": "https://diskoline.gl/timetable/90",
+  "info": "夏の時期だけ運航",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "週の一部の日",
+  "durationInfo": "約2時間",
+  "bbox": [
+    -51.95483,
+    69.22309,
+    -51.09396,
+    70.00891
+  ],
+  "lastChecked": "2026-12-24"
+}

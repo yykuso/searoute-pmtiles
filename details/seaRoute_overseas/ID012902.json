@@ -1,0 +1,28 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 69）",
+  "routeName": "メロングアネ～ダマウ～タフナ～カラマ～タグランダン～リクパン～ビトゥン～マカレヒ～パラ～ンガリパエン～ペッタ～ダマウ～リルン",
+  "portIds": [
+    "ID00088",
+    "ID00220",
+    "ID00221",
+    "ID00222",
+    "ID00223",
+    "ID00224",
+    "ID00151",
+    "ID00225",
+    "ID00226",
+    "ID00227",
+    "ID00228",
+    "ID00214"
+  ],
+  "url": "https://zonautara.com/2026/12/15/jadwal-dan-rute-kapal-pelni-km-sabuk-nusantara-69-untuk-desember-2026/",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 69",
+  "bbox": [
+    125.01393,
+    1.43558,
+    126.85942,
+    3.99271
+  ],
+  "lastChecked": "2026-12-24"
+}

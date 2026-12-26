@@ -1,0 +1,19 @@
+{
+  "businessName": "Island Belle II",
+  "routeName": "クリスフィールド～スミス島",
+  "portIds": [
+    "US00134",
+    "US00136"
+  ],
+  "url": "https://www.smithisland.org/getting-here",
+  "freq": 2,
+  "freqInfo": "毎日12:30発（日曜は要確認）",
+  "shipName": "Island Belle II",
+  "bbox": [
+    -76.033,
+    37.96582,
+    -75.8641,
+    37.9974
+  ],
+  "lastChecked": "2026-12-24"
+}

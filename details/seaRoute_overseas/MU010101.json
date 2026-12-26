@@ -1,0 +1,20 @@
+{
+  "businessName": "Mauritius Shipping Corporation（MSCL、モーリシャス海運公社）",
+  "routeName": "ポートルイス～ポート・マチュリン（ロドリゲス島）",
+  "portIds": [
+    "MU00001",
+    "MU00002"
+  ],
+  "url": "https://www.msclmu.com/mv-mauritius-trochetia",
+  "freq": 2,
+  "freqInfo": "月1～2航海（2026年12月～2027年1月の予定）",
+  "shipName": "MV Mauritius Trochetia",
+  "durationInfo": "約37時間（17:00発、翌々日06:00着）",
+  "bbox": [
+    57.47977,
+    -20.15579,
+    63.41982,
+    -19.68063
+  ],
+  "lastChecked": "2026-12-24"
+}

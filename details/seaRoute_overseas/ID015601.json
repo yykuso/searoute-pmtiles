@@ -1,0 +1,26 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 63）",
+  "routeName": "ビアク～ブロムシ～コリド～サリビ～マノクワリ～ウィンデシ～ワシオル～ナビレ～ワレン～セルイ",
+  "portIds": [
+    "ID00156",
+    "ID00314",
+    "ID00315",
+    "ID00209",
+    "ID00155",
+    "ID00286",
+    "ID00249",
+    "ID00085",
+    "ID00248",
+    "ID00247"
+  ],
+  "url": "https://papua.tribunnews.com/news/125470/jadwal-kapal-perintis-pelni-km-sabuk-nusantara-63-voyage-072026-berlayar-hingga-8-mei-2026",
+  "freq": 2,
+  "shipName": "KM Sabuk Nusantara 63",
+  "bbox": [
+    134.07222,
+    -3.23146,
+    136.60077,
+    -0.8356
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,21 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "フランソワ～マッカラム～ハーミテージ",
+  "portIds": [
+    "CA00031",
+    "CA00032",
+    "CA00033"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/m-francois/",
+  "freq": 1,
+  "freqInfo": "週1便（木曜。州ページの時刻表名による）",
+  "shipName": "MV Marine Voyager",
+  "durationInfo": "フランソワ～マッカラム約2時間15分",
+  "bbox": [
+    -56.74395,
+    47.56035,
+    -55.89977,
+    47.63128
+  ],
+  "lastChecked": "2026-12-24"
+}

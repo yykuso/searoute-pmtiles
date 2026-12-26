@@ -1,0 +1,18 @@
+{
+  "businessName": "Clarence River Ferries",
+  "routeName": "ヤンバ～イルカ",
+  "portIds": [
+    "AU00022",
+    "AU00023"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/crf/04crf",
+  "freq": 2,
+  "freqInfo": "毎日8:45～16:45",
+  "bbox": [
+    153.34232,
+    -29.43563,
+    153.35709,
+    -29.40373
+  ],
+  "lastChecked": "2026-12-24"
+}

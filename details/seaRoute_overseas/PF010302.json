@@ -1,0 +1,19 @@
+{
+  "businessName": "Vaeara'i",
+  "routeName": "パペーテ（タヒチ島）～イル・スー・ル・ヴァン（ライアテア島ほか）",
+  "portIds": [
+    "PF00002",
+    "PF00005"
+  ],
+  "url": "https://www.vaearai.com/horaires-iles-sous-le-vent/",
+  "freq": 1,
+  "freqInfo": "週末に月2～3回",
+  "shipName": "Vaeara'i",
+  "bbox": [
+    -151.44815,
+    -17.5402,
+    -149.56949,
+    -16.7239
+  ],
+  "lastChecked": "2026-12-24"
+}

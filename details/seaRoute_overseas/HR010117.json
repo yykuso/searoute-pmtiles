@@ -1,0 +1,22 @@
+{
+  "businessName": "Jadrolinija（ヤドロリニヤ）",
+  "routeName": "ザダル～マリ・イジュ～ヴェリ・イジュ～マラ・ラヴァ～ラヴァ",
+  "portIds": [
+    "HR00029",
+    "HR00044",
+    "HR00045",
+    "HR00040",
+    "HR00039"
+  ],
+  "url": "https://www.jadrolinija.hr/en/travel/zadar_-_mali_iz-_veli_iz_-_mala_rava-_rava",
+  "freq": 2,
+  "freqInfo": "日祝を除く毎日",
+  "durationInfo": "約1時間5分",
+  "bbox": [
+    15.04706,
+    44.006,
+    15.26256,
+    44.11987
+  ],
+  "lastChecked": "2026-12-24"
+}

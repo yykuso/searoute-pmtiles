@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バスティオン（テルナテ島）～モティ島",
+  "portIds": [
+    "ID00062",
+    "ID00073"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約3時間",
+  "bbox": [
+    127.34813,
+    0.45402,
+    127.44185,
+    0.7638
+  ],
+  "lastChecked": "2026-12-24"
+}

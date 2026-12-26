@@ -1,0 +1,18 @@
+{
+  "businessName": "嵊泗客運服務",
+  "routeName": "沈家湾～岱山島（燕窝山）",
+  "portIds": [
+    "CN00056",
+    "CN00081"
+  ],
+  "url": "https://www.ssky123.com/ship_date/3331",
+  "freq": 2,
+  "freqInfo": "車客渡1往復、高速船2往復まで",
+  "bbox": [
+    122.13222,
+    30.34545,
+    122.17054,
+    30.60079
+  ],
+  "lastChecked": "2026-12-24"
+}

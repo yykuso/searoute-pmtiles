@@ -1,0 +1,19 @@
+{
+  "businessName": "Miami Beach（無料水上タクシー、市の委託）",
+  "routeName": "サンセット・ハーバー（モーリス・ギブ記念公園）～ベネチアン・マリーナ（マイアミ）",
+  "portIds": [
+    "US00295",
+    "US00296"
+  ],
+  "url": "https://www.miamibeachfl.gov/city-hall/transportation/water-taxi/",
+  "freq": 1,
+  "freqInfo": "平日運航（開始時は週末・祝日運休）",
+  "durationInfo": "約20分",
+  "bbox": [
+    -80.18423,
+    25.79093,
+    -80.14534,
+    25.7984
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "招商蛇口（蛇口郵輪母港）",
+  "routeName": "深圳（蛇口）～外伶仃島・桂山島",
+  "portIds": [
+    "CN00022",
+    "CN00045"
+  ],
+  "url": "https://www.cmskchp.com/ticketPrice",
+  "freq": 2,
+  "durationInfo": "約50～70分",
+  "bbox": [
+    113.7955,
+    22.10267,
+    114.02311,
+    22.4719
+  ],
+  "lastChecked": "2026-12-24"
+}

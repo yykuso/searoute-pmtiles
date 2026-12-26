@@ -1,0 +1,19 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ブーレー～クニプラ～ヒュッペルン～レーレー",
+  "portIds": [
+    "SE00045",
+    "SE00046",
+    "SE00047",
+    "SE00048"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/nordoleden/",
+  "freq": 2,
+  "bbox": [
+    11.61638,
+    57.74425,
+    11.65601,
+    57.77123
+  ],
+  "lastChecked": "2026-12-24"
+}

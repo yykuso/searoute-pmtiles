@@ -1,0 +1,18 @@
+{
+  "businessName": "NCDOT Ferry Division（州フェリー局）",
+  "routeName": "カリタック～ノッツ島（カリタック湾）",
+  "portIds": [
+    "US00113",
+    "US00114"
+  ],
+  "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-03-27-ferry-schedule-march-31.aspx",
+  "freq": 2,
+  "freqInfo": "通年ダイヤ",
+  "bbox": [
+    -76.01375,
+    36.44934,
+    -75.92692,
+    36.48352
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+  "businessName": "신안교통재단（新安交通財団）",
+  "routeName": "松島（智島）～屏風島",
+  "portIds": [
+    "KR00228",
+    "KR00229"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_11/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日5往復",
+  "shipName": "天使2号",
+  "durationInfo": "約25分",
+  "bbox": [
+    126.20262,
+    34.95504,
+    126.22263,
+    35.0437
+  ],
+  "lastChecked": "2026-12-24"
+}

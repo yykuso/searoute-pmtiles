@@ -1,0 +1,18 @@
+{
+  "businessName": "Captain Cook Cruises（SeaLink）",
+  "routeName": "サーキュラー・キー～レーン・コーブ（各地寄港）",
+  "portIds": [
+    "AU00001",
+    "AU00015"
+  ],
+  "url": "https://transportnsw.info/routes/details/private-ferry-and-fast-ferry-services/cclc/04ccl-c",
+  "freq": 2,
+  "freqInfo": "平日ほか",
+  "bbox": [
+    151.1694,
+    -33.86052,
+    151.21172,
+    -33.83258
+  ],
+  "lastChecked": "2026-12-24"
+}

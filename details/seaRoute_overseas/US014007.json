@@ -1,0 +1,18 @@
+{
+  "businessName": "Fire Island Ferries",
+  "routeName": "ベイショア～シービュー（ファイアー島）",
+  "portIds": [
+    "US00173",
+    "US00180"
+  ],
+  "url": "https://fireislandferries.com/",
+  "freq": 2,
+  "durationInfo": "約30分",
+  "bbox": [
+    -73.24039,
+    40.64891,
+    -73.15047,
+    40.71823
+  ],
+  "lastChecked": "2026-12-24"
+}

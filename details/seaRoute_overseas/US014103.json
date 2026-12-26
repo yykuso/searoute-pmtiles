@@ -1,0 +1,17 @@
+{
+  "businessName": "Sayville Ferry Service",
+  "routeName": "セイビル～セイラーズヘブン（ファイアー島）",
+  "portIds": [
+    "US00182",
+    "US00185"
+  ],
+  "url": "https://www.sayvilleferry.com/",
+  "freq": 2,
+  "bbox": [
+    -73.10481,
+    40.65732,
+    -73.06927,
+    40.72677
+  ],
+  "lastChecked": "2026-12-24"
+}

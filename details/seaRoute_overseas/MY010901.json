@@ -1,0 +1,18 @@
+{
+  "businessName": "Langkawi Ro-Ro Ferry Services",
+  "routeName": "クアラ・ペルリス～ランカウイ島（車も乗れるフェリー）",
+  "portIds": [
+    "MY00015",
+    "MY00030"
+  ],
+  "url": "https://langkawiroro.com/schedule/",
+  "freq": 2,
+  "freqInfo": "1日1～2便",
+  "bbox": [
+    99.78794,
+    6.27843,
+    100.12742,
+    6.40039
+  ],
+  "lastChecked": "2026-12-24"
+}

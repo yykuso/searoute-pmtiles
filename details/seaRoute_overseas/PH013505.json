@@ -1,0 +1,18 @@
+{
+  "businessName": "Cokaliong Shipping Lines",
+  "routeName": "セブ～ナシピット～ハグナ（ボホール島）",
+  "portIds": [
+    "PH00002",
+    "PH00051",
+    "PH00114"
+  ],
+  "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+  "freq": 2,
+  "bbox": [
+    123.90897,
+    8.98002,
+    125.33612,
+    10.35248
+  ],
+  "lastChecked": "2026-12-24"
+}

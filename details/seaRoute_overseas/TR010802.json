@@ -1,0 +1,18 @@
+{
+  "businessName": "Şehir Hatları",
+  "routeName": "ウスキュダル～カラキョイ～エミノニュ",
+  "portIds": [
+    "TR00027",
+    "TR00025",
+    "TR00024"
+  ],
+  "url": "https://www.birgun.net/haber/ibb-sehir-hatlari-kis-tarifesi-uskudar-karakoy-eminonu-vapur-saatleri-2026-eylul-guncel-734843",
+  "freq": 2,
+  "bbox": [
+    28.97316,
+    41.018,
+    29.01479,
+    41.02791
+  ],
+  "lastChecked": "2026-12-24"
+}

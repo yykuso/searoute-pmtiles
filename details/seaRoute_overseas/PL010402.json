@@ -1,0 +1,18 @@
+{
+  "businessName": "Żegluga Świnoujska",
+  "routeName": "オグニツァ～シフィノウイシチェ市街（カルシブルの渡し）",
+  "portIds": [
+    "PL00016",
+    "PL00017"
+  ],
+  "url": "https://www.swinoujskie.info/2026/05/29/promy-wchodza-w-sezon-letni/",
+  "freq": 3,
+  "freqInfo": "月～土 1日4便",
+  "bbox": [
+    14.27726,
+    53.86075,
+    14.2855,
+    53.86362
+  ],
+  "lastChecked": "2026-12-24"
+}

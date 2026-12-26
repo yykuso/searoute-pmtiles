@@ -1,0 +1,19 @@
+{
+  "businessName": "Finist'mer",
+  "routeName": "カマレ・シュル・メール～ウェサン島",
+  "portIds": [
+    "FR00061",
+    "FR00058"
+  ],
+  "url": "https://www.finist-mer.fr/horaires/",
+  "info": "季節運航",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    -5.05458,
+    48.27569,
+    -4.5871,
+    48.4711
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "Dharma Lautan Utama（DLU）",
+  "routeName": "スラバヤ～バリクパパン",
+  "portIds": [
+    "ID00147",
+    "ID00066"
+  ],
+  "url": "https://kaltim.idntimes.com/travel/tips/3-kapal-dlu-berangkat-dari-balikpapan-hari-ini-ini-jadwal-dan-harga-tiket-00-jjm39-d1n211",
+  "freq": 2,
+  "shipName": "KM Dharma Kencana 7・Dharma Ferry 5・7",
+  "bbox": [
+    112.66733,
+    -7.19641,
+    116.98827,
+    -1.20074
+  ],
+  "lastChecked": "2026-12-24"
+}

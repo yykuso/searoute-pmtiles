@@ -1,0 +1,19 @@
+{
+  "businessName": "（ロッテルダムの高速船）",
+  "routeName": "フーク・ファン・ホラント～マースフラクテ",
+  "portIds": [
+    "NL00001",
+    "NL00017"
+  ],
+  "url": "https://www.hoeksveer.nl/",
+  "info": "季節運航（2027年は5月6日から）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    3.98177,
+    51.93921,
+    4.12522,
+    51.97705
+  ],
+  "lastChecked": "2026-12-24"
+}

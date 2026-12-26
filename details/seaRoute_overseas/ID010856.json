@@ -1,0 +1,17 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "カラバヒ（アロール島）～プラ島",
+  "portIds": [
+    "ID00054",
+    "ID00111"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "bbox": [
+    124.3258,
+    -8.2861,
+    124.51176,
+    -8.22218
+  ],
+  "lastChecked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "businessName": "（事業者未確認）",
+  "routeName": "フゼタ～フゼタ島（アルモナ島東端）",
+  "portIds": [
+    "PT00029",
+    "PT00030"
+  ],
+  "url": "https://www.e-konomista.pt/ilha-da-fuzeta/",
+  "freq": 2,
+  "durationInfo": "約10分",
+  "bbox": [
+    -7.7463,
+    37.04406,
+    -7.74172,
+    37.05365
+  ],
+  "lastChecked": "2026-12-24"
+}

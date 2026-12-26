@@ -1,0 +1,17 @@
+{
+  "businessName": "Kapetan Luka - Krilo",
+  "routeName": "スプリト～スペタル（ブラチ島）",
+  "portIds": [
+    "HR00001",
+    "HR00060"
+  ],
+  "url": "https://agencija-zolpp.hr/linije-2026/",
+  "freq": 2,
+  "bbox": [
+    16.43462,
+    43.38588,
+    16.55487,
+    43.50259
+  ],
+  "lastChecked": "2026-12-24"
+}

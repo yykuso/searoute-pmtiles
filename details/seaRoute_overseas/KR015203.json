@@ -1,0 +1,21 @@
+{
+  "businessName": "해진해운（海進海運）",
+  "routeName": "海南右水営～長山島（畜江）～新衣島（上苔東里）",
+  "portIds": [
+    "KR00217",
+    "KR00215",
+    "KR00216"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_26/page.wscms",
+  "freq": 3,
+  "freqInfo": "1日3往復（日曜運休）",
+  "shipName": "海進高速カーフェリー",
+  "durationInfo": "約1時間30分",
+  "bbox": [
+    126.10272,
+    34.5878,
+    126.31106,
+    34.62967
+  ],
+  "lastChecked": "2026-12-24"
+}

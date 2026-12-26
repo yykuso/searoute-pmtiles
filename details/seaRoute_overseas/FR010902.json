@@ -1,0 +1,19 @@
+{
+  "businessName": "Les Bateliers de la Côte d'Azur",
+  "routeName": "トゥーロン～ポルクロール島",
+  "portIds": [
+    "FR00016",
+    "FR00035"
+  ],
+  "url": "https://www.bateliersdelacotedazur.com/bateau-porquerolles.php",
+  "info": "冬は運休（2027年3/27再開）",
+  "note": "season",
+  "freq": 2,
+  "bbox": [
+    5.9205,
+    43.0033,
+    6.19964,
+    43.12006
+  ],
+  "lastChecked": "2026-12-24"
+}

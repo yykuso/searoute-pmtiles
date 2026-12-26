@@ -1,0 +1,21 @@
+{
+  "businessName": "アンダマン・ニコバル政府海運局（DSS）",
+  "routeName": "ポートブレア～ハブロック島～ロング島～ランガット",
+  "portIds": [
+    "IN00002",
+    "IN00003",
+    "IN00007",
+    "IN00008"
+  ],
+  "url": "https://dss.andamannicobar.gov.in/citizen-charter.html",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "durationInfo": "約5時間45分（戻りは約5時間）",
+  "bbox": [
+    92.7321,
+    11.67397,
+    92.98722,
+    12.48788
+  ],
+  "lastChecked": "2026-12-24"
+}

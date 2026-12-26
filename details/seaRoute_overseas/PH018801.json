@@ -1,0 +1,19 @@
+{
+  "businessName": "Syvel Company",
+  "routeName": "レアル（ケソン州）～ポリリオ島",
+  "portIds": [
+    "PH00036",
+    "PH00037"
+  ],
+  "url": "https://pamasahe.com/posts/syvel-company-resuming-trips-between-polillo-real-on-april-18",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "MV Syvel 108",
+  "bbox": [
+    121.61391,
+    14.65405,
+    121.93503,
+    14.74529
+  ],
+  "lastChecked": "2026-12-24"
+}

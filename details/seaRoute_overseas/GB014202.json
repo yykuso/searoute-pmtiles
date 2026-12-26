@@ -1,0 +1,20 @@
+{
+  "businessName": "Kintyre Express（キンタイア・エクスプレス）",
+  "routeName": "バリーキャッスル～ポート・エレン（アイラ島）",
+  "portIds": [
+    "GB00127",
+    "GB00034"
+  ],
+  "url": "https://kintyreexpress.com/",
+  "info": "4月初め～9月下旬の季節運航",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "4月初め～9月下旬",
+  "bbox": [
+    -6.30554,
+    55.2075,
+    -6.18959,
+    55.62727
+  ],
+  "lastChecked": "2026-12-24"
+}

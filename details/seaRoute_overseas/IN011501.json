@@ -1,0 +1,19 @@
+{
+  "businessName": "（地元の事業者）",
+  "routeName": "ヴェルソヴァ～マド島",
+  "portIds": [
+    "IN00056",
+    "IN00057"
+  ],
+  "url": "https://www.freepressjournal.in/amp/mumbai/maharashtra-government-rolls-out-digital-ticketing-system-for-mumbai-ferry-services-starting-with-versova-madh-route",
+  "freq": 2,
+  "freqInfo": "随時",
+  "durationInfo": "約5分",
+  "bbox": [
+    72.80248,
+    19.14363,
+    72.80343,
+    19.14436
+  ],
+  "lastChecked": "2026-12-24"
+}

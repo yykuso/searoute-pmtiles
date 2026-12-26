@@ -1,0 +1,20 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "アナコーテス～ロペス島～ショー島～オーカス島～フライデーハーバー（サンファン島）",
+  "portIds": [
+    "US00040",
+    "US00041",
+    "US00042",
+    "US00043",
+    "US00044"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -123.02196,
+    48.50737,
+    -122.67688,
+    48.59745
+  ],
+  "lastChecked": "2026-12-24"
+}

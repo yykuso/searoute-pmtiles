@@ -1,0 +1,18 @@
+{
+  "businessName": "GNV",
+  "routeName": "バレンシア～パルマ（マヨルカ島）",
+  "portIds": [
+    "ES00015",
+    "ES00014"
+  ],
+  "url": "https://www.gnv.it/es/destinos-ferris/baleares/valencia-palma-de-mallorca",
+  "freq": 2,
+  "durationInfo": "約7時間",
+  "bbox": [
+    -0.32563,
+    39.42342,
+    2.64551,
+    39.55598
+  ],
+  "lastChecked": "2026-12-24"
+}

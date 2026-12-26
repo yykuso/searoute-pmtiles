@@ -1,0 +1,27 @@
+{
+  "businessName": "ニューファンドランド・ラブラドール州政府（州営離島フェリー）",
+  "routeName": "グース・ベイ～リゴレット～マッコヴィク～ポストヴィル～ホープデール～ナチュアシシュ～ネイン",
+  "portIds": [
+    "CA00015",
+    "CA00016",
+    "CA00017",
+    "CA00018",
+    "CA00019",
+    "CA00020",
+    "CA00021"
+  ],
+  "url": "https://www.gov.nl.ca/ti/ferryservices/schedules/h-goosebay-nain/",
+  "info": "季節運航（結氷期は休止）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "季節運航（結氷期は休止）",
+  "shipName": "MV Kamutik W",
+  "durationInfo": "グース・ベイ～リゴレット約6時間30分、以遠は区間ごとに3～11時間30分",
+  "bbox": [
+    -61.6866,
+    53.34411,
+    -57.12994,
+    56.56554
+  ],
+  "lastChecked": "2026-12-24"
+}

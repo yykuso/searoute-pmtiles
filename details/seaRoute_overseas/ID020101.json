@@ -1,0 +1,27 @@
+{
+  "businessName": "先駆航路（KM Sabuk Nusantara 39）",
+  "routeName": "トゥアル～タヤンド～タム～ファドル～マングル～クール島～カイメル～テオル～ケスイ～ゴロム～ゲセル～ブラ",
+  "portIds": [
+    "ID00303",
+    "ID00409",
+    "ID00326",
+    "ID00410",
+    "ID00327",
+    "ID00411",
+    "ID00412",
+    "ID00243",
+    "ID00238",
+    "ID00234",
+    "ID00233",
+    "ID00232"
+  ],
+  "url": "https://www.kliksaja.id/lokal/98316985675/info-jadwal-kapal-km-sabuk-nusantara-39-periode-9-18-april-2026-rute-tual-toyando-kaimer-gorom-geser-pulau-kaimer",
+  "freq": 2,
+  "bbox": [
+    130.45162,
+    -5.7215,
+    132.74269,
+    -3.04929
+  ],
+  "lastChecked": "2026-12-24"
+}

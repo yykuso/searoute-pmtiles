@@ -1,0 +1,17 @@
+{
+  "businessName": "Washington State Ferries（州営フェリー）",
+  "routeName": "ムキルテオ～クリントン（ウィッドビー島）",
+  "portIds": [
+    "US00047",
+    "US00048"
+  ],
+  "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+  "freq": 2,
+  "bbox": [
+    -122.34937,
+    47.95067,
+    -122.29704,
+    47.97479
+  ],
+  "lastChecked": "2026-12-24"
+}

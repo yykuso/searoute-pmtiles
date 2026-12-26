@@ -1,0 +1,18 @@
+{
+  "businessName": "NLG（Navigazione Libera del Golfo）",
+  "routeName": "ソレント～ポジターノ～アマルフィ",
+  "portIds": [
+    "IT00052",
+    "IT00059",
+    "IT00058"
+  ],
+  "url": "https://www.nlg.it/tratte/sorrento-amalfi-m-n-picasso/",
+  "freq": 2,
+  "bbox": [
+    14.31192,
+    40.5616,
+    14.60116,
+    40.6372
+  ],
+  "lastChecked": "2026-12-24"
+}

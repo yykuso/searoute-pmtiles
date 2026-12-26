@@ -1,0 +1,18 @@
+{
+  "businessName": "Trafikverket Färjerederiet（スウェーデン交通局フェリー部門）",
+  "routeName": "ヘルニングスネース（セーデルテーン）～メルケー島",
+  "portIds": [
+    "SE00051",
+    "SE00052"
+  ],
+  "url": "https://www.trafikverket.se/resa-och-trafik/farjetrafik/skanssundsleden/",
+  "freq": 2,
+  "durationInfo": "約3分",
+  "bbox": [
+    17.68994,
+    59.04976,
+    17.69311,
+    59.05233
+  ],
+  "lastChecked": "2026-12-24"
+}

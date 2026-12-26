@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0096）",
+  "routeName": "タク島・チェニアオ島～キカビ／ダルカウエ",
+  "portIds": [
+    "CL00062",
+    "CL00063"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.35008,
+    -42.38538,
+    -73.13865,
+    -42.27815
+  ],
+  "lastChecked": "2026-12-24"
+}

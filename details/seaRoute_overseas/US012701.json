@@ -1,0 +1,18 @@
+{
+  "businessName": "Bald Head Island Ferry",
+  "routeName": "サウスポート（ディープポイント）～ボールドヘッド島",
+  "portIds": [
+    "US00121",
+    "US00122"
+  ],
+  "url": "https://www.baldheadislandferry.com/",
+  "freq": 2,
+  "freqInfo": "毎日",
+  "bbox": [
+    -78.01925,
+    33.87623,
+    -77.99353,
+    33.93088
+  ],
+  "lastChecked": "2026-12-24"
+}

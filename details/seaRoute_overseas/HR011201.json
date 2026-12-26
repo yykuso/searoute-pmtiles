@@ -1,0 +1,21 @@
+{
+  "businessName": "Zelena laguna",
+  "routeName": "シベニク～ヤドリヤ",
+  "portIds": [
+    "HR00049",
+    "HR00100"
+  ],
+  "url": "https://sibenskikanal.hr/2026/06/18/i-ovog-ljeta-sibencani-i-gosti-ce-do-martinske-i-jadrije-moci-stici-brodovima-gradskih-linija/",
+  "info": "夏だけ運航（6月19日～9月15日）",
+  "note": "season",
+  "freq": 2,
+  "freqInfo": "夏季（2026年6月19日～9月15日）",
+  "shipName": "Zelena laguna",
+  "bbox": [
+    15.84846,
+    43.72376,
+    15.89081,
+    43.73389
+  ],
+  "lastChecked": "2026-12-24"
+}

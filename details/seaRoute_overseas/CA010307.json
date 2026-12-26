@@ -1,0 +1,21 @@
+{
+  "businessName": "Société des traversiers du Québec（STQ・ケベック州フェリー公社）",
+  "routeName": "シュヴリー～ハリントン・ハーバー",
+  "portIds": [
+    "CA00053",
+    "CA00054"
+  ],
+  "url": "https://www.traversiers.com/fr/nos-traverses/traverse-harrington-harbour-chevery/horaire",
+  "info": "冬は船の代わりにヘリコプター（2026/12/21から）",
+  "note": "season",
+  "freq": 2,
+  "shipName": "NM Les Eaux Scintillantes",
+  "durationInfo": "約30～35分",
+  "bbox": [
+    -59.61223,
+    50.43182,
+    -59.45213,
+    50.49629
+  ],
+  "lastChecked": "2026-12-24"
+}

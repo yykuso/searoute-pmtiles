@@ -1,0 +1,21 @@
+{
+  "businessName": "ラクシャドウィープ政府",
+  "routeName": "カバラッティ～ミニコイ",
+  "portIds": [
+    "IN00049",
+    "IN00052"
+  ],
+  "url": "https://lakshadweep.irctc.co.in/alert-announcements",
+  "info": "高速船は9月15日～5月15日。入島許可が必要",
+  "note": "season",
+  "freq": 1,
+  "freqInfo": "週ごとに公表",
+  "shipName": "HSC Valiyapani",
+  "bbox": [
+    72.63519,
+    8.28568,
+    73.08007,
+    10.58076
+  ],
+  "lastChecked": "2026-12-24"
+}

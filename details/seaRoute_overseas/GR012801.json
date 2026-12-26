@@ -1,0 +1,18 @@
+{
+  "businessName": "Thassos Seaways",
+  "routeName": "カヴァラ～プリノス（タソス）",
+  "portIds": [
+    "GR00044",
+    "GR00116"
+  ],
+  "url": "https://thassos-seaways.gr/",
+  "freq": 2,
+  "shipName": "Agia Varvara、Theocharis L",
+  "bbox": [
+    24.40294,
+    40.75896,
+    24.57714,
+    40.93337
+  ],
+  "lastChecked": "2026-12-24"
+}

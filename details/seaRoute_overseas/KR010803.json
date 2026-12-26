@@ -1,0 +1,22 @@
+{
+  "businessName": "남해고속（南海高速）",
+  "routeName": "木浦～下苔島～晩才島～可居島",
+  "portIds": [
+    "KR00025",
+    "KR00205",
+    "KR00206",
+    "KR00207"
+  ],
+  "url": "https://www.shinan.go.kr/home/tour/traffic/traffic_01/traffic_01_14/page.wscms",
+  "freq": 2,
+  "freqInfo": "1日1往復",
+  "shipName": "ニュークイーン",
+  "durationInfo": "約4時間",
+  "bbox": [
+    125.12388,
+    34.04112,
+    126.38292,
+    34.977
+  ],
+  "lastChecked": "2026-12-24"
+}

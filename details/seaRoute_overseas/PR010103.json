@@ -1,0 +1,17 @@
+{
+  "businessName": "Puerto Rico Ferry（HMS Ferries／Hornblower）",
+  "routeName": "セイバ～クレブラ島",
+  "portIds": [
+    "PR00004",
+    "PR00006"
+  ],
+  "url": "https://www.puertoricoferry.com/en/routes-schedules/ceiba-culebra/",
+  "freq": 2,
+  "bbox": [
+    -65.62103,
+    18.20594,
+    -65.30317,
+    18.30122
+  ],
+  "lastChecked": "2026-12-24"
+}

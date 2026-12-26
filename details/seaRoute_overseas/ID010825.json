@@ -1,0 +1,18 @@
+{
+  "businessName": "ASDP Indonesia Ferry",
+  "routeName": "バウェアン島～グレシック（ジャワ島）",
+  "portIds": [
+    "ID00043",
+    "ID00042"
+  ],
+  "url": "https://trip.ferizy.com/",
+  "freq": 2,
+  "durationInfo": "約4時間",
+  "bbox": [
+    112.63983,
+    -7.15582,
+    112.67582,
+    -5.85371
+  ],
+  "lastChecked": "2026-12-24"
+}

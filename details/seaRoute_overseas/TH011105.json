@@ -1,0 +1,20 @@
+{
+  "businessName": "Tigerline Ferry / Siri Lanta（タイガーライン）",
+  "routeName": "ピピ島～ヤオノイ島～ヤオヤイ島",
+  "portIds": [
+    "TH00027",
+    "TH00036",
+    "TH00035"
+  ],
+  "url": "https://www.tigerlineferry.com/time-table",
+  "freq": 2,
+  "freqInfo": "1日1便",
+  "durationInfo": "約1時間15分",
+  "bbox": [
+    98.56457,
+    7.73741,
+    98.77086,
+    8.09351
+  ],
+  "lastChecked": "2026-12-24"
+}

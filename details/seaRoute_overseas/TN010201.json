@@ -1,0 +1,17 @@
+{
+  "businessName": "Direction des bacs（ジェルバの渡船）",
+  "routeName": "アジム（ジェルバ島）～ジョルフ",
+  "portIds": [
+    "TN00004",
+    "TN00005"
+  ],
+  "url": "https://www.lapresse.tn/2026/07/07/djerba-victime-de-son-succes/",
+  "freq": 2,
+  "bbox": [
+    10.73579,
+    33.69757,
+    10.7426,
+    33.71716
+  ],
+  "lastChecked": "2026-12-24"
+}

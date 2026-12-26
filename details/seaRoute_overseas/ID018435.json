@@ -1,0 +1,18 @@
+{
+  "businessName": "（複数社）",
+  "routeName": "ジャカルタ（タンジュン・プリオク）～タンジュン・パンダン（ブリトゥン島）",
+  "portIds": [
+    "ID00335",
+    "ID00047"
+  ],
+  "url": "https://babel.antaranews.com/berita/552902/ksop-tanjungpandan-empat-kapal-layani-arus-mudik-lebaran-2026",
+  "freq": 2,
+  "shipName": "KM Sawita、KM Salvia",
+  "bbox": [
+    106.88194,
+    -6.10378,
+    107.62848,
+    -2.61384
+  ],
+  "lastChecked": "2026-12-24"
+}

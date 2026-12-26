@@ -1,0 +1,17 @@
+{
+  "businessName": "（DTPR補助航路 CAM0007）",
+  "routeName": "チュメルデン～アチャオ",
+  "portIds": [
+    "CL00045",
+    "CL00046"
+  ],
+  "url": "https://services6.arcgis.com/C75Ag3TNPx4CyK4W/arcgis/rest/services/SERV_CHILE_CTA_CTR_2026/FeatureServer/0",
+  "freq": 2,
+  "bbox": [
+    -73.49004,
+    -42.5255,
+    -72.80575,
+    -42.4617
+  ],
+  "lastChecked": "2026-12-24"
+}
