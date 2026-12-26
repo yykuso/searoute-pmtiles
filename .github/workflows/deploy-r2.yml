@@ -8,6 +8,10 @@ on:
 permissions:
   contents: read
 
+env:
+  # ブラウザに 10 分だけ保存させる（ページを移るたびに同じデータを取り直さないため。更新は遅くとも 10 分ほどで届く）
+  R2_CACHE_CONTROL: public, max-age=600
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -111,6 +115,7 @@ jobs:
         run: |
           aws s3 sync . s3://$R2_BUCKET_NAME \
             --endpoint-url "$R2_ENDPOINT" \
+            --cache-control "$R2_CACHE_CONTROL" \
             --exclude "*" \
             --include "searoute.pmtiles"
           # 元の GeoJSON はサイトで使わないので配信しない（以前に配信した分も消す。元データはこのリポジトリにある）
@@ -129,6 +134,7 @@ jobs:
         run: |
           aws s3 sync lightweight s3://$R2_BUCKET_NAME/lightweight \
             --endpoint-url "$R2_ENDPOINT" \
+            --cache-control "$R2_CACHE_CONTROL" \
             --delete
 
       - name: Generate public details
@@ -146,15 +152,16 @@ jobs:
         run: |
           aws s3 sync public-details s3://$R2_BUCKET_NAME/details \
             --endpoint-url "$R2_ENDPOINT" \
+            --cache-control "$R2_CACHE_CONTROL" \
             --delete
 
-      - name: Trigger Cloudflare Pages rebuild
+      - name: Trigger site rebuild
         if: steps.changes.outputs.lightweight == 'true'
         env:
           CF_PAGES_DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
         run: |
           if [ -z "$CF_PAGES_DEPLOY_HOOK" ]; then
-            echo "::warning::CF_PAGES_DEPLOY_HOOK is not set; skipping Cloudflare Pages rebuild"
+            echo "::warning::CF_PAGES_DEPLOY_HOOK is not set; skipping site rebuild"
             exit 0
           fi
           curl -fsS --retry 3 --max-time 30 -X POST "$CF_PAGES_DEPLOY_HOOK"
