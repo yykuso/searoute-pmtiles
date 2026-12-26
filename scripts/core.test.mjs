@@ -319,8 +319,8 @@ test("summarizeLines: 線の値を詳細用にまとめる", () => {
 test("createForeignOnly: 日本国外で完結する航路・乗り場・地名を見分ける", () => {
   const details = new Map([
     ["seaRoute_international/1", { portIds: ["JP40001", "KR00001"] }], // 博多～釜山
-    ["seaRoute_KR/2", { portIds: ["KR00001", "KR00002"] }], // 釜山～巨済（国内）
-    ["seaRoute_KR/3", { portIds: ["KR00003"] }],
+    ["seaRoute_overseas/2", { portIds: ["KR00001", "KR00002"] }], // 釜山～巨済（国内）
+    ["seaRoute_overseas/3", { portIds: ["KR00003"] }],
     ["seaRoute/4", { status: "closed" }],
   ]);
   const ports = [
