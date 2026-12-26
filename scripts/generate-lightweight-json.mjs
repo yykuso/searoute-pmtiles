@@ -1,7 +1,7 @@
 import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { LEGACY_KR_LAYER, legacyKrFeatures, OVERSEAS_LAYER, publicLayerName } from "./legacy-kr.mjs";
+import { LEGACY_KR_LAYER, legacyKrFeatures, OVERSEAS_LAYER } from "./legacy-kr.mjs";
 import { buildOverseasCountries } from "./overseas-countries.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -536,11 +536,10 @@ async function main() {
     loaded.push(await generateDataset(dataset));
   }
   const portsGeojson = await readJson(path.join(repoRoot, PORTS_GEOJSON));
-  const publicDatasets = loaded.map((dataset) => ({ ...dataset, layer: publicLayerName(dataset.layer) }));
-  const pageDatasets = publicDatasets.filter((_, index) => ROUTE_PAGE_LAYERS.includes(loaded[index].layer));
+  const pageDatasets = loaded.filter((dataset) => ROUTE_PAGE_LAYERS.includes(dataset.layer));
   await generateRoutePages(pageDatasets, portsGeojson);
   const { places, pagePlaceIds } = await generatePortPages(pageDatasets, portsGeojson);
-  await generatePortData(publicDatasets, portsGeojson, places, pagePlaceIds);
+  await generatePortData(loaded, portsGeojson, places, pagePlaceIds);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
